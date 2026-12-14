@@ -47,10 +47,10 @@ A licence on the code does **not** automatically license anything else in the re
 Dependencies that need a note: **psycopg and psycopg-binary (LGPL-3.0)** are used unmodified as installed libraries (keep their licence text and let users replace them); **certifi and tqdm (MPL-2.0)** are unmodified.
 
 ## 5. What the owner decides
-- [ ] Licence for the code: MIT / Apache-2.0 / other.
-- [ ] Licence for authored content (course data, articles, reports): same as code, or a separate licence.
+- [x] Licence for the code: MIT / Apache-2.0 / other. Decided: Apache-2.0 (`LICENSE`, `NOTICE`).
+- [x] Licence for authored content (course data, articles, reports): same as code, or a separate licence. Decided: the same licence unless a file says otherwise (`NOTICE`).
 - [ ] Copyright holder line and institutional approvals obtained.
 - [ ] Whether the course content may be published before educator review.
-- [ ] Remote, repository name and visibility; hosted CI enabled (`.github/workflows/ci.yml` has never run).
+- [x] Remote, repository name and visibility; hosted CI enabled. Done: public repository `QiaomuLi150/EduMAS`; `.github/workflows/ci.yml` runs on GitHub Actions.
 
 Once decided: add `LICENSE` (and `NOTICE` for Apache-2.0), add the notice to the README, regenerate `docs/LICENSE_INVENTORY.md`, re-run the export from a pinned revision and the clean-room check.
