@@ -1,0 +1,144 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 802" width="960" height="802" role="img" font-family='-apple-system, "Segoe UI", "Helvetica Neue", Arial, sans-serif' aria-labelledby="t d"><title id="t">EduMAS architecture and request flow</title><desc id="d">A tutor app calls a FastAPI server. A turn runs nine numbered steps: bounded admission, normalise, extract, take the learner-state version, control, generate, answer guard, publication transaction, remember. The turn uses the learner record, the curriculum, a PostgreSQL or SQLite store and an OpenAI-compatible model server; textbook search and reply checks are optional and off.</desc>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7.5" markerHeight="7.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8c959f"/></marker></defs>
+<rect x="24" y="16" width="912" height="112" rx="14" fill="#f6f8fa" stroke="#d1d9e0"/>
+<text x="44.0" y="41.0" font-size="11.5" font-weight="700" fill="#59636e" text-anchor="start" letter-spacing="1.4">CLIENT AND SERVING</text>
+<rect x="40.0" y="52" width="200.0" height="60" rx="10" fill="#ddf4ff" stroke="#0969da" stroke-width="1.4"/>
+<text x="56.0" y="80.0" font-size="15" font-weight="700" fill="#1f2328" text-anchor="start">Streamlit tutor app</text>
+<text x="56.0" y="102.0" font-size="12.5" font-weight="400" fill="#1f2328" text-anchor="start">default interface, over HTTP</text>
+<rect x="266.7" y="52" width="426.7" height="60" rx="10" fill="#ddf4ff" stroke="#0969da" stroke-width="1.4"/>
+<text x="282.7" y="80.0" font-size="15" font-weight="700" fill="#1f2328" text-anchor="start">Tutor server (FastAPI)</text>
+<text x="282.7" y="102.0" font-size="12.5" font-weight="400" fill="#1f2328" text-anchor="start">sessions, turns, profile, delete</text>
+<path d="M242.0,82.0 L264.7,82.0" fill="none" stroke="#8c959f" stroke-width="1.8" marker-end="url(#ah)"/>
+<circle cx="733.0" cy="68.0" r="13" fill="#8250df"/>
+<text x="733.0" y="73.0" font-size="14" font-weight="700" fill="#ffffff" text-anchor="middle">1</text>
+<text x="754.0" y="73.0" font-size="12.5" font-weight="400" fill="#1f2328" text-anchor="start">request flow, in order</text>
+<rect x="720.0" y="88" width="26" height="18" rx="5" fill="#ffffff" stroke="#8c959f" stroke-dasharray="4 3"/>
+<text x="754.0" y="102.0" font-size="12.5" font-weight="400" fill="#1f2328" text-anchor="start">optional, off by default</text>
+<rect x="24" y="146" width="912" height="406" rx="14" fill="#f6f8fa" stroke="#d1d9e0"/>
+<text x="44.0" y="171.0" font-size="11.5" font-weight="700" fill="#59636e" text-anchor="start" letter-spacing="1.4">ONE TURN  (Service.turn)</text>
+<rect x="40.0" y="184" width="200.0" height="100" rx="10" fill="#fbefff" stroke="#8250df" stroke-width="1.4"/>
+<circle cx="66.0" cy="210.0" r="13" fill="#8250df"/>
+<text x="66.0" y="215.0" font-size="14" font-weight="700" fill="#ffffff" text-anchor="middle">1</text>
+<text x="88.0" y="215.0" font-size="15" font-weight="700" fill="#1f2328" text-anchor="start">Admission</text>
+<text x="56.0" y="240.0" font-size="12.5" font-weight="400" fill="#1f2328" text-anchor="start">bounded queue; beyond</text>
+<text x="56.0" y="257.0" font-size="12.5" font-weight="400" fill="#1f2328" text-anchor="start">capacity: HTTP 429 +</text>
+<text x="56.0" y="274.0" font-size="12.5" font-weight="400" fill="#1f2328" text-anchor="start">Retry-After</text>
+<rect x="266.7" y="184" width="200.0" height="100" rx="10" fill="#fbefff" stroke="#8250df" stroke-width="1.4"/>
+<circle cx="292.7" cy="210.0" r="13" fill="#8250df"/>
+<text x="292.7" y="215.0" font-size="14" font-weight="700" fill="#ffffff" text-anchor="middle">2</text>
+<text x="314.7" y="215.0" font-size="15" font-weight="700" fill="#1f2328" text-anchor="start">Normalise</text>
+<text x="282.7" y="240.0" font-size="12.5" font-weight="400" fill="#1f2328" text-anchor="start">ambiguous units or nothing</text>
+<text x="282.7" y="257.0" font-size="12.5" font-weight="400" fill="#1f2328" text-anchor="start">to check: ask, with no</text>
+<text x="282.7" y="274.0" font-size="12.5" font-weight="400" fill="#1f2328" text-anchor="start">model call</text>
+<rect x="493.3" y="184" width="200.0" height="100" rx="10" fill="#fbefff" stroke="#8250df" stroke-width="1.4"/>
+<circle cx="519.3" cy="210.0" r="13" fill="#8250df"/>
+<text x="519.3" y="215.0" font-size="14" font-weight="700" fill="#ffffff" text-anchor="middle">3</text>
+<text x="541.3" y="215.0" font-size="15" font-weight="700" fill="#1f2328" text-anchor="start">Extract</text>
+<text x="509.3" y="240.0" font-size="12.5" font-weight="400" fill="#1f2328" text-anchor="start">rules first, then a model</text>
+<text x="509.3" y="257.0" font-size="12.5" font-weight="400" fill="#1f2328" text-anchor="start">proposes; a validator accepts</text>
+<text x="509.3" y="274.0" font-size="12.5" font-weight="400" fill="#1f2328" text-anchor="start">or rejects; writes idempotent</text>
+<rect x="720.0" y="184" width="200.0" height="100" rx="10" fill="#fbefff" stroke="#8250df" stroke-width="1.4"/>
+<circle cx="746.0" cy="210.0" r="13" fill="#8250df"/>
+<text x="746.0" y="215.0" font-size="14" font-weight="700" fill="#ffffff" text-anchor="middle">4</text>
+<text x="768.0" y="215.0" font-size="15" font-weight="700" fill="#1f2328" text-anchor="start">Version</text>
+<text x="736.0" y="240.0" font-size="12.5" font-weight="400" fill="#1f2328" text-anchor="start">take a content-free</text>
+<text x="736.0" y="257.0" font-size="12.5" font-weight="400" fill="#1f2328" text-anchor="start">digest of the learner&#x27;s</text>
+<text x="736.0" y="274.0" font-size="12.5" font-weight="400" fill="#1f2328" text-anchor="start">state</text>
+<path d="M242.0,234.0 L264.7,234.0" fill="none" stroke="#8c959f" stroke-width="1.8" marker-end="url(#ah)"/>
+<path d="M468.7,234.0 L491.3,234.0" fill="none" stroke="#8c959f" stroke-width="1.8" marker-end="url(#ah)"/>
+<path d="M695.3,234.0 L718.0,234.0" fill="none" stroke="#8c959f" stroke-width="1.8" marker-end="url(#ah)"/>
+<rect x="720.0" y="318" width="200.0" height="116" rx="10" fill="#fbefff" stroke="#8250df" stroke-width="1.4"/>
+<circle cx="746.0" cy="344.0" r="13" fill="#8250df"/>
+<text x="746.0" y="349.0" font-size="14" font-weight="700" fill="#ffffff" text-anchor="middle">5</text>
+<text x="768.0" y="349.0" font-size="15" font-weight="700" fill="#1f2328" text-anchor="start">Control</text>
+<text x="736.0" y="374.0" font-size="12.5" font-weight="400" fill="#1f2328" text-anchor="start">deterministic controller</text>
+<text x="736.0" y="391.0" font-size="12.5" font-weight="400" fill="#1f2328" text-anchor="start">reads derived state and the</text>
+<text x="736.0" y="408.0" font-size="12.5" font-weight="400" fill="#1f2328" text-anchor="start">request; chooses the</text>
+<text x="736.0" y="425.0" font-size="12.5" font-weight="400" fill="#1f2328" text-anchor="start">teaching move</text>
+<rect x="493.3" y="318" width="200.0" height="116" rx="10" fill="#fbefff" stroke="#8250df" stroke-width="1.4"/>
+<circle cx="519.3" cy="344.0" r="13" fill="#8250df"/>
+<text x="519.3" y="349.0" font-size="14" font-weight="700" fill="#ffffff" text-anchor="middle">6</text>
+<text x="541.3" y="349.0" font-size="15" font-weight="700" fill="#1f2328" text-anchor="start">Generate</text>
+<text x="509.3" y="374.0" font-size="12.5" font-weight="400" fill="#1f2328" text-anchor="start">prompt from the plan;</text>
+<text x="509.3" y="391.0" font-size="12.5" font-weight="400" fill="#1f2328" text-anchor="start">one model call with a</text>
+<text x="509.3" y="408.0" font-size="12.5" font-weight="400" fill="#1f2328" text-anchor="start">calculator tool</text>
+<rect x="266.7" y="318" width="200.0" height="116" rx="10" fill="#fbefff" stroke="#8250df" stroke-width="1.4"/>
+<circle cx="292.7" cy="344.0" r="13" fill="#8250df"/>
+<text x="292.7" y="349.0" font-size="14" font-weight="700" fill="#ffffff" text-anchor="middle">7</text>
+<text x="314.7" y="349.0" font-size="15" font-weight="700" fill="#1f2328" text-anchor="start">Answer guard</text>
+<text x="282.7" y="374.0" font-size="12.5" font-weight="400" fill="#1f2328" text-anchor="start">strip or replace a</text>
+<text x="282.7" y="391.0" font-size="12.5" font-weight="400" fill="#1f2328" text-anchor="start">stated protected value</text>
+<rect x="40.0" y="318" width="200.0" height="116" rx="10" fill="#fbefff" stroke="#8250df" stroke-width="2.4"/>
+<circle cx="66.0" cy="344.0" r="13" fill="#8250df"/>
+<text x="66.0" y="349.0" font-size="14" font-weight="700" fill="#ffffff" text-anchor="middle">8</text>
+<text x="88.0" y="349.0" font-size="15" font-weight="700" fill="#1f2328" text-anchor="start">Publish</text>
+<text x="56.0" y="374.0" font-size="12.5" font-weight="400" fill="#1f2328" text-anchor="start">one transaction: lease</text>
+<text x="56.0" y="391.0" font-size="12.5" font-weight="400" fill="#1f2328" text-anchor="start">current, turn not erased,</text>
+<text x="56.0" y="408.0" font-size="12.5" font-weight="400" fill="#1f2328" text-anchor="start">evidence and version</text>
+<text x="56.0" y="425.0" font-size="12.5" font-weight="400" fill="#1f2328" text-anchor="start">unchanged, insert reply</text>
+<path d="M718.0,376.0 L695.3,376.0" fill="none" stroke="#8c959f" stroke-width="1.8" marker-end="url(#ah)"/>
+<path d="M491.3,376.0 L468.7,376.0" fill="none" stroke="#8c959f" stroke-width="1.8" marker-end="url(#ah)"/>
+<path d="M264.7,376.0 L242.0,376.0" fill="none" stroke="#8c959f" stroke-width="1.8" marker-end="url(#ah)"/>
+<path d="M820.0,286.0 L820.0,316.0" fill="none" stroke="#8c959f" stroke-width="1.8" marker-end="url(#ah)"/>
+<path d="M140.0,436.0 L140.0,448.0" fill="none" stroke="#8c959f" stroke-width="1.8" marker-end="url(#ah)"/>
+<rect x="40.0" y="450" width="200.0" height="84" rx="10" fill="#fbefff" stroke="#8250df" stroke-width="1.4"/>
+<circle cx="66.0" cy="476.0" r="13" fill="#8250df"/>
+<text x="66.0" y="481.0" font-size="14" font-weight="700" fill="#ffffff" text-anchor="middle">9</text>
+<text x="88.0" y="481.0" font-size="15" font-weight="700" fill="#1f2328" text-anchor="start">Remember</text>
+<text x="56.0" y="506.0" font-size="12.5" font-weight="400" fill="#1f2328" text-anchor="start">the turn joins the learner&#x27;s</text>
+<text x="56.0" y="523.0" font-size="12.5" font-weight="400" fill="#1f2328" text-anchor="start">event history</text>
+<path d="M366.7,114.0 L366.7,134.0 L140.0,134.0 L140.0,182.0" fill="none" stroke="#8c959f" stroke-width="1.8" marker-end="url(#ah)"/>
+<rect x="266.7" y="450" width="653.3" height="84" rx="10" fill="#ffffff" stroke="#8250df" stroke-width="1.4" stroke-dasharray="5 4"/>
+<text x="284.7" y="482.0" font-size="13.5" font-weight="700" fill="#1f2328" text-anchor="start">If any check in step 8 fails</text>
+<text x="284.7" y="502.0" font-size="12.5" font-weight="400" fill="#1f2328" text-anchor="start">roll back, replan from current state, and generate again</text>
+<rect x="24" y="570" width="912" height="216" rx="14" fill="#f6f8fa" stroke="#d1d9e0"/>
+<text x="44.0" y="595.0" font-size="11.5" font-weight="700" fill="#59636e" text-anchor="start" letter-spacing="1.4">STATE, KNOWLEDGE AND MODEL</text>
+<rect x="40.0" y="612" width="200.0" height="98" rx="10" fill="#dafbe1" stroke="#1a7f37" stroke-width="1.4"/>
+<text x="56.0" y="640.0" font-size="15" font-weight="700" fill="#1f2328" text-anchor="start">Learner record</text>
+<text x="56.0" y="662.0" font-size="12.5" font-weight="400" fill="#1f2328" text-anchor="start">per course, typed;</text>
+<text x="56.0" y="679.0" font-size="12.5" font-weight="400" fill="#1f2328" text-anchor="start">state derived on read</text>
+<circle cx="62.0" cy="695.0" r="9.5" fill="#1a7f37"/>
+<text x="62.0" y="699.0" font-size="11.5" font-weight="700" fill="#ffffff" text-anchor="middle">3</text>
+<circle cx="87.0" cy="695.0" r="9.5" fill="#1a7f37"/>
+<text x="87.0" y="699.0" font-size="11.5" font-weight="700" fill="#ffffff" text-anchor="middle">4</text>
+<circle cx="112.0" cy="695.0" r="9.5" fill="#1a7f37"/>
+<text x="112.0" y="699.0" font-size="11.5" font-weight="700" fill="#ffffff" text-anchor="middle">5</text>
+<circle cx="137.0" cy="695.0" r="9.5" fill="#1a7f37"/>
+<text x="137.0" y="699.0" font-size="11.5" font-weight="700" fill="#ffffff" text-anchor="middle">6</text>
+<rect x="266.7" y="612" width="200.0" height="98" rx="10" fill="#dafbe1" stroke="#1a7f37" stroke-width="1.4"/>
+<text x="282.7" y="640.0" font-size="15" font-weight="700" fill="#1f2328" text-anchor="start">Curriculum</text>
+<text x="282.7" y="662.0" font-size="12.5" font-weight="400" fill="#1f2328" text-anchor="start">concepts, prerequisites,</text>
+<text x="282.7" y="679.0" font-size="12.5" font-weight="400" fill="#1f2328" text-anchor="start">exercises, hints, keys</text>
+<circle cx="288.7" cy="695.0" r="9.5" fill="#1a7f37"/>
+<text x="288.7" y="699.0" font-size="11.5" font-weight="700" fill="#ffffff" text-anchor="middle">3</text>
+<circle cx="313.7" cy="695.0" r="9.5" fill="#1a7f37"/>
+<text x="313.7" y="699.0" font-size="11.5" font-weight="700" fill="#ffffff" text-anchor="middle">5</text>
+<circle cx="338.7" cy="695.0" r="9.5" fill="#1a7f37"/>
+<text x="338.7" y="699.0" font-size="11.5" font-weight="700" fill="#ffffff" text-anchor="middle">6</text>
+<rect x="493.3" y="612" width="200.0" height="98" rx="10" fill="#dafbe1" stroke="#1a7f37" stroke-width="1.4"/>
+<text x="509.3" y="640.0" font-size="15" font-weight="700" fill="#1f2328" text-anchor="start">PostgreSQL or SQLite</text>
+<text x="509.3" y="662.0" font-size="12.5" font-weight="400" fill="#1f2328" text-anchor="start">runs, evidence, leases</text>
+<circle cx="515.3" cy="695.0" r="9.5" fill="#1a7f37"/>
+<text x="515.3" y="699.0" font-size="11.5" font-weight="700" fill="#ffffff" text-anchor="middle">3</text>
+<circle cx="540.3" cy="695.0" r="9.5" fill="#1a7f37"/>
+<text x="540.3" y="699.0" font-size="11.5" font-weight="700" fill="#ffffff" text-anchor="middle">8</text>
+<circle cx="565.3" cy="695.0" r="9.5" fill="#1a7f37"/>
+<text x="565.3" y="699.0" font-size="11.5" font-weight="700" fill="#ffffff" text-anchor="middle">9</text>
+<rect x="720.0" y="612" width="200.0" height="98" rx="10" fill="#fff1e5" stroke="#bc4c00" stroke-width="1.4"/>
+<text x="736.0" y="640.0" font-size="15" font-weight="700" fill="#1f2328" text-anchor="start">Model server</text>
+<text x="736.0" y="662.0" font-size="12.5" font-weight="400" fill="#1f2328" text-anchor="start">OpenAI-compatible</text>
+<circle cx="742.0" cy="695.0" r="9.5" fill="#bc4c00"/>
+<text x="742.0" y="699.0" font-size="11.5" font-weight="700" fill="#ffffff" text-anchor="middle">3</text>
+<circle cx="767.0" cy="695.0" r="9.5" fill="#bc4c00"/>
+<text x="767.0" y="699.0" font-size="11.5" font-weight="700" fill="#ffffff" text-anchor="middle">6</text>
+<rect x="266.7" y="726" width="200.0" height="44" rx="10" fill="#ffffff" stroke="#8c959f" stroke-width="1.4" stroke-dasharray="5 4"/>
+<text x="282.7" y="754.0" font-size="13.5" font-weight="700" fill="#59636e" text-anchor="start">Textbook search</text>
+<circle cx="444.7" cy="748.0" r="9.5" fill="#8c959f"/>
+<text x="444.7" y="752.0" font-size="11.5" font-weight="700" fill="#ffffff" text-anchor="middle">6</text>
+<rect x="493.3" y="726" width="200.0" height="44" rx="10" fill="#ffffff" stroke="#8c959f" stroke-width="1.4" stroke-dasharray="5 4"/>
+<text x="509.3" y="754.0" font-size="13.5" font-weight="700" fill="#59636e" text-anchor="start">Reply checks</text>
+<circle cx="671.3" cy="748.0" r="9.5" fill="#8c959f"/>
+<text x="671.3" y="752.0" font-size="11.5" font-weight="700" fill="#ffffff" text-anchor="middle">7</text>
+<text x="42.0" y="753.0" font-size="11.5" font-weight="400" fill="#59636e" text-anchor="start">numbered dots =</text>
+<text x="42.0" y="769.0" font-size="11.5" font-weight="400" fill="#59636e" text-anchor="start">steps that use a store</text>
+</svg>
