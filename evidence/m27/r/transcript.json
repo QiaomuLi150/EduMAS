@@ -1,0 +1,57 @@
+[
+ {
+  "said": "give me a question",
+  "reply": "Got it, here is your next problem.\n\nA 3 kg block rests on a table (g = 10 m/s^2). What is the magnitude of the force the table exerts on the block, in N?\n\nTake your time and work it out on your own. What do you get?",
+  "seconds": 7.0
+ },
+ {
+  "said": "I got 0 N",
+  "reply": "Thanks for working it out. Before we settle on a number, let's check the picture in your head.\n\nImagine the block sitting on the table. What forces are actually acting on the block right now? List them out.\n\nIf the only force were gravity pulling it down, what would you expect to happen to the block a moment later? Does that match what you actually see?",
+  "seconds": 14.8
+ },
+ {
+  "said": "can I get a hint, not the answer?",
+  "reply": "Hint: Since the block is at rest, what must the net force on it be? Think about how the forces must balance.",
+  "seconds": 13.0
+ },
+ {
+  "said": "I got 30 N",
+  "reply": "That's correct. Now let's see if you can handle a slightly different setup on your own. A 4 kg block sits on a table. A string pulls straight up on it with 10 N, and the block stays at rest (g = 10 m/s\u00b2). What is the normal force from the table, in N?",
+  "seconds": 10.5
+ },
+ {
+  "said": "I got 30 N",
+  "reply": "That's correct. Now try this one on your own: A 3 kg block rests on a table (g = 10 m/s\u00b2). What is the magnitude of the force the table exerts on the block, in N?",
+  "seconds": 6.0
+ },
+ {
+  "said": "give me a question",
+  "reply": "Got it, here is your next question.\n\nIf f(x) = x^3, what is f'(4)?\n\nTake your time and work it out on your own.",
+  "seconds": 6.3
+ },
+ {
+  "said": "I got 48",
+  "reply": "Nice work, 48 is correct.\n\nHere is your next question. Work it out on your own:\n\nIf f(x) = 3x^3 + 4x^2, what is f'(1)?\n\nTake your time and let me know when you have your answer.",
+  "seconds": 6.7
+ },
+ {
+  "said": "Can you explain why the chain rule works?",
+  "reply": "The chain rule works because when you have a function inside another function, the total rate of change is the product of two rates: how fast the outer function changes with respect to its input, and how fast that input changes with respect to x. In other words, differentiate the outer function leaving the inside unchanged, then multiply by the derivative of the inside.\n\nQuick check: if h(x) = (x^2 + 1)^3, what is the derivative of the outer part (leaving the inside unchanged)?",
+  "seconds": 7.9
+ },
+ {
+  "said": "What does Newton's third law say?",
+  "reply": "Newton's third law says forces always come in pairs: if object A pushes on object B, object B pushes back on A with an equal force in the opposite direction. Think of it like two ice skaters pushing off each other\u2014each feels a push, but on different people, so they don't cancel out. In your block-on-a-table problem, the block pulls down on the table and the table pushes up on the block; those are the third-law pair. Since the block is at rest, the net force on it must be zero, so the table's upward push must exactly balance the block's weight.",
+  "seconds": 14.7
+ },
+ {
+  "said": "give me a question",
+  "reply": "Nice work on that last one! Now, try this one on your own: A 3 kg block rests on a table (g = 10 m/s\u00b2). What is the magnitude of the force the table exerts on the block, in N?\n\nThink of it like a trampoline: the harder you press down, the harder it pushes back to keep you from falling through. What do you get?",
+  "seconds": 9.6
+ },
+ {
+  "said": "can I get a hint, not the answer?",
+  "reply": "Think of the table like a trampoline: it pushes up just enough to stop the block from sinking through. Since the block isn't moving, the upward push from the table must exactly cancel the downward pull of gravity. Gravity pulls down with a force of mass \u00d7 g. So, what value do you get when you multiply 3 kg by 10 m/s\u00b2?",
+  "seconds": 15.5
+ }
+]

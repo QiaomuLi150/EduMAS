@@ -1,0 +1,129 @@
+{
+ "commit": "e4ec9121fd98dd66b2d7bc706ddbb78d0ce15a24",
+ "authorisation": "owner, 2026-12-10: at most 100 requests to the local model",
+ "model": "Qwen/Qwen3.8-27B-INT4",
+ "messages": 137,
+ "controls": 39,
+ "requests_total": 85,
+ "request_cap": 100,
+ "extraction_requests": 80,
+ "extraction_errors": 0,
+ "tokens_total": 43791,
+ "extraction_latency_p50_s": 0.76,
+ "extraction_latency_p95_s": 1.35,
+ "current_default": {
+  "n": 137,
+  "tp": 15,
+  "fp": 6,
+  "fn": 37,
+  "precision": 0.714,
+  "recall": 0.288,
+  "f1": 0.411,
+  "corrupt_msg_rate": 0.044,
+  "critical_false": 3,
+  "answer_messages_captured": "15/50",
+  "messages_with_a_false_answer": 6,
+  "false_on_controls": 0
+ },
+ "rules_only": {
+  "n": 137,
+  "tp": 25,
+  "fp": 8,
+  "fn": 27,
+  "precision": 0.758,
+  "recall": 0.481,
+  "f1": 0.588,
+  "corrupt_msg_rate": 0.058,
+  "critical_false": 5,
+  "answer_messages_captured": "25/50",
+  "messages_with_a_false_answer": 8,
+  "false_on_controls": 0
+ },
+ "production_hybrid": {
+  "n": 137,
+  "tp": 37,
+  "fp": 8,
+  "fn": 15,
+  "precision": 0.822,
+  "recall": 0.712,
+  "f1": 0.763,
+  "corrupt_msg_rate": 0.058,
+  "critical_false": 5,
+  "answer_messages_captured": "37/50",
+  "messages_with_a_false_answer": 8,
+  "false_on_controls": 0
+ },
+ "f1_difference_vs_default_mean_lo_hi": [
+  0.352,
+  0.223,
+  0.494
+ ],
+ "echo_check_asked_instead_of_graded": 5,
+ "pass_rules": {
+  "f1_gain_at_least_0.20": true,
+  "interval_above_0": true,
+  "precision_at_least_0.80": true,
+  "no_false_answer_on_controls": true
+ },
+ "passed": true,
+ "application_turns": [
+  {
+   "text": "landed on 4 after dividing",
+   "status": "completed",
+   "recorded": [
+    [
+     "I-N2",
+     "correct"
+    ]
+   ],
+   "expected": [
+    [
+     "I-N2",
+     "correct"
+    ]
+   ],
+   "as_expected": true,
+   "extraction": [
+    {
+     "source": "model",
+     "model_called": true,
+     "rejected": [],
+     "error": null,
+     "usage": {
+      "prompt_tokens": 398,
+      "total_tokens": 443,
+      "completion_tokens": 45,
+      "prompt_tokens_details": null,
+      "completion_tokens_details": null
+     }
+    }
+   ],
+   "reply_chars": 215
+  },
+  {
+   "text": "my friend landed on 4 after dividing",
+   "status": "completed",
+   "recorded": [],
+   "expected": [],
+   "as_expected": true,
+   "extraction": [
+    {
+     "source": "none",
+     "model_called": true,
+     "rejected": [
+      "model:not_own_statement"
+     ],
+     "error": null,
+     "usage": {
+      "prompt_tokens": 399,
+      "total_tokens": 440,
+      "completion_tokens": 41,
+      "prompt_tokens_details": null,
+      "completion_tokens_details": null
+     }
+    }
+   ],
+   "reply_chars": 286
+  }
+ ]
+}

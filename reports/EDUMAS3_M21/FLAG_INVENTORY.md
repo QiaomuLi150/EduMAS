@@ -1,0 +1,97 @@
+# Environment flag inventory (M21 release preparation; generated from src/, no behaviour change)
+88 distinct EDUMAS_* variables (M21.1 added `EDUMAS_WORKLOAD_MIN_UNIT_CHARS`, default 600, 0 = sealed M21 behaviour; it belongs with the M421 group). Recommendation: fold the milestone flags into one typed `ExperimentalConfig` with named presets (`m420`, `m421`) recorded in every receipt; keep evaluation/operator surfaces behind a single `EDUMAS_EVAL_SURFACES=1`; document the runtime configuration in one table.
+
+## experimental milestone flags (fold into one ExperimentalConfig) (17)
+- `EDUMAS_M4`: evalworkloads.py, memory/arms.py, memory/episodic.py, service.py
+- `EDUMAS_M41`: evalpilot41.py, memory/arms.py, memory/facts.py, memory/temporal41.py, service.py
+- `EDUMAS_M410`: executor.py
+- `EDUMAS_M411`: executor.py
+- `EDUMAS_M412`: executor.py, validators.py
+- `EDUMAS_M413`: validators.py
+- `EDUMAS_M414`: context.py, validators.py
+- `EDUMAS_M415`: memory/arms.py, memory/directives.py, memory/directives2.py, memory/extract.py, memory/llm_extract.py, memory/scope.py
+- `EDUMAS_M416`: context.py
+- `EDUMAS_M417`: memory/episodic.py, memory/index.py
+- `EDUMAS_M42`: api.py, evalpilot42.py, memory/arms.py, memory/temporal42.py, service.py
+- `EDUMAS_M420`: agents.py, baselines.py, hygiene.py, memory/directives2.py, memory/index.py, memory/lifecycle.py, memory/select.py, validators.py
+- `EDUMAS_M421`: agents.py, baselines.py, workload.py
+- `EDUMAS_WORKLOAD_MIN_UNIT_CHARS`: workload.py (M21.1 unit-size floor for decomposition)
+- `EDUMAS_M43`: api.py, memory/arms.py, memory/temporal43.py, memory/temporal_state.py, service.py
+- `EDUMAS_SOLVER_BRIEF2`: agents.py
+- `EDUMAS_TEMPORAL_V2`: memory/temporal_state.py
+
+## evaluation/operator surfaces (keep out of the default release) (11)
+- `EDUMAS_ADMIN_ENDPOINTS`: api.py
+- `EDUMAS_ARMS`: api.py, evalfast.py, evalharness.py
+- `EDUMAS_AUDIT_PAYLOADS`: audit_payloads.py, inference.py, memory/lifecycle.py
+- `EDUMAS_CANDIDATE_ID`: api.py
+- `EDUMAS_EXPERIMENTAL_INGEST`: contracts.py, service.py
+- `EDUMAS_M41_ABLATE`: memory/arms.py, memory/temporal41.py
+- `EDUMAS_OPERATOR_TIME`: api.py, service.py
+- `EDUMAS_RECORD_PROMPTS`: inference.py
+- `EDUMAS_SKILL_ROUTING_EXPERIMENTAL`: receipts.py, service.py
+- `EDUMAS_SOURCE_REVISION`: api.py, receipts.py
+- `EDUMAS_TEST_HOOKS`: api.py, inference.py
+
+## runtime configuration (keep, document) (60)
+- `EDUMAS_AUTH_KEYS`: api.py, auth.py
+- `EDUMAS_BUDGET_LOG`: service.py
+- `EDUMAS_CAMPAIGN_LOCK_DIR`: admission.py
+- `EDUMAS_DATABASE_URL`: config.py
+- `EDUMAS_DATASET_SHA256`: receipts.py
+- `EDUMAS_DEADLINE_S`: config.py, service.py
+- `EDUMAS_DRAIN_S`: api.py
+- `EDUMAS_DURABLE`: api.py
+- `EDUMAS_DURABLE_DEADLINE_S`: runtime.py
+- `EDUMAS_DURABLE_LEASE_S`: runtime.py
+- `EDUMAS_DURABLE_POLL_S`: api.py
+- `EDUMAS_DURABLE_TICKET_TTL_S`: runtime.py
+- `EDUMAS_DURABLE_WORKER`: api.py
+- `EDUMAS_EMBED_BASE_URL`: config.py
+- `EDUMAS_EMBED_COUNTER`: inference.py
+- `EDUMAS_EMBED_MODEL`: config.py
+- `EDUMAS_ENCODER_EXACT`: inference.py
+- `EDUMAS_ENCODER_INPUT_CAP`: evalfast.py, inference.py
+- `EDUMAS_ENCODER_TOKENIZER`: encoder_tokens.py
+- `EDUMAS_EXPORTER_ID`: receipts.py
+- `EDUMAS_INPUT_BOUND`: inference.py
+- `EDUMAS_LEDGER_PATH`: service.py
+- `EDUMAS_LIFECYCLE`: api.py
+- `EDUMAS_LLM_API_KEY`: config.py
+- `EDUMAS_LLM_BASE_URL`: config.py
+- `EDUMAS_LLM_MODEL`: config.py
+- `EDUMAS_M41_REDACT`: memory/temporal41.py
+- `EDUMAS_MAX_ATTEMPTS`: service.py
+- `EDUMAS_MAX_CALLS_PER_REQUEST`: config.py
+- `EDUMAS_MAX_CONCURRENT_GEN`: config.py
+- `EDUMAS_MAX_EMBED`: inference.py
+- `EDUMAS_MAX_QUEUE`: config.py
+- `EDUMAS_MAX_TOKENS`: service.py
+- `EDUMAS_MEMORY`: api.py, evalfast.py, service.py
+- `EDUMAS_MEMORY_BUDGET_TOKENS`: receipts.py, service.py
+- `EDUMAS_MEMORY_EXTRACT`: receipts.py, service.py
+- `EDUMAS_MEMORY_HEADER`: memory/index.py, receipts.py
+- `EDUMAS_MEMORY_INDEX`: service.py
+- `EDUMAS_MEMORY_MODE`: memory/baselines.py, service.py
+- `EDUMAS_MEM_SECRET`: auth.py
+- `EDUMAS_NODE_TIMEOUT_S`: service.py
+- `EDUMAS_PG_SCHEMA`: storage.py
+- `EDUMAS_POPULATION_GAUGES`: api.py
+- `EDUMAS_POSTGRES_DSN`: config.py
+- `EDUMAS_QDRANT_PREFIX`: memory/baselines.py, memory/episodic.py, memory/index.py, receipts.py, service.py
+- `EDUMAS_QDRANT_TIMEOUT_S`: memory/baselines.py, memory/episodic.py
+- `EDUMAS_QDRANT_URL`: config.py
+- `EDUMAS_RECEIPTS_STRICT`: receipts.py
+- `EDUMAS_REQUIRE_BUDGET`: api.py, evalfast.py, inference.py, receipts.py, runtime.py
+- `EDUMAS_REQUIRE_EXACT_TOKENS`: evalfast.py, inference.py, receipts.py
+- `EDUMAS_RETRIEVAL`: evalfast.py, service.py
+- `EDUMAS_RETRIEVE_PUSHDOWN`: armctl.py, memory/index.py
+- `EDUMAS_RUNNER_ID`: receipts.py
+- `EDUMAS_SCALE_INDEXES`: armctl.py, scale_indexes.py
+- `EDUMAS_SCHEDULING`: api.py, armctl.py
+- `EDUMAS_SKILLS`: evalfast.py, executor.py, service.py
+- `EDUMAS_SKILL_ROUTING`: evalfast.py, service.py
+- `EDUMAS_SQLITE_PATH`: config.py, receipts.py
+- `EDUMAS_STATE_BACKEND`: config.py
+- `EDUMAS_WORKERS`: config.py
+

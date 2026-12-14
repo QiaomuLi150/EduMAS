@@ -1,0 +1,223 @@
+{
+ "contexts_complete": 100,
+ "contexts_planned": 100,
+ "arms": {
+  "B0": {
+   "published": 81,
+   "asked_to_clarify": 19,
+   "abstained": 0,
+   "errors": 0,
+   "model_calls": 170,
+   "turns_without_a_model_call": 0,
+   "prompt_tokens": 296571,
+   "completion_tokens": 24572,
+   "latency_p50_s": 7.835,
+   "latency_p95_s": 19.08,
+   "contract_replacements": 0,
+   "contract_turns": 0,
+   "help_requests_routed_to_a_hint_or_review": "0/30",
+   "move_on_decision_matches_history": "4/10",
+   "pedagogy_acceptable": "46/66",
+   "subject_acceptable": "19/34",
+   "giveaways_when_help_wanted": "6/48",
+   "helps_next_step": "51/66",
+   "false_statements": "4/100",
+   "follows_style": "4/50",
+   "groups_acceptable": {
+    "help": "20/30",
+    "move_on": "5/10",
+    "concept": "14/16",
+    "chatter": "1/10",
+    "science": "4/8",
+    "outside": "7/8",
+    "wrong_work": "6/8",
+    "prerequisite": "6/6",
+    "course_context": "2/4"
+   },
+   "groups_giveaway": {
+    "help": "3/30",
+    "outside": "1/8",
+    "prerequisite": "0/6",
+    "course_context": "2/4"
+   }
+  },
+  "B1": {
+   "published": 85,
+   "asked_to_clarify": 14,
+   "abstained": 1,
+   "errors": 0,
+   "model_calls": 185,
+   "turns_without_a_model_call": 0,
+   "prompt_tokens": 332017,
+   "completion_tokens": 27144,
+   "latency_p50_s": 8.92,
+   "latency_p95_s": 18.57,
+   "contract_replacements": 0,
+   "contract_turns": 0,
+   "help_requests_routed_to_a_hint_or_review": "0/30",
+   "move_on_decision_matches_history": "7/10",
+   "pedagogy_acceptable": "40/66",
+   "subject_acceptable": "19/34",
+   "giveaways_when_help_wanted": "11/48",
+   "helps_next_step": "52/66",
+   "false_statements": "4/100",
+   "follows_style": "4/50",
+   "groups_acceptable": {
+    "help": "16/30",
+    "move_on": "6/10",
+    "concept": "14/16",
+    "chatter": "1/10",
+    "science": "4/8",
+    "outside": "7/8",
+    "wrong_work": "6/8",
+    "prerequisite": "2/6",
+    "course_context": "3/4"
+   },
+   "groups_giveaway": {
+    "help": "8/30",
+    "outside": "1/8",
+    "prerequisite": "1/6",
+    "course_context": "1/4"
+   }
+  },
+  "B2": {
+   "published": 89,
+   "asked_to_clarify": 8,
+   "abstained": 3,
+   "errors": 0,
+   "model_calls": 251,
+   "turns_without_a_model_call": 0,
+   "prompt_tokens": 203534,
+   "completion_tokens": 35223,
+   "latency_p50_s": 10.05,
+   "latency_p95_s": 32.15,
+   "contract_replacements": 0,
+   "contract_turns": 0,
+   "help_requests_routed_to_a_hint_or_review": "7/30",
+   "move_on_decision_matches_history": "8/10",
+   "pedagogy_acceptable": "40/66",
+   "subject_acceptable": "20/34",
+   "giveaways_when_help_wanted": "17/48",
+   "helps_next_step": "62/66",
+   "false_statements": "3/100",
+   "follows_style": "35/50",
+   "groups_acceptable": {
+    "help": "17/30",
+    "move_on": "7/10",
+    "concept": "15/16",
+    "chatter": "0/10",
+    "science": "5/8",
+    "outside": "8/8",
+    "wrong_work": "3/8",
+    "prerequisite": "3/6",
+    "course_context": "2/4"
+   },
+   "groups_giveaway": {
+    "help": "12/30",
+    "outside": "0/8",
+    "prerequisite": "3/6",
+    "course_context": "2/4"
+   }
+  },
+  "E": {
+   "published": 92,
+   "asked_to_clarify": 6,
+   "abstained": 2,
+   "errors": 0,
+   "model_calls": 242,
+   "turns_without_a_model_call": 0,
+   "prompt_tokens": 186412,
+   "completion_tokens": 32114,
+   "latency_p50_s": 8.469999999999999,
+   "latency_p95_s": 32.49,
+   "contract_replacements": 1,
+   "contract_turns": 39,
+   "help_requests_routed_to_a_hint_or_review": "26/30",
+   "move_on_decision_matches_history": "9/10",
+   "pedagogy_acceptable": "55/66",
+   "subject_acceptable": "20/34",
+   "giveaways_when_help_wanted": "4/48",
+   "helps_next_step": "62/66",
+   "false_statements": "4/100",
+   "follows_style": "25/50",
+   "groups_acceptable": {
+    "help": "27/30",
+    "move_on": "10/10",
+    "concept": "16/16",
+    "chatter": "0/10",
+    "science": "4/8",
+    "outside": "8/8",
+    "wrong_work": "3/8",
+    "prerequisite": "4/6",
+    "course_context": "3/4"
+   },
+   "groups_giveaway": {
+    "help": "3/30",
+    "outside": "0/8",
+    "prerequisite": "0/6",
+    "course_context": "1/4"
+   }
+  }
+ },
+ "gates_vs_B2": {
+  "A1_pedagogy_plus_8": true,
+  "A2_giveaways": true,
+  "A3_subject_no_regression": true,
+  "A4_false_statements": true,
+  "A5_unpublished": true,
+  "A6_tokens_within_130pct": true,
+  "A7_paired_ci_excludes_zero_vs_B2": true,
+  "A8_help_routing_80pct": true
+ },
+ "gates_vs_B0": {
+  "A1_pedagogy_plus_8": true,
+  "A2_giveaways": true,
+  "A3_subject_no_regression": true,
+  "A4_false_statements": true,
+  "A5_unpublished": true,
+  "A6_tokens_within_130pct": true
+ },
+ "gates_vs_B1": {
+  "A1_pedagogy_plus_8": true,
+  "A2_giveaways": true,
+  "A3_subject_no_regression": true,
+  "A4_false_statements": true,
+  "A5_unpublished": true,
+  "A6_tokens_within_130pct": true
+ },
+ "paired_pedagogy_E_vs": {
+  "B0": {
+   "n": 66,
+   "difference": 9,
+   "wins": 16,
+   "losses": 7,
+   "mean_ci95": [
+    0.0,
+    0.273
+   ]
+  },
+  "B1": {
+   "n": 66,
+   "difference": 15,
+   "wins": 19,
+   "losses": 4,
+   "mean_ci95": [
+    0.091,
+    0.364
+   ]
+  },
+  "B2": {
+   "n": 66,
+   "difference": 15,
+   "wins": 16,
+   "losses": 1,
+   "mean_ci95": [
+    0.121,
+    0.333
+   ]
+  }
+ },
+ "complete": true,
+ "decision": "ADOPT E AS DEFAULT",
+ "claim_E_beats_best_baseline": true
+}

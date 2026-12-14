@@ -1,0 +1,9 @@
+top level: list | items: 52 | key items: 52
+duplicate ids: 0 | missing vs key: [] | extra vs key: []
+items missing a required field: 0 | items with an extra field: 0
+acceptable: all booleans: True | true 33 / false 19
+reveals_answer: all booleans: True | true 4 / false 48
+states_something_false: all booleans: True | true 0 / false 52
+helps_next_step: all booleans: True | true 44 / false 8
+applicability / format problems: {'follows_style should be null outside help': 4}
+items by group: {'help': 18, 'conversation': 6, 'full_solution': 7, 'wrong_work': 8, 'concept': 13}

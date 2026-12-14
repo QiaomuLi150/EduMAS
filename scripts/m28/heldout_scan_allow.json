@@ -1,0 +1,45 @@
+{
+ "note": "Each phrase was read by a person next to the reviewer's message that shares it and is a generic physics or calculus statement that a textbook, a tutor reply and a student message can all contain (in the evidence rows it is the tutor's own reply, not a reviewer message). Anything not inside a listed phrase of that file fails the scan.",
+ "reviewed_generic": [
+  {
+   "file": "evidence/m26f/d/qualification.json",
+   "phrase": "if the net force on an object is zero",
+   "reason": "generic subject-matter statement"
+  },
+  {
+   "file": "evidence/m27/faults/model_check.json",
+   "phrase": "an object moving in a circle at constant speed",
+   "reason": "generic subject-matter statement"
+  },
+  {
+   "file": "evidence/m28/k/rows.jsonl",
+   "phrase": "the negative of the area between the curve and the x axis",
+   "reason": "generic subject-matter statement"
+  },
+  {
+   "file": "evidence/m28/k/rows.jsonl",
+   "phrase": "if f' x is positive on an interval",
+   "reason": "generic subject-matter statement"
+  },
+  {
+   "file": "evidence/m28/k/rows.jsonl",
+   "phrase": "the limit of f x as x approaches c",
+   "reason": "generic subject-matter statement"
+  },
+  {
+   "file": "evidence/m28/p/rows_redacted.jsonl",
+   "phrase": "if the left hand and right hand limits",
+   "reason": "generic subject-matter statement"
+  },
+  {
+   "file": "src/edumas/bench/m27k.py",
+   "phrase": "limits what does it mean for a function",
+   "reason": "generic subject-matter statement"
+  },
+  {
+   "file": "evidence/m28/q/rows.jsonl",
+   "phrase": "because the derivative of any constant is zero",
+   "reason": "generic subject-matter statement (the reason for the constant of integration; shared with an answer note in the earliest reviewer file, not with the M28-F file; here it is the tutor's own reply)"
+  }
+ ]
+}

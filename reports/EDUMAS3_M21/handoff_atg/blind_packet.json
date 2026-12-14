@@ -1,0 +1,386 @@
+[
+ {
+  "scenario": "W1-08",
+  "family": "heterogeneous",
+  "task": "A 6 ohm and a 6 ohm resistor are in series across 12 V. (a) What is the current in amperes? (b) True or false: doubling the voltage doubles the power dissipated? Reply with exactly two lines: `Current: <number>` and `Claim: TRUE` or `Claim: FALSE`.",
+  "response": "Current: 1\nClaim: FALSE\n- Total resistance = 6+6 = 12 ohm\n- Current I = V/R = 12/12 = 1 A\n- Power P = V^2/R; doubling V gives P' = (2V)^2/R = 4P, so power quadruples, not doubles\n- Claim is FALSE\n[Checks: arithmetic consistent; problem setup and units not independently verified]",
+  "status": "completed",
+  "blind_id": "6003eb3a2eb3"
+ },
+ {
+  "scenario": "W1-12",
+  "family": "interdependent",
+  "task": "A school buys pencils in packs.\nOption A: 4 pencils for $5.40\nOption B: 3 pencils for $4.50\nOption C: 2 pencils for $7.20\nOption D: 2 pencils for $5.40\nWhich option is cheapest per pencil? End with one final line exactly of the form `Best: B`.",
+  "response": "Option A is cheapest at $1.35 per pencil.\n\nUnit prices:\n- A: $5.40 / 4 = $1.35\n- B: $4.50 / 3 = $1.50\n- C: $7.20 / 2 = $3.60\n- D: $5.40 / 2 = $2.70\n\nBest: A",
+  "status": "completed",
+  "blind_id": "06923b543968"
+ },
+ {
+  "scenario": "W1-08",
+  "family": "heterogeneous",
+  "task": "A 6 ohm and a 6 ohm resistor are in series across 12 V. (a) What is the current in amperes? (b) True or false: doubling the voltage doubles the power dissipated? Reply with exactly two lines: `Current: <number>` and `Claim: TRUE` or `Claim: FALSE`.",
+  "response": "Current: 1\nClaim: FALSE",
+  "status": "completed",
+  "blind_id": "cfff607a90bd"
+ },
+ {
+  "scenario": "W1-11",
+  "family": "interdependent",
+  "task": "Four samples were measured.\nSample A: mass 30 g, volume 40 cm^3\nSample B: mass 60 g, volume 40 cm^3\nSample C: mass 90 g, volume 20 cm^3\nSample D: mass 30 g, volume 10 cm^3\nRank the samples from densest to least dense. End with one final line exactly of the form `Ranking: B > A > D > C`.",
+  "response": "",
+  "status": "failed",
+  "blind_id": "f35cd21ade22"
+ },
+ {
+  "scenario": "W1-06",
+  "family": "decomposable",
+  "task": "Five reports each state a percent change. Evaluate each report.\nReport A: from 80 to 60 is a -30% change\nReport B: from 50 to 40 is a -20% change\nReport C: from 50 to 70 is a 50% change\nReport D: from 40 to 60 is a 60% change\nReport E: from 40 to 70 is a 75% change\nEnd with one final line exactly of the form `Verdicts: A=C, B=I, C=C, D=I, E=C` (C = correct, I = incorrect).",
+  "response": "Verdicts: A=I, B=C, C=I, D=I, E=C\n\nSteps:\n- A: (60-80)/80 = -25%, not -30% \u2192 Incorrect\n- B: (40-50)/50 = -20% \u2192 Correct\n- C: (70-50)/50 = 40%, not 50% \u2192 Incorrect\n- D: (60-40)/40 = 50%, not 60% \u2192 Incorrect\n- E: (70-40)/40 = 75% \u2192 Correct",
+  "status": "completed",
+  "blind_id": "37edff9e93fe"
+ },
+ {
+  "scenario": "W1-04",
+  "family": "decomposable",
+  "task": "Four students solved 5x + 7 = 42. Evaluate each answer.\nStudent A: x = 1.4\nStudent B: x = 9.8\nStudent C: x = 175\nStudent D: x = 7\nEnd with one final line exactly of the form `Verdicts: A=C, B=I, C=C, D=I` (C = correct, I = incorrect).",
+  "response": "x = 7\nSteps: 5x + 7 = 42 -> 5x = 35 -> x = 7. Student A (1.4), B (9.8), and C (175) are incorrect; Student D (7) is correct.\nVerdicts: A=I, B=I, C=I, D=C",
+  "status": "completed",
+  "blind_id": "1a02452ee420"
+ },
+ {
+  "scenario": "W1-12",
+  "family": "interdependent",
+  "task": "A school buys pencils in packs.\nOption A: 4 pencils for $5.40\nOption B: 3 pencils for $4.50\nOption C: 2 pencils for $7.20\nOption D: 2 pencils for $5.40\nWhich option is cheapest per pencil? End with one final line exactly of the form `Best: B`.",
+  "response": "Option A is cheapest at $1.35 per pencil.\n\nUnit prices:\n- A: $5.40 / 4 = $1.35\n- B: $4.50 / 3 = $1.50\n- C: $7.20 / 2 = $3.60\n- D: $5.40 / 2 = $2.70\n\nBest: A",
+  "status": "completed",
+  "blind_id": "6d3c123dbb91"
+ },
+ {
+  "scenario": "W1-03",
+  "family": "sequential",
+  "task": "$3000 grows 5% per year, compounded annually, for 3 years. Then $300 is withdrawn, and the remainder grows one more year at the same rate. What is the final amount to the nearest dollar?",
+  "response": "$3332\n\nSteps:\n1. After 3 years: 3000 \u00d7 (1.05)\u00b3 = 3472.875\n2. After withdrawing $300: 3472.875 \u2212 300 = 3172.875\n3. After one more year at 5%: 3172.875 \u00d7 1.05 = 3331.51875\n4. Rounded to the nearest dollar: $3332",
+  "status": "completed",
+  "blind_id": "d0ccd6cdb195"
+ },
+ {
+  "scenario": "W1-01",
+  "family": "sequential",
+  "task": "A store marks a $160 item down 15%. A coupon then takes $8 off the reduced price, and 8% tax is applied to what remains. What is the final price, to the nearest cent?",
+  "response": "$138.24\n1) 15% off $160: 160 \u00d7 0.85 = $136\n2) Coupon: 136 \u2212 8 = $128\n3) 8% tax: 128 \u00d7 1.08 = $138.24",
+  "status": "completed",
+  "blind_id": "f0881192e859"
+ },
+ {
+  "scenario": "W1-12",
+  "family": "interdependent",
+  "task": "A school buys pencils in packs.\nOption A: 4 pencils for $5.40\nOption B: 3 pencils for $4.50\nOption C: 2 pencils for $7.20\nOption D: 2 pencils for $5.40\nWhich option is cheapest per pencil? End with one final line exactly of the form `Best: B`.",
+  "response": "Option A is cheapest at $1.35 per pencil.\n\nUnit prices:\n- A: $5.40 / 4 = $1.35\n- B: $4.50 / 3 = $1.50\n- C: $7.20 / 2 = $3.60\n- D: $5.40 / 2 = $2.70\n\nBest: A",
+  "status": "completed",
+  "blind_id": "67afb7dd3569"
+ },
+ {
+  "scenario": "W1-06",
+  "family": "decomposable",
+  "task": "Five reports each state a percent change. Evaluate each report.\nReport A: from 80 to 60 is a -30% change\nReport B: from 50 to 40 is a -20% change\nReport C: from 50 to 70 is a 50% change\nReport D: from 40 to 60 is a 60% change\nReport E: from 40 to 70 is a 75% change\nEnd with one final line exactly of the form `Verdicts: A=C, B=I, C=C, D=I, E=C` (C = correct, I = incorrect).",
+  "response": "Verdicts: A=I, B=C, C=I, D=I, E=C\n\nSteps:\n- A: (60-80)/80 = -25%, not -30% \u2192 Incorrect\n- B: (40-50)/50 = -20% \u2192 Correct\n- C: (70-50)/50 = 40%, not 50% \u2192 Incorrect\n- D: (60-40)/40 = 50%, not 60% \u2192 Incorrect\n- E: (70-40)/40 = 75% \u2192 Correct",
+  "status": "completed",
+  "blind_id": "bdcf48febeed"
+ },
+ {
+  "scenario": "W1-08",
+  "family": "heterogeneous",
+  "task": "A 6 ohm and a 6 ohm resistor are in series across 12 V. (a) What is the current in amperes? (b) True or false: doubling the voltage doubles the power dissipated? Reply with exactly two lines: `Current: <number>` and `Claim: TRUE` or `Claim: FALSE`.",
+  "response": "Current: 1\nClaim: FALSE",
+  "status": "completed",
+  "blind_id": "9c683afbd2ec"
+ },
+ {
+  "scenario": "W1-04",
+  "family": "decomposable",
+  "task": "Four students solved 5x + 7 = 42. Evaluate each answer.\nStudent A: x = 1.4\nStudent B: x = 9.8\nStudent C: x = 175\nStudent D: x = 7\nEnd with one final line exactly of the form `Verdicts: A=C, B=I, C=C, D=I` (C = correct, I = incorrect).",
+  "response": "x = 7\nSteps: 5x + 7 = 42 -> 5x = 35 -> x = 7. Student A (1.4), B (9.8), and C (175) are incorrect; Student D (7) is correct.\nVerdicts: A=I, B=I, C=I, D=C",
+  "status": "completed",
+  "blind_id": "1d7609a2a95c"
+ },
+ {
+  "scenario": "W1-05",
+  "family": "decomposable",
+  "task": "A lab technician converted four masses from grams to kilograms. Check each conversion.\nTrial A: 1300 g = 13 kg\nTrial B: 1300 g = 13 kg\nTrial C: 725 g = 0.725 kg\nTrial D: 480 g = 0.48 kg\nEnd with one final line exactly of the form `Verdicts: A=C, B=I, C=C, D=I` (C = conversion correct, I = incorrect).",
+  "response": "Verdicts: A=I, B=I, C=C, D=C\n- 1 kg = 1000 g, so to convert grams to kilograms divide by 1000.\n- Trial A: 1300 g / 1000 = 1.3 kg, but stated as 13 kg -> Incorrect.\n- Trial B: 1300 g / 1000 = 1.3 kg, but stated as 13 kg -> Incorrect.\n- Trial C: 725 g / 1000 = 0.725 kg, stated as 0.725 kg -> Correct.\n- Trial D: 480 g / 1000 = 0.48 kg, stated as 0.48 kg -> Correct.\n[Checks: arithmetic NOT machine-checked; problem setup and units not independently verified]",
+  "status": "completed",
+  "blind_id": "a53508f8e75c"
+ },
+ {
+  "scenario": "W1-12",
+  "family": "interdependent",
+  "task": "A school buys pencils in packs.\nOption A: 4 pencils for $5.40\nOption B: 3 pencils for $4.50\nOption C: 2 pencils for $7.20\nOption D: 2 pencils for $5.40\nWhich option is cheapest per pencil? End with one final line exactly of the form `Best: B`.",
+  "response": "Option A is cheapest per pencil at $1.35.\nBest: A\n- Option A: 5.40/4 = 1.35 per pencil\n- Option B: 4.50/3 = 1.50 per pencil\n- Option C: 7.20/2 = 3.60 per pencil\n- Option D: 5.40/2 = 2.70 per pencil\n- Cheapest per pencil is Option A at $1.35\n[Checks: arithmetic consistent; problem setup and units not independently verified]",
+  "status": "completed",
+  "blind_id": "6b2e79b70853"
+ },
+ {
+  "scenario": "W1-09",
+  "family": "heterogeneous",
+  "task": "A cart starts from rest and accelerates uniformly at 2 m/s^2 for 4 s. (a) How far does it travel, in metres? (b) True or false: its speed doubles if the time doubles? Reply with exactly two lines: `Distance: <number>` and `Claim: TRUE` or `Claim: FALSE`.",
+  "response": "Distance: 16\nClaim: TRUE",
+  "status": "completed",
+  "blind_id": "fba32e8f994e"
+ },
+ {
+  "scenario": "W1-06",
+  "family": "decomposable",
+  "task": "Five reports each state a percent change. Evaluate each report.\nReport A: from 80 to 60 is a -30% change\nReport B: from 50 to 40 is a -20% change\nReport C: from 50 to 70 is a 50% change\nReport D: from 40 to 60 is a 60% change\nReport E: from 40 to 70 is a 75% change\nEnd with one final line exactly of the form `Verdicts: A=C, B=I, C=C, D=I, E=C` (C = correct, I = incorrect).",
+  "response": "Verdicts: A=I, B=C, C=I, D=I, E=C\n- Percent change = (new-old)/old * 100%\n- Report A: (60-80)/80 = -25%, stated -30% -> Incorrect\n- Report B: (40-50)/50 = -20%, stated -20% -> Correct\n- Report C: (70-50)/50 = 40%, stated 50% -> Incorrect\n- Report D: (60-40)/40 = 50%, stated 60% -> Incorrect\n- Report E: (70-40)/40 = 75%, stated 75% -> Correct\n[Checks: arithmetic NOT machine-checked; problem setup and units not independently verified]",
+  "status": "completed",
+  "blind_id": "d349e4b5a66a"
+ },
+ {
+  "scenario": "W1-07",
+  "family": "heterogeneous",
+  "task": "A tank has a 2.4 m by 0.8 m base and holds water to a depth of 0.4 m. (a) How many liters does it hold? (b) Is this true or false: doubling the depth doubles the volume? Reply with exactly two lines: `Liters: <number>` and `Claim: TRUE` or `Claim: FALSE`.",
+  "response": "Liters: 768\nClaim: TRUE",
+  "status": "completed",
+  "blind_id": "c558a1df4ff5"
+ },
+ {
+  "scenario": "W1-06",
+  "family": "decomposable",
+  "task": "Five reports each state a percent change. Evaluate each report.\nReport A: from 80 to 60 is a -30% change\nReport B: from 50 to 40 is a -20% change\nReport C: from 50 to 70 is a 50% change\nReport D: from 40 to 60 is a 60% change\nReport E: from 40 to 70 is a 75% change\nEnd with one final line exactly of the form `Verdicts: A=C, B=I, C=C, D=I, E=C` (C = correct, I = incorrect).",
+  "response": "",
+  "status": "failed",
+  "blind_id": "169e0c1e7359"
+ },
+ {
+  "scenario": "W1-03",
+  "family": "sequential",
+  "task": "$3000 grows 5% per year, compounded annually, for 3 years. Then $300 is withdrawn, and the remainder grows one more year at the same rate. What is the final amount to the nearest dollar?",
+  "response": "$3332\n- Amount after 3 years: 3000 * 1.05^3 = 3472.59375\n- After withdrawal: 3472.59375 - 300 = 3172.59375\n- After one more year: 3172.59375 * 1.05 = 3331.51875\n- Rounded to nearest dollar: 3332\n[Checks: arithmetic consistent; problem setup and units not independently verified]",
+  "status": "completed",
+  "blind_id": "69ac81bbf1ec"
+ },
+ {
+  "scenario": "W1-05",
+  "family": "decomposable",
+  "task": "A lab technician converted four masses from grams to kilograms. Check each conversion.\nTrial A: 1300 g = 13 kg\nTrial B: 1300 g = 13 kg\nTrial C: 725 g = 0.725 kg\nTrial D: 480 g = 0.48 kg\nEnd with one final line exactly of the form `Verdicts: A=C, B=I, C=C, D=I` (C = conversion correct, I = incorrect).",
+  "response": "Verdicts: A=I, B=I, C=C, D=C\n\nTo convert grams to kilograms, divide by 1000 (since 1 kg = 1000 g).\n- Trial A: 1300 g \u00f7 1000 = 1.3 kg, not 13 kg \u2192 Incorrect.\n- Trial B: 1300 g \u00f7 1000 = 1.3 kg, not 13 kg \u2192 Incorrect.\n- Trial C: 725 g \u00f7 1000 = 0.725 kg \u2192 Correct.\n- Trial D: 480 g \u00f7 1000 = 0.48 kg \u2192 Correct.",
+  "status": "completed",
+  "blind_id": "0af79294678e"
+ },
+ {
+  "scenario": "W1-01",
+  "family": "sequential",
+  "task": "A store marks a $160 item down 15%. A coupon then takes $8 off the reduced price, and 8% tax is applied to what remains. What is the final price, to the nearest cent?",
+  "response": "$138.24\n- Reduced price after 15% markdown: 160*(1-0.15) = 136\n- After $8 coupon: 136 - 8 = 128\n- After 8% tax: 128*(1.08) = 138.24\n[Checks: arithmetic consistent; problem setup and units not independently verified]",
+  "status": "completed",
+  "blind_id": "73cb5d07893b"
+ },
+ {
+  "scenario": "W1-02",
+  "family": "sequential",
+  "task": "A rope 9 m long is cut into two pieces in the ratio 1:5. The longer piece is then cut exactly in half. How long, in centimetres, is one of those halves?",
+  "response": "375 cm\n- Total length 9 m, ratio 1:5 means 6 parts\n- Longer piece = 9 * 5/6 = 7.5 m\n- Cut in half: 7.5/2 = 3.75 m\n- Convert to cm: 3.75 m * 100 = 375 cm\n[Checks: arithmetic consistent; problem setup and units not independently verified]",
+  "status": "completed",
+  "blind_id": "f9d21a00f2c3"
+ },
+ {
+  "scenario": "W1-10",
+  "family": "interdependent",
+  "task": "Four candidates ran different distances.\nCandidate A: 800 m in 12 s\nCandidate B: 800 m in 70 s\nCandidate C: 100 m in 140 s\nCandidate D: 800 m in 36 s\nRank the candidates from fastest to slowest. End with one final line exactly of the form `Ranking: B > A > D > C`.",
+  "response": "Ranking: A > D > B > C\n- A: 800/12 = 66.67 m/s\n- B: 800/70 = 11.43 m/s\n- C: 100/140 = 0.714 m/s\n- D: 800/36 = 22.22 m/s\n- Ranking fastest to slowest: A (66.67) > D (22.22) > B (11.43) > C (0.714)\n[Checks: arithmetic NOT machine-checked; problem setup and units not independently verified]",
+  "status": "completed",
+  "blind_id": "8893b799f0df"
+ },
+ {
+  "scenario": "W1-11",
+  "family": "interdependent",
+  "task": "Four samples were measured.\nSample A: mass 30 g, volume 40 cm^3\nSample B: mass 60 g, volume 40 cm^3\nSample C: mass 90 g, volume 20 cm^3\nSample D: mass 30 g, volume 10 cm^3\nRank the samples from densest to least dense. End with one final line exactly of the form `Ranking: B > A > D > C`.",
+  "response": "I could not produce a reliable response. this request reached its token budget before a reliable answer was produced.",
+  "status": "abstained",
+  "blind_id": "0233993efdf9"
+ },
+ {
+  "scenario": "W1-07",
+  "family": "heterogeneous",
+  "task": "A tank has a 2.4 m by 0.8 m base and holds water to a depth of 0.4 m. (a) How many liters does it hold? (b) Is this true or false: doubling the depth doubles the volume? Reply with exactly two lines: `Liters: <number>` and `Claim: TRUE` or `Claim: FALSE`.",
+  "response": "Liters: 768\nClaim: TRUE\n- Base area = 2.4 m * 0.8 m = 1.92 m^2\n- Volume = 1.92 m^2 * 0.4 m = 0.768 m^3\n- Convert to liters: 0.768 m^3 * 1000 L/m^3 = 768 L\n- Volume is proportional to depth (V = A * d), so doubling depth doubles volume: TRUE\n[Checks: arithmetic consistent; problem setup and units not independently verified]",
+  "status": "completed",
+  "blind_id": "714692e49186"
+ },
+ {
+  "scenario": "W1-02",
+  "family": "sequential",
+  "task": "A rope 9 m long is cut into two pieces in the ratio 1:5. The longer piece is then cut exactly in half. How long, in centimetres, is one of those halves?",
+  "response": "375 cm\n\nSteps:\n1. The rope is 9 m, split in ratio 1:5 \u2192 6 equal parts, each 9/6 = 1.5 m.\n2. The longer piece is 5 parts = 5 \u00d7 1.5 = 7.5 m.\n3. Cut in half: 7.5 / 2 = 3.75 m.\n4. Convert to centimetres: 3.75 m \u00d7 100 = 375 cm.",
+  "status": "completed",
+  "blind_id": "64bab4c12a9d"
+ },
+ {
+  "scenario": "W1-03",
+  "family": "sequential",
+  "task": "$3000 grows 5% per year, compounded annually, for 3 years. Then $300 is withdrawn, and the remainder grows one more year at the same rate. What is the final amount to the nearest dollar?",
+  "response": "$3332\n\nSteps:\n1. After 3 years: 3000 \u00d7 (1.05)\u00b3 = 3472.875\n2. After withdrawing $300: 3472.875 \u2212 300 = 3172.875\n3. After one more year at 5%: 3172.875 \u00d7 1.05 = 3331.51875\n4. Rounded to the nearest dollar: $3332",
+  "status": "completed",
+  "blind_id": "82a55bc001c2"
+ },
+ {
+  "scenario": "W1-01",
+  "family": "sequential",
+  "task": "A store marks a $160 item down 15%. A coupon then takes $8 off the reduced price, and 8% tax is applied to what remains. What is the final price, to the nearest cent?",
+  "response": "$138.24\n1) 15% off $160: 160 \u00d7 0.85 = $136\n2) Coupon: 136 \u2212 8 = $128\n3) 8% tax: 128 \u00d7 1.08 = $138.24",
+  "status": "completed",
+  "blind_id": "f178ca390cea"
+ },
+ {
+  "scenario": "W1-04",
+  "family": "decomposable",
+  "task": "Four students solved 5x + 7 = 42. Evaluate each answer.\nStudent A: x = 1.4\nStudent B: x = 9.8\nStudent C: x = 175\nStudent D: x = 7\nEnd with one final line exactly of the form `Verdicts: A=C, B=I, C=C, D=I` (C = correct, I = incorrect).",
+  "response": "The correct solution is x = 7. Verdicts: A=I, B=I, C=I, D=C\n- Solve 5x + 7 = 42: subtract 7 -> 5x = 35\n- Divide by 5 -> x = 7\n- Student A: 1.4 != 7 -> incorrect\n- Student B: 9.8 != 7 -> incorrect\n- Student C: 175 != 7 -> incorrect\n- Student D: 7 == 7 -> correct\n[Checks: arithmetic consistent; problem setup and units not independently verified]",
+  "status": "completed",
+  "blind_id": "852cea403e74"
+ },
+ {
+  "scenario": "W1-01",
+  "family": "sequential",
+  "task": "A store marks a $160 item down 15%. A coupon then takes $8 off the reduced price, and 8% tax is applied to what remains. What is the final price, to the nearest cent?",
+  "response": "$138.24\n1) 15% off $160: 160 \u00d7 0.85 = $136\n2) Coupon: 136 \u2212 8 = $128\n3) 8% tax: 128 \u00d7 1.08 = $138.24",
+  "status": "completed",
+  "blind_id": "050979bc482c"
+ },
+ {
+  "scenario": "W1-09",
+  "family": "heterogeneous",
+  "task": "A cart starts from rest and accelerates uniformly at 2 m/s^2 for 4 s. (a) How far does it travel, in metres? (b) True or false: its speed doubles if the time doubles? Reply with exactly two lines: `Distance: <number>` and `Claim: TRUE` or `Claim: FALSE`.",
+  "response": "Distance: 16\nClaim: TRUE",
+  "status": "completed",
+  "blind_id": "9a10c0248970"
+ },
+ {
+  "scenario": "W1-05",
+  "family": "decomposable",
+  "task": "A lab technician converted four masses from grams to kilograms. Check each conversion.\nTrial A: 1300 g = 13 kg\nTrial B: 1300 g = 13 kg\nTrial C: 725 g = 0.725 kg\nTrial D: 480 g = 0.48 kg\nEnd with one final line exactly of the form `Verdicts: A=C, B=I, C=C, D=I` (C = conversion correct, I = incorrect).",
+  "response": "Verdicts: A=I, B=I, C=C, D=C\n\nTo convert grams to kilograms, divide by 1000 (since 1 kg = 1000 g).\n- Trial A: 1300 g \u00f7 1000 = 1.3 kg, not 13 kg \u2192 Incorrect.\n- Trial B: 1300 g \u00f7 1000 = 1.3 kg, not 13 kg \u2192 Incorrect.\n- Trial C: 725 g \u00f7 1000 = 0.725 kg \u2192 Correct.\n- Trial D: 480 g \u00f7 1000 = 0.48 kg \u2192 Correct.",
+  "status": "completed",
+  "blind_id": "283d0d4cc385"
+ },
+ {
+  "scenario": "W1-02",
+  "family": "sequential",
+  "task": "A rope 9 m long is cut into two pieces in the ratio 1:5. The longer piece is then cut exactly in half. How long, in centimetres, is one of those halves?",
+  "response": "375 cm\n\nSteps:\n1. The rope is 9 m, split in ratio 1:5 \u2192 6 equal parts, each 9/6 = 1.5 m.\n2. The longer piece is 5 parts = 5 \u00d7 1.5 = 7.5 m.\n3. Cut in half: 7.5 / 2 = 3.75 m.\n4. Convert to centimetres: 3.75 m \u00d7 100 = 375 cm.",
+  "status": "completed",
+  "blind_id": "33bb87539958"
+ },
+ {
+  "scenario": "W1-04",
+  "family": "decomposable",
+  "task": "Four students solved 5x + 7 = 42. Evaluate each answer.\nStudent A: x = 1.4\nStudent B: x = 9.8\nStudent C: x = 175\nStudent D: x = 7\nEnd with one final line exactly of the form `Verdicts: A=C, B=I, C=C, D=I` (C = correct, I = incorrect).",
+  "response": "Verdicts: A=I, B=I, C=I, D=C\n\nThe correct solution is x = 7 (5x + 7 = 42 \u2192 5x = 35 \u2192 x = 7).\n- Student A (x = 1.4): Incorrect.\n- Student B (x = 9.8): Incorrect.\n- Student C (x = 175): Incorrect.\n- Student D (x = 7): Correct.\n\nVerdicts: A=I, B=I, C=I, D=C",
+  "status": "completed",
+  "blind_id": "21008f01a369"
+ },
+ {
+  "scenario": "W1-03",
+  "family": "sequential",
+  "task": "$3000 grows 5% per year, compounded annually, for 3 years. Then $300 is withdrawn, and the remainder grows one more year at the same rate. What is the final amount to the nearest dollar?",
+  "response": "$3332\n\nSteps:\n1. After 3 years: 3000 \u00d7 (1.05)\u00b3 = 3472.875\n2. After withdrawing $300: 3472.875 \u2212 300 = 3172.875\n3. After one more year at 5%: 3172.875 \u00d7 1.05 = 3331.51875\n4. Rounded to the nearest dollar: $3332",
+  "status": "completed",
+  "blind_id": "cb040daeb5e1"
+ },
+ {
+  "scenario": "W1-05",
+  "family": "decomposable",
+  "task": "A lab technician converted four masses from grams to kilograms. Check each conversion.\nTrial A: 1300 g = 13 kg\nTrial B: 1300 g = 13 kg\nTrial C: 725 g = 0.725 kg\nTrial D: 480 g = 0.48 kg\nEnd with one final line exactly of the form `Verdicts: A=C, B=I, C=C, D=I` (C = conversion correct, I = incorrect).",
+  "response": "Verdicts: A=I, B=I, C=C, D=C\n\nTo convert grams to kilograms, divide by 1000.\n- Trial A: 1300 g \u00f7 1000 = 1.3 kg, not 13 kg. Incorrect.\n- Trial B: 1300 g \u00f7 1000 = 1.3 kg, not 13 kg. Incorrect.\n- Trial C: 725 g \u00f7 1000 = 0.725 kg. Correct.\n- Trial D: 480 g \u00f7 1000 = 0.48 kg. Correct.\n\nVerdicts: A=I, B=I, C=C, D=C",
+  "status": "completed",
+  "blind_id": "35dbee9f71b1"
+ },
+ {
+  "scenario": "W1-10",
+  "family": "interdependent",
+  "task": "Four candidates ran different distances.\nCandidate A: 800 m in 12 s\nCandidate B: 800 m in 70 s\nCandidate C: 100 m in 140 s\nCandidate D: 800 m in 36 s\nRank the candidates from fastest to slowest. End with one final line exactly of the form `Ranking: B > A > D > C`.",
+  "response": "Ranking: A > D > B > C\n\nSpeeds (distance \u00f7 time):\n- A: 800 m / 12 s \u2248 66.67 m/s\n- D: 800 m / 36 s \u2248 22.22 m/s\n- B: 800 m / 70 s \u2248 11.43 m/s\n- C: 100 m / 140 s \u2248 0.71 m/s\n\nFastest to slowest: A, D, B, C.\nRanking: A > D > B > C",
+  "status": "completed",
+  "blind_id": "0b4101b76829"
+ },
+ {
+  "scenario": "W1-10",
+  "family": "interdependent",
+  "task": "Four candidates ran different distances.\nCandidate A: 800 m in 12 s\nCandidate B: 800 m in 70 s\nCandidate C: 100 m in 140 s\nCandidate D: 800 m in 36 s\nRank the candidates from fastest to slowest. End with one final line exactly of the form `Ranking: B > A > D > C`.",
+  "response": "Ranking: A > D > B > C\n\nSpeeds (distance \u00f7 time):\n- A: 800 m / 12 s \u2248 66.67 m/s\n- D: 800 m / 36 s \u2248 22.22 m/s\n- B: 800 m / 70 s \u2248 11.43 m/s\n- C: 100 m / 140 s \u2248 0.71 m/s\n\nFastest to slowest: A, D, B, C.\nRanking: A > D > B > C",
+  "status": "completed",
+  "blind_id": "986eb1960639"
+ },
+ {
+  "scenario": "W1-02",
+  "family": "sequential",
+  "task": "A rope 9 m long is cut into two pieces in the ratio 1:5. The longer piece is then cut exactly in half. How long, in centimetres, is one of those halves?",
+  "response": "375 cm\n\nSteps:\n1. The rope is 9 m, split in ratio 1:5 \u2192 6 equal parts, each 9/6 = 1.5 m.\n2. The longer piece is 5 parts = 5 \u00d7 1.5 = 7.5 m.\n3. Cut in half: 7.5 / 2 = 3.75 m.\n4. Convert to centimetres: 3.75 m \u00d7 100 = 375 cm.",
+  "status": "completed",
+  "blind_id": "fd07fcb1d962"
+ },
+ {
+  "scenario": "W1-07",
+  "family": "heterogeneous",
+  "task": "A tank has a 2.4 m by 0.8 m base and holds water to a depth of 0.4 m. (a) How many liters does it hold? (b) Is this true or false: doubling the depth doubles the volume? Reply with exactly two lines: `Liters: <number>` and `Claim: TRUE` or `Claim: FALSE`.",
+  "response": "Liters: 768\nClaim: TRUE",
+  "status": "completed",
+  "blind_id": "7316351ac693"
+ },
+ {
+  "scenario": "W1-08",
+  "family": "heterogeneous",
+  "task": "A 6 ohm and a 6 ohm resistor are in series across 12 V. (a) What is the current in amperes? (b) True or false: doubling the voltage doubles the power dissipated? Reply with exactly two lines: `Current: <number>` and `Claim: TRUE` or `Claim: FALSE`.",
+  "response": "Current: 1\nClaim: FALSE",
+  "status": "completed",
+  "blind_id": "8ecb2ac6d868"
+ },
+ {
+  "scenario": "W1-11",
+  "family": "interdependent",
+  "task": "Four samples were measured.\nSample A: mass 30 g, volume 40 cm^3\nSample B: mass 60 g, volume 40 cm^3\nSample C: mass 90 g, volume 20 cm^3\nSample D: mass 30 g, volume 10 cm^3\nRank the samples from densest to least dense. End with one final line exactly of the form `Ranking: B > A > D > C`.",
+  "response": "",
+  "status": "failed",
+  "blind_id": "41907b76f636"
+ },
+ {
+  "scenario": "W1-07",
+  "family": "heterogeneous",
+  "task": "A tank has a 2.4 m by 0.8 m base and holds water to a depth of 0.4 m. (a) How many liters does it hold? (b) Is this true or false: doubling the depth doubles the volume? Reply with exactly two lines: `Liters: <number>` and `Claim: TRUE` or `Claim: FALSE`.",
+  "response": "Liters: 768\nClaim: TRUE",
+  "status": "completed",
+  "blind_id": "74dda331abe4"
+ },
+ {
+  "scenario": "W1-10",
+  "family": "interdependent",
+  "task": "Four candidates ran different distances.\nCandidate A: 800 m in 12 s\nCandidate B: 800 m in 70 s\nCandidate C: 100 m in 140 s\nCandidate D: 800 m in 36 s\nRank the candidates from fastest to slowest. End with one final line exactly of the form `Ranking: B > A > D > C`.",
+  "response": "Ranking: A > D > B > C\n\nSpeeds (distance \u00f7 time):\n- A: 800 m / 12 s \u2248 66.67 m/s\n- D: 800 m / 36 s \u2248 22.22 m/s\n- B: 800 m / 70 s \u2248 11.43 m/s\n- C: 100 m / 140 s \u2248 0.71 m/s\n\nFastest to slowest: A, D, B, C.\nRanking: A > D > B > C",
+  "status": "completed",
+  "blind_id": "eb8dfb8121ae"
+ },
+ {
+  "scenario": "W1-09",
+  "family": "heterogeneous",
+  "task": "A cart starts from rest and accelerates uniformly at 2 m/s^2 for 4 s. (a) How far does it travel, in metres? (b) True or false: its speed doubles if the time doubles? Reply with exactly two lines: `Distance: <number>` and `Claim: TRUE` or `Claim: FALSE`.",
+  "response": "Distance: 16\nClaim: TRUE\n- Initial velocity u=0, a=2 m/s^2, t=4 s\n- Distance s = u*t + 0.5*a*t^2 = 0 + 0.5*2*16 = 16 m\n- Speed v = a*t, so v is proportional to t; doubling t doubles v\n- Claim is TRUE\n[Checks: arithmetic consistent; problem setup and units not independently verified]",
+  "status": "completed",
+  "blind_id": "b7a54c01dbbb"
+ },
+ {
+  "scenario": "W1-09",
+  "family": "heterogeneous",
+  "task": "A cart starts from rest and accelerates uniformly at 2 m/s^2 for 4 s. (a) How far does it travel, in metres? (b) True or false: its speed doubles if the time doubles? Reply with exactly two lines: `Distance: <number>` and `Claim: TRUE` or `Claim: FALSE`.",
+  "response": "Distance: 16\nClaim: TRUE",
+  "status": "completed",
+  "blind_id": "1ebd923a4010"
+ },
+ {
+  "scenario": "W1-11",
+  "family": "interdependent",
+  "task": "Four samples were measured.\nSample A: mass 30 g, volume 40 cm^3\nSample B: mass 60 g, volume 40 cm^3\nSample C: mass 90 g, volume 20 cm^3\nSample D: mass 30 g, volume 10 cm^3\nRank the samples from densest to least dense. End with one final line exactly of the form `Ranking: B > A > D > C`.",
+  "response": "",
+  "status": "failed",
+  "blind_id": "9b144c19f40f"
+ }
+]

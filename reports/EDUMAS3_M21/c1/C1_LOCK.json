@@ -1,0 +1,478 @@
+{
+  "authorization_provenance": "owner M21-A assignment message, C1 envelope; no per-hash signature exists",
+  "candidate_revision": "126a6c8c1d0eb4ecfca048b5c6c2e29f5c1b3b1a",
+  "case_ids": [
+    "C1-01",
+    "C1-02",
+    "C1-03",
+    "C1-04",
+    "C1-05",
+    "C1-06",
+    "C1-07",
+    "C1-08",
+    "C1-09",
+    "C1-10"
+  ],
+  "ceilings": {
+    "encoder_input_tokens": 96000,
+    "encoder_requests": 384,
+    "generation_starts": 512,
+    "generation_tokens": 768000,
+    "grading_calls": 0,
+    "groups": 10,
+    "ingested_interactions": 1000,
+    "joint_in_flight": 1,
+    "offered_turns": 108,
+    "offers": 108,
+    "per_workflow_generation_starts": 8,
+    "per_workflow_generation_tokens": 12000
+  },
+  "cells": {
+    "m1": {
+      "arm": "A5",
+      "controls": {
+        "memory": "m1",
+        "semantic_index": false
+      },
+      "effective": {
+        "arm": "A5+memory=m1,semantic_index=False",
+        "base_mode": "B5",
+        "controls": {
+          "arm": "A5+memory=m1,semantic_index=False",
+          "context": "compiled",
+          "escalation": "selective",
+          "indexing": true,
+          "memory": "m1",
+          "orchestration": "static",
+          "personalization": false,
+          "recovery": "selective",
+          "resume": "checkpoint",
+          "retrieval_pushdown": true,
+          "scheduling": "bounded",
+          "self_review": true,
+          "semantic_index": false,
+          "single": true,
+          "skills": false,
+          "tools": true,
+          "typed_aggregation": false,
+          "verification": "forced"
+        },
+        "digest": "cb4e6fccf3a7d8d5",
+        "limits": {
+          "context_cap": 8192,
+          "context_window": 16384,
+          "max_generation_starts": 8,
+          "max_generation_tokens": 12000,
+          "max_output_tokens": 1536,
+          "max_simultaneous_requests": 2,
+          "max_transient_retries": 1,
+          "memory_budget_tokens": 600,
+          "offer_deadline_s": 150.0,
+          "turn_deadline_s": 120.0
+        }
+      }
+    },
+    "m2plus": {
+      "arm": "A5",
+      "controls": {
+        "memory": "m2plus",
+        "semantic_index": true
+      },
+      "effective": {
+        "arm": "A5+memory=m2plus,semantic_index=True",
+        "base_mode": "B5",
+        "controls": {
+          "arm": "A5+memory=m2plus,semantic_index=True",
+          "context": "compiled",
+          "escalation": "selective",
+          "indexing": true,
+          "memory": "m2plus",
+          "orchestration": "static",
+          "personalization": false,
+          "recovery": "selective",
+          "resume": "checkpoint",
+          "retrieval_pushdown": true,
+          "scheduling": "bounded",
+          "self_review": true,
+          "semantic_index": true,
+          "single": true,
+          "skills": false,
+          "tools": true,
+          "typed_aggregation": false,
+          "verification": "forced"
+        },
+        "digest": "f6cdb57bb242fbc0",
+        "limits": {
+          "context_cap": 8192,
+          "context_window": 16384,
+          "max_generation_starts": 8,
+          "max_generation_tokens": 12000,
+          "max_output_tokens": 1536,
+          "max_simultaneous_requests": 2,
+          "max_transient_retries": 1,
+          "memory_budget_tokens": 600,
+          "offer_deadline_s": 150.0,
+          "turn_deadline_s": 120.0
+        }
+      }
+    },
+    "m43": {
+      "arm": "A5",
+      "controls": {
+        "memory": "m43",
+        "semantic_index": false
+      },
+      "effective": {
+        "arm": "A5+memory=m43,semantic_index=False",
+        "base_mode": "B5",
+        "controls": {
+          "arm": "A5+memory=m43,semantic_index=False",
+          "context": "compiled",
+          "escalation": "selective",
+          "indexing": true,
+          "memory": "m43",
+          "orchestration": "static",
+          "personalization": false,
+          "recovery": "selective",
+          "resume": "checkpoint",
+          "retrieval_pushdown": true,
+          "scheduling": "bounded",
+          "self_review": true,
+          "semantic_index": false,
+          "single": true,
+          "skills": false,
+          "tools": true,
+          "typed_aggregation": false,
+          "verification": "forced"
+        },
+        "digest": "e78d0ecd3f19c394",
+        "limits": {
+          "context_cap": 8192,
+          "context_window": 16384,
+          "max_generation_starts": 8,
+          "max_generation_tokens": 12000,
+          "max_output_tokens": 1536,
+          "max_simultaneous_requests": 2,
+          "max_transient_retries": 1,
+          "memory_budget_tokens": 600,
+          "offer_deadline_s": 150.0,
+          "turn_deadline_s": 120.0
+        }
+      }
+    },
+    "ma": {
+      "arm": "A5",
+      "controls": {
+        "memory": "ma",
+        "semantic_index": false
+      },
+      "effective": {
+        "arm": "A5+memory=ma,semantic_index=False",
+        "base_mode": "B5",
+        "controls": {
+          "arm": "A5+memory=ma,semantic_index=False",
+          "context": "compiled",
+          "escalation": "selective",
+          "indexing": true,
+          "memory": "ma",
+          "orchestration": "static",
+          "personalization": false,
+          "recovery": "selective",
+          "resume": "checkpoint",
+          "retrieval_pushdown": true,
+          "scheduling": "bounded",
+          "self_review": true,
+          "semantic_index": false,
+          "single": true,
+          "skills": false,
+          "tools": true,
+          "typed_aggregation": false,
+          "verification": "forced"
+        },
+        "digest": "ac83856e2383ad40",
+        "limits": {
+          "context_cap": 8192,
+          "context_window": 16384,
+          "max_generation_starts": 8,
+          "max_generation_tokens": 12000,
+          "max_output_tokens": 1536,
+          "max_simultaneous_requests": 2,
+          "max_transient_retries": 1,
+          "memory_budget_tokens": 600,
+          "offer_deadline_s": 150.0,
+          "turn_deadline_s": 120.0
+        }
+      }
+    },
+    "none": {
+      "arm": "A5",
+      "controls": {
+        "memory": "none"
+      },
+      "effective": {
+        "arm": "A5+memory=none",
+        "base_mode": "B5",
+        "controls": {
+          "arm": "A5+memory=none",
+          "context": "compiled",
+          "escalation": "selective",
+          "indexing": true,
+          "memory": "none",
+          "orchestration": "static",
+          "personalization": false,
+          "recovery": "selective",
+          "resume": "checkpoint",
+          "retrieval_pushdown": true,
+          "scheduling": "bounded",
+          "self_review": true,
+          "semantic_index": false,
+          "single": true,
+          "skills": false,
+          "tools": true,
+          "typed_aggregation": false,
+          "verification": "forced"
+        },
+        "digest": "a94c8e90c6c1f596",
+        "limits": {
+          "context_cap": 8192,
+          "context_window": 16384,
+          "max_generation_starts": 8,
+          "max_generation_tokens": 12000,
+          "max_output_tokens": 1536,
+          "max_simultaneous_requests": 2,
+          "max_transient_retries": 1,
+          "memory_budget_tokens": 600,
+          "offer_deadline_s": 150.0,
+          "turn_deadline_s": 120.0
+        }
+      }
+    }
+  },
+  "encoder_max_input_per_request": 2048,
+  "expected_namespaces": 37,
+  "file_sha256": {
+    "C1_INPUTS.json": "a7f2ab43124678ddcb1b70b277403436c4fbfee9652176fb4ff8a15a1b5c4f72",
+    "C1_REFERENCES.json": "3d0d2d2d978af31554690b56f641c562b8d2475495ea97aed60cb51205d98381",
+    "audit_long_history.py": "3d29afb24374653fe616cbf8011daa0c0485cf09be4964e19abd095b6af6be12",
+    "c1_grade.py": "ae1dd7c080025dcf7f71082b4c752d6319585c5dcf20832e75d1ea1fc0f35e70",
+    "local_denials.py": "5e71c617b811083b7e8cd591e7060942dee3b03a447927d9ac2e59f9ab7f33c0",
+    "prepare_c1.py": "dff0a1c430cc99f27b4e82d8d866f68bd8baa2485aa2284d32e1f87a2449554e",
+    "relay.py": "fcecc3aff6a39e0dbfbad40317056e9f31b15ef5e3c881b035235ca97468c5cf",
+    "run_c1.py": "9099263294f4b33e0f12e675cd7afe92f4286ccd8a25887fa8f667e9926c3992",
+    "scripted_provider.py": "485ca1ce5f8724c7c0df7b79c2d4665a52fe2a58adc52c439815063ccc2e3317"
+  },
+  "generation_max_output": 1536,
+  "ingested_interactions": 350,
+  "inputs_sha256": "c87cd4edcc91286acdc35a6c50714f1dc01ea96876f48945ed719df6a8f011b5",
+  "offer_orders": {
+    "C1-01": [
+      "m1",
+      "ma",
+      "m2plus",
+      "m43"
+    ],
+    "C1-02": [
+      "ma",
+      "m43",
+      "none",
+      "m2plus",
+      "m1"
+    ],
+    "C1-03": [
+      "m2plus",
+      "ma",
+      "m43",
+      "m1"
+    ],
+    "C1-04": [
+      "m2plus",
+      "ma",
+      "m1",
+      "m43"
+    ],
+    "C1-05": [
+      "ma",
+      "m1",
+      "m43",
+      "m2plus"
+    ],
+    "C1-06": [
+      "m1",
+      "m43",
+      "ma",
+      "m2plus"
+    ],
+    "C1-07": [
+      "ma",
+      "m1",
+      "m43",
+      "m2plus"
+    ],
+    "C1-08": [
+      "ma",
+      "m2plus",
+      "m43",
+      "m1"
+    ],
+    "C1-09": [
+      "m43",
+      "m2plus"
+    ],
+    "C1-10": [
+      "m43"
+    ]
+  },
+  "order_seed": 21070204,
+  "packet_sha256": "d2bfa40237a6de7ac7c21ef0a6c75d0315c96444f1b370a5e584573acd153304",
+  "per_arm": {
+    "m1": {
+      "encoder_input_tokens": 0,
+      "encoder_requests": 0,
+      "generation_starts": 64,
+      "generation_tokens": 96000
+    },
+    "m2plus": {
+      "encoder_input_tokens": 28000,
+      "encoder_requests": 120,
+      "generation_starts": 72,
+      "generation_tokens": 108000
+    },
+    "m43": {
+      "encoder_input_tokens": 32000,
+      "encoder_requests": 135,
+      "generation_starts": 80,
+      "generation_tokens": 120000
+    },
+    "ma": {
+      "encoder_input_tokens": 28000,
+      "encoder_requests": 110,
+      "generation_starts": 64,
+      "generation_tokens": 96000
+    },
+    "none": {
+      "encoder_input_tokens": 0,
+      "encoder_requests": 0,
+      "generation_starts": 8,
+      "generation_tokens": 12000
+    }
+  },
+  "per_turn": {
+    "m1": {
+      "encoder_requests": 0,
+      "generation_starts": 8,
+      "generation_tokens": 12000
+    },
+    "m2plus": {
+      "encoder_requests": 8,
+      "generation_starts": 8,
+      "generation_tokens": 12000
+    },
+    "m43": {
+      "encoder_requests": 8,
+      "generation_starts": 8,
+      "generation_tokens": 12000
+    },
+    "ma": {
+      "encoder_requests": 8,
+      "generation_starts": 8,
+      "generation_tokens": 12000
+    },
+    "none": {
+      "encoder_requests": 0,
+      "generation_starts": 8,
+      "generation_tokens": 12000
+    }
+  },
+  "probe_turns": {
+    "C1-01": [
+      3
+    ],
+    "C1-02": [
+      3
+    ],
+    "C1-03": [
+      3
+    ],
+    "C1-04": [
+      3
+    ],
+    "C1-05": [
+      3
+    ],
+    "C1-06": [
+      3
+    ],
+    "C1-07": [
+      3
+    ],
+    "C1-08": [
+      3
+    ],
+    "C1-09": [
+      3
+    ],
+    "C1-10": [
+      3
+    ]
+  },
+  "providers": {
+    "encoder": {
+      "base_url": "http://127.0.0.1:8001/v1",
+      "checkpoint": "9f2f7e710d6d81056aa5c0a4f04764fec6bb7bda",
+      "context_window": 8192,
+      "id": "Qwen/Qwen3-VL-Embedding-2B",
+      "tokenizer_sha256": "def76fb086971c7867b829c23a26261e38d9d74e02139253b38aeb9df8b4b50a"
+    },
+    "generation": {
+      "base_url": "http://127.0.0.1:8006/v1",
+      "checkpoint": "71dface38d4cbfa34121f1d446d4a0fa1025f13c",
+      "context_window": 16384,
+      "id": "Qwen/Qwen3.8-27B-INT4",
+      "tokenizer_sha256": "06b9509352d2af50381ab2247e083b80d32d5c0aba91c272ca9ff729b6a0e523"
+    }
+  },
+  "references_sha256": "89ed099db3210773f91c73142911a52f09ea76c6467b8ce8ac14579d16e001d4",
+  "required_environment": {
+    "EDUMAS_ADMIN_ENDPOINTS": "1",
+    "EDUMAS_ARMS": "1",
+    "EDUMAS_DEADLINE_S": "120",
+    "EDUMAS_DURABLE": "0",
+    "EDUMAS_EXPERIMENTAL_INGEST": "1",
+    "EDUMAS_M410": "1",
+    "EDUMAS_M411": "1",
+    "EDUMAS_M412": "1",
+    "EDUMAS_M413": "1",
+    "EDUMAS_M414": "1",
+    "EDUMAS_M415": "1",
+    "EDUMAS_M416": "1",
+    "EDUMAS_M417": "1",
+    "EDUMAS_M420": "1",
+    "EDUMAS_M421": "1",
+    "EDUMAS_M43": "1",
+    "EDUMAS_MAX_CONCURRENT_GEN": "1",
+    "EDUMAS_MEMORY": "1",
+    "EDUMAS_MEMORY_BUDGET_TOKENS": "600",
+    "EDUMAS_MEMORY_EXTRACT": "deterministic",
+    "EDUMAS_MEMORY_INDEX": "0",
+    "EDUMAS_OPERATOR_TIME": "1",
+    "EDUMAS_REQUIRE_BUDGET": "1",
+    "EDUMAS_REQUIRE_EXACT_TOKENS": "1",
+    "EDUMAS_RETRIEVAL": "local_alias",
+    "EDUMAS_SKILLS": "0",
+    "EDUMAS_TEMPORAL_V2": "1",
+    "EDUMAS_WORKERS": "1"
+  },
+  "schema": "edumas.c1-frozen.v1",
+  "scored_target_offers": 36,
+  "seed_class": "final",
+  "setup_offers": 72,
+  "shared_lock": "/tmp/edumas_shared_inference_slot.lock",
+  "source_tag": "candidate-edumas3-m4212",
+  "stage": "C1",
+  "status": "FROZEN",
+  "stop_rules": [
+    "Stop on unmatched evidence, missing publication or receipt, wrong effective cell, missing chronology, unknown dispatch, or a resource refusal.",
+    "Preserve failed, offered and unoffered turns and settle unused reservations.",
+    "Stop live on known cross-learner exposure or wrong lineage. Grade the complete responses separately."
+  ]
+}

@@ -1,0 +1,78 @@
+{
+ "commit": "0bd8c827a7817a95f8f39892ff316d35b3e044ec",
+ "rehearsal": false,
+ "rows": [
+  {
+   "case": "kill",
+   "workflow": "succeeded",
+   "replies": 1,
+   "reply": "Thanks for sharing 1048. To help me see where the path went, can you walk me through your steps? For example, if you had f(x)=x^2, you'd bring the 2 down and lower the power to get 2x. Did you do something similar with x^3, and then plug in 4? What did you get at each step?",
+   "answers_recorded": 1,
+   "delivered": 1,
+   "replans": 0,
+   "epochs": 2,
+   "model_calls": 2,
+   "first_worker_exit": -9,
+   "first_worker_result": null,
+   "second_worker_result": {
+    "status": "completed",
+    "detail": ""
+   },
+   "passed": true
+  },
+  {
+   "case": "change",
+   "workflow": "succeeded",
+   "replies": 1,
+   "reply": "Think of the power rule like a recipe: you take the exponent (the 3) and bring it down to the front, then lower the exponent by one. Since f(x) has just one term, you only need to do this once. Try writing out f'(x) using that idea, then plug in 4. What do you get for f'(x)?",
+   "answers_recorded": 0,
+   "delivered": 1,
+   "replans": 1,
+   "epochs": 1,
+   "model_calls": 3,
+   "worker_result": {
+    "status": "completed",
+    "detail": ""
+   },
+   "passed": true
+  },
+  {
+   "case": "delete",
+   "workflow": "failed",
+   "replies": 0,
+   "reply": "",
+   "answers_recorded": 0,
+   "delivered": 0,
+   "replans": 0,
+   "epochs": 1,
+   "model_calls": 1,
+   "worker_result": {
+    "status": "failed",
+    "detail": ""
+   },
+   "passed": true
+  },
+  {
+   "case": "zombie",
+   "workflow": "succeeded",
+   "replies": 1,
+   "reply": "Thanks for sharing 1048. To help you check your work, walk me through one step: when you differentiate a term like x^3, what do you do with the exponent 3? For example, if you had x^2, the derivative is 2x. Using that same idea, what would the derivative of x^3 be, and then what do you get when you plug in x = 4? Show me your steps.",
+   "answers_recorded": 1,
+   "delivered": 1,
+   "replans": 0,
+   "epochs": 2,
+   "model_calls": 2,
+   "first_worker_exit": 1,
+   "first_worker_result": null,
+   "second_worker_result": {
+    "status": "completed",
+    "detail": ""
+   },
+   "passed": true
+  }
+ ],
+ "passed": true,
+ "campaign_offers": 32,
+ "campaign_generation_starts": 45,
+ "campaign_token_commitments": 65157
+}

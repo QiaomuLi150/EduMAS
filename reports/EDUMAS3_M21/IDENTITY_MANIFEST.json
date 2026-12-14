@@ -1,0 +1,93 @@
+{
+ "parent": {
+  "m4201": "98e3ea3a9bf676109b41d76f29a64b6d8bdac38b",
+  "m420": "21822ecc640de82658ff7143157b7b9c8c14b159"
+ },
+ "w1_sealed": {
+  "tag": "candidate-edumas3-m421",
+  "commit": "9654fa74",
+  "packet_sha256": "3979fa8494d016f857dc9ece67c6ac0375d2ea1493e9a27e91f1e5f4d27c131b",
+  "seed": "final",
+  "offers": 48
+ },
+ "post_w1_fixes": {
+  "tag": "candidate-edumas3-m4211",
+  "commit": "6fb3ac178f0727d0d6fd5bd0fb6c18cc0bcc92e5",
+  "live_evidence": "D2 batch 3 ran on 60e1362f (before the final ingestion-isolation commit); no W1 evidence",
+  "changes": [
+   "forced FINAL STEP",
+   "unit sub-call reservation 512",
+   "experimental ingestion isolation"
+  ]
+ },
+ "d2": {
+  "batch1": "candidate 8b47daab (E2-07/E2-09, A4/A5)",
+  "batch2": "candidate 5e807512",
+  "batch3": "candidate 60e1362f (W1-06, W1-11; A5/A6)",
+  "offers": 12
+ },
+ "model": {
+  "checkpoint": "71dface38d4cbfa34121f1d446d4a0fa1025f13c",
+  "context_window": 16384,
+  "generation_base": "http://127.0.0.1:8006/v1",
+  "id": "Qwen/Qwen3.8-27B-INT4",
+  "tokenizer_sha256": "06b9509352d2af50381ab2247e083b80d32d5c0aba91c272ca9ff729b6a0e523"
+ },
+ "authorization": "owner M21-A assignment message envelopes (D2, W1, C1, ABL1); envelope-bound records evidence/*/AUTHORIZATION_RECORD.json; no per-hash signature exists; C1: owner instruction 'yes, design accounted ingestion and run C1' within the M21-A C1 envelope; ABL1: owner instruction 'try to finish all you could with the best optimization' within the M21-A ABL1 envelope",
+ "status": "developer-reported; not independently verified",
+ "c1": {
+  "tag": "candidate-edumas3-m4212",
+  "commit": "126a6c8c1d0eb4ecfca048b5c6c2e29f5c1b3b1a",
+  "packet_sha256": "d2bfa40237a6de7ac7c21ef0a6c75d0315c96444f1b370a5e584573acd153304",
+  "seed": "final",
+  "offers": 108,
+  "changes_vs_m4211": [
+   "accounted ingestion turn kind (intent=ingest)",
+   "MA arm (memory=ma)",
+   "single-role scope check",
+   "standing-instruction episode ids",
+   "admin ingestion endpoint removed"
+  ],
+  "live_evidence": "C1 (this packet)"
+ },
+ "abl1": {
+  "tag": "candidate-edumas3-m4213",
+  "commit": "6fa00bbb4f99ff53ca9ac427b6c88878fa3c00bf",
+  "packet_sha256": "0b0d1fc162f3d9f4c895690e5e0f9cabdf7d301a0e9b8fd7301ced986a9c1071",
+  "seed": "final",
+  "offers": 23,
+  "changes_vs_m4212": [
+   "escalation=selective_nr variant (A5 without the conceptual-answer review trigger)",
+   "ABL1 generator"
+  ],
+  "live_evidence": "ABL1 (this packet)"
+ },
+ "post_run_audits": {
+  "clarify_repair": {
+   "script": "clarify_repair_audit.py",
+   "output": "evidence/CLARIFY_REPAIR_LIVE.json",
+   "inputs": "C1 and ABL1 live run directories (traces, offers, budget journal, provider-wire requests; sha256 recorded in the output)",
+   "model_calls": 0
+  }
+ },
+ "m4214": {
+  "tag": "candidate-edumas3-m4214",
+  "commit": "2208db6 (regression-verified commit; later commits change reports only)",
+  "purpose": "independent-assurance follow-up; no live evidence",
+  "changes_vs_m4213": [
+   "MA: history fitted into the room left by the typed block; union recounted once; receipt stats describe the final delivered text; typed-only fallback",
+   "workload.py: unit-size floor (EDUMAS_WORKLOAD_MIN_UNIT_CHARS, default 600; 0 reproduces the sealed W1/ABL1 behaviour)",
+   "workload_characterization event written after execution (executed is truthful)",
+   "tests for all three plus rollback (EDUMAS_M421=0) of the clarify repair and workload routing"
+  ],
+  "reproducing_sealed_campaigns": "set EDUMAS_WORKLOAD_MIN_UNIT_CHARS=0 (W1 one-line units and ABL1 ~350-450 character units are below the new floor); sealed packets and tags m421..m4213 are untouched"
+ },
+ "m4215": {
+  "tag": "candidate-edumas3-m4215",
+  "commit": "de55163 (regression-verified; later commits change reports only)",
+  "purpose": "receipt role-allocation key fix after Codex's m4214 follow-up (PASS on the two MA regressions)",
+  "changes_vs_m4214": [
+   "single-agent memory receipt names the recipient `single` in role_allocation (was `teaching`); token totals and certification unchanged"
+  ]
+ }
+}

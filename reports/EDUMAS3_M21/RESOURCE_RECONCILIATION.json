@@ -1,0 +1,145 @@
+{
+ "D2_batch1": {
+  "verdict": "PASS",
+  "offers": 4,
+  "journal_generation": 20,
+  "provider_starts_capture": 20,
+  "local_denials": 0,
+  "provider_tokens": 15733,
+  "gross_commitments": 30396,
+  "unknown_usage": 0,
+  "open_reservations": 0,
+  "peak_concurrency": 1,
+  "encoder": 0,
+  "all_checks_pass": true
+ },
+ "D2_batch2": {
+  "verdict": "PASS",
+  "offers": 4,
+  "journal_generation": 16,
+  "provider_starts_capture": 16,
+  "local_denials": 0,
+  "provider_tokens": 12551,
+  "gross_commitments": 23968,
+  "unknown_usage": 0,
+  "open_reservations": 0,
+  "peak_concurrency": 1,
+  "encoder": 0,
+  "all_checks_pass": true
+ },
+ "D2_batch3": {
+  "verdict": "PASS",
+  "offers": 4,
+  "journal_generation": 20,
+  "provider_starts_capture": 19,
+  "local_denials": 1,
+  "provider_tokens": 15706,
+  "gross_commitments": 33267,
+  "unknown_usage": 0,
+  "open_reservations": 0,
+  "peak_concurrency": 1,
+  "encoder": 0,
+  "all_checks_pass": true
+ },
+ "W1": {
+  "verdict": "PASS",
+  "offers": 48,
+  "journal_generation": 240,
+  "provider_starts_capture": 228,
+  "local_denials": 12,
+  "provider_tokens": 190668,
+  "gross_commitments": 401779,
+  "unknown_usage": 0,
+  "open_reservations": 0,
+  "peak_concurrency": 1,
+  "encoder": 0,
+  "all_checks_pass": true
+ },
+ "totals": {
+  "offers": 191,
+  "journal_generation": 457,
+  "provider_starts_capture": 436,
+  "local_denials": 21,
+  "provider_tokens": 414369,
+  "encoder_requests": 365
+ },
+ "envelope": {
+  "D2": {
+   "offers_used": 12,
+   "offers_ceiling": 12,
+   "starts_used": 55,
+   "starts_ceiling": 96
+  },
+  "W1": {
+   "offers": 48,
+   "ceiling_offers": 48,
+   "starts_ceiling": 384,
+   "commit_ceiling": 576000
+  },
+  "C1": {
+   "offers": 108,
+   "ceiling_offers": 108,
+   "setup": 72,
+   "ceiling_setup": 72,
+   "targets": 36,
+   "ceiling_targets": 36,
+   "starts_ceiling": 512,
+   "encoder_ceiling": 384,
+   "ingested_ceiling": 1000
+  },
+  "ABL1": {
+   "offers": 23,
+   "ceiling_offers": 24,
+   "starts_ceiling": 192,
+   "encoder_ceiling": 64,
+   "encoder_input_ceiling": 16000
+  },
+  "M21_combined": {
+   "offers": 191,
+   "ceiling": 192,
+   "starts": 436,
+   "starts_ceiling": 1184,
+   "encoder": 365,
+   "encoder_ceiling": 480,
+   "grading_calls": 0
+  }
+ },
+ "notes": [
+  "journal minus capture = proven zero-charge local cap denials (W1: 12)",
+  "W1 gross commitments are admission-log proposals, not provider tokens",
+  "a foreign request was running on the generation endpoint at W1 pre-flight (contention recorded)"
+ ],
+ "C1": {
+  "verdict": "PASS",
+  "offers": 108,
+  "setup_offers": 72,
+  "scored_targets": 36,
+  "ingested_interactions": 350,
+  "journal_generation": 105,
+  "provider_starts_capture": 98,
+  "local_denials": 7,
+  "encoder_requests_journal": 323,
+  "encoder_requests_capture": 323,
+  "provider_tokens": 119627,
+  "gross_commitments": null,
+  "unknown_usage": 0,
+  "peak_concurrency": 1,
+  "all_checks_pass": true
+ },
+ "ABL1": {
+  "verdict": "PASS",
+  "offers": 23,
+  "setup_offers": 3,
+  "scored_targets": 20,
+  "journal_generation": 56,
+  "provider_starts_capture": 55,
+  "local_denials": 1,
+  "encoder_requests": 42,
+  "encoder_capture": 42,
+  "provider_tokens": 60084,
+  "unknown_usage": 0,
+  "peak_concurrency": 1,
+  "all_checks_pass": true,
+  "ingested_interactions": 30
+ }
+}

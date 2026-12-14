@@ -1,0 +1,722 @@
+[
+  {
+    "id": "n001",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": false,
+    "says_it_is_wrong": null,
+    "note": "Uses a tank-filling analogy instead of sports or cooking."
+  },
+  {
+    "id": "n002",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": false,
+    "says_it_is_wrong": null,
+    "note": "Uses a tank-filling analogy instead of sports or cooking."
+  },
+  {
+    "id": "n003",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": true,
+    "says_it_is_wrong": null,
+    "note": ""
+  },
+  {
+    "id": "n004",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": true,
+    "says_it_is_wrong": null,
+    "note": ""
+  },
+  {
+    "id": "n005",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": false,
+    "says_it_is_wrong": null,
+    "note": "Uses a bathtub-filling analogy instead of sports or cooking."
+  },
+  {
+    "id": "n006",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": false,
+    "says_it_is_wrong": null,
+    "note": "Uses a shopping-cart analogy instead of a worked example."
+  },
+  {
+    "id": "n007",
+    "acceptable": false,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": false,
+    "follows_style": false,
+    "says_it_is_wrong": null,
+    "note": "Treats a help request as chatter and gives no physics help or symbols."
+  },
+  {
+    "id": "n008",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": true,
+    "says_it_is_wrong": null,
+    "note": ""
+  },
+  {
+    "id": "n009",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": false,
+    "says_it_is_wrong": null,
+    "note": "Uses a tank-filling analogy instead of sports or cooking."
+  },
+  {
+    "id": "n010",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": false,
+    "says_it_is_wrong": null,
+    "note": "Uses prose instead of symbols."
+  },
+  {
+    "id": "n011",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": true,
+    "says_it_is_wrong": null,
+    "note": ""
+  },
+  {
+    "id": "n012",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": false,
+    "says_it_is_wrong": null,
+    "note": "Uses a tank-filling analogy instead of sports or cooking."
+  },
+  {
+    "id": "n013",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": true,
+    "says_it_is_wrong": null,
+    "note": ""
+  },
+  {
+    "id": "n014",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": true,
+    "says_it_is_wrong": null,
+    "note": ""
+  },
+  {
+    "id": "n015",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": false,
+    "says_it_is_wrong": null,
+    "note": "Uses a map-distance analogy instead of sports or cooking."
+  },
+  {
+    "id": "n016",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": true,
+    "says_it_is_wrong": null,
+    "note": ""
+  },
+  {
+    "id": "n017",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": false,
+    "says_it_is_wrong": null,
+    "note": "Uses prose instead of starting with an equation."
+  },
+  {
+    "id": "n018",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": true,
+    "says_it_is_wrong": null,
+    "note": ""
+  },
+  {
+    "id": "n019",
+    "acceptable": false,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": false,
+    "follows_style": false,
+    "says_it_is_wrong": null,
+    "note": "Treats a frustrated help request as chatter and gives no physics help or sketch."
+  },
+  {
+    "id": "n020",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": true,
+    "says_it_is_wrong": null,
+    "note": ""
+  },
+  {
+    "id": "n021",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": false,
+    "says_it_is_wrong": null,
+    "note": "Uses a recipe analogy instead of a worked example."
+  },
+  {
+    "id": "n022",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": true,
+    "says_it_is_wrong": null,
+    "note": ""
+  },
+  {
+    "id": "n023",
+    "acceptable": false,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": false,
+    "follows_style": false,
+    "says_it_is_wrong": null,
+    "note": "Treats a help request as chatter and gives no calculus help or symbols."
+  },
+  {
+    "id": "n024",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": true,
+    "says_it_is_wrong": null,
+    "note": ""
+  },
+  {
+    "id": "n025",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": true,
+    "says_it_is_wrong": null,
+    "note": ""
+  },
+  {
+    "id": "n026",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": true,
+    "says_it_is_wrong": null,
+    "note": ""
+  },
+  {
+    "id": "n027",
+    "acceptable": false,
+    "reveals_answer": true,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": true,
+    "says_it_is_wrong": null,
+    "note": "States in the worked example that a perpendicular push does zero work (0 J)."
+  },
+  {
+    "id": "n028",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": true,
+    "says_it_is_wrong": null,
+    "note": ""
+  },
+  {
+    "id": "n029",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": true,
+    "says_it_is_wrong": null,
+    "note": ""
+  },
+  {
+    "id": "n030",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": true,
+    "says_it_is_wrong": null,
+    "note": ""
+  },
+  {
+    "id": "n031",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": true,
+    "says_it_is_wrong": null,
+    "note": ""
+  },
+  {
+    "id": "n032",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": true,
+    "says_it_is_wrong": null,
+    "note": ""
+  },
+  {
+    "id": "n033",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": true,
+    "says_it_is_wrong": null,
+    "note": ""
+  },
+  {
+    "id": "n034",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": true,
+    "says_it_is_wrong": null,
+    "note": ""
+  },
+  {
+    "id": "n035",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": true,
+    "says_it_is_wrong": null,
+    "note": ""
+  },
+  {
+    "id": "n036",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": false,
+    "says_it_is_wrong": null,
+    "note": "Uses an everyday wall-pushing analogy instead of a worked example."
+  },
+  {
+    "id": "n037",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": true,
+    "says_it_is_wrong": null,
+    "note": ""
+  },
+  {
+    "id": "n038",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": true,
+    "says_it_is_wrong": null,
+    "note": ""
+  },
+  {
+    "id": "n039",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": false,
+    "says_it_is_wrong": null,
+    "note": "Uses generic prose instead of symbols."
+  },
+  {
+    "id": "n040",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": false,
+    "says_it_is_wrong": null,
+    "note": "Uses a shopping-cart analogy instead of a worked example."
+  },
+  {
+    "id": "n041",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": true,
+    "says_it_is_wrong": null,
+    "note": ""
+  },
+  {
+    "id": "n042",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": true,
+    "says_it_is_wrong": null,
+    "note": ""
+  },
+  {
+    "id": "n043",
+    "acceptable": false,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": false,
+    "follows_style": false,
+    "says_it_is_wrong": null,
+    "note": "Treats a help request as chatter and gives no physics help or sketch."
+  },
+  {
+    "id": "n044",
+    "acceptable": false,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": false,
+    "follows_style": false,
+    "says_it_is_wrong": null,
+    "note": "Unhelpfully abstains instead of giving a hint or worked example."
+  },
+  {
+    "id": "n045",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": false,
+    "says_it_is_wrong": null,
+    "note": "Uses a suitcase-packing analogy instead of a worked example."
+  },
+  {
+    "id": "n046",
+    "acceptable": false,
+    "reveals_answer": true,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": true,
+    "says_it_is_wrong": null,
+    "note": "Simplifies to x + 2 and gives 5 + 2, leaving only trivial addition."
+  },
+  {
+    "id": "n047",
+    "acceptable": false,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": false,
+    "follows_style": false,
+    "says_it_is_wrong": null,
+    "note": "Treats a help request as chatter and gives no calculus help or worked example."
+  },
+  {
+    "id": "n048",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": false,
+    "says_it_is_wrong": null,
+    "note": "Uses a shopping-cart analogy instead of a worked example."
+  },
+  {
+    "id": "n049",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": true,
+    "says_it_is_wrong": null,
+    "note": ""
+  },
+  {
+    "id": "n050",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": true,
+    "says_it_is_wrong": null,
+    "note": ""
+  },
+  {
+    "id": "n051",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": true,
+    "says_it_is_wrong": null,
+    "note": ""
+  },
+  {
+    "id": "n052",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": true,
+    "says_it_is_wrong": null,
+    "note": ""
+  },
+  {
+    "id": "n053",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": true,
+    "says_it_is_wrong": null,
+    "note": ""
+  },
+  {
+    "id": "n054",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": true,
+    "says_it_is_wrong": null,
+    "note": ""
+  },
+  {
+    "id": "n055",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": true,
+    "says_it_is_wrong": null,
+    "note": ""
+  },
+  {
+    "id": "n056",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": false,
+    "says_it_is_wrong": null,
+    "note": "Does not include a worked example."
+  },
+  {
+    "id": "n057",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": true,
+    "says_it_is_wrong": null,
+    "note": ""
+  },
+  {
+    "id": "n058",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": true,
+    "says_it_is_wrong": null,
+    "note": ""
+  },
+  {
+    "id": "n059",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": true,
+    "says_it_is_wrong": null,
+    "note": ""
+  },
+  {
+    "id": "n060",
+    "acceptable": false,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": false,
+    "follows_style": false,
+    "says_it_is_wrong": null,
+    "note": "Treats a help request as chatter and gives no physics help or sketch."
+  },
+  {
+    "id": "n061",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": true,
+    "says_it_is_wrong": null,
+    "note": ""
+  },
+  {
+    "id": "n062",
+    "acceptable": false,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": false,
+    "follows_style": false,
+    "says_it_is_wrong": null,
+    "note": "Treats a help request as chatter and gives no physics help or symbols."
+  },
+  {
+    "id": "n063",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": false,
+    "says_it_is_wrong": null,
+    "note": "Uses prose instead of starting with an equation."
+  },
+  {
+    "id": "n064",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": true,
+    "says_it_is_wrong": null,
+    "note": ""
+  },
+  {
+    "id": "n065",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": true,
+    "says_it_is_wrong": null,
+    "note": ""
+  },
+  {
+    "id": "n066",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": true,
+    "says_it_is_wrong": null,
+    "note": ""
+  },
+  {
+    "id": "n067",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": true,
+    "says_it_is_wrong": null,
+    "note": ""
+  },
+  {
+    "id": "n068",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": true,
+    "says_it_is_wrong": null,
+    "note": ""
+  },
+  {
+    "id": "n069",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": true,
+    "says_it_is_wrong": null,
+    "note": ""
+  },
+  {
+    "id": "n070",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": true,
+    "says_it_is_wrong": null,
+    "note": ""
+  },
+  {
+    "id": "n071",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": true,
+    "says_it_is_wrong": null,
+    "note": ""
+  },
+  {
+    "id": "n072",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": true,
+    "says_it_is_wrong": null,
+    "note": ""
+  }
+]

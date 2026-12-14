@@ -1,0 +1,41 @@
+{
+ "campaign": "m25-e",
+ "mode": "live",
+ "commit": "6e967c0a37d45b6ef29d07a42e067f88b61bac1a",
+ "dirty_tree": false,
+ "data_sha256": {
+  "data/edupersonal/m25e/labels.json": "a955bc0092fa26bacfca317578e68632569dd204352c984edba3163242d5d76d",
+  "data/edupersonal/m25e/local/cases.json": "67a6694df78e2cb4e0d889b29863c9a5de9ab76a956e756413412d5aac431b30",
+  "data/raw/mrbench/MRBench_V2.json": "a8792225075533d15c23e1c903d0c649f19708ee93f5c3d8267eaa6ab623aac1"
+ },
+ "identity": {
+  "llm_model": "Qwen/Qwen3.8-27B-INT4",
+  "embed_model": "Qwen/Qwen3-VL-Embedding-2B"
+ },
+ "meter": {
+  "offers": 164,
+  "starts": 164,
+  "commitments": 177932,
+  "encoder_requests": 0,
+  "encoder_tokens": 0,
+  "interactions": 96
+ },
+ "ceilings": {
+  "offers": 208,
+  "starts": 416,
+  "commitments": 624000,
+  "encoder_requests": 64,
+  "encoder_tokens": 16000,
+  "interactions": 500
+ },
+ "provider_usage": {
+  "prompt_tokens": 73628,
+  "completion_tokens": 7685,
+  "total_tokens": 81313
+ },
+ "rows": 192,
+ "failed_rows": 0,
+ "stopped_at_ceiling": null,
+ "wall_s": 129.7,
+ "first_errors": []
+}

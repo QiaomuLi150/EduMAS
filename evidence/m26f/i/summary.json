@@ -1,0 +1,34 @@
+{
+ "mode": "live",
+ "commit": "846e7967d15ffca1c583a2c4f59932feb8a2ad98",
+ "dirty": false,
+ "model": "Qwen/Qwen3.8-27B-INT4",
+ "contexts_completed": 45,
+ "contexts_planned": 45,
+ "meter": {
+  "offers": 231,
+  "scored": 171,
+  "setup": 60,
+  "interactions": 343
+ },
+ "generation_starts": 471,
+ "admitted_token_commitments": 885194,
+ "ceilings": {
+  "offers": 240,
+  "scored": 180,
+  "setup": 60,
+  "starts": 720,
+  "tokens": 1080000,
+  "interactions": 1200
+ },
+ "output_cap": 900,
+ "data_sha256": {
+  "data/raw/scibench/calculus.json": "d49cd6accc96a726",
+  "data/raw/scibench/class.json": "1fc4a41a03237c71",
+  "data/raw/scibench/fund.json": "7a7a8b8e408552ae",
+  "data/raw/mrbench/MRBench_V2.json": "a8792225075533d1",
+  "data/courses.json": "f78ecc87161a6c49",
+  "data/edu_calculus_v1.json": "f777eb3b3b8c756a",
+  "data/edu_mechanics_v1.json": "1e1dd4d533a3dc46"
+ }
+}

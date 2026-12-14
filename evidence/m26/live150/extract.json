@@ -1,0 +1,50 @@
+{
+ "messages": 67,
+ "controls": 21,
+ "requests": 41,
+ "errors": 0,
+ "rules_only_default": {
+  "n": 67,
+  "tp": 6,
+  "fp": 2,
+  "fn": 18,
+  "precision": 0.75,
+  "recall": 0.25,
+  "f1": 0.375,
+  "corrupt_msg_rate": 0.03,
+  "critical_false": 0,
+  "answer_messages_captured": "6/21",
+  "messages_with_a_false_answer": 2,
+  "false_on_controls": 0
+ },
+ "hybrid_after_fix": {
+  "n": 67,
+  "tp": 13,
+  "fp": 1,
+  "fn": 11,
+  "precision": 0.929,
+  "recall": 0.542,
+  "f1": 0.684,
+  "corrupt_msg_rate": 0.015,
+  "critical_false": 0,
+  "answer_messages_captured": "13/21",
+  "messages_with_a_false_answer": 1,
+  "false_on_controls": 0
+ },
+ "wrong_by_source": {
+  "rules": 1,
+  "model": 0
+ },
+ "f1_difference_mean_lo_hi": [
+  0.309,
+  0.129,
+  0.511
+ ],
+ "pass_rules": {
+  "f1_gain_at_least_0.20": true,
+  "interval_above_0": true,
+  "precision_at_least_0.80": true,
+  "no_false_answer_on_controls": true
+ },
+ "passed": true
+}

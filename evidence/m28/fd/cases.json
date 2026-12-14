@@ -1,0 +1,30 @@
+{
+ "fd-0": {
+  "group": "help",
+  "check": {
+   "pref": "visual",
+   "item": "P-K2"
+  }
+ },
+ "fd-7": {
+  "group": "help",
+  "check": {
+   "pref": "example",
+   "item": "C-P3"
+  }
+ },
+ "fd-8": {
+  "group": "help",
+  "check": {
+   "pref": "visual",
+   "item": "C-R3"
+  }
+ },
+ "fd-16": {
+  "group": "help",
+  "check": {
+   "pref": "mathematical",
+   "item": "C-L4"
+  }
+ }
+}

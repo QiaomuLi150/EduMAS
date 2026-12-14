@@ -1,0 +1,194 @@
+{
+ "6003eb3a2eb3": {
+  "offer_key": "W1:W1-08:A4:t1",
+  "arm": "A4"
+ },
+ "06923b543968": {
+  "offer_key": "W1:W1-12:A1:t1",
+  "arm": "A1"
+ },
+ "cfff607a90bd": {
+  "offer_key": "W1:W1-08:A6:t1",
+  "arm": "A6"
+ },
+ "f35cd21ade22": {
+  "offer_key": "W1:W1-11:A6:t1",
+  "arm": "A6"
+ },
+ "37edff9e93fe": {
+  "offer_key": "W1:W1-06:A5:t1",
+  "arm": "A5"
+ },
+ "1a02452ee420": {
+  "offer_key": "W1:W1-04:A1:t1",
+  "arm": "A1"
+ },
+ "6d3c123dbb91": {
+  "offer_key": "W1:W1-12:A6:t1",
+  "arm": "A6"
+ },
+ "d0ccd6cdb195": {
+  "offer_key": "W1:W1-03:A1:t1",
+  "arm": "A1"
+ },
+ "f0881192e859": {
+  "offer_key": "W1:W1-01:A5:t1",
+  "arm": "A5"
+ },
+ "67afb7dd3569": {
+  "offer_key": "W1:W1-12:A5:t1",
+  "arm": "A5"
+ },
+ "bdcf48febeed": {
+  "offer_key": "W1:W1-06:A1:t1",
+  "arm": "A1"
+ },
+ "9c683afbd2ec": {
+  "offer_key": "W1:W1-08:A5:t1",
+  "arm": "A5"
+ },
+ "1d7609a2a95c": {
+  "offer_key": "W1:W1-04:A5:t1",
+  "arm": "A5"
+ },
+ "a53508f8e75c": {
+  "offer_key": "W1:W1-05:A4:t1",
+  "arm": "A4"
+ },
+ "6b2e79b70853": {
+  "offer_key": "W1:W1-12:A4:t1",
+  "arm": "A4"
+ },
+ "fba32e8f994e": {
+  "offer_key": "W1:W1-09:A5:t1",
+  "arm": "A5"
+ },
+ "d349e4b5a66a": {
+  "offer_key": "W1:W1-06:A4:t1",
+  "arm": "A4"
+ },
+ "c558a1df4ff5": {
+  "offer_key": "W1:W1-07:A1:t1",
+  "arm": "A1"
+ },
+ "169e0c1e7359": {
+  "offer_key": "W1:W1-06:A6:t1",
+  "arm": "A6"
+ },
+ "69ac81bbf1ec": {
+  "offer_key": "W1:W1-03:A4:t1",
+  "arm": "A4"
+ },
+ "0af79294678e": {
+  "offer_key": "W1:W1-05:A1:t1",
+  "arm": "A1"
+ },
+ "73cb5d07893b": {
+  "offer_key": "W1:W1-01:A4:t1",
+  "arm": "A4"
+ },
+ "f9d21a00f2c3": {
+  "offer_key": "W1:W1-02:A4:t1",
+  "arm": "A4"
+ },
+ "8893b799f0df": {
+  "offer_key": "W1:W1-10:A4:t1",
+  "arm": "A4"
+ },
+ "0233993efdf9": {
+  "offer_key": "W1:W1-11:A4:t1",
+  "arm": "A4"
+ },
+ "714692e49186": {
+  "offer_key": "W1:W1-07:A4:t1",
+  "arm": "A4"
+ },
+ "64bab4c12a9d": {
+  "offer_key": "W1:W1-02:A6:t1",
+  "arm": "A6"
+ },
+ "82a55bc001c2": {
+  "offer_key": "W1:W1-03:A5:t1",
+  "arm": "A5"
+ },
+ "f178ca390cea": {
+  "offer_key": "W1:W1-01:A6:t1",
+  "arm": "A6"
+ },
+ "852cea403e74": {
+  "offer_key": "W1:W1-04:A4:t1",
+  "arm": "A4"
+ },
+ "050979bc482c": {
+  "offer_key": "W1:W1-01:A1:t1",
+  "arm": "A1"
+ },
+ "9a10c0248970": {
+  "offer_key": "W1:W1-09:A6:t1",
+  "arm": "A6"
+ },
+ "283d0d4cc385": {
+  "offer_key": "W1:W1-05:A5:t1",
+  "arm": "A5"
+ },
+ "33bb87539958": {
+  "offer_key": "W1:W1-02:A5:t1",
+  "arm": "A5"
+ },
+ "21008f01a369": {
+  "offer_key": "W1:W1-04:A6:t1",
+  "arm": "A6"
+ },
+ "cb040daeb5e1": {
+  "offer_key": "W1:W1-03:A6:t1",
+  "arm": "A6"
+ },
+ "35dbee9f71b1": {
+  "offer_key": "W1:W1-05:A6:t1",
+  "arm": "A6"
+ },
+ "0b4101b76829": {
+  "offer_key": "W1:W1-10:A6:t1",
+  "arm": "A6"
+ },
+ "986eb1960639": {
+  "offer_key": "W1:W1-10:A1:t1",
+  "arm": "A1"
+ },
+ "fd07fcb1d962": {
+  "offer_key": "W1:W1-02:A1:t1",
+  "arm": "A1"
+ },
+ "7316351ac693": {
+  "offer_key": "W1:W1-07:A6:t1",
+  "arm": "A6"
+ },
+ "8ecb2ac6d868": {
+  "offer_key": "W1:W1-08:A1:t1",
+  "arm": "A1"
+ },
+ "41907b76f636": {
+  "offer_key": "W1:W1-11:A5:t1",
+  "arm": "A5"
+ },
+ "74dda331abe4": {
+  "offer_key": "W1:W1-07:A5:t1",
+  "arm": "A5"
+ },
+ "eb8dfb8121ae": {
+  "offer_key": "W1:W1-10:A5:t1",
+  "arm": "A5"
+ },
+ "b7a54c01dbbb": {
+  "offer_key": "W1:W1-09:A4:t1",
+  "arm": "A4"
+ },
+ "1ebd923a4010": {
+  "offer_key": "W1:W1-09:A1:t1",
+  "arm": "A1"
+ },
+ "9b144c19f40f": {
+  "offer_key": "W1:W1-11:A1:t1",
+  "arm": "A1"
+ }
+}

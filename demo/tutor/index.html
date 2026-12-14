@@ -1,0 +1,27 @@
+<!doctype html><meta charset="utf-8"><title>EduMAS tutor demo (local, synthetic)</title>
+<style>body{font:14px system-ui;margin:0;display:grid;grid-template-columns:1.2fr 1fr;height:100vh}section{padding:12px;overflow:auto;border-right:1px solid #ccc}h3{margin:.4em 0}#chat{height:55vh;overflow:auto;border:1px solid #ddd;padding:8px}.u{color:#036}.t{color:#060}.ex{background:#ffd;padding:6px;margin:6px 0}table{border-collapse:collapse}td,th{border:1px solid #ddd;padding:2px 6px}pre{background:#f6f6f6;padding:6px;white-space:pre-wrap;font-size:12px}button{margin:2px}.warn{color:#900;font-size:12px}</style>
+<section><h3>Tutor</h3><div class="warn">Local demo with synthetic learners only. Not production authentication.</div>
+<div>Profile: <select id="seed"><option value="fresh">new learner</option><option value="struggling_fbd">struggles with free-body diagrams</option><option value="misconception">"motion needs force" misconception</option></select>
+ <button onclick="start()">Start / restart session</button> arm: <select id="arm"><option>p1p</option><option>p3</option></select></div>
+<div class="ex" id="ex">No exercise pending. Ask a question or say "give me a question".</div><div id="chat"></div>
+<input id="msg" size="70" placeholder="e.g. I got 4 m/s^2 / Please give me a hint, not the answer / I prefer maths over analogies"><button onclick="send()">Send</button>
+<h3>Engineering inspector</h3><pre id="insp">(send a message)</pre></section>
+<section><h3>Learner profile <button onclick="prof()">refresh</button></h3><div id="prof"></div><h3>Why this action?</h3><pre id="why"></pre></section>
+<script>
+let T=null,last=null,pending=null;const H=()=>({'Content-Type':'application/json','X-Demo-Token':T});
+async function start(){const r=await (await fetch('/api/session/new',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({seed:seed.value})})).json();T=r.token;chat.innerHTML='';pending=null;ex.textContent='No exercise pending.';prof()}
+async function send(){if(!T)await start();const m=msg.value;if(!m)return;msg.value='';chat.innerHTML+=`<div class=u>You: ${esc(m)}</div>`;
+ const body={message:m,arm:arm.value};if(pending){body.exercise=pending.item_id;body.exposure={hints_used:pending.hints_used,solution_shown:pending.solution_shown}}
+ const r=await fetch('/api/turn',{method:'POST',headers:H(),body:JSON.stringify(body)});if(!r.ok){chat.innerHTML+=`<div class=warn>${r.status}</div>`;return}
+ const j=await r.json();last=j.run_id;pending=j.pending_exercise;chat.innerHTML+=`<div class=t>Tutor: ${esc(j.reply)}</div>`;chat.scrollTop=1e9;
+ ex.innerHTML=pending?`<b>Current exercise (${pending.item_id}):</b> ${esc(pending.prompt)} <i>(help shown: ${pending.hints_used} hint(s))</i>`:'No exercise pending.';
+ insp.textContent=JSON.stringify(j.inspect,null,1);prof();why()}
+async function why(){if(!last)return;const r=await fetch('/api/explain/'+last,{headers:H()});window.why_.textContent=r.ok?JSON.stringify(await r.json(),null,1):'(none)'}
+async function prof(){if(!T)return;const p=await (await fetch('/api/profile',{headers:H()})).json();let h='<table><tr><th>concept</th><th>state</th><th>conf.</th><th>evidence</th></tr>';
+ for(const c of p.concepts)h+=`<tr><td>${c.name}</td><td>${c.state}</td><td>${c.confidence}</td><td>${c.evidence.map(e=>`${e.item} ${e.assistance[0]}/${e.outcome[0]} <a href="#" onclick="del('${e.obs_id}')">x</a>`).join(', ')}</td></tr>`;h+='</table>';
+ h+='<h4>Misconceptions</h4>'+(p.misconceptions.map(m=>`${m.name}: ${m.status} (${m.distinct_supporting_items} item(s))`).join('<br>')||'none')+'<h4>Preferences</h4>'+(Object.entries(p.preferences.effective).map(([k,v])=>`${k}: ${v.value||'-'} avoid ${v.avoid} [${v.scope}]`).join('<br>')||'none')+'<h4>Goals</h4>'+(p.goals.map(g=>g.key+' '+JSON.stringify(g.value)).join('<br>')||'none');
+ window.prof_.innerHTML=h}
+async function del(id){await fetch('/api/observation/'+id,{method:'DELETE',headers:H()});prof()}
+const esc=s=>s.replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));window.prof_=document.getElementById('prof');window.why_=document.getElementById('why');
+document.getElementById('msg').addEventListener('keydown',e=>{if(e.key==='Enter')send()});
+</script>

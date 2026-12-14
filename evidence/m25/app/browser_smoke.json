@@ -1,0 +1,17 @@
+{
+ "commit": "feed7c7a8fa14d382493264e9b8f83e98405ed3b",
+ "checks": {
+  "page_loads": true,
+  "session_starts": true,
+  "profile_panel_updates": true,
+  "no_page_or_console_errors": true,
+  "api_profile_with_token": true,
+  "forged_token_rejected": true,
+  "missing_token_rejected": true,
+  "unknown_profile_rejected": true,
+  "preference_correction": true,
+  "bad_preference_rejected": true
+ },
+ "passed": 10,
+ "of": 10
+}

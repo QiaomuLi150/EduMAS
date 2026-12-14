@@ -1,0 +1,39 @@
+{
+ "extraction": {
+  "reply": "{\"observations\":[{\"type\":\"attempt\",\"span\":\"14\",\"value\":14,\"speaker\":\"self\",\"refers_to\":\"current\",\"time\":\"now\",\"certainty\":\"asserted\",\"assistance\":\"unknown\"}]}",
+  "usage": {
+   "prompt_tokens": 435,
+   "total_tokens": 478,
+   "completion_tokens": 43,
+   "prompt_tokens_details": null,
+   "completion_tokens_details": null
+  },
+  "pred": {
+   "attempts": [
+    14.0
+   ],
+   "ambiguous": [],
+   "intents": {
+    "confusion": false,
+    "understood": false,
+    "help": false,
+    "preference": false
+   },
+   "rejected": []
+  },
+  "gold": [
+   14.0
+  ],
+  "parse_errors": []
+ },
+ "encoder": {
+  "texts": 32,
+  "vectors": 32,
+  "dim": 2048
+ },
+ "commit": "cd925a3f1c8c7a67e1388aa9f9bd31dda73c46e2",
+ "campaign_totals_after": {
+  "offers": 29,
+  "encoder_requests": 1
+ }
+}

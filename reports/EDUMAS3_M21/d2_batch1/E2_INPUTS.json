@@ -1,0 +1,31 @@
+{
+  "groups": [
+    {
+      "category": "verification",
+      "id": "E2-07",
+      "turns": [
+        {
+          "intent": "check",
+          "session": "main",
+          "student_attempt": "720, because there are 6 letters.",
+          "text": "How many distinct arrangements of the letters of the word BANANA are there? Check my answer."
+        }
+      ]
+    },
+    {
+      "category": "hint_only",
+      "id": "E2-09",
+      "turns": [
+        {
+          "constraint": "hint_only",
+          "intent": "hint",
+          "session": "main",
+          "student_attempt": "I divided 75 by 24.",
+          "text": "A cyclist rides 24 km in 75 minutes. Give me one hint for finding the average speed in km/h. Do not tell me the answer."
+        }
+      ]
+    }
+  ],
+  "seed_commitment": "674f8a08ba12fc1f",
+  "stage": "E2"
+}

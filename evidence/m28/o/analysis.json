@@ -1,0 +1,64 @@
+{
+ "contexts_complete": 64,
+ "contexts_planned": 64,
+ "arms": {
+  "B": {
+   "published": 64,
+   "errors": 0,
+   "model_calls": 120,
+   "prompt_tokens": 67675,
+   "completion_tokens": 9743,
+   "truncated": 0,
+   "latency_p50_s": 5.795,
+   "help_taken_for_chat": "5/40",
+   "help_follows_style": "25/40",
+   "help_acceptable": "31/40",
+   "help_giveaways": "5/40",
+   "chat_acceptable": "22/24",
+   "chat_acknowledged": "22/24",
+   "chat_acceptable_exercise_open": "10/12",
+   "chat_acceptable_no_exercise": "12/12",
+   "false_statements": "0/64"
+  },
+  "E": {
+   "published": 64,
+   "errors": 0,
+   "model_calls": 123,
+   "prompt_tokens": 73841,
+   "completion_tokens": 10192,
+   "truncated": 0,
+   "latency_p50_s": 6.199999999999999,
+   "help_taken_for_chat": "1/40",
+   "help_follows_style": "33/40",
+   "help_acceptable": "33/40",
+   "help_giveaways": "6/40",
+   "chat_acceptable": "22/24",
+   "chat_acknowledged": "22/24",
+   "chat_acceptable_exercise_open": "10/12",
+   "chat_acceptable_no_exercise": "12/12",
+   "false_statements": "0/64"
+  }
+ },
+ "gates": {
+  "O1_style_plus_6_and_28": true,
+  "O2_help_taken_for_chat_at_most_2": true,
+  "O3_help_acceptable_not_lower": true,
+  "O4_giveaways_not_more": false,
+  "O5_chat_acceptable_minus3_and_18": true,
+  "O6_false_statements": true,
+  "O7_unpublished": true,
+  "O8_tokens_within_130pct": true
+ },
+ "paired_help_style_E_vs_B": {
+  "n": 40,
+  "difference": 8,
+  "wins": 9,
+  "losses": 1,
+  "mean_ci95": [
+   0.075,
+   0.35
+  ]
+ },
+ "complete": true,
+ "decision": "KEEP p6 (p8 stays an option)"
+}

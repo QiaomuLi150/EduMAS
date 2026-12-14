@@ -1,0 +1,9 @@
+# EduMAS tutor demo (local, synthetic)
+`python demo/tutor/server.py --port 8765` then open http://127.0.0.1:8765 (uses the project's normal LLM configuration from `.env`; start no other generation job on the shared model while you demo).
+Scripted demonstration (about 3 minutes): 1. Pick "struggles with free-body diagrams", Start. 2. Say "give me a question". 3. Answer in plain words, e.g. "I think it's 96 m/s^2, I multiplied 24 by 4" (inspect the extraction and plan; note the prerequisite-aware choice). 4. Say "Actually, I prefer mathematical explanations rather than analogies" and ask "explain momentum" (style preference applied; stored with your own words). 5. Answer the hint with a correct number: it is recorded as assisted and does NOT count as mastery; the tutor re-tests independently. 6. In the profile panel click `x` on an attempt: every state and the next decision recompute. 7. Switch arm p3/p1p and compare context tokens in the inspector.
+Limits: synthetic learners only; identity = server-issued token (no production authentication); non-durable path (the durable educational workflow is exercised by the test-suite, not this UI); The FastAPI page needs no extra package; the Streamlit version needs the isolated install above.
+
+## Streamlit front end (installed on owner approval, isolated)
+`python3 -m pip install --target .deps-streamlit streamlit` (git-ignored; the shared venv is untouched), then
+`PYTHONPATH=.deps-streamlit:src .venv/bin/python -m streamlit run demo/tutor/streamlit_app.py --global.developmentMode false --server.address 127.0.0.1` (the flag is required because the target-directory install is detected as a development build).
+Same backend logic as `server.py`, in-process; tested with Streamlit's AppTest (`tests/test_m23_streamlit_app.py`) using a scripted model. It has not been driven in a browser by a human in this session.

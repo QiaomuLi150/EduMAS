@@ -1,0 +1,472 @@
+{
+ "version": "cg-v1",
+ "nodes": [
+  {
+   "id": "alg.arith",
+   "name": "order of operations",
+   "aliases": [
+    "pemdas",
+    "bodmas"
+   ],
+   "definition": "Evaluate parentheses, exponents, multiplication/division, then addition/subtraction.",
+   "source": "authored:edumas-v1 (original short definition)"
+  },
+  {
+   "id": "alg.negatives",
+   "name": "signed numbers",
+   "aliases": [
+    "negative numbers",
+    "minus sign"
+   ],
+   "definition": "Rules for adding, subtracting, multiplying negative numbers.",
+   "source": "authored:edumas-v1 (original short definition)"
+  },
+  {
+   "id": "alg.fractions",
+   "name": "fractions",
+   "aliases": [
+    "fraction"
+   ],
+   "definition": "Add with a common denominator; multiply numerators and denominators.",
+   "source": "authored:edumas-v1 (original short definition)"
+  },
+  {
+   "id": "alg.distribute",
+   "name": "distributive property",
+   "aliases": [
+    "distribute",
+    "expand"
+   ],
+   "definition": "a(b+c)=ab+ac; apply to every term inside the parentheses.",
+   "source": "authored:edumas-v1 (original short definition)"
+  },
+  {
+   "id": "alg.like_terms",
+   "name": "combining like terms",
+   "aliases": [
+    "like terms"
+   ],
+   "definition": "Terms with identical variable parts can be added or subtracted.",
+   "source": "authored:edumas-v1 (original short definition)"
+  },
+  {
+   "id": "alg.linear_eq",
+   "name": "linear equations",
+   "aliases": [
+    "linear equation",
+    "solve for x"
+   ],
+   "definition": "Isolate the variable by applying the same operation to both sides.",
+   "source": "authored:edumas-v1 (original short definition)"
+  },
+  {
+   "id": "alg.inequalities",
+   "name": "inequalities",
+   "aliases": [
+    "inequality"
+   ],
+   "definition": "Like equations, but multiplying or dividing by a negative flips the sign.",
+   "source": "authored:edumas-v1 (original short definition)"
+  },
+  {
+   "id": "alg.exponents",
+   "name": "exponent rules",
+   "aliases": [
+    "exponent",
+    "powers"
+   ],
+   "definition": "a^m*a^n=a^(m+n); (a^m)^n=a^(mn); a^0=1.",
+   "source": "authored:edumas-v1 (original short definition)"
+  },
+  {
+   "id": "alg.quadratic",
+   "name": "quadratic equations",
+   "aliases": [
+    "quadratic",
+    "quadratic formula"
+   ],
+   "definition": "Solve ax^2+bx+c=0 by factoring, completing the square or the quadratic formula.",
+   "source": "authored:edumas-v1 (original short definition)"
+  },
+  {
+   "id": "alg.factoring",
+   "name": "factoring",
+   "aliases": [
+    "factor",
+    "factorise"
+   ],
+   "definition": "Rewrite a polynomial as a product of simpler factors.",
+   "source": "authored:edumas-v1 (original short definition)"
+  },
+  {
+   "id": "alg.systems",
+   "name": "systems of equations",
+   "aliases": [
+    "simultaneous equations",
+    "system of equations"
+   ],
+   "definition": "Solve simultaneous equations by substitution or elimination.",
+   "source": "authored:edumas-v1 (original short definition)"
+  },
+  {
+   "id": "alg.percent",
+   "name": "percent and ratio",
+   "aliases": [
+    "percent",
+    "percentage",
+    "ratio"
+   ],
+   "definition": "A percent is a ratio out of 100; percent change = change/original.",
+   "source": "authored:edumas-v1 (original short definition)"
+  },
+  {
+   "id": "alg.functions",
+   "name": "functions and graphs",
+   "aliases": [
+    "slope",
+    "function"
+   ],
+   "definition": "A function maps each input to one output; slope is rise over run.",
+   "source": "authored:edumas-v1 (original short definition)"
+  },
+  {
+   "id": "alg.radicals",
+   "name": "radicals",
+   "aliases": [
+    "square root",
+    "radical"
+   ],
+   "definition": "sqrt(a*b)=sqrt(a)*sqrt(b); sqrt(a^2)=|a|.",
+   "source": "authored:edumas-v1 (original short definition)"
+  },
+  {
+   "id": "alg.logs",
+   "name": "logarithms",
+   "aliases": [
+    "logarithm",
+    "log"
+   ],
+   "definition": "log_b(x)=y means b^y=x; logs turn products into sums.",
+   "source": "authored:edumas-v1 (original short definition)"
+  },
+  {
+   "id": "phy.units",
+   "name": "units and conversion",
+   "aliases": [
+    "unit conversion",
+    "units"
+   ],
+   "definition": "Carry units through calculations; convert with ratios equal to one.",
+   "source": "authored:edumas-v1 (original short definition)"
+  },
+  {
+   "id": "phy.kinematics",
+   "name": "kinematics",
+   "aliases": [
+    "velocity",
+    "acceleration",
+    "displacement"
+   ],
+   "definition": "Motion with constant acceleration: v=v0+at, x=x0+v0t+at^2/2, v^2=v0^2+2a dx.",
+   "source": "authored:edumas-v1 (original short definition)"
+  },
+  {
+   "id": "phy.freefall",
+   "name": "free fall",
+   "aliases": [
+    "free fall",
+    "falling",
+    "dropped"
+   ],
+   "definition": "Constant acceleration g=9.81 m/s^2 downward, ignoring drag.",
+   "source": "authored:edumas-v1 (original short definition)"
+  },
+  {
+   "id": "phy.projectile",
+   "name": "projectile motion",
+   "aliases": [
+    "projectile",
+    "launched"
+   ],
+   "definition": "Independent horizontal (constant velocity) and vertical (constant acceleration) motion.",
+   "source": "authored:edumas-v1 (original short definition)"
+  },
+  {
+   "id": "phy.vectors",
+   "name": "vectors",
+   "aliases": [
+    "vector",
+    "components"
+   ],
+   "definition": "Quantities with magnitude and direction; add component-wise.",
+   "source": "authored:edumas-v1 (original short definition)"
+  },
+  {
+   "id": "phy.newton",
+   "name": "Newton's laws",
+   "aliases": [
+    "newton",
+    "net force",
+    "force"
+   ],
+   "definition": "Net force equals mass times acceleration: F=ma.",
+   "source": "authored:edumas-v1 (original short definition)"
+  },
+  {
+   "id": "phy.friction",
+   "name": "friction",
+   "aliases": [
+    "friction"
+   ],
+   "definition": "Kinetic friction f=mu*N opposes relative motion.",
+   "source": "authored:edumas-v1 (original short definition)"
+  },
+  {
+   "id": "phy.work_energy",
+   "name": "work and energy",
+   "aliases": [
+    "work",
+    "kinetic energy",
+    "potential energy"
+   ],
+   "definition": "Work W=F d cos(theta); work equals change in kinetic energy.",
+   "source": "authored:edumas-v1 (original short definition)"
+  },
+  {
+   "id": "phy.momentum",
+   "name": "momentum",
+   "aliases": [
+    "momentum",
+    "collision"
+   ],
+   "definition": "p=mv; total momentum is conserved when no external net force acts.",
+   "source": "authored:edumas-v1 (original short definition)"
+  },
+  {
+   "id": "phy.circular",
+   "name": "circular motion",
+   "aliases": [
+    "circular motion",
+    "centripetal"
+   ],
+   "definition": "Centripetal acceleration a=v^2/r points toward the center.",
+   "source": "authored:edumas-v1 (original short definition)"
+  },
+  {
+   "id": "phy.density",
+   "name": "density and pressure",
+   "aliases": [
+    "density",
+    "pressure"
+   ],
+   "definition": "density=mass/volume; pressure=force/area.",
+   "source": "authored:edumas-v1 (original short definition)"
+  },
+  {
+   "id": "phy.heat",
+   "name": "heat and temperature",
+   "aliases": [
+    "heat",
+    "specific heat",
+    "temperature"
+   ],
+   "definition": "Q=m c dT for heating without phase change.",
+   "source": "authored:edumas-v1 (original short definition)"
+  },
+  {
+   "id": "phy.ohm",
+   "name": "Ohm's law",
+   "aliases": [
+    "ohm",
+    "resistance",
+    "current",
+    "voltage"
+   ],
+   "definition": "V=IR; power P=IV.",
+   "source": "authored:edumas-v1 (original short definition)"
+  },
+  {
+   "id": "phy.waves",
+   "name": "waves",
+   "aliases": [
+    "wave",
+    "frequency",
+    "wavelength"
+   ],
+   "definition": "v=f*lambda relates speed, frequency and wavelength.",
+   "source": "authored:edumas-v1 (original short definition)"
+  }
+ ],
+ "edges": [
+  [
+   "alg.negatives",
+   "REQUIRES",
+   "alg.arith"
+  ],
+  [
+   "alg.fractions",
+   "REQUIRES",
+   "alg.arith"
+  ],
+  [
+   "alg.distribute",
+   "REQUIRES",
+   "alg.negatives"
+  ],
+  [
+   "alg.like_terms",
+   "REQUIRES",
+   "alg.arith"
+  ],
+  [
+   "alg.linear_eq",
+   "REQUIRES",
+   "alg.like_terms"
+  ],
+  [
+   "alg.linear_eq",
+   "REQUIRES",
+   "alg.distribute"
+  ],
+  [
+   "alg.inequalities",
+   "REQUIRES",
+   "alg.linear_eq"
+  ],
+  [
+   "alg.exponents",
+   "REQUIRES",
+   "alg.arith"
+  ],
+  [
+   "alg.factoring",
+   "REQUIRES",
+   "alg.distribute"
+  ],
+  [
+   "alg.quadratic",
+   "REQUIRES",
+   "alg.factoring"
+  ],
+  [
+   "alg.quadratic",
+   "REQUIRES",
+   "alg.radicals"
+  ],
+  [
+   "alg.radicals",
+   "REQUIRES",
+   "alg.exponents"
+  ],
+  [
+   "alg.systems",
+   "REQUIRES",
+   "alg.linear_eq"
+  ],
+  [
+   "alg.percent",
+   "REQUIRES",
+   "alg.fractions"
+  ],
+  [
+   "alg.functions",
+   "REQUIRES",
+   "alg.linear_eq"
+  ],
+  [
+   "alg.logs",
+   "REQUIRES",
+   "alg.exponents"
+  ],
+  [
+   "phy.kinematics",
+   "REQUIRES",
+   "alg.linear_eq"
+  ],
+  [
+   "phy.kinematics",
+   "REQUIRES",
+   "phy.units"
+  ],
+  [
+   "phy.freefall",
+   "REQUIRES",
+   "phy.kinematics"
+  ],
+  [
+   "phy.projectile",
+   "REQUIRES",
+   "phy.kinematics"
+  ],
+  [
+   "phy.projectile",
+   "REQUIRES",
+   "phy.vectors"
+  ],
+  [
+   "phy.newton",
+   "REQUIRES",
+   "phy.vectors"
+  ],
+  [
+   "phy.friction",
+   "REQUIRES",
+   "phy.newton"
+  ],
+  [
+   "phy.work_energy",
+   "REQUIRES",
+   "phy.newton"
+  ],
+  [
+   "phy.momentum",
+   "REQUIRES",
+   "phy.newton"
+  ],
+  [
+   "phy.circular",
+   "REQUIRES",
+   "phy.kinematics"
+  ],
+  [
+   "phy.circular",
+   "REQUIRES",
+   "phy.vectors"
+  ],
+  [
+   "phy.density",
+   "REQUIRES",
+   "phy.units"
+  ],
+  [
+   "phy.heat",
+   "REQUIRES",
+   "phy.units"
+  ],
+  [
+   "phy.ohm",
+   "REQUIRES",
+   "alg.linear_eq"
+  ],
+  [
+   "phy.waves",
+   "REQUIRES",
+   "alg.linear_eq"
+  ],
+  [
+   "alg.negatives",
+   "AFFECTS",
+   "alg.inequalities"
+  ],
+  [
+   "alg.distribute",
+   "AFFECTS",
+   "alg.linear_eq"
+  ],
+  [
+   "phy.units",
+   "AFFECTS",
+   "phy.work_energy"
+  ]
+ ]
+}

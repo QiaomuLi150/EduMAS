@@ -1,0 +1,3 @@
+144 scenario/level pairs written to /tmp/sealed_diff_trees_cy4k55m8/now.json (imported /tmp/sealed_diff_trees_cy4k55m8/now/src/edumas/edu/policy.py)
+compared 120 scenario/level pairs (working tree) against candidate-edumas3-m28.1: IDENTICAL behaviour
+p9 against p6 inside the tree under test: 3 scenarios differ ['concept_with_exercise', 'difficulty_remark_1', 'difficulty_remark_2']; not meant to change: []

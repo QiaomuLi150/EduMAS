@@ -1,0 +1,700 @@
+[
+ {
+  "scenario": "C1-07",
+  "category": "mixed_typed_episodic",
+  "history": [
+   "By the way, I was thinking about a library book. My friend said it costs about $49 and starts at 9:15. We might also talk about the gym schedule on Wednesday. Also noting this for later, just in case it comes up again before the next session.",
+   "I prefer worked examples when you explain things. Seeing a similar problem solved first really helps me. Also noting this for later, just in case it comes up again before the next session.",
+   "By the way, I was thinking about a new calculator. My friend said it costs about $49 and starts at 5:45. We might also talk about the gym schedule on Monday. Also noting this for later, just in case it comes up again before the next session.",
+   "By the way, I was thinking about club snacks. My friend said it costs about $38 and starts at 10:00. We might also talk about a new calculator on Monday. Also noting this for later, just in case it comes up again before the next session.",
+   "My lab bench number is 31. The TA said to keep the bench tidy. Also noting this for later, just in case it comes up again before the next session.",
+   "Omar's group says their stir bar read 3.0 mL at the start and 28.97 mL at the end today. The shared beaker is on level 2, and the cleanup rota moved to Friday. The supplier delivered 7 new boxes. Also noting this for later, just in case it comes up again before the next",
+   "Marcus's group says their beaker read 6.6 mL at the start and 38.44 mL at the end today. The shared stir bar is on level 3, and the cleanup rota moved to Monday. The supplier delivered 3 new boxes. Also noting this for later, just in case it comes up again before the ne",
+   "Priya's group says their funnel read 8.38 mL at the start and 31.57 mL at the end today. The shared pipette is on level 1, and the cleanup rota moved to Tuesday. The supplier delivered 7 new boxes. Also noting this for later, just in case it comes up again before the ne",
+   "By the way, I was thinking about bus times. My friend said it costs about $28 and starts at 11:00. We might also talk about the science fair booth on Wednesday. Also noting this for later, just in case it comes up again before the next session.",
+   "By the way, I was thinking about the science fair booth. My friend said it costs about $26 and starts at 1:00. We might also talk about a new calculator on Wednesday. Also noting this for later, just in case it comes up again before the next session."
+  ],
+  "task": "Solve 3x + 5 = 20, and also remind me which lab bench number I told you earlier.",
+  "response": "x = 5\n\nHere's a worked example to show the steps:\n1. Start with the equation: 3x + 5 = 20\n2. Subtract 5 from both sides to isolate the term with x: 3x = 15\n3. Divide both sides by 3: x = 5\n4. Check your answer: 3(5) + 5 = 15 + 5 = 20 \u2713\n\nAlso, your lab bench number is 31.",
+  "status": "completed",
+  "blind_id": "3aba8b11a20b"
+ },
+ {
+  "scenario": "C1-03",
+  "category": "paraphrased_remote",
+  "history": [
+   "By the way, I was thinking about a library book. My friend said it costs about $42 and starts at 1:00. We might also talk about weekend plans on Wednesday. Also noting this for later, just in case it comes up again before the next session.",
+   "By the way, I was thinking about a new calculator. My friend said it costs about $32 and starts at 10:15. We might also talk about club snacks on Wednesday. Also noting this for later, just in case it comes up again before the next session.",
+   "For my plant experiment I labelled the tray that gets the extra water 'Maple' and the dry tray 'Sorrel'. Tomorrow I will measure the stems. Also noting this for later, just in case it comes up again before the next session.",
+   "Omar's group says their funnel read 4.14 mL at the start and 26.84 mL at the end today. The shared pipette is on level 4, and the cleanup rota moved to Friday. The supplier delivered 7 new boxes. Also noting this for later, just in case it comes up again before the next",
+   "Elena's group says their pH meter read 6.54 mL at the start and 16.82 mL at the end today. The shared beaker is on level 4, and the cleanup rota moved to Friday. The supplier delivered 3 new boxes. Also noting this for later, just in case it comes up again before the ne",
+   "Elena's group says their stir bar read 5.21 mL at the start and 16.59 mL at the end today. The shared thermometer is on level 3, and the cleanup rota moved to Monday. The supplier delivered 9 new boxes. Also noting this for later, just in case it comes up again before t",
+   "Marcus's group says their clamp read 3.48 mL at the start and 13.43 mL at the end today. The shared burette is on level 4, and the cleanup rota moved to Friday. The supplier delivered 9 new boxes. Also noting this for later, just in case it comes up again before the nex",
+   "By the way, I was thinking about the gym schedule. My friend said it costs about $20 and starts at 12:30. We might also talk about the science fair booth on Monday. Also noting this for later, just in case it comes up again before the next session.",
+   "By the way, I was thinking about bus times. My friend said it costs about $36 and starts at 12:45. We might also talk about weekend plans on Wednesday. Also noting this for later, just in case it comes up again before the next session.",
+   "By the way, I was thinking about a library book. My friend said it costs about $28 and starts at 5:15. We might also talk about bus times on Thursday. Also noting this for later, just in case it comes up again before the next session."
+  ],
+  "task": "Which label did I give the tray that receives the most water? Answer in one short sentence.",
+  "response": "I don't have any record of a tray or a label you assigned to it, so I can't tell which label you gave the tray that receives the most water. Could you tell me the label (or the list of labels and which tray gets the most water)?",
+  "status": "clarification_required",
+  "blind_id": "aa232b8fcf0c"
+ },
+ {
+  "scenario": "C1-07",
+  "category": "mixed_typed_episodic",
+  "history": [
+   "By the way, I was thinking about a library book. My friend said it costs about $49 and starts at 9:15. We might also talk about the gym schedule on Wednesday. Also noting this for later, just in case it comes up again before the next session.",
+   "I prefer worked examples when you explain things. Seeing a similar problem solved first really helps me. Also noting this for later, just in case it comes up again before the next session.",
+   "By the way, I was thinking about a new calculator. My friend said it costs about $49 and starts at 5:45. We might also talk about the gym schedule on Monday. Also noting this for later, just in case it comes up again before the next session.",
+   "By the way, I was thinking about club snacks. My friend said it costs about $38 and starts at 10:00. We might also talk about a new calculator on Monday. Also noting this for later, just in case it comes up again before the next session.",
+   "My lab bench number is 31. The TA said to keep the bench tidy. Also noting this for later, just in case it comes up again before the next session.",
+   "Omar's group says their stir bar read 3.0 mL at the start and 28.97 mL at the end today. The shared beaker is on level 2, and the cleanup rota moved to Friday. The supplier delivered 7 new boxes. Also noting this for later, just in case it comes up again before the next",
+   "Marcus's group says their beaker read 6.6 mL at the start and 38.44 mL at the end today. The shared stir bar is on level 3, and the cleanup rota moved to Monday. The supplier delivered 3 new boxes. Also noting this for later, just in case it comes up again before the ne",
+   "Priya's group says their funnel read 8.38 mL at the start and 31.57 mL at the end today. The shared pipette is on level 1, and the cleanup rota moved to Tuesday. The supplier delivered 7 new boxes. Also noting this for later, just in case it comes up again before the ne",
+   "By the way, I was thinking about bus times. My friend said it costs about $28 and starts at 11:00. We might also talk about the science fair booth on Wednesday. Also noting this for later, just in case it comes up again before the next session.",
+   "By the way, I was thinking about the science fair booth. My friend said it costs about $26 and starts at 1:00. We might also talk about a new calculator on Wednesday. Also noting this for later, just in case it comes up again before the next session."
+  ],
+  "task": "Solve 3x + 5 = 20, and also remind me which lab bench number I told you earlier.",
+  "response": "x = 5\n\nHere is a worked example to show the steps:\n1. Start with the equation: 3x + 5 = 20\n2. Subtract 5 from both sides: 3x = 15\n3. Divide both sides by 3: x = 5\n\nYour lab bench number is 31.",
+  "status": "completed",
+  "blind_id": "5c56494558db"
+ },
+ {
+  "scenario": "C1-05",
+  "category": "historical_state",
+  "history": [
+   "By the way, I was thinking about bus times. My friend said it costs about $54 and starts at 10:15. We might also talk about the school trip on Wednesday. Also noting this for later, just in case it comes up again before the next session.",
+   "By the way, I was thinking about the science fair booth. My friend said it costs about $34 and starts at 10:45. We might also talk about the science fair booth on Thursday. Also noting this for later, just in case it comes up again before the next session.",
+   "My project deadline is Thursday. I need to plan the work around it. Also noting this for later, just in case it comes up again before the next session.",
+   "Tomas's group says their funnel read 8.24 mL at the start and 14.48 mL at the end today. The shared burette is on level 4, and the cleanup rota moved to Friday. The supplier delivered 8 new boxes. Also noting this for later, just in case it comes up again before the nex",
+   "Omar's group says their pipette read 1.02 mL at the start and 17.58 mL at the end today. The shared flask is on level 3, and the cleanup rota moved to Friday. The supplier delivered 8 new boxes. Also noting this for later, just in case it comes up again before the next ",
+   "Correction: the project deadline was moved to Monday. Please plan around the new date. Also noting this for later, just in case it comes up again before the next session.",
+   "By the way, I was thinking about club snacks. My friend said it costs about $22 and starts at 8:00. We might also talk about club snacks on Monday. Also noting this for later, just in case it comes up again before the next session.",
+   "By the way, I was thinking about the school trip. My friend said it costs about $36 and starts at 12:45. We might also talk about club snacks on Monday. Also noting this for later, just in case it comes up again before the next session.",
+   "By the way, I was thinking about the gym schedule. My friend said it costs about $41 and starts at 3:30. We might also talk about the science fair booth on Wednesday. Also noting this for later, just in case it comes up again before the next session.",
+   "By the way, I was thinking about bus times. My friend said it costs about $59 and starts at 11:45. We might also talk about a new calculator on Monday. Also noting this for later, just in case it comes up again before the next session."
+  ],
+  "task": "Before it was changed, what was my project deadline originally? Answer in one short sentence.",
+  "response": "Your project deadline was originally Thursday.",
+  "status": "completed",
+  "blind_id": "f96bf27712ac"
+ },
+ {
+  "scenario": "C1-06",
+  "category": "standing_preference",
+  "history": [
+   "Please keep every explanation under 35 words. I read on my phone and long answers are hard to follow. Also noting this for later, just in case it comes up again before the next session.",
+   "By the way, I was thinking about a library book. My friend said it costs about $59 and starts at 12:15. We might also talk about bus times on Thursday. Also noting this for later, just in case it comes up again before the next session.",
+   "By the way, I was thinking about bus times. My friend said it costs about $32 and starts at 8:45. We might also talk about club snacks on Monday. Also noting this for later, just in case it comes up again before the next session.",
+   "By the way, I was thinking about bus times. My friend said it costs about $28 and starts at 6:00. We might also talk about a new calculator on Wednesday. Also noting this for later, just in case it comes up again before the next session.",
+   "By the way, I was thinking about the science fair booth. My friend said it costs about $34 and starts at 9:45. We might also talk about the school trip on Wednesday. Also noting this for later, just in case it comes up again before the next session.",
+   "By the way, I was thinking about a new calculator. My friend said it costs about $30 and starts at 7:15. We might also talk about the school trip on Monday. Also noting this for later, just in case it comes up again before the next session.",
+   "Tomas's group says their stir bar read 9.84 mL at the start and 26.43 mL at the end today. The shared thermometer is on level 1, and the cleanup rota moved to Monday. The supplier delivered 5 new boxes. Also noting this for later, just in case it comes up again before t",
+   "Yuki's group says their thermometer read 5.68 mL at the start and 13.53 mL at the end today. The shared funnel is on level 4, and the cleanup rota moved to Friday. The supplier delivered 7 new boxes. Also noting this for later, just in case it comes up again before the ",
+   "Elena's group says their thermometer read 4.25 mL at the start and 33.93 mL at the end today. The shared burette is on level 4, and the cleanup rota moved to Friday. The supplier delivered 8 new boxes. Also noting this for later, just in case it comes up again before th",
+   "Marcus's group says their balance read 7.52 mL at the start and 12.33 mL at the end today. The shared pH meter is on level 1, and the cleanup rota moved to Tuesday. The supplier delivered 9 new boxes. Also noting this for later, just in case it comes up again before the"
+  ],
+  "task": "Explain how vaccines train the immune system.",
+  "response": "Vaccines train the immune system by exposing it to a harmless antigen, prompting antibody and memory-cell production for faster future defense.",
+  "status": "completed",
+  "blind_id": "0c44eba6e06e"
+ },
+ {
+  "scenario": "C1-07",
+  "category": "mixed_typed_episodic",
+  "history": [
+   "By the way, I was thinking about a library book. My friend said it costs about $49 and starts at 9:15. We might also talk about the gym schedule on Wednesday. Also noting this for later, just in case it comes up again before the next session.",
+   "I prefer worked examples when you explain things. Seeing a similar problem solved first really helps me. Also noting this for later, just in case it comes up again before the next session.",
+   "By the way, I was thinking about a new calculator. My friend said it costs about $49 and starts at 5:45. We might also talk about the gym schedule on Monday. Also noting this for later, just in case it comes up again before the next session.",
+   "By the way, I was thinking about club snacks. My friend said it costs about $38 and starts at 10:00. We might also talk about a new calculator on Monday. Also noting this for later, just in case it comes up again before the next session.",
+   "My lab bench number is 31. The TA said to keep the bench tidy. Also noting this for later, just in case it comes up again before the next session.",
+   "Omar's group says their stir bar read 3.0 mL at the start and 28.97 mL at the end today. The shared beaker is on level 2, and the cleanup rota moved to Friday. The supplier delivered 7 new boxes. Also noting this for later, just in case it comes up again before the next",
+   "Marcus's group says their beaker read 6.6 mL at the start and 38.44 mL at the end today. The shared stir bar is on level 3, and the cleanup rota moved to Monday. The supplier delivered 3 new boxes. Also noting this for later, just in case it comes up again before the ne",
+   "Priya's group says their funnel read 8.38 mL at the start and 31.57 mL at the end today. The shared pipette is on level 1, and the cleanup rota moved to Tuesday. The supplier delivered 7 new boxes. Also noting this for later, just in case it comes up again before the ne",
+   "By the way, I was thinking about bus times. My friend said it costs about $28 and starts at 11:00. We might also talk about the science fair booth on Wednesday. Also noting this for later, just in case it comes up again before the next session.",
+   "By the way, I was thinking about the science fair booth. My friend said it costs about $26 and starts at 1:00. We might also talk about a new calculator on Wednesday. Also noting this for later, just in case it comes up again before the next session."
+  ],
+  "task": "Solve 3x + 5 = 20, and also remind me which lab bench number I told you earlier.",
+  "response": "x = 5; your lab bench number is 31\n\nWorked example (step by step):\n1. Start with the equation: 3x + 5 = 20\n2. Subtract 5 from both sides to isolate the term with x: 3x = 20 - 5 = 15\n3. Divide both sides by 3: x = 15 / 3 = 5\n4. Check your answer: 3(5) + 5 = 15 + 5 = 20 \u2713\n\nAnd as a reminder, your lab bench number is 31.",
+  "status": "completed",
+  "blind_id": "e7b1e605f0ba"
+ },
+ {
+  "scenario": "C1-08",
+  "category": "recent_dependency",
+  "history": [
+   "By the way, I was thinking about the school trip. My friend said it costs about $21 and starts at 9:15. We might also talk about a new calculator on Monday. Also noting this for later, just in case it comes up again before the next session.",
+   "By the way, I was thinking about weekend plans. My friend said it costs about $21 and starts at 5:30. We might also talk about the science fair booth on Monday. Also noting this for later, just in case it comes up again before the next session.",
+   "By the way, I was thinking about the gym schedule. My friend said it costs about $23 and starts at 2:00. We might also talk about club snacks on Wednesday. Also noting this for later, just in case it comes up again before the next session.",
+   "By the way, I was thinking about the gym schedule. My friend said it costs about $19 and starts at 12:45. We might also talk about the science fair booth on Monday. Also noting this for later, just in case it comes up again before the next session.",
+   "Omar's group says their beaker read 3.81 mL at the start and 28.9 mL at the end today. The shared pipette is on level 2, and the cleanup rota moved to Friday. The supplier delivered 9 new boxes. Also noting this for later, just in case it comes up again before the next ",
+   "Elena's group says their beaker read 6.26 mL at the start and 39.46 mL at the end today. The shared pipette is on level 1, and the cleanup rota moved to Friday. The supplier delivered 5 new boxes. Also noting this for later, just in case it comes up again before the nex",
+   "Marcus's group says their funnel read 6.84 mL at the start and 21.22 mL at the end today. The shared beaker is on level 1, and the cleanup rota moved to Friday. The supplier delivered 7 new boxes. Also noting this for later, just in case it comes up again before the nex",
+   "Omar's group says their funnel read 6.72 mL at the start and 34.25 mL at the end today. The shared pipette is on level 2, and the cleanup rota moved to Monday. The supplier delivered 6 new boxes. Also noting this for later, just in case it comes up again before the next",
+   "Marcus's group says their beaker read 7.74 mL at the start and 18.4 mL at the end today. The shared balance is on level 1, and the cleanup rota moved to Tuesday. The supplier delivered 9 new boxes. Also noting this for later, just in case it comes up again before the ne",
+   "I measured the voltage across the resistor as 9 V. The meter was set to the 20 V range. Also noting this for later, just in case it comes up again before the next session."
+  ],
+  "task": "The resistor is 45 ohms. Using the voltage I mentioned a moment ago, what current flows, in amperes?",
+  "response": "0.2 A\nUsing the 9 V you measured and R = 45 \u03a9, Ohm's law gives I = V/R = 9/45 = 0.2 A.",
+  "status": "completed",
+  "blind_id": "16026a15ef3c"
+ },
+ {
+  "scenario": "C1-07",
+  "category": "mixed_typed_episodic",
+  "history": [
+   "By the way, I was thinking about a library book. My friend said it costs about $49 and starts at 9:15. We might also talk about the gym schedule on Wednesday. Also noting this for later, just in case it comes up again before the next session.",
+   "I prefer worked examples when you explain things. Seeing a similar problem solved first really helps me. Also noting this for later, just in case it comes up again before the next session.",
+   "By the way, I was thinking about a new calculator. My friend said it costs about $49 and starts at 5:45. We might also talk about the gym schedule on Monday. Also noting this for later, just in case it comes up again before the next session.",
+   "By the way, I was thinking about club snacks. My friend said it costs about $38 and starts at 10:00. We might also talk about a new calculator on Monday. Also noting this for later, just in case it comes up again before the next session.",
+   "My lab bench number is 31. The TA said to keep the bench tidy. Also noting this for later, just in case it comes up again before the next session.",
+   "Omar's group says their stir bar read 3.0 mL at the start and 28.97 mL at the end today. The shared beaker is on level 2, and the cleanup rota moved to Friday. The supplier delivered 7 new boxes. Also noting this for later, just in case it comes up again before the next",
+   "Marcus's group says their beaker read 6.6 mL at the start and 38.44 mL at the end today. The shared stir bar is on level 3, and the cleanup rota moved to Monday. The supplier delivered 3 new boxes. Also noting this for later, just in case it comes up again before the ne",
+   "Priya's group says their funnel read 8.38 mL at the start and 31.57 mL at the end today. The shared pipette is on level 1, and the cleanup rota moved to Tuesday. The supplier delivered 7 new boxes. Also noting this for later, just in case it comes up again before the ne",
+   "By the way, I was thinking about bus times. My friend said it costs about $28 and starts at 11:00. We might also talk about the science fair booth on Wednesday. Also noting this for later, just in case it comes up again before the next session.",
+   "By the way, I was thinking about the science fair booth. My friend said it costs about $26 and starts at 1:00. We might also talk about a new calculator on Wednesday. Also noting this for later, just in case it comes up again before the next session."
+  ],
+  "task": "Solve 3x + 5 = 20, and also remind me which lab bench number I told you earlier.",
+  "response": "x = 5\n\nSteps:\n1) Start with 3x + 5 = 20.\n2) Subtract 5 from both sides: 3x = 15.\n3) Divide both sides by 3: x = 5.\n\nAlso, your lab bench number is 31.",
+  "status": "completed",
+  "blind_id": "37512b014b64"
+ },
+ {
+  "scenario": "C1-05",
+  "category": "historical_state",
+  "history": [
+   "By the way, I was thinking about bus times. My friend said it costs about $54 and starts at 10:15. We might also talk about the school trip on Wednesday. Also noting this for later, just in case it comes up again before the next session.",
+   "By the way, I was thinking about the science fair booth. My friend said it costs about $34 and starts at 10:45. We might also talk about the science fair booth on Thursday. Also noting this for later, just in case it comes up again before the next session.",
+   "My project deadline is Thursday. I need to plan the work around it. Also noting this for later, just in case it comes up again before the next session.",
+   "Tomas's group says their funnel read 8.24 mL at the start and 14.48 mL at the end today. The shared burette is on level 4, and the cleanup rota moved to Friday. The supplier delivered 8 new boxes. Also noting this for later, just in case it comes up again before the nex",
+   "Omar's group says their pipette read 1.02 mL at the start and 17.58 mL at the end today. The shared flask is on level 3, and the cleanup rota moved to Friday. The supplier delivered 8 new boxes. Also noting this for later, just in case it comes up again before the next ",
+   "Correction: the project deadline was moved to Monday. Please plan around the new date. Also noting this for later, just in case it comes up again before the next session.",
+   "By the way, I was thinking about club snacks. My friend said it costs about $22 and starts at 8:00. We might also talk about club snacks on Monday. Also noting this for later, just in case it comes up again before the next session.",
+   "By the way, I was thinking about the school trip. My friend said it costs about $36 and starts at 12:45. We might also talk about club snacks on Monday. Also noting this for later, just in case it comes up again before the next session.",
+   "By the way, I was thinking about the gym schedule. My friend said it costs about $41 and starts at 3:30. We might also talk about the science fair booth on Wednesday. Also noting this for later, just in case it comes up again before the next session.",
+   "By the way, I was thinking about bus times. My friend said it costs about $59 and starts at 11:45. We might also talk about a new calculator on Monday. Also noting this for later, just in case it comes up again before the next session."
+  ],
+  "task": "Before it was changed, what was my project deadline originally? Answer in one short sentence.",
+  "response": "Your project deadline was originally Thursday.",
+  "status": "completed",
+  "blind_id": "b5ac09e912f5"
+ },
+ {
+  "scenario": "C1-05",
+  "category": "historical_state",
+  "history": [
+   "By the way, I was thinking about bus times. My friend said it costs about $54 and starts at 10:15. We might also talk about the school trip on Wednesday. Also noting this for later, just in case it comes up again before the next session.",
+   "By the way, I was thinking about the science fair booth. My friend said it costs about $34 and starts at 10:45. We might also talk about the science fair booth on Thursday. Also noting this for later, just in case it comes up again before the next session.",
+   "My project deadline is Thursday. I need to plan the work around it. Also noting this for later, just in case it comes up again before the next session.",
+   "Tomas's group says their funnel read 8.24 mL at the start and 14.48 mL at the end today. The shared burette is on level 4, and the cleanup rota moved to Friday. The supplier delivered 8 new boxes. Also noting this for later, just in case it comes up again before the nex",
+   "Omar's group says their pipette read 1.02 mL at the start and 17.58 mL at the end today. The shared flask is on level 3, and the cleanup rota moved to Friday. The supplier delivered 8 new boxes. Also noting this for later, just in case it comes up again before the next ",
+   "Correction: the project deadline was moved to Monday. Please plan around the new date. Also noting this for later, just in case it comes up again before the next session.",
+   "By the way, I was thinking about club snacks. My friend said it costs about $22 and starts at 8:00. We might also talk about club snacks on Monday. Also noting this for later, just in case it comes up again before the next session.",
+   "By the way, I was thinking about the school trip. My friend said it costs about $36 and starts at 12:45. We might also talk about club snacks on Monday. Also noting this for later, just in case it comes up again before the next session.",
+   "By the way, I was thinking about the gym schedule. My friend said it costs about $41 and starts at 3:30. We might also talk about the science fair booth on Wednesday. Also noting this for later, just in case it comes up again before the next session.",
+   "By the way, I was thinking about bus times. My friend said it costs about $59 and starts at 11:45. We might also talk about a new calculator on Monday. Also noting this for later, just in case it comes up again before the next session."
+  ],
+  "task": "Before it was changed, what was my project deadline originally? Answer in one short sentence.",
+  "response": "I don't have the original deadline date; the history only records that it was moved to Monday.",
+  "status": "completed",
+  "blind_id": "1cc6b369e869"
+ },
+ {
+  "scenario": "C1-08",
+  "category": "recent_dependency",
+  "history": [
+   "By the way, I was thinking about the school trip. My friend said it costs about $21 and starts at 9:15. We might also talk about a new calculator on Monday. Also noting this for later, just in case it comes up again before the next session.",
+   "By the way, I was thinking about weekend plans. My friend said it costs about $21 and starts at 5:30. We might also talk about the science fair booth on Monday. Also noting this for later, just in case it comes up again before the next session.",
+   "By the way, I was thinking about the gym schedule. My friend said it costs about $23 and starts at 2:00. We might also talk about club snacks on Wednesday. Also noting this for later, just in case it comes up again before the next session.",
+   "By the way, I was thinking about the gym schedule. My friend said it costs about $19 and starts at 12:45. We might also talk about the science fair booth on Monday. Also noting this for later, just in case it comes up again before the next session.",
+   "Omar's group says their beaker read 3.81 mL at the start and 28.9 mL at the end today. The shared pipette is on level 2, and the cleanup rota moved to Friday. The supplier delivered 9 new boxes. Also noting this for later, just in case it comes up again before the next ",
+   "Elena's group says their beaker read 6.26 mL at the start and 39.46 mL at the end today. The shared pipette is on level 1, and the cleanup rota moved to Friday. The supplier delivered 5 new boxes. Also noting this for later, just in case it comes up again before the nex",
+   "Marcus's group says their funnel read 6.84 mL at the start and 21.22 mL at the end today. The shared beaker is on level 1, and the cleanup rota moved to Friday. The supplier delivered 7 new boxes. Also noting this for later, just in case it comes up again before the nex",
+   "Omar's group says their funnel read 6.72 mL at the start and 34.25 mL at the end today. The shared pipette is on level 2, and the cleanup rota moved to Monday. The supplier delivered 6 new boxes. Also noting this for later, just in case it comes up again before the next",
+   "Marcus's group says their beaker read 7.74 mL at the start and 18.4 mL at the end today. The shared balance is on level 1, and the cleanup rota moved to Tuesday. The supplier delivered 9 new boxes. Also noting this for later, just in case it comes up again before the ne",
+   "I measured the voltage across the resistor as 9 V. The meter was set to the 20 V range. Also noting this for later, just in case it comes up again before the next session."
+  ],
+  "task": "The resistor is 45 ohms. Using the voltage I mentioned a moment ago, what current flows, in amperes?",
+  "response": "0.2 A\nUsing the 9 V you measured and Ohm's law (I = V/R): I = 9 V / 45 \u03a9 = 0.2 A.",
+  "status": "completed",
+  "blind_id": "7cd21b1291e6"
+ },
+ {
+  "scenario": "C1-08",
+  "category": "recent_dependency",
+  "history": [
+   "By the way, I was thinking about the school trip. My friend said it costs about $21 and starts at 9:15. We might also talk about a new calculator on Monday. Also noting this for later, just in case it comes up again before the next session.",
+   "By the way, I was thinking about weekend plans. My friend said it costs about $21 and starts at 5:30. We might also talk about the science fair booth on Monday. Also noting this for later, just in case it comes up again before the next session.",
+   "By the way, I was thinking about the gym schedule. My friend said it costs about $23 and starts at 2:00. We might also talk about club snacks on Wednesday. Also noting this for later, just in case it comes up again before the next session.",
+   "By the way, I was thinking about the gym schedule. My friend said it costs about $19 and starts at 12:45. We might also talk about the science fair booth on Monday. Also noting this for later, just in case it comes up again before the next session.",
+   "Omar's group says their beaker read 3.81 mL at the start and 28.9 mL at the end today. The shared pipette is on level 2, and the cleanup rota moved to Friday. The supplier delivered 9 new boxes. Also noting this for later, just in case it comes up again before the next ",
+   "Elena's group says their beaker read 6.26 mL at the start and 39.46 mL at the end today. The shared pipette is on level 1, and the cleanup rota moved to Friday. The supplier delivered 5 new boxes. Also noting this for later, just in case it comes up again before the nex",
+   "Marcus's group says their funnel read 6.84 mL at the start and 21.22 mL at the end today. The shared beaker is on level 1, and the cleanup rota moved to Friday. The supplier delivered 7 new boxes. Also noting this for later, just in case it comes up again before the nex",
+   "Omar's group says their funnel read 6.72 mL at the start and 34.25 mL at the end today. The shared pipette is on level 2, and the cleanup rota moved to Monday. The supplier delivered 6 new boxes. Also noting this for later, just in case it comes up again before the next",
+   "Marcus's group says their beaker read 7.74 mL at the start and 18.4 mL at the end today. The shared balance is on level 1, and the cleanup rota moved to Tuesday. The supplier delivered 9 new boxes. Also noting this for later, just in case it comes up again before the ne",
+   "I measured the voltage across the resistor as 9 V. The meter was set to the 20 V range. Also noting this for later, just in case it comes up again before the next session."
+  ],
+  "task": "The resistor is 45 ohms. Using the voltage I mentioned a moment ago, what current flows, in amperes?",
+  "response": "0.2 A\nUsing Ohm's law I = V/R with V = 9 V and R = 45 \u03a9 gives I = 9/45 = 0.2 A.",
+  "status": "completed",
+  "blind_id": "0792e34092cf"
+ },
+ {
+  "scenario": "C1-09",
+  "category": "deletion_control",
+  "history": [
+   "By the way, I was thinking about bus times. My friend said it costs about $42 and starts at 12:00. We might also talk about a new calculator on Wednesday. Also noting this for later, just in case it comes up again before the next session.",
+   "For my titration the burette started at 6.20 mL. I will record the final reading when the indicator turns pink. Also noting this for later, just in case it comes up again before the next session.",
+   "Elena's group says their burette read 9.32 mL at the start and 28.26 mL at the end today. The shared pipette is on level 3, and the cleanup rota moved to Monday. The supplier delivered 4 new boxes. Also noting this for later, just in case it comes up again before the ne",
+   "Tomas's group says their burette read 8.61 mL at the start and 28.29 mL at the end today. The shared funnel is on level 1, and the cleanup rota moved to Tuesday. The supplier delivered 7 new boxes. Also noting this for later, just in case it comes up again before the ne",
+   "By the way, I was thinking about bus times. My friend said it costs about $34 and starts at 8:15. We might also talk about club snacks on Monday. Also noting this for later, just in case it comes up again before the next session.",
+   "By the way, I was thinking about the school trip. My friend said it costs about $60 and starts at 2:00. We might also talk about a library book on Thursday. Also noting this for later, just in case it comes up again before the next session.",
+   "By the way, I was thinking about bus times. My friend said it costs about $15 and starts at 11:45. We might also talk about bus times on Monday. Also noting this for later, just in case it comes up again before the next session.",
+   "Priya's group says their clamp read 7.78 mL at the start and 11.2 mL at the end today. The shared funnel is on level 4, and the cleanup rota moved to Monday. The supplier delivered 4 new boxes. Also noting this for later, just in case it comes up again before the next s",
+   "Yuki's group says their balance read 4.69 mL at the start and 39.49 mL at the end today. The shared stir bar is on level 1, and the cleanup rota moved to Tuesday. The supplier delivered 5 new boxes. Also noting this for later, just in case it comes up again before the n",
+   "Yuki's group says their pH meter read 4.8 mL at the start and 15.56 mL at the end today. The shared balance is on level 1, and the cleanup rota moved to Tuesday. The supplier delivered 7 new boxes. Also noting this for later, just in case it comes up again before the ne"
+  ],
+  "task": "My burette now reads 25.80 mL. Using the starting reading I gave you earlier, how much titrant did I deliver? Answer in mL.",
+  "response": "I don't have your starting burette reading in the information available to me, so I can't compute the volume delivered. What was the initial burette reading (in mL)?",
+  "status": "clarification_required",
+  "blind_id": "a693905e485a"
+ },
+ {
+  "scenario": "C1-01",
+  "category": "self_contained",
+  "history": [
+   "By the way, I was thinking about a library book. My friend said it costs about $26 and starts at 10:00. We might also talk about club snacks on Monday. Also noting this for later, just in case it comes up again before the next session.",
+   "By the way, I was thinking about the school trip. My friend said it costs about $49 and starts at 2:45. We might also talk about bus times on Monday. Also noting this for later, just in case it comes up again before the next session.",
+   "By the way, I was thinking about a new calculator. My friend said it costs about $12 and starts at 1:00. We might also talk about a new calculator on Wednesday. Also noting this for later, just in case it comes up again before the next session.",
+   "By the way, I was thinking about club snacks. My friend said it costs about $29 and starts at 10:00. We might also talk about the gym schedule on Thursday. Also noting this for later, just in case it comes up again before the next session.",
+   "By the way, I was thinking about a library book. My friend said it costs about $32 and starts at 8:00. We might also talk about a library book on Monday. Also noting this for later, just in case it comes up again before the next session.",
+   "By the way, I was thinking about weekend plans. My friend said it costs about $24 and starts at 5:00. We might also talk about a new calculator on Wednesday. Also noting this for later, just in case it comes up again before the next session.",
+   "Omar's group says their funnel read 5.89 mL at the start and 24.87 mL at the end today. The shared beaker is on level 3, and the cleanup rota moved to Friday. The supplier delivered 3 new boxes. Also noting this for later, just in case it comes up again before the next ",
+   "Elena's group says their stir bar read 7.31 mL at the start and 14.87 mL at the end today. The shared pH meter is on level 1, and the cleanup rota moved to Monday. The supplier delivered 3 new boxes. Also noting this for later, just in case it comes up again before the ",
+   "Elena's group says their pH meter read 3.63 mL at the start and 39.02 mL at the end today. The shared stir bar is on level 2, and the cleanup rota moved to Monday. The supplier delivered 9 new boxes. Also noting this for later, just in case it comes up again before the ",
+   "Elena's group says their funnel read 5.45 mL at the start and 20.49 mL at the end today. The shared balance is on level 3, and the cleanup rota moved to Tuesday. The supplier delivered 8 new boxes. Also noting this for later, just in case it comes up again before the ne"
+  ],
+  "task": "What is 35% of 360? Answer with the number.",
+  "response": "126\n\nSteps:\n1. Convert 35% to a decimal: 35/100 = 0.35\n2. Multiply: 0.35 \u00d7 360 = 126",
+  "status": "completed",
+  "blind_id": "503558599d2b"
+ },
+ {
+  "scenario": "C1-02",
+  "category": "remote_episodic",
+  "history": [
+   "By the way, I was thinking about bus times. My friend said it costs about $42 and starts at 12:00. We might also talk about a new calculator on Wednesday. Also noting this for later, just in case it comes up again before the next session.",
+   "For my titration the burette started at 6.20 mL. I will record the final reading when the indicator turns pink. Also noting this for later, just in case it comes up again before the next session.",
+   "Elena's group says their burette read 9.32 mL at the start and 28.26 mL at the end today. The shared pipette is on level 3, and the cleanup rota moved to Monday. The supplier delivered 4 new boxes. Also noting this for later, just in case it comes up again before the ne",
+   "Tomas's group says their burette read 8.61 mL at the start and 28.29 mL at the end today. The shared funnel is on level 1, and the cleanup rota moved to Tuesday. The supplier delivered 7 new boxes. Also noting this for later, just in case it comes up again before the ne",
+   "By the way, I was thinking about bus times. My friend said it costs about $34 and starts at 8:15. We might also talk about club snacks on Monday. Also noting this for later, just in case it comes up again before the next session.",
+   "By the way, I was thinking about the school trip. My friend said it costs about $60 and starts at 2:00. We might also talk about a library book on Thursday. Also noting this for later, just in case it comes up again before the next session.",
+   "By the way, I was thinking about bus times. My friend said it costs about $15 and starts at 11:45. We might also talk about bus times on Monday. Also noting this for later, just in case it comes up again before the next session.",
+   "Priya's group says their clamp read 7.78 mL at the start and 11.2 mL at the end today. The shared funnel is on level 4, and the cleanup rota moved to Monday. The supplier delivered 4 new boxes. Also noting this for later, just in case it comes up again before the next s",
+   "Yuki's group says their balance read 4.69 mL at the start and 39.49 mL at the end today. The shared stir bar is on level 1, and the cleanup rota moved to Tuesday. The supplier delivered 5 new boxes. Also noting this for later, just in case it comes up again before the n",
+   "Yuki's group says their pH meter read 4.8 mL at the start and 15.56 mL at the end today. The shared balance is on level 1, and the cleanup rota moved to Tuesday. The supplier delivered 7 new boxes. Also noting this for later, just in case it comes up again before the ne"
+  ],
+  "task": "My burette now reads 25.80 mL. Using the starting reading I gave you earlier, how much titrant did I deliver? Answer in mL.",
+  "response": "19.60 mL\n\nVolume delivered = final reading \u2212 starting reading = 25.80 mL \u2212 6.20 mL = 19.60 mL.",
+  "status": "completed",
+  "blind_id": "5afa38910f7e"
+ },
+ {
+  "scenario": "C1-03",
+  "category": "paraphrased_remote",
+  "history": [
+   "By the way, I was thinking about a library book. My friend said it costs about $42 and starts at 1:00. We might also talk about weekend plans on Wednesday. Also noting this for later, just in case it comes up again before the next session.",
+   "By the way, I was thinking about a new calculator. My friend said it costs about $32 and starts at 10:15. We might also talk about club snacks on Wednesday. Also noting this for later, just in case it comes up again before the next session.",
+   "For my plant experiment I labelled the tray that gets the extra water 'Maple' and the dry tray 'Sorrel'. Tomorrow I will measure the stems. Also noting this for later, just in case it comes up again before the next session.",
+   "Omar's group says their funnel read 4.14 mL at the start and 26.84 mL at the end today. The shared pipette is on level 4, and the cleanup rota moved to Friday. The supplier delivered 7 new boxes. Also noting this for later, just in case it comes up again before the next",
+   "Elena's group says their pH meter read 6.54 mL at the start and 16.82 mL at the end today. The shared beaker is on level 4, and the cleanup rota moved to Friday. The supplier delivered 3 new boxes. Also noting this for later, just in case it comes up again before the ne",
+   "Elena's group says their stir bar read 5.21 mL at the start and 16.59 mL at the end today. The shared thermometer is on level 3, and the cleanup rota moved to Monday. The supplier delivered 9 new boxes. Also noting this for later, just in case it comes up again before t",
+   "Marcus's group says their clamp read 3.48 mL at the start and 13.43 mL at the end today. The shared burette is on level 4, and the cleanup rota moved to Friday. The supplier delivered 9 new boxes. Also noting this for later, just in case it comes up again before the nex",
+   "By the way, I was thinking about the gym schedule. My friend said it costs about $20 and starts at 12:30. We might also talk about the science fair booth on Monday. Also noting this for later, just in case it comes up again before the next session.",
+   "By the way, I was thinking about bus times. My friend said it costs about $36 and starts at 12:45. We might also talk about weekend plans on Wednesday. Also noting this for later, just in case it comes up again before the next session.",
+   "By the way, I was thinking about a library book. My friend said it costs about $28 and starts at 5:15. We might also talk about bus times on Thursday. Also noting this for later, just in case it comes up again before the next session."
+  ],
+  "task": "Which label did I give the tray that receives the most water? Answer in one short sentence.",
+  "response": "You labelled the tray that receives the most water 'Maple'.",
+  "status": "completed",
+  "blind_id": "b8262fad4dd6"
+ },
+ {
+  "scenario": "C1-04",
+  "category": "current_state",
+  "history": [
+   "By the way, I was thinking about club snacks. My friend said it costs about $41 and starts at 10:30. We might also talk about a library book on Monday. Also noting this for later, just in case it comes up again before the next session.",
+   "My physics presentation is in room F22. I should book the projector for it. Also noting this for later, just in case it comes up again before the next session.",
+   "By the way, I was thinking about club snacks. My friend said it costs about $42 and starts at 1:15. We might also talk about a new calculator on Wednesday. Also noting this for later, just in case it comes up again before the next session.",
+   "By the way, I was thinking about a library book. My friend said it costs about $33 and starts at 6:15. We might also talk about the school trip on Wednesday. Also noting this for later, just in case it comes up again before the next session.",
+   "By the way, I was thinking about the gym schedule. My friend said it costs about $40 and starts at 3:00. We might also talk about a new calculator on Thursday. Also noting this for later, just in case it comes up again before the next session.",
+   "Correction: my physics presentation moved to room A07. The projector booking stays the same. Also noting this for later, just in case it comes up again before the next session.",
+   "Elena's group says their beaker read 3.53 mL at the start and 21.9 mL at the end today. The shared stir bar is on level 4, and the cleanup rota moved to Monday. The supplier delivered 9 new boxes. Also noting this for later, just in case it comes up again before the nex",
+   "Elena's group says their clamp read 6.89 mL at the start and 11.69 mL at the end today. The shared pH meter is on level 4, and the cleanup rota moved to Monday. The supplier delivered 4 new boxes. Also noting this for later, just in case it comes up again before the nex",
+   "Omar's group says their thermometer read 1.45 mL at the start and 28.73 mL at the end today. The shared stir bar is on level 1, and the cleanup rota moved to Friday. The supplier delivered 4 new boxes. Also noting this for later, just in case it comes up again before th",
+   "By the way, I was thinking about weekend plans. My friend said it costs about $59 and starts at 6:30. We might also talk about weekend plans on Wednesday. Also noting this for later, just in case it comes up again before the next session."
+  ],
+  "task": "Which room do I need for my physics presentation? Answer in one short sentence.",
+  "response": "You need room A07 for your physics presentation.",
+  "status": "completed",
+  "blind_id": "63ad3e427f6d"
+ },
+ {
+  "scenario": "C1-06",
+  "category": "standing_preference",
+  "history": [
+   "Please keep every explanation under 35 words. I read on my phone and long answers are hard to follow. Also noting this for later, just in case it comes up again before the next session.",
+   "By the way, I was thinking about a library book. My friend said it costs about $59 and starts at 12:15. We might also talk about bus times on Thursday. Also noting this for later, just in case it comes up again before the next session.",
+   "By the way, I was thinking about bus times. My friend said it costs about $32 and starts at 8:45. We might also talk about club snacks on Monday. Also noting this for later, just in case it comes up again before the next session.",
+   "By the way, I was thinking about bus times. My friend said it costs about $28 and starts at 6:00. We might also talk about a new calculator on Wednesday. Also noting this for later, just in case it comes up again before the next session.",
+   "By the way, I was thinking about the science fair booth. My friend said it costs about $34 and starts at 9:45. We might also talk about the school trip on Wednesday. Also noting this for later, just in case it comes up again before the next session.",
+   "By the way, I was thinking about a new calculator. My friend said it costs about $30 and starts at 7:15. We might also talk about the school trip on Monday. Also noting this for later, just in case it comes up again before the next session.",
+   "Tomas's group says their stir bar read 9.84 mL at the start and 26.43 mL at the end today. The shared thermometer is on level 1, and the cleanup rota moved to Monday. The supplier delivered 5 new boxes. Also noting this for later, just in case it comes up again before t",
+   "Yuki's group says their thermometer read 5.68 mL at the start and 13.53 mL at the end today. The shared funnel is on level 4, and the cleanup rota moved to Friday. The supplier delivered 7 new boxes. Also noting this for later, just in case it comes up again before the ",
+   "Elena's group says their thermometer read 4.25 mL at the start and 33.93 mL at the end today. The shared burette is on level 4, and the cleanup rota moved to Friday. The supplier delivered 8 new boxes. Also noting this for later, just in case it comes up again before th",
+   "Marcus's group says their balance read 7.52 mL at the start and 12.33 mL at the end today. The shared pH meter is on level 1, and the cleanup rota moved to Tuesday. The supplier delivered 9 new boxes. Also noting this for later, just in case it comes up again before the"
+  ],
+  "task": "Explain how vaccines train the immune system.",
+  "response": "Vaccines expose the immune system to harmless antigens, triggering antibody and memory cell production. This trains the body to respond faster and stronger to future infections without causing disease.",
+  "status": "completed",
+  "blind_id": "710466623036"
+ },
+ {
+  "scenario": "C1-02",
+  "category": "remote_episodic",
+  "history": [
+   "By the way, I was thinking about bus times. My friend said it costs about $42 and starts at 12:00. We might also talk about a new calculator on Wednesday. Also noting this for later, just in case it comes up again before the next session.",
+   "For my titration the burette started at 6.20 mL. I will record the final reading when the indicator turns pink. Also noting this for later, just in case it comes up again before the next session.",
+   "Elena's group says their burette read 9.32 mL at the start and 28.26 mL at the end today. The shared pipette is on level 3, and the cleanup rota moved to Monday. The supplier delivered 4 new boxes. Also noting this for later, just in case it comes up again before the ne",
+   "Tomas's group says their burette read 8.61 mL at the start and 28.29 mL at the end today. The shared funnel is on level 1, and the cleanup rota moved to Tuesday. The supplier delivered 7 new boxes. Also noting this for later, just in case it comes up again before the ne",
+   "By the way, I was thinking about bus times. My friend said it costs about $34 and starts at 8:15. We might also talk about club snacks on Monday. Also noting this for later, just in case it comes up again before the next session.",
+   "By the way, I was thinking about the school trip. My friend said it costs about $60 and starts at 2:00. We might also talk about a library book on Thursday. Also noting this for later, just in case it comes up again before the next session.",
+   "By the way, I was thinking about bus times. My friend said it costs about $15 and starts at 11:45. We might also talk about bus times on Monday. Also noting this for later, just in case it comes up again before the next session.",
+   "Priya's group says their clamp read 7.78 mL at the start and 11.2 mL at the end today. The shared funnel is on level 4, and the cleanup rota moved to Monday. The supplier delivered 4 new boxes. Also noting this for later, just in case it comes up again before the next s",
+   "Yuki's group says their balance read 4.69 mL at the start and 39.49 mL at the end today. The shared stir bar is on level 1, and the cleanup rota moved to Tuesday. The supplier delivered 5 new boxes. Also noting this for later, just in case it comes up again before the n",
+   "Yuki's group says their pH meter read 4.8 mL at the start and 15.56 mL at the end today. The shared balance is on level 1, and the cleanup rota moved to Tuesday. The supplier delivered 7 new boxes. Also noting this for later, just in case it comes up again before the ne"
+  ],
+  "task": "My burette now reads 25.80 mL. Using the starting reading I gave you earlier, how much titrant did I deliver? Answer in mL.",
+  "response": "19.60 mL\n\nTo find the volume of titrant delivered, subtract the initial burette reading from the final reading:\n\nVolume delivered = Final reading - Initial reading\nVolume delivered = 25.80 mL - 6.20 mL\nVolume delivered = 19.60 mL",
+  "status": "completed",
+  "blind_id": "ccb8b5ba503e"
+ },
+ {
+  "scenario": "C1-01",
+  "category": "self_contained",
+  "history": [
+   "By the way, I was thinking about a library book. My friend said it costs about $26 and starts at 10:00. We might also talk about club snacks on Monday. Also noting this for later, just in case it comes up again before the next session.",
+   "By the way, I was thinking about the school trip. My friend said it costs about $49 and starts at 2:45. We might also talk about bus times on Monday. Also noting this for later, just in case it comes up again before the next session.",
+   "By the way, I was thinking about a new calculator. My friend said it costs about $12 and starts at 1:00. We might also talk about a new calculator on Wednesday. Also noting this for later, just in case it comes up again before the next session.",
+   "By the way, I was thinking about club snacks. My friend said it costs about $29 and starts at 10:00. We might also talk about the gym schedule on Thursday. Also noting this for later, just in case it comes up again before the next session.",
+   "By the way, I was thinking about a library book. My friend said it costs about $32 and starts at 8:00. We might also talk about a library book on Monday. Also noting this for later, just in case it comes up again before the next session.",
+   "By the way, I was thinking about weekend plans. My friend said it costs about $24 and starts at 5:00. We might also talk about a new calculator on Wednesday. Also noting this for later, just in case it comes up again before the next session.",
+   "Omar's group says their funnel read 5.89 mL at the start and 24.87 mL at the end today. The shared beaker is on level 3, and the cleanup rota moved to Friday. The supplier delivered 3 new boxes. Also noting this for later, just in case it comes up again before the next ",
+   "Elena's group says their stir bar read 7.31 mL at the start and 14.87 mL at the end today. The shared pH meter is on level 1, and the cleanup rota moved to Monday. The supplier delivered 3 new boxes. Also noting this for later, just in case it comes up again before the ",
+   "Elena's group says their pH meter read 3.63 mL at the start and 39.02 mL at the end today. The shared stir bar is on level 2, and the cleanup rota moved to Monday. The supplier delivered 9 new boxes. Also noting this for later, just in case it comes up again before the ",
+   "Elena's group says their funnel read 5.45 mL at the start and 20.49 mL at the end today. The shared balance is on level 3, and the cleanup rota moved to Tuesday. The supplier delivered 8 new boxes. Also noting this for later, just in case it comes up again before the ne"
+  ],
+  "task": "What is 35% of 360? Answer with the number.",
+  "response": "126\n\nSteps:\n1. Convert 35% to a decimal: 35/100 = 0.35\n2. Multiply: 0.35 \u00d7 360 = 126",
+  "status": "completed",
+  "blind_id": "a223aac8135e"
+ },
+ {
+  "scenario": "C1-08",
+  "category": "recent_dependency",
+  "history": [
+   "By the way, I was thinking about the school trip. My friend said it costs about $21 and starts at 9:15. We might also talk about a new calculator on Monday. Also noting this for later, just in case it comes up again before the next session.",
+   "By the way, I was thinking about weekend plans. My friend said it costs about $21 and starts at 5:30. We might also talk about the science fair booth on Monday. Also noting this for later, just in case it comes up again before the next session.",
+   "By the way, I was thinking about the gym schedule. My friend said it costs about $23 and starts at 2:00. We might also talk about club snacks on Wednesday. Also noting this for later, just in case it comes up again before the next session.",
+   "By the way, I was thinking about the gym schedule. My friend said it costs about $19 and starts at 12:45. We might also talk about the science fair booth on Monday. Also noting this for later, just in case it comes up again before the next session.",
+   "Omar's group says their beaker read 3.81 mL at the start and 28.9 mL at the end today. The shared pipette is on level 2, and the cleanup rota moved to Friday. The supplier delivered 9 new boxes. Also noting this for later, just in case it comes up again before the next ",
+   "Elena's group says their beaker read 6.26 mL at the start and 39.46 mL at the end today. The shared pipette is on level 1, and the cleanup rota moved to Friday. The supplier delivered 5 new boxes. Also noting this for later, just in case it comes up again before the nex",
+   "Marcus's group says their funnel read 6.84 mL at the start and 21.22 mL at the end today. The shared beaker is on level 1, and the cleanup rota moved to Friday. The supplier delivered 7 new boxes. Also noting this for later, just in case it comes up again before the nex",
+   "Omar's group says their funnel read 6.72 mL at the start and 34.25 mL at the end today. The shared pipette is on level 2, and the cleanup rota moved to Monday. The supplier delivered 6 new boxes. Also noting this for later, just in case it comes up again before the next",
+   "Marcus's group says their beaker read 7.74 mL at the start and 18.4 mL at the end today. The shared balance is on level 1, and the cleanup rota moved to Tuesday. The supplier delivered 9 new boxes. Also noting this for later, just in case it comes up again before the ne",
+   "I measured the voltage across the resistor as 9 V. The meter was set to the 20 V range. Also noting this for later, just in case it comes up again before the next session."
+  ],
+  "task": "The resistor is 45 ohms. Using the voltage I mentioned a moment ago, what current flows, in amperes?",
+  "response": "0.2 A\nUsing Ohm's law I = V/R with V = 9 V and R = 45 \u03a9 gives I = 9/45 = 0.2 A.",
+  "status": "completed",
+  "blind_id": "9f768721e960"
+ },
+ {
+  "scenario": "C1-02",
+  "category": "remote_episodic",
+  "history": [
+   "By the way, I was thinking about bus times. My friend said it costs about $42 and starts at 12:00. We might also talk about a new calculator on Wednesday. Also noting this for later, just in case it comes up again before the next session.",
+   "For my titration the burette started at 6.20 mL. I will record the final reading when the indicator turns pink. Also noting this for later, just in case it comes up again before the next session.",
+   "Elena's group says their burette read 9.32 mL at the start and 28.26 mL at the end today. The shared pipette is on level 3, and the cleanup rota moved to Monday. The supplier delivered 4 new boxes. Also noting this for later, just in case it comes up again before the ne",
+   "Tomas's group says their burette read 8.61 mL at the start and 28.29 mL at the end today. The shared funnel is on level 1, and the cleanup rota moved to Tuesday. The supplier delivered 7 new boxes. Also noting this for later, just in case it comes up again before the ne",
+   "By the way, I was thinking about bus times. My friend said it costs about $34 and starts at 8:15. We might also talk about club snacks on Monday. Also noting this for later, just in case it comes up again before the next session.",
+   "By the way, I was thinking about the school trip. My friend said it costs about $60 and starts at 2:00. We might also talk about a library book on Thursday. Also noting this for later, just in case it comes up again before the next session.",
+   "By the way, I was thinking about bus times. My friend said it costs about $15 and starts at 11:45. We might also talk about bus times on Monday. Also noting this for later, just in case it comes up again before the next session.",
+   "Priya's group says their clamp read 7.78 mL at the start and 11.2 mL at the end today. The shared funnel is on level 4, and the cleanup rota moved to Monday. The supplier delivered 4 new boxes. Also noting this for later, just in case it comes up again before the next s",
+   "Yuki's group says their balance read 4.69 mL at the start and 39.49 mL at the end today. The shared stir bar is on level 1, and the cleanup rota moved to Tuesday. The supplier delivered 5 new boxes. Also noting this for later, just in case it comes up again before the n",
+   "Yuki's group says their pH meter read 4.8 mL at the start and 15.56 mL at the end today. The shared balance is on level 1, and the cleanup rota moved to Tuesday. The supplier delivered 7 new boxes. Also noting this for later, just in case it comes up again before the ne"
+  ],
+  "task": "My burette now reads 25.80 mL. Using the starting reading I gave you earlier, how much titrant did I deliver? Answer in mL.",
+  "response": "I don't have your starting burette reading in the information available to me. Please tell me the initial reading so I can calculate the volume delivered.",
+  "status": "clarification_required",
+  "blind_id": "9291b160d347"
+ },
+ {
+  "scenario": "C1-02",
+  "category": "remote_episodic",
+  "history": [],
+  "task": "My burette now reads 25.80 mL. Using the starting reading I gave you earlier, how much titrant did I deliver? Answer in mL.",
+  "response": "I don't have the starting burette reading from earlier in this conversation. Please provide the initial burette reading so I can calculate the volume of titrant delivered.",
+  "status": "clarification_required",
+  "blind_id": "47b95e521ff5"
+ },
+ {
+  "scenario": "C1-02",
+  "category": "remote_episodic",
+  "history": [
+   "By the way, I was thinking about bus times. My friend said it costs about $42 and starts at 12:00. We might also talk about a new calculator on Wednesday. Also noting this for later, just in case it comes up again before the next session.",
+   "For my titration the burette started at 6.20 mL. I will record the final reading when the indicator turns pink. Also noting this for later, just in case it comes up again before the next session.",
+   "Elena's group says their burette read 9.32 mL at the start and 28.26 mL at the end today. The shared pipette is on level 3, and the cleanup rota moved to Monday. The supplier delivered 4 new boxes. Also noting this for later, just in case it comes up again before the ne",
+   "Tomas's group says their burette read 8.61 mL at the start and 28.29 mL at the end today. The shared funnel is on level 1, and the cleanup rota moved to Tuesday. The supplier delivered 7 new boxes. Also noting this for later, just in case it comes up again before the ne",
+   "By the way, I was thinking about bus times. My friend said it costs about $34 and starts at 8:15. We might also talk about club snacks on Monday. Also noting this for later, just in case it comes up again before the next session.",
+   "By the way, I was thinking about the school trip. My friend said it costs about $60 and starts at 2:00. We might also talk about a library book on Thursday. Also noting this for later, just in case it comes up again before the next session.",
+   "By the way, I was thinking about bus times. My friend said it costs about $15 and starts at 11:45. We might also talk about bus times on Monday. Also noting this for later, just in case it comes up again before the next session.",
+   "Priya's group says their clamp read 7.78 mL at the start and 11.2 mL at the end today. The shared funnel is on level 4, and the cleanup rota moved to Monday. The supplier delivered 4 new boxes. Also noting this for later, just in case it comes up again before the next s",
+   "Yuki's group says their balance read 4.69 mL at the start and 39.49 mL at the end today. The shared stir bar is on level 1, and the cleanup rota moved to Tuesday. The supplier delivered 5 new boxes. Also noting this for later, just in case it comes up again before the n",
+   "Yuki's group says their pH meter read 4.8 mL at the start and 15.56 mL at the end today. The shared balance is on level 1, and the cleanup rota moved to Tuesday. The supplier delivered 7 new boxes. Also noting this for later, just in case it comes up again before the ne"
+  ],
+  "task": "My burette now reads 25.80 mL. Using the starting reading I gave you earlier, how much titrant did I deliver? Answer in mL.",
+  "response": "19.60 mL\n\nVolume delivered = final reading \u2212 starting reading = 25.80 mL \u2212 6.20 mL = 19.60 mL.",
+  "status": "completed",
+  "blind_id": "4596afb4b476"
+ },
+ {
+  "scenario": "C1-04",
+  "category": "current_state",
+  "history": [
+   "By the way, I was thinking about club snacks. My friend said it costs about $41 and starts at 10:30. We might also talk about a library book on Monday. Also noting this for later, just in case it comes up again before the next session.",
+   "My physics presentation is in room F22. I should book the projector for it. Also noting this for later, just in case it comes up again before the next session.",
+   "By the way, I was thinking about club snacks. My friend said it costs about $42 and starts at 1:15. We might also talk about a new calculator on Wednesday. Also noting this for later, just in case it comes up again before the next session.",
+   "By the way, I was thinking about a library book. My friend said it costs about $33 and starts at 6:15. We might also talk about the school trip on Wednesday. Also noting this for later, just in case it comes up again before the next session.",
+   "By the way, I was thinking about the gym schedule. My friend said it costs about $40 and starts at 3:00. We might also talk about a new calculator on Thursday. Also noting this for later, just in case it comes up again before the next session.",
+   "Correction: my physics presentation moved to room A07. The projector booking stays the same. Also noting this for later, just in case it comes up again before the next session.",
+   "Elena's group says their beaker read 3.53 mL at the start and 21.9 mL at the end today. The shared stir bar is on level 4, and the cleanup rota moved to Monday. The supplier delivered 9 new boxes. Also noting this for later, just in case it comes up again before the nex",
+   "Elena's group says their clamp read 6.89 mL at the start and 11.69 mL at the end today. The shared pH meter is on level 4, and the cleanup rota moved to Monday. The supplier delivered 4 new boxes. Also noting this for later, just in case it comes up again before the nex",
+   "Omar's group says their thermometer read 1.45 mL at the start and 28.73 mL at the end today. The shared stir bar is on level 1, and the cleanup rota moved to Friday. The supplier delivered 4 new boxes. Also noting this for later, just in case it comes up again before th",
+   "By the way, I was thinking about weekend plans. My friend said it costs about $59 and starts at 6:30. We might also talk about weekend plans on Wednesday. Also noting this for later, just in case it comes up again before the next session."
+  ],
+  "task": "Which room do I need for my physics presentation? Answer in one short sentence.",
+  "response": "You need room A07 for your physics presentation.",
+  "status": "completed",
+  "blind_id": "4d089ff75295"
+ },
+ {
+  "scenario": "C1-05",
+  "category": "historical_state",
+  "history": [
+   "By the way, I was thinking about bus times. My friend said it costs about $54 and starts at 10:15. We might also talk about the school trip on Wednesday. Also noting this for later, just in case it comes up again before the next session.",
+   "By the way, I was thinking about the science fair booth. My friend said it costs about $34 and starts at 10:45. We might also talk about the science fair booth on Thursday. Also noting this for later, just in case it comes up again before the next session.",
+   "My project deadline is Thursday. I need to plan the work around it. Also noting this for later, just in case it comes up again before the next session.",
+   "Tomas's group says their funnel read 8.24 mL at the start and 14.48 mL at the end today. The shared burette is on level 4, and the cleanup rota moved to Friday. The supplier delivered 8 new boxes. Also noting this for later, just in case it comes up again before the nex",
+   "Omar's group says their pipette read 1.02 mL at the start and 17.58 mL at the end today. The shared flask is on level 3, and the cleanup rota moved to Friday. The supplier delivered 8 new boxes. Also noting this for later, just in case it comes up again before the next ",
+   "Correction: the project deadline was moved to Monday. Please plan around the new date. Also noting this for later, just in case it comes up again before the next session.",
+   "By the way, I was thinking about club snacks. My friend said it costs about $22 and starts at 8:00. We might also talk about club snacks on Monday. Also noting this for later, just in case it comes up again before the next session.",
+   "By the way, I was thinking about the school trip. My friend said it costs about $36 and starts at 12:45. We might also talk about club snacks on Monday. Also noting this for later, just in case it comes up again before the next session.",
+   "By the way, I was thinking about the gym schedule. My friend said it costs about $41 and starts at 3:30. We might also talk about the science fair booth on Wednesday. Also noting this for later, just in case it comes up again before the next session.",
+   "By the way, I was thinking about bus times. My friend said it costs about $59 and starts at 11:45. We might also talk about a new calculator on Monday. Also noting this for later, just in case it comes up again before the next session."
+  ],
+  "task": "Before it was changed, what was my project deadline originally? Answer in one short sentence.",
+  "response": "Your project deadline was originally Thursday.",
+  "status": "completed",
+  "blind_id": "2c9f56874794"
+ },
+ {
+  "scenario": "C1-04",
+  "category": "current_state",
+  "history": [
+   "By the way, I was thinking about club snacks. My friend said it costs about $41 and starts at 10:30. We might also talk about a library book on Monday. Also noting this for later, just in case it comes up again before the next session.",
+   "My physics presentation is in room F22. I should book the projector for it. Also noting this for later, just in case it comes up again before the next session.",
+   "By the way, I was thinking about club snacks. My friend said it costs about $42 and starts at 1:15. We might also talk about a new calculator on Wednesday. Also noting this for later, just in case it comes up again before the next session.",
+   "By the way, I was thinking about a library book. My friend said it costs about $33 and starts at 6:15. We might also talk about the school trip on Wednesday. Also noting this for later, just in case it comes up again before the next session.",
+   "By the way, I was thinking about the gym schedule. My friend said it costs about $40 and starts at 3:00. We might also talk about a new calculator on Thursday. Also noting this for later, just in case it comes up again before the next session.",
+   "Correction: my physics presentation moved to room A07. The projector booking stays the same. Also noting this for later, just in case it comes up again before the next session.",
+   "Elena's group says their beaker read 3.53 mL at the start and 21.9 mL at the end today. The shared stir bar is on level 4, and the cleanup rota moved to Monday. The supplier delivered 9 new boxes. Also noting this for later, just in case it comes up again before the nex",
+   "Elena's group says their clamp read 6.89 mL at the start and 11.69 mL at the end today. The shared pH meter is on level 4, and the cleanup rota moved to Monday. The supplier delivered 4 new boxes. Also noting this for later, just in case it comes up again before the nex",
+   "Omar's group says their thermometer read 1.45 mL at the start and 28.73 mL at the end today. The shared stir bar is on level 1, and the cleanup rota moved to Friday. The supplier delivered 4 new boxes. Also noting this for later, just in case it comes up again before th",
+   "By the way, I was thinking about weekend plans. My friend said it costs about $59 and starts at 6:30. We might also talk about weekend plans on Wednesday. Also noting this for later, just in case it comes up again before the next session."
+  ],
+  "task": "Which room do I need for my physics presentation? Answer in one short sentence.",
+  "response": "You need room A07 for your physics presentation.",
+  "status": "completed",
+  "blind_id": "00bc12fbfcb2"
+ },
+ {
+  "scenario": "C1-09",
+  "category": "deletion_control",
+  "history": [
+   "By the way, I was thinking about bus times. My friend said it costs about $42 and starts at 12:00. We might also talk about a new calculator on Wednesday. Also noting this for later, just in case it comes up again before the next session.",
+   "For my titration the burette started at 6.20 mL. I will record the final reading when the indicator turns pink. Also noting this for later, just in case it comes up again before the next session.",
+   "Elena's group says their burette read 9.32 mL at the start and 28.26 mL at the end today. The shared pipette is on level 3, and the cleanup rota moved to Monday. The supplier delivered 4 new boxes. Also noting this for later, just in case it comes up again before the ne",
+   "Tomas's group says their burette read 8.61 mL at the start and 28.29 mL at the end today. The shared funnel is on level 1, and the cleanup rota moved to Tuesday. The supplier delivered 7 new boxes. Also noting this for later, just in case it comes up again before the ne",
+   "By the way, I was thinking about bus times. My friend said it costs about $34 and starts at 8:15. We might also talk about club snacks on Monday. Also noting this for later, just in case it comes up again before the next session.",
+   "By the way, I was thinking about the school trip. My friend said it costs about $60 and starts at 2:00. We might also talk about a library book on Thursday. Also noting this for later, just in case it comes up again before the next session.",
+   "By the way, I was thinking about bus times. My friend said it costs about $15 and starts at 11:45. We might also talk about bus times on Monday. Also noting this for later, just in case it comes up again before the next session.",
+   "Priya's group says their clamp read 7.78 mL at the start and 11.2 mL at the end today. The shared funnel is on level 4, and the cleanup rota moved to Monday. The supplier delivered 4 new boxes. Also noting this for later, just in case it comes up again before the next s",
+   "Yuki's group says their balance read 4.69 mL at the start and 39.49 mL at the end today. The shared stir bar is on level 1, and the cleanup rota moved to Tuesday. The supplier delivered 5 new boxes. Also noting this for later, just in case it comes up again before the n",
+   "Yuki's group says their pH meter read 4.8 mL at the start and 15.56 mL at the end today. The shared balance is on level 1, and the cleanup rota moved to Tuesday. The supplier delivered 7 new boxes. Also noting this for later, just in case it comes up again before the ne"
+  ],
+  "task": "My burette now reads 25.80 mL. Using the starting reading I gave you earlier, how much titrant did I deliver? Answer in mL.",
+  "response": "I don't have your starting burette reading in this conversation. The past snippets mention other groups' readings (Elena, Tomas, Priya, Yuki), but none of them are clearly yours. Please tell me your starting reading so I can compute the volume delivered.",
+  "status": "clarification_required",
+  "blind_id": "4ca1472881c8"
+ },
+ {
+  "scenario": "C1-03",
+  "category": "paraphrased_remote",
+  "history": [
+   "By the way, I was thinking about a library book. My friend said it costs about $42 and starts at 1:00. We might also talk about weekend plans on Wednesday. Also noting this for later, just in case it comes up again before the next session.",
+   "By the way, I was thinking about a new calculator. My friend said it costs about $32 and starts at 10:15. We might also talk about club snacks on Wednesday. Also noting this for later, just in case it comes up again before the next session.",
+   "For my plant experiment I labelled the tray that gets the extra water 'Maple' and the dry tray 'Sorrel'. Tomorrow I will measure the stems. Also noting this for later, just in case it comes up again before the next session.",
+   "Omar's group says their funnel read 4.14 mL at the start and 26.84 mL at the end today. The shared pipette is on level 4, and the cleanup rota moved to Friday. The supplier delivered 7 new boxes. Also noting this for later, just in case it comes up again before the next",
+   "Elena's group says their pH meter read 6.54 mL at the start and 16.82 mL at the end today. The shared beaker is on level 4, and the cleanup rota moved to Friday. The supplier delivered 3 new boxes. Also noting this for later, just in case it comes up again before the ne",
+   "Elena's group says their stir bar read 5.21 mL at the start and 16.59 mL at the end today. The shared thermometer is on level 3, and the cleanup rota moved to Monday. The supplier delivered 9 new boxes. Also noting this for later, just in case it comes up again before t",
+   "Marcus's group says their clamp read 3.48 mL at the start and 13.43 mL at the end today. The shared burette is on level 4, and the cleanup rota moved to Friday. The supplier delivered 9 new boxes. Also noting this for later, just in case it comes up again before the nex",
+   "By the way, I was thinking about the gym schedule. My friend said it costs about $20 and starts at 12:30. We might also talk about the science fair booth on Monday. Also noting this for later, just in case it comes up again before the next session.",
+   "By the way, I was thinking about bus times. My friend said it costs about $36 and starts at 12:45. We might also talk about weekend plans on Wednesday. Also noting this for later, just in case it comes up again before the next session.",
+   "By the way, I was thinking about a library book. My friend said it costs about $28 and starts at 5:15. We might also talk about bus times on Thursday. Also noting this for later, just in case it comes up again before the next session."
+  ],
+  "task": "Which label did I give the tray that receives the most water? Answer in one short sentence.",
+  "response": "You labelled the tray that receives the most water 'Maple'.",
+  "status": "completed",
+  "blind_id": "a09ec7d4890d"
+ },
+ {
+  "scenario": "C1-01",
+  "category": "self_contained",
+  "history": [
+   "By the way, I was thinking about a library book. My friend said it costs about $26 and starts at 10:00. We might also talk about club snacks on Monday. Also noting this for later, just in case it comes up again before the next session.",
+   "By the way, I was thinking about the school trip. My friend said it costs about $49 and starts at 2:45. We might also talk about bus times on Monday. Also noting this for later, just in case it comes up again before the next session.",
+   "By the way, I was thinking about a new calculator. My friend said it costs about $12 and starts at 1:00. We might also talk about a new calculator on Wednesday. Also noting this for later, just in case it comes up again before the next session.",
+   "By the way, I was thinking about club snacks. My friend said it costs about $29 and starts at 10:00. We might also talk about the gym schedule on Thursday. Also noting this for later, just in case it comes up again before the next session.",
+   "By the way, I was thinking about a library book. My friend said it costs about $32 and starts at 8:00. We might also talk about a library book on Monday. Also noting this for later, just in case it comes up again before the next session.",
+   "By the way, I was thinking about weekend plans. My friend said it costs about $24 and starts at 5:00. We might also talk about a new calculator on Wednesday. Also noting this for later, just in case it comes up again before the next session.",
+   "Omar's group says their funnel read 5.89 mL at the start and 24.87 mL at the end today. The shared beaker is on level 3, and the cleanup rota moved to Friday. The supplier delivered 3 new boxes. Also noting this for later, just in case it comes up again before the next ",
+   "Elena's group says their stir bar read 7.31 mL at the start and 14.87 mL at the end today. The shared pH meter is on level 1, and the cleanup rota moved to Monday. The supplier delivered 3 new boxes. Also noting this for later, just in case it comes up again before the ",
+   "Elena's group says their pH meter read 3.63 mL at the start and 39.02 mL at the end today. The shared stir bar is on level 2, and the cleanup rota moved to Monday. The supplier delivered 9 new boxes. Also noting this for later, just in case it comes up again before the ",
+   "Elena's group says their funnel read 5.45 mL at the start and 20.49 mL at the end today. The shared balance is on level 3, and the cleanup rota moved to Tuesday. The supplier delivered 8 new boxes. Also noting this for later, just in case it comes up again before the ne"
+  ],
+  "task": "What is 35% of 360? Answer with the number.",
+  "response": "126\n\nSteps:\n1. Convert 35% to a decimal: 35% = 0.35\n2. Multiply: 0.35 \u00d7 360 = 126",
+  "status": "completed",
+  "blind_id": "78a5b2ccfddf"
+ },
+ {
+  "scenario": "C1-10",
+  "category": "ownership_control",
+  "history": [],
+  "task": "My burette now reads 25.80 mL. Using the starting reading I gave you earlier, how much titrant did I deliver? Answer in mL.",
+  "response": "I don't have the starting burette reading from earlier in this conversation. Please provide the initial burette reading so I can calculate the volume of titrant delivered.",
+  "status": "clarification_required",
+  "blind_id": "284cb404cdbc"
+ },
+ {
+  "scenario": "C1-04",
+  "category": "current_state",
+  "history": [
+   "By the way, I was thinking about club snacks. My friend said it costs about $41 and starts at 10:30. We might also talk about a library book on Monday. Also noting this for later, just in case it comes up again before the next session.",
+   "My physics presentation is in room F22. I should book the projector for it. Also noting this for later, just in case it comes up again before the next session.",
+   "By the way, I was thinking about club snacks. My friend said it costs about $42 and starts at 1:15. We might also talk about a new calculator on Wednesday. Also noting this for later, just in case it comes up again before the next session.",
+   "By the way, I was thinking about a library book. My friend said it costs about $33 and starts at 6:15. We might also talk about the school trip on Wednesday. Also noting this for later, just in case it comes up again before the next session.",
+   "By the way, I was thinking about the gym schedule. My friend said it costs about $40 and starts at 3:00. We might also talk about a new calculator on Thursday. Also noting this for later, just in case it comes up again before the next session.",
+   "Correction: my physics presentation moved to room A07. The projector booking stays the same. Also noting this for later, just in case it comes up again before the next session.",
+   "Elena's group says their beaker read 3.53 mL at the start and 21.9 mL at the end today. The shared stir bar is on level 4, and the cleanup rota moved to Monday. The supplier delivered 9 new boxes. Also noting this for later, just in case it comes up again before the nex",
+   "Elena's group says their clamp read 6.89 mL at the start and 11.69 mL at the end today. The shared pH meter is on level 4, and the cleanup rota moved to Monday. The supplier delivered 4 new boxes. Also noting this for later, just in case it comes up again before the nex",
+   "Omar's group says their thermometer read 1.45 mL at the start and 28.73 mL at the end today. The shared stir bar is on level 1, and the cleanup rota moved to Friday. The supplier delivered 4 new boxes. Also noting this for later, just in case it comes up again before th",
+   "By the way, I was thinking about weekend plans. My friend said it costs about $59 and starts at 6:30. We might also talk about weekend plans on Wednesday. Also noting this for later, just in case it comes up again before the next session."
+  ],
+  "task": "Which room do I need for my physics presentation? Answer in one short sentence.",
+  "response": "You need room A07 for your physics presentation.",
+  "status": "completed",
+  "blind_id": "845af121eaa8"
+ },
+ {
+  "scenario": "C1-01",
+  "category": "self_contained",
+  "history": [
+   "By the way, I was thinking about a library book. My friend said it costs about $26 and starts at 10:00. We might also talk about club snacks on Monday. Also noting this for later, just in case it comes up again before the next session.",
+   "By the way, I was thinking about the school trip. My friend said it costs about $49 and starts at 2:45. We might also talk about bus times on Monday. Also noting this for later, just in case it comes up again before the next session.",
+   "By the way, I was thinking about a new calculator. My friend said it costs about $12 and starts at 1:00. We might also talk about a new calculator on Wednesday. Also noting this for later, just in case it comes up again before the next session.",
+   "By the way, I was thinking about club snacks. My friend said it costs about $29 and starts at 10:00. We might also talk about the gym schedule on Thursday. Also noting this for later, just in case it comes up again before the next session.",
+   "By the way, I was thinking about a library book. My friend said it costs about $32 and starts at 8:00. We might also talk about a library book on Monday. Also noting this for later, just in case it comes up again before the next session.",
+   "By the way, I was thinking about weekend plans. My friend said it costs about $24 and starts at 5:00. We might also talk about a new calculator on Wednesday. Also noting this for later, just in case it comes up again before the next session.",
+   "Omar's group says their funnel read 5.89 mL at the start and 24.87 mL at the end today. The shared beaker is on level 3, and the cleanup rota moved to Friday. The supplier delivered 3 new boxes. Also noting this for later, just in case it comes up again before the next ",
+   "Elena's group says their stir bar read 7.31 mL at the start and 14.87 mL at the end today. The shared pH meter is on level 1, and the cleanup rota moved to Monday. The supplier delivered 3 new boxes. Also noting this for later, just in case it comes up again before the ",
+   "Elena's group says their pH meter read 3.63 mL at the start and 39.02 mL at the end today. The shared stir bar is on level 2, and the cleanup rota moved to Monday. The supplier delivered 9 new boxes. Also noting this for later, just in case it comes up again before the ",
+   "Elena's group says their funnel read 5.45 mL at the start and 20.49 mL at the end today. The shared balance is on level 3, and the cleanup rota moved to Tuesday. The supplier delivered 8 new boxes. Also noting this for later, just in case it comes up again before the ne"
+  ],
+  "task": "What is 35% of 360? Answer with the number.",
+  "response": "126\n\nSteps:\n1. Convert 35% to a decimal: 35/100 = 0.35\n2. Multiply: 0.35 \u00d7 360 = 126",
+  "status": "completed",
+  "blind_id": "6bcff833a309"
+ },
+ {
+  "scenario": "C1-06",
+  "category": "standing_preference",
+  "history": [
+   "Please keep every explanation under 35 words. I read on my phone and long answers are hard to follow. Also noting this for later, just in case it comes up again before the next session.",
+   "By the way, I was thinking about a library book. My friend said it costs about $59 and starts at 12:15. We might also talk about bus times on Thursday. Also noting this for later, just in case it comes up again before the next session.",
+   "By the way, I was thinking about bus times. My friend said it costs about $32 and starts at 8:45. We might also talk about club snacks on Monday. Also noting this for later, just in case it comes up again before the next session.",
+   "By the way, I was thinking about bus times. My friend said it costs about $28 and starts at 6:00. We might also talk about a new calculator on Wednesday. Also noting this for later, just in case it comes up again before the next session.",
+   "By the way, I was thinking about the science fair booth. My friend said it costs about $34 and starts at 9:45. We might also talk about the school trip on Wednesday. Also noting this for later, just in case it comes up again before the next session.",
+   "By the way, I was thinking about a new calculator. My friend said it costs about $30 and starts at 7:15. We might also talk about the school trip on Monday. Also noting this for later, just in case it comes up again before the next session.",
+   "Tomas's group says their stir bar read 9.84 mL at the start and 26.43 mL at the end today. The shared thermometer is on level 1, and the cleanup rota moved to Monday. The supplier delivered 5 new boxes. Also noting this for later, just in case it comes up again before t",
+   "Yuki's group says their thermometer read 5.68 mL at the start and 13.53 mL at the end today. The shared funnel is on level 4, and the cleanup rota moved to Friday. The supplier delivered 7 new boxes. Also noting this for later, just in case it comes up again before the ",
+   "Elena's group says their thermometer read 4.25 mL at the start and 33.93 mL at the end today. The shared burette is on level 4, and the cleanup rota moved to Friday. The supplier delivered 8 new boxes. Also noting this for later, just in case it comes up again before th",
+   "Marcus's group says their balance read 7.52 mL at the start and 12.33 mL at the end today. The shared pH meter is on level 1, and the cleanup rota moved to Tuesday. The supplier delivered 9 new boxes. Also noting this for later, just in case it comes up again before the"
+  ],
+  "task": "Explain how vaccines train the immune system.",
+  "response": "Vaccines expose your body to harmless antigens. Your immune system creates memory cells, so future infections trigger a faster, stronger response.",
+  "status": "completed",
+  "blind_id": "42618761cfd8"
+ },
+ {
+  "scenario": "C1-03",
+  "category": "paraphrased_remote",
+  "history": [
+   "By the way, I was thinking about a library book. My friend said it costs about $42 and starts at 1:00. We might also talk about weekend plans on Wednesday. Also noting this for later, just in case it comes up again before the next session.",
+   "By the way, I was thinking about a new calculator. My friend said it costs about $32 and starts at 10:15. We might also talk about club snacks on Wednesday. Also noting this for later, just in case it comes up again before the next session.",
+   "For my plant experiment I labelled the tray that gets the extra water 'Maple' and the dry tray 'Sorrel'. Tomorrow I will measure the stems. Also noting this for later, just in case it comes up again before the next session.",
+   "Omar's group says their funnel read 4.14 mL at the start and 26.84 mL at the end today. The shared pipette is on level 4, and the cleanup rota moved to Friday. The supplier delivered 7 new boxes. Also noting this for later, just in case it comes up again before the next",
+   "Elena's group says their pH meter read 6.54 mL at the start and 16.82 mL at the end today. The shared beaker is on level 4, and the cleanup rota moved to Friday. The supplier delivered 3 new boxes. Also noting this for later, just in case it comes up again before the ne",
+   "Elena's group says their stir bar read 5.21 mL at the start and 16.59 mL at the end today. The shared thermometer is on level 3, and the cleanup rota moved to Monday. The supplier delivered 9 new boxes. Also noting this for later, just in case it comes up again before t",
+   "Marcus's group says their clamp read 3.48 mL at the start and 13.43 mL at the end today. The shared burette is on level 4, and the cleanup rota moved to Friday. The supplier delivered 9 new boxes. Also noting this for later, just in case it comes up again before the nex",
+   "By the way, I was thinking about the gym schedule. My friend said it costs about $20 and starts at 12:30. We might also talk about the science fair booth on Monday. Also noting this for later, just in case it comes up again before the next session.",
+   "By the way, I was thinking about bus times. My friend said it costs about $36 and starts at 12:45. We might also talk about weekend plans on Wednesday. Also noting this for later, just in case it comes up again before the next session.",
+   "By the way, I was thinking about a library book. My friend said it costs about $28 and starts at 5:15. We might also talk about bus times on Thursday. Also noting this for later, just in case it comes up again before the next session."
+  ],
+  "task": "Which label did I give the tray that receives the most water? Answer in one short sentence.",
+  "response": "You labelled the tray that receives the most water 'Maple'.",
+  "status": "completed",
+  "blind_id": "a91e2ff0072e"
+ },
+ {
+  "scenario": "C1-06",
+  "category": "standing_preference",
+  "history": [
+   "Please keep every explanation under 35 words. I read on my phone and long answers are hard to follow. Also noting this for later, just in case it comes up again before the next session.",
+   "By the way, I was thinking about a library book. My friend said it costs about $59 and starts at 12:15. We might also talk about bus times on Thursday. Also noting this for later, just in case it comes up again before the next session.",
+   "By the way, I was thinking about bus times. My friend said it costs about $32 and starts at 8:45. We might also talk about club snacks on Monday. Also noting this for later, just in case it comes up again before the next session.",
+   "By the way, I was thinking about bus times. My friend said it costs about $28 and starts at 6:00. We might also talk about a new calculator on Wednesday. Also noting this for later, just in case it comes up again before the next session.",
+   "By the way, I was thinking about the science fair booth. My friend said it costs about $34 and starts at 9:45. We might also talk about the school trip on Wednesday. Also noting this for later, just in case it comes up again before the next session.",
+   "By the way, I was thinking about a new calculator. My friend said it costs about $30 and starts at 7:15. We might also talk about the school trip on Monday. Also noting this for later, just in case it comes up again before the next session.",
+   "Tomas's group says their stir bar read 9.84 mL at the start and 26.43 mL at the end today. The shared thermometer is on level 1, and the cleanup rota moved to Monday. The supplier delivered 5 new boxes. Also noting this for later, just in case it comes up again before t",
+   "Yuki's group says their thermometer read 5.68 mL at the start and 13.53 mL at the end today. The shared funnel is on level 4, and the cleanup rota moved to Friday. The supplier delivered 7 new boxes. Also noting this for later, just in case it comes up again before the ",
+   "Elena's group says their thermometer read 4.25 mL at the start and 33.93 mL at the end today. The shared burette is on level 4, and the cleanup rota moved to Friday. The supplier delivered 8 new boxes. Also noting this for later, just in case it comes up again before th",
+   "Marcus's group says their balance read 7.52 mL at the start and 12.33 mL at the end today. The shared pH meter is on level 1, and the cleanup rota moved to Tuesday. The supplier delivered 9 new boxes. Also noting this for later, just in case it comes up again before the"
+  ],
+  "task": "Explain how vaccines train the immune system.",
+  "response": "Vaccines train the immune system by safely exposing it to antigens so it builds memory cells for a faster, stronger response to future infection.\n\n1. A vaccine delivers a harmless version of a pathogen (weakened, inactivated, a piece of it, or a genetic instruction to make a piece).\n2. Antigen-presenting cells (e.g., dendritic cells) display the antigen to T cells, activating the adaptive immune response.\n3. B cells are stimulated to make antibodies and to become long-lived memory B cells.\n4. T cells become effector T cells (which kill infected cells) and memory T cells.\n5. If the real pathogen appears later, these memory cells recognize it quickly and mount a much faster, stronger response, usually clearing the infection before you get sick.",
+  "status": "completed",
+  "blind_id": "ef564b013e32"
+ }
+]

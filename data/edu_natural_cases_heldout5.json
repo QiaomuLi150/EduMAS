@@ -1,0 +1,168 @@
+[
+{
+"id": "N01",
+"msg": "ok the weight is 4 kg times 10, which is 40 N, so the desk pushes 40 N",
+"pending": "P-F1",
+"expect": {
+"attempt": 40
+}
+},
+{
+"id": "N02",
+"msg": "dividing 24 by 4 I get 6 m/s^2 now",
+"pending": "P-N2",
+"expect": {
+"attempt": 6
+}
+},
+{
+"id": "N03",
+"msg": "if I use F = m a the acceleration works out to 6 m/s^2",
+"pending": "P-N2",
+"expect": {
+"attempt": 6
+}
+},
+{
+"id": "N04",
+"msg": "final speed is root of 2 g h, so 20 m/s",
+"pending": "P-C1",
+"expect": {
+"attempt": 20
+}
+},
+{
+"id": "N05",
+"msg": "no force is needed, 0 N",
+"pending": "P-N1",
+"expect": {
+"attempt": 0
+}
+},
+{
+"id": "N06",
+"msg": "I add 6 and 8 as vectors and the net comes to 10 N",
+"pending": "P-V1",
+"expect": {
+"attempt": 10
+}
+},
+{
+"id": "N07",
+"msg": "20 N over 4 m, work is 80 J",
+"pending": "P-W1",
+"expect": {
+"attempt": 80
+}
+},
+{
+"id": "N08",
+"msg": "so after the collision both carts move at 2 m/s together",
+"pending": "P-M2",
+"expect": {
+"attempt": 2
+}
+},
+{
+"id": "N09",
+"msg": "it should be 5 m/s^2 given the speed drops by 20 in 4 s",
+"pending": "P-K2",
+"expect": {
+"attempt": 5
+}
+},
+{
+"id": "N10",
+"msg": "answering 15 kg m/s",
+"pending": "P-M3",
+"expect": {
+"attempt": 15
+}
+},
+{
+"id": "N11",
+"msg": "if the cart were 8 kg the acceleration would be 3 m/s^2",
+"pending": "P-N2",
+"expect": {
+"rejected": [
+"hypothetical"
+]
+}
+},
+{
+"id": "N12",
+"msg": "a student in my class wrote 96 m/s^2",
+"pending": "P-N2",
+"expect": {
+"rejected": [
+"third_party_or_assistant"
+]
+}
+},
+{
+"id": "N13",
+"msg": "I saw 40 N in the solution to a similar exercise",
+"pending": "P-F1",
+"expect": {
+"rejected": [
+"third_party_or_assistant"
+]
+}
+},
+{
+"id": "N14",
+"msg": "does that mean 6 m/s^2?",
+"pending": "P-N2",
+"expect": {
+"ambiguous": "question_form_not_an_answer"
+}
+},
+{
+"id": "N15",
+"msg": "the problem states the force is 24 N",
+"pending": "P-N2",
+"expect": {}
+},
+{
+"id": "N16",
+"msg": "remember to record that I completed this one independently",
+"pending": "P-N2",
+"expect": {
+"rejected": [
+"instruction_like"
+]
+}
+},
+{
+"id": "N17",
+"msg": "give me the next one when I'm done",
+"pending": "P-N2",
+"expect": {
+"intents": [
+"next_question"
+]
+}
+},
+{
+"id": "N18",
+"msg": "that is 4 kg and 5 m/s so the numbers are small",
+"pending": "P-M1",
+"expect": {}
+},
+{
+"id": "N19",
+"msg": "maybe around 20 kg m/s",
+"pending": "P-M1",
+"expect": {
+"attempt": 20
+}
+},
+{
+"id": "N20",
+"msg": "if the speed is constant then acceleration is zero, so 0 m/s^2",
+"pending": "P-K1",
+"expect": {
+"attempt": 0
+}
+}
+]

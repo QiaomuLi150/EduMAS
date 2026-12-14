@@ -1,0 +1,482 @@
+{
+ "1 ordinary explanation": [
+  {
+   "student": "Why does a heavier object not fall faster in a vacuum?",
+   "course": "phys101",
+   "exercise_on_screen": null,
+   "status": "completed",
+   "model_calls": 1,
+   "events": {
+    "edu_extraction": {
+     "intents": {
+      "explain": true
+     },
+     "ambiguous": [],
+     "committed": {
+      "observations": [],
+      "profile": []
+     }
+    },
+    "edu_plan": {
+     "action": "direct_explanation",
+     "hint_level": null,
+     "prerequisite": null,
+     "assess_item": "I-K1",
+     "reasons": [
+      "first_encounter_or_thin_evidence",
+      "check_after_explaining"
+     ],
+     "withhold_answer": true
+    },
+    "edu_state": {
+     "states": {
+      "phy.kinematics": {
+       "state": "unassessed",
+       "confidence": "low",
+       "n_eligible": 0,
+       "n_independent": 0,
+       "n_independent_correct": 0,
+       "n_assisted_correct": 0,
+       "needs_review": false
+      }
+     },
+     "misconceptions": []
+    }
+   },
+   "reply": "(scripted reply)"
+  }
+ ],
+ "2 prerequisite-sensitive help": [
+  {
+   "student": "I can't see how to do this one, can you help?",
+   "course": "phys101",
+   "exercise_on_screen": "I-M1",
+   "status": "completed",
+   "model_calls": 1,
+   "events": {
+    "edu_extraction": {
+     "intents": {
+      "confused": true,
+      "explain": true
+     },
+     "ambiguous": [],
+     "committed": {
+      "observations": [],
+      "profile": []
+     }
+    },
+    "edu_plan": {
+     "action": "direct_explanation",
+     "hint_level": null,
+     "prerequisite": null,
+     "assess_item": "I-M1",
+     "reasons": [
+      "first_encounter_or_thin_evidence",
+      "check_after_explaining"
+     ],
+     "withhold_answer": true
+    },
+    "edu_state": {
+     "states": {
+      "phy.newton": {
+       "state": "struggling",
+       "confidence": "medium",
+       "n_eligible": 3,
+       "n_independent": 3,
+       "n_independent_correct": 0,
+       "n_assisted_correct": 0,
+       "needs_review": false
+      },
+      "phy.momentum": {
+       "state": "unassessed",
+       "confidence": "low",
+       "n_eligible": 0,
+       "n_independent": 0,
+       "n_independent_correct": 0,
+       "n_assisted_correct": 0,
+       "needs_review": false
+      }
+     },
+     "misconceptions": []
+    }
+   },
+   "reply": "(scripted reply)"
+  }
+ ],
+ "3 wrong answer": [
+  {
+   "student": "my answer is 96 m/s^2 because I multiplied the mass by the force",
+   "course": "phys101",
+   "exercise_on_screen": "P-N2",
+   "status": "completed",
+   "model_calls": 1,
+   "events": {
+    "edu_extraction": {
+     "intents": {},
+     "ambiguous": [],
+     "committed": {
+      "observations": [
+       "eo_96951d5d12da"
+      ],
+      "profile": []
+     }
+    },
+    "edu_assessment": {
+     "item": "P-N2",
+     "correct": false,
+     "assistance": "independent",
+     "candidate_misconception": null
+    },
+    "edu_plan": {
+     "action": "progressive_hint",
+     "hint_level": 1,
+     "prerequisite": null,
+     "assess_item": null,
+     "reasons": [
+      "procedural_error",
+      "proc.multiplied_instead_of_divided"
+     ],
+     "withhold_answer": true
+    },
+    "edu_state": {
+     "states": {
+      "phy.newton": {
+       "state": "insufficient_evidence",
+       "confidence": "low",
+       "n_eligible": 1,
+       "n_independent": 1,
+       "n_independent_correct": 0,
+       "n_assisted_correct": 0,
+       "needs_review": false
+      }
+     },
+     "misconceptions": []
+    }
+   },
+   "reply": "(scripted reply)"
+  }
+ ],
+ "4 hint only": [
+  {
+   "student": "Give me a hint only, please don't tell me the answer",
+   "course": "calc101",
+   "exercise_on_screen": "C-P1",
+   "status": "completed",
+   "model_calls": 2,
+   "events": {
+    "edu_extraction": {
+     "intents": {
+      "hint": true,
+      "answer_policy": "hint_only"
+     },
+     "ambiguous": [],
+     "committed": {
+      "observations": [],
+      "profile": [
+       "ep_06bd66f5acb5"
+      ]
+     }
+    },
+    "edu_plan": {
+     "action": "progressive_hint",
+     "hint_level": 1,
+     "prerequisite": null,
+     "assess_item": null,
+     "reasons": [
+      "hint_requested"
+     ],
+     "withhold_answer": true
+    },
+    "edu_state": {
+     "states": {
+      "calc.power_rule": {
+       "state": "unassessed",
+       "confidence": "low",
+       "n_eligible": 0,
+       "n_independent": 0,
+       "n_independent_correct": 0,
+       "n_assisted_correct": 0,
+       "needs_review": false
+      }
+     },
+     "misconceptions": []
+    }
+   },
+   "reply": "(scripted reply)"
+  }
+ ],
+ "5 assessment and progression": [
+  {
+   "student": "can I get a hint?",
+   "course": "calc101",
+   "exercise_on_screen": "C-P1",
+   "status": "completed",
+   "model_calls": 1,
+   "events": {
+    "edu_extraction": {
+     "intents": {
+      "hint": true
+     },
+     "ambiguous": [],
+     "committed": {
+      "observations": [],
+      "profile": []
+     }
+    },
+    "edu_plan": {
+     "action": "progressive_hint",
+     "hint_level": 1,
+     "prerequisite": null,
+     "assess_item": null,
+     "reasons": [
+      "hint_requested"
+     ],
+     "withhold_answer": true
+    },
+    "edu_state": {
+     "states": {
+      "calc.power_rule": {
+       "state": "unassessed",
+       "confidence": "low",
+       "n_eligible": 0,
+       "n_independent": 0,
+       "n_independent_correct": 0,
+       "n_assisted_correct": 0,
+       "needs_review": false
+      }
+     },
+     "misconceptions": []
+    }
+   },
+   "reply": "(scripted reply)"
+  },
+  {
+   "student": "I got 48",
+   "course": "calc101",
+   "exercise_on_screen": "C-P1",
+   "status": "completed",
+   "model_calls": 1,
+   "events": {
+    "edu_extraction": {
+     "intents": {},
+     "ambiguous": [],
+     "committed": {
+      "observations": [
+       "eo_51cc70fd53d2"
+      ],
+      "profile": []
+     }
+    },
+    "edu_assessment": {
+     "item": "C-P1",
+     "correct": true,
+     "assistance": "hinted",
+     "candidate_misconception": null
+    },
+    "edu_plan": {
+     "action": "independent_assessment",
+     "hint_level": null,
+     "prerequisite": null,
+     "assess_item": "C-P3",
+     "reasons": [
+      "correct_with_assistance",
+      "assisted_success_is_not_mastery"
+     ],
+     "withhold_answer": true
+    },
+    "edu_state": {
+     "states": {
+      "calc.power_rule": {
+       "state": "insufficient_evidence",
+       "confidence": "low",
+       "n_eligible": 1,
+       "n_independent": 0,
+       "n_independent_correct": 0,
+       "n_assisted_correct": 1,
+       "needs_review": false
+      }
+     },
+     "misconceptions": []
+    }
+   },
+   "reply": "(scripted reply)"
+  },
+  {
+   "student": "another one please",
+   "course": "calc101",
+   "exercise_on_screen": null,
+   "status": "completed",
+   "model_calls": 1,
+   "events": {
+    "edu_extraction": {
+     "intents": {
+      "next_question": true
+     },
+     "ambiguous": [],
+     "committed": {
+      "observations": [],
+      "profile": []
+     }
+    },
+    "edu_plan": {
+     "action": "independent_assessment",
+     "hint_level": null,
+     "prerequisite": null,
+     "assess_item": "C-P1",
+     "reasons": [
+      "learner_requested_another_item"
+     ],
+     "withhold_answer": true
+    },
+    "edu_state": {
+     "states": {
+      "calc.power_rule": {
+       "state": "insufficient_evidence",
+       "confidence": "low",
+       "n_eligible": 1,
+       "n_independent": 0,
+       "n_independent_correct": 0,
+       "n_assisted_correct": 1,
+       "needs_review": false
+      }
+     },
+     "misconceptions": []
+    }
+   },
+   "reply": "(scripted reply)"
+  }
+ ],
+ "6 switching course": [
+  {
+   "student": "in calculus I like analogies from everyday life",
+   "course": "calc101",
+   "exercise_on_screen": null,
+   "status": "completed",
+   "model_calls": 1,
+   "events": {
+    "edu_extraction": {
+     "intents": {},
+     "ambiguous": [],
+     "committed": {
+      "observations": [],
+      "profile": [
+       "ep_292ce3b691cf"
+      ]
+     }
+    },
+    "edu_plan": {
+     "action": "direct_explanation",
+     "hint_level": null,
+     "prerequisite": null,
+     "assess_item": "C-P1",
+     "reasons": [
+      "first_encounter_or_thin_evidence",
+      "check_after_explaining"
+     ],
+     "withhold_answer": true
+    },
+    "edu_state": {
+     "states": {
+      "calc.power_rule": {
+       "state": "unassessed",
+       "confidence": "low",
+       "n_eligible": 0,
+       "n_independent": 0,
+       "n_independent_correct": 0,
+       "n_assisted_correct": 0,
+       "needs_review": false
+      }
+     },
+     "misconceptions": []
+    }
+   },
+   "reply": "(scripted reply)"
+  },
+  {
+   "student": "could you help me with this exercise?",
+   "course": "phys101",
+   "exercise_on_screen": "P-N2",
+   "status": "completed",
+   "model_calls": 1,
+   "events": {
+    "edu_extraction": {
+     "intents": {},
+     "ambiguous": [],
+     "committed": {
+      "observations": [],
+      "profile": []
+     }
+    },
+    "edu_plan": {
+     "action": "direct_explanation",
+     "hint_level": null,
+     "prerequisite": null,
+     "assess_item": "I-N1",
+     "reasons": [
+      "first_encounter_or_thin_evidence",
+      "check_after_explaining"
+     ],
+     "withhold_answer": true
+    },
+    "edu_state": {
+     "states": {
+      "phy.newton": {
+       "state": "unassessed",
+       "confidence": "low",
+       "n_eligible": 0,
+       "n_independent": 0,
+       "n_independent_correct": 0,
+       "n_assisted_correct": 0,
+       "needs_review": false
+      }
+     },
+     "misconceptions": []
+    }
+   },
+   "reply": "(scripted reply)"
+  },
+  {
+   "student": "could you help me with this exercise?",
+   "course": "calc101",
+   "exercise_on_screen": "C-P1",
+   "status": "completed",
+   "model_calls": 1,
+   "events": {
+    "edu_extraction": {
+     "intents": {},
+     "ambiguous": [],
+     "committed": {
+      "observations": [],
+      "profile": []
+     }
+    },
+    "edu_plan": {
+     "action": "direct_explanation",
+     "hint_level": null,
+     "prerequisite": null,
+     "assess_item": "C-P1",
+     "reasons": [
+      "first_encounter_or_thin_evidence",
+      "check_after_explaining"
+     ],
+     "withhold_answer": true
+    },
+    "edu_state": {
+     "states": {
+      "calc.power_rule": {
+       "state": "unassessed",
+       "confidence": "low",
+       "n_eligible": 0,
+       "n_independent": 0,
+       "n_independent_correct": 0,
+       "n_assisted_correct": 0,
+       "needs_review": false
+      }
+     },
+     "misconceptions": []
+    }
+   },
+   "reply": "(scripted reply)"
+  }
+ ]
+}

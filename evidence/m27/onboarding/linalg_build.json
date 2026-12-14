@@ -1,0 +1,17 @@
+{
+ "problems": [],
+ "concepts": 6,
+ "edges": 5,
+ "exercises": 12,
+ "machine_seconds": 0.7,
+ "manual": {
+  "concepts_written": 6,
+  "candidates_used": 6,
+  "candidates_discarded": 9,
+  "edges_written_by_hand": 5,
+  "edges_that_were_suggested": 1,
+  "exercises_written": 12,
+  "hints_written": 36
+ },
+ "package_sha256": "750b3b9d955e57c9"
+}

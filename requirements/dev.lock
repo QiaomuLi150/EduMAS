@@ -1,0 +1,15 @@
+-r runtime.lock
+fsspec==2026.9.0
+hf-xet==1.8.0
+huggingface_hub==2.5.0
+iniconfig==2.3.1
+pandas==3.1.1
+pluggy==1.7.0
+pyarrow==26.0.1
+Pygments==2.21.0
+pytest==9.2.0
+python-dateutil==4.0.0
+PyYAML==6.0.4
+ruff==0.17.6
+tqdm==4.70.1
+tzdata==2026.6

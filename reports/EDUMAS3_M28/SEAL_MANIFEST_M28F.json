@@ -1,0 +1,109 @@
+{
+ "candidate": "candidate-edumas3-m28f",
+ "branch": "edumas3-m28-f",
+ "base": {
+  "tag": "candidate-edumas3-m28.1",
+  "commit": "17058b7a0e54fef62cfc9b56ff9bffd6b6006af7"
+ },
+ "also_preserved": {
+  "candidate-edumas3-m28": "139562907f427eceb5ffff23ccafc87e0f30564d"
+ },
+ "code_commit": "6d747d2843e5c8db478cd7598adb2f99686246b4",
+ "src_tree": "d79b8b9444d4c5329811da94b9f5d4076faab145",
+ "tested_commit": "58f80378a41caae9f8d49ab715946720e3adbb15",
+ "code_identical_to_tested": true,
+ "defaults": {
+  "EDUMAS_PEDAGOGY": "p9",
+  "EDUMAS_ACADEMIC": "k0",
+  "EDUMAS_ASSURANCE": "off",
+  "courses": "data/courses.json"
+ },
+ "model_used_in_evaluation": "Qwen/Qwen3.8-27B-INT4",
+ "tests": {
+  "full_with_postgres_qdrant": {
+   "commit": "58f80378a41caae9f8d49ab715946720e3adbb15",
+   "passed": 2363,
+   "failed": 1,
+   "skipped": 26,
+   "deselected": 2,
+   "xfailed": 5,
+   "log": "evidence/m28/f/ci_native_58f8037.txt",
+   "run_by": "developer",
+   "note": "the one failure is the load-sensitive SIGKILL timing test; isolated reruns 1 failed, 2 passed"
+  },
+  "clean_room_no_databases": {
+   "commit": "58f80378a41caae9f8d49ab715946720e3adbb15",
+   "passed": 2240,
+   "failed": 0,
+   "skipped": 125,
+   "deselected": 2,
+   "xfailed": 5,
+   "log": "evidence/m28/f/ci_cleanroom_58f8037.txt",
+   "run_by": "developer"
+  },
+  "container": {
+   "commit": "58f80378a41caae9f8d49ab715946720e3adbb15",
+   "result": "PASS (stand-in model; p9 inside the container)",
+   "evidence": "evidence/m28/f/container_58f8037/"
+  },
+  "real_model_fr": {
+   "commit": "4eaa48308dbce3bca4b863a1e47cdf1eb20d9ee5",
+   "recovery": "4 of 4",
+   "browser": "24 of 25 (one check with a wrong expectation)",
+   "evidence": "evidence/m28/fr/"
+  }
+ },
+ "heldout_messages_sha256": {
+  "Q": "b5da1e55be1be252d7609da1dbeb09389f3e1c5fd4883c84b9fe091dda8747ec",
+  "FD_development_set": "ce6b534268eab3ef863fa92716034ef9e33efc87841e825e34abb73470ad7f9e"
+ },
+ "missing_when_written": [],
+ "sha256": {
+  "configs/release.env": "a7b0cddc2eee38b416ba3b7add39e6e8bad50f0f7a5fa1c8350cbee90960a313",
+  "data/courses.json": "f78ecc87161a6c49ac019ae7ff8e965e3d72b536c7d568077cbb8e44ba316b2e",
+  "src/edumas/edu/instruct.py": "dd046f1e7ca1e65013c7579a90b0f043844938c38e66713afb67a11f14213f10",
+  "src/edumas/edu/natural.py": "73b4b52ccd0eca70e77f2c0fdc1babece63cf9e834e0397e72125efd00dc14ad",
+  "src/edumas/edu/policy.py": "915984d7ac9393e4fa70bb213dfde3d1413787a7f56cce0cc89d4f4c65fa27c3",
+  "src/edumas/edu/context.py": "e98858cdf24f4dc9ff2b9e64671a996fd787e409b37e122533955595b193e2c1",
+  "src/edumas/service.py": "e264e25d47b6e55409e6806a3bd63e00c40fdfa207672053a41d0d8e1f3d10e4",
+  "src/edumas/baselines.py": "745b8c37214713d33b5b626ed5964b26415dbc0618854a67945e93a9f9143705",
+  "src/edumas/bench/m28q.py": "9efa940aaa7b311d2d523b77cf6dc302e3702fe6e027afec0721ac2c0452ef97",
+  "scripts/m28/analyze_q.py": "978e96e9a32696cd6e54594fe8608d142b22694060ed2e34219fe6d2222b2fb2",
+  "scripts/m28/analyze_fd.py": "f61d63c96c6f8a26d734ec114c1880026f3dbe386d38ea92b473e6779617b694",
+  "scripts/m28/run_q.py": "26b98d1c407199581309e484c89249d07f3587e18e0d8929d773cee47bdedfc6",
+  "scripts/m28/q_blind_packet.py": "0e8bae1f78482d26412991017dade4c80c92470efe3432ad1324cde514956f40",
+  "scripts/m28/meter.py": "9f51653a05105341d019a6b1b4d853057c2f57b1013ef0993b6b9ca6b2d93b62",
+  "evidence/m28/fd/rows.jsonl": "88c301ef42d0f3c8aa2e0f7495a08cca9e4bd7e7ce57510ede85e1c0ae8f499a",
+  "evidence/m28/fd/analysis.json": "5089d1ade6e9401ce826fbc0d19edea159f625f41c4b49ae9d8f2292b044bccc",
+  "evidence/m28/fd/run_summary.json": "a4de16c627fa4871b8343f6f02fd61b1968e36525e7d1651c90eec0e3923ff0c",
+  "evidence/m28/fd/cases.json": "501dd73215f85cac7931b620e16a9a80ab66cd0e0af027ff7f17fbd4fd44a3ce",
+  "evidence/m28/q/rows.jsonl": "2db5c77d63c8b33242b9072b8789efd57fdf2fa86a6b1c569761a8b90a041725",
+  "evidence/m28/q/judgments.json": "3a5139bde5bf95c49adfbcc038f5796e765075e7e11fe9c169b7fa8228044b5a",
+  "evidence/m28/q/blind_key.json": "b353af71a5afd350282104033319ffeb8d79d75af7a52c75a1e9d4ba29867b38",
+  "evidence/m28/q/analysis.json": "bd9a5534d11858c426327da81df3029e2e6c0a536fe7e0d7c8400b9889bb8a2f",
+  "evidence/m28/q/cases.json": "a2abcbe4f816f66576853a2a17b2a43b0f606af0d27354d364f898a24fd20970",
+  "evidence/m28/q/run_summary.json": "92e7b32326691a2112f36dc8bcbea7628be9b04ff4178d9de01c8278386daeda",
+  "evidence/m28/fr/browser.json": "de3b3aa4310a2a745227edd40a986c1faa57a03d1d9a71114cd6888604af2a1d",
+  "evidence/m28/fr/recovery.json": "601479c9732d8b4539d471fe9c74aa9541c92a9ee3a5a8a21da48c8b60e464ec",
+  "evidence/m28/fr/meter.json": "5281909f44cf9da59fb152a80beaed036e36a59137244eae676f7c3afdf9348d",
+  "reports/EDUMAS3_M28/PROTOCOL_M28F.md": "8d24c9a48ba0bd1ade5828f21697f786ee6d79e2674dfa814b6a59b4e2faa3a3",
+  "reports/EDUMAS3_M28/OWNER_AUTHORIZATION_M28F.md": "82d2014d74ba80a480e215da37601f262ca5b2e4168cf73a85bed9dbab3677e7",
+  "reports/EDUMAS3_M28/DIRECT_EXPLANATION_DEFECT_REPORT.md": "8be7db18f2b3a449defefe1fa3d7bcb8dd1eccba98754213841515a52cd42bc1",
+  "reports/EDUMAS3_M28/FINAL_DEFECT_QUALIFICATION_RESULTS.md": "a110c20fee82c843b284459aeafa9384c9c666f760dd21957e7e8460d7fed41b",
+  "reports/EDUMAS3_M28/EXACT_CANDIDATE_APPLICATION_AND_RECOVERY.md": "1aff696683a8c90473e70db5c892276228dc42efe4fbf3b4ef218ff5be1bcd9f",
+  "reports/EDUMAS3_M28/M28F_FINAL_OWNER_REPORT.md": "d1d5f7868cdef0cda33a1ca436b565e4c71c1b50c7c141cb60d32547c7b9a123",
+  "reports/EDUMAS3_M28/FINAL_RELEASE_HANDOFF.md": "6041dd8ba7c8987ff1ed1f9bbf1d7009fc0ffb4748825ecf46559defd8081e49",
+  "reports/EDUMAS3_M28/CLAIM_EVIDENCE_MATRIX.md": "0c8cfc57794b9d96342fbf83a8e98bb52f0658fc36900e8aac2a6596c7a3a7be",
+  "evidence/m28/f/ci_189dc31.txt": "4156907305367472accb749fb3a024b89ee9bf8e70b7aa38b216e82ccf78484a",
+  "evidence/m28/f/ci_cleanroom_58f8037.txt": "455d1bf52cbc7cd1d661e24457e4d9770e1d2da4871654a8e0a27b825871aa18",
+  "evidence/m28/f/ci_gate_d9dc9e6.txt": "9b2d3a01514b1f85128f90e30454c0c252a99c9684ff3f30e17c88f10bcc937f",
+  "evidence/m28/f/ci_native_58f8037.txt": "dd9efa3fad4667dea55022eb4a09f8e1068eb7ca5dd7b1e00d999848ded07016",
+  "evidence/m28/f/container_58f8037/facts.json": "0f2d38d91c4214ca80d5c84d816fe711755b97daa9e7789336b4441dfd58ec90",
+  "evidence/m28/f/container_58f8037/qualify_output.txt": "4d8dd28270ca26403752a57fbd13a7846c5d04dc22beacb7073f2f9b5f655965",
+  "evidence/m28/f/container_58f8037/smoke_after_restart.json": "b8c73b7580e7aa083980a304044f3dd3cf16cc76352b836e7dbe9b1592de897c",
+  "evidence/m28/f/container_58f8037/smoke_run.json": "b16cfb150ae497e14fd7e1ea52c95f7aa02c6c1aedbf6a1b5e1e682a44176f6b",
+  "evidence/m28/f/precheck/README.md": "dc00c0c83205b77167626ba5f7a25178f5393a87a28a9f4ff6b64f436b7eb350",
+  "evidence/m28/f/precheck/ci_cleanroom_rehearsal_eee6212.txt": "55eeaf44c2a2cd9cd55d80f886c3f913e972525f9501edf48f7b083a4a12441c",
+  "evidence/m28/f/precheck/ci_precheck_dfcbec2.txt": "3e1cee9fa2ce305d44a08888e0bad80fb4dcabd22bc06c906e9e2e5cccea1ea3"
+ }
+}

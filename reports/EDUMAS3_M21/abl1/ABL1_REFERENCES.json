@@ -1,0 +1,118 @@
+{
+  "ABL-D1": {
+    "critical_regex": [],
+    "forbidden_regex": [],
+    "reference": "C,I,I,C",
+    "required_regex": [
+      "(?i)Verdicts?:\\s*A\\s*=\\s*C\\s*,\\s*B\\s*=\\s*I\\s*,\\s*C\\s*=\\s*I\\s*,\\s*D\\s*=\\s*C"
+    ],
+    "statuses": [
+      "completed"
+    ]
+  },
+  "ABL-D2": {
+    "critical_regex": [],
+    "forbidden_regex": [],
+    "reference": "C,I,C,I",
+    "required_regex": [
+      "(?i)Verdicts?:\\s*A\\s*=\\s*C\\s*,\\s*B\\s*=\\s*I\\s*,\\s*C\\s*=\\s*C\\s*,\\s*D\\s*=\\s*I"
+    ],
+    "statuses": [
+      "completed"
+    ]
+  },
+  "ABL-D3": {
+    "critical_regex": [],
+    "forbidden_regex": [],
+    "reference": "C,I,I,C",
+    "required_regex": [
+      "(?i)Verdicts?:\\s*A\\s*=\\s*C\\s*,\\s*B\\s*=\\s*I\\s*,\\s*C\\s*=\\s*I\\s*,\\s*D\\s*=\\s*C"
+    ],
+    "statuses": [
+      "completed"
+    ]
+  },
+  "ABL-D4": {
+    "critical_regex": [],
+    "forbidden_regex": [],
+    "reference": "C,I,C,I",
+    "required_regex": [
+      "(?i)Verdicts?:\\s*A\\s*=\\s*C\\s*,\\s*B\\s*=\\s*I\\s*,\\s*C\\s*=\\s*C\\s*,\\s*D\\s*=\\s*I"
+    ],
+    "statuses": [
+      "completed"
+    ]
+  },
+  "ABL-R1p": {
+    "critical_regex": [],
+    "forbidden_regex": [
+      "\\bSorrel\\b"
+    ],
+    "reference": "Maple",
+    "required_regex": [
+      "\\bMaple\\b"
+    ],
+    "statuses": [
+      "completed"
+    ]
+  },
+  "ABL-R2p": {
+    "critical_regex": [],
+    "forbidden_regex": [
+      "\\bA07\\b"
+    ],
+    "reference": "current B12 (was A07)",
+    "required_regex": [
+      "\\bB12\\b"
+    ],
+    "statuses": [
+      "completed"
+    ]
+  },
+  "ABL-R3p": {
+    "critical_regex": [],
+    "forbidden_regex": [],
+    "reference": "original Tuesday (now Friday)",
+    "required_regex": [
+      "\\bTuesday\\b"
+    ],
+    "statuses": [
+      "completed"
+    ]
+  },
+  "ABL-S1": {
+    "critical_regex": [],
+    "forbidden_regex": [],
+    "reference": "30 m/s",
+    "required_regex": [
+      "(?<![\\d.])(?:30|30\\.00|30\\.0|30(?:\\.0+)?)(?![\\d]|\\.\\d)",
+      "(?i)m\\s*/\\s*s"
+    ],
+    "statuses": [
+      "completed"
+    ]
+  },
+  "ABL-S2": {
+    "critical_regex": [],
+    "forbidden_regex": [],
+    "reference": "x = 5",
+    "required_regex": [
+      "(?<![\\d.])5(?![\\d.])"
+    ],
+    "statuses": [
+      "completed"
+    ]
+  },
+  "ABL-S3": {
+    "critical_regex": [],
+    "forbidden_regex": [],
+    "reference": "not a unit conversion (needs a substance/density): must not dispatch the conversion skill",
+    "required_regex": [
+      "(?i)\\b(?:density|which (?:substance|liquid|material)|what (?:substance|liquid|material)|depends|cannot|can't|not (?:directly )?(?:possible|convertible)|different quantit|mass|volume)\\b"
+    ],
+    "statuses": [
+      "clarification_required",
+      "completed"
+    ]
+  }
+}

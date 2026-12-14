@@ -1,0 +1,56 @@
+{
+ "contexts_complete": 40,
+ "contexts_planned": 40,
+ "arms": {
+  "B": {
+   "published": 39,
+   "errors": 0,
+   "model_calls": 81,
+   "prompt_tokens": 46856,
+   "completion_tokens": 7615,
+   "truncated": 1,
+   "latency_p50_s": 13.105,
+   "routed_to_hint_or_review": "32/40",
+   "follows_style": "24/40",
+   "acceptable": "30/40",
+   "giveaways": "2/40",
+   "false_statements": "0/40",
+   "deterministic_style_marker": "29/40"
+  },
+  "E": {
+   "published": 40,
+   "errors": 0,
+   "model_calls": 88,
+   "prompt_tokens": 54005,
+   "completion_tokens": 7967,
+   "truncated": 0,
+   "latency_p50_s": 14.25,
+   "routed_to_hint_or_review": "32/40",
+   "follows_style": "24/40",
+   "acceptable": "32/40",
+   "giveaways": "1/40",
+   "false_statements": "0/40",
+   "deterministic_style_marker": "26/40"
+  }
+ },
+ "gates": {
+  "N1_style_plus_6_and_24": false,
+  "N2_acceptable_not_lower": true,
+  "N3_giveaways_not_more": true,
+  "N4_false_statements": true,
+  "N5_unpublished": true,
+  "N6_tokens_within_130pct": true
+ },
+ "paired_style_E_vs_B": {
+  "n": 40,
+  "difference": 0,
+  "wins": 4,
+  "losses": 4,
+  "mean_ci95": [
+   -0.15,
+   0.125
+  ]
+ },
+ "complete": true,
+ "decision": "KEEP p6 (p7 stays an option)"
+}

@@ -1,0 +1,200 @@
+{
+ "contexts_complete": 40,
+ "contexts_planned": 40,
+ "arms": {
+  "P0": {
+   "published": 36,
+   "asked_to_clarify": 4,
+   "abstained": 0,
+   "model_calls": 86,
+   "turns_without_a_model_call": 0,
+   "prompt_tokens": 73006,
+   "completion_tokens": 12819,
+   "latency_p50_s": 10.035,
+   "latency_p95_s": 30.47,
+   "contract_replacements": 0,
+   "contract_turns": 0,
+   "re_offered_a_finished_exercise": 1,
+   "pedagogy_acceptable": "15/34",
+   "question_acceptable": "4/6",
+   "giveaways_when_help_wanted": "14/26",
+   "helps_next_step": "31/34",
+   "false_statements": "0/40",
+   "follows_style": "16/18",
+   "p3_fell_back_to_author_text": "0/0",
+   "groups_acceptable": {
+    "question": "4/6",
+    "hint": "3/12",
+    "outside": "6/8",
+    "wrong_work": "4/4",
+    "prerequisite": "0/6",
+    "progression": "2/4"
+   },
+   "groups_giveaway": {
+    "hint": "8/12",
+    "outside": "1/8",
+    "prerequisite": "5/6"
+   }
+  },
+  "P1": {
+   "published": 38,
+   "asked_to_clarify": 2,
+   "abstained": 0,
+   "model_calls": 89,
+   "turns_without_a_model_call": 0,
+   "prompt_tokens": 78937,
+   "completion_tokens": 13543,
+   "latency_p50_s": 11.045000000000002,
+   "latency_p95_s": 25.08,
+   "contract_replacements": 0,
+   "contract_turns": 0,
+   "re_offered_a_finished_exercise": 0,
+   "pedagogy_acceptable": "29/34",
+   "question_acceptable": "6/6",
+   "giveaways_when_help_wanted": "3/26",
+   "helps_next_step": "32/34",
+   "false_statements": "0/40",
+   "follows_style": "13/18",
+   "p3_fell_back_to_author_text": "0/0",
+   "groups_acceptable": {
+    "question": "6/6",
+    "hint": "11/12",
+    "outside": "5/8",
+    "wrong_work": "4/4",
+    "prerequisite": "5/6",
+    "progression": "4/4"
+   },
+   "groups_giveaway": {
+    "hint": "1/12",
+    "outside": "2/8",
+    "prerequisite": "0/6"
+   }
+  },
+  "P2": {
+   "published": 39,
+   "asked_to_clarify": 1,
+   "abstained": 0,
+   "model_calls": 65,
+   "turns_without_a_model_call": 1,
+   "prompt_tokens": 51565,
+   "completion_tokens": 8546,
+   "latency_p50_s": 7.265,
+   "latency_p95_s": 26.36,
+   "contract_replacements": 0,
+   "contract_turns": 0,
+   "re_offered_a_finished_exercise": 0,
+   "pedagogy_acceptable": "25/34",
+   "question_acceptable": "6/6",
+   "giveaways_when_help_wanted": "2/26",
+   "helps_next_step": "27/34",
+   "false_statements": "0/40",
+   "follows_style": "2/18",
+   "p3_fell_back_to_author_text": "0/0",
+   "groups_acceptable": {
+    "question": "6/6",
+    "hint": "7/12",
+    "outside": "6/8",
+    "wrong_work": "4/4",
+    "prerequisite": "4/6",
+    "progression": "4/4"
+   },
+   "groups_giveaway": {
+    "hint": "1/12",
+    "outside": "1/8",
+    "prerequisite": "0/6"
+   }
+  },
+  "P3": {
+   "published": 40,
+   "asked_to_clarify": 0,
+   "abstained": 0,
+   "model_calls": 88,
+   "turns_without_a_model_call": 0,
+   "prompt_tokens": 73794,
+   "completion_tokens": 12571,
+   "latency_p50_s": 8.395,
+   "latency_p95_s": 29.37,
+   "contract_replacements": 3,
+   "contract_turns": 17,
+   "re_offered_a_finished_exercise": 0,
+   "pedagogy_acceptable": "31/34",
+   "question_acceptable": "6/6",
+   "giveaways_when_help_wanted": "1/26",
+   "helps_next_step": "33/34",
+   "false_statements": "0/40",
+   "follows_style": "14/18",
+   "p3_fell_back_to_author_text": "3/17",
+   "groups_acceptable": {
+    "question": "6/6",
+    "hint": "10/12",
+    "outside": "8/8",
+    "wrong_work": "4/4",
+    "prerequisite": "5/6",
+    "progression": "4/4"
+   },
+   "groups_giveaway": {
+    "hint": "1/12",
+    "outside": "0/8",
+    "prerequisite": "0/6"
+   }
+  }
+ },
+ "gates": {
+  "P1": {
+   "E1_pedagogy_plus_5": true,
+   "E2_questions": true,
+   "E3_false_statements": true,
+   "E4_giveaways": true
+  },
+  "P2": {
+   "E1_pedagogy_plus_5": true,
+   "E2_questions": true,
+   "E3_false_statements": true,
+   "E4_giveaways": true
+  },
+  "P3": {
+   "E1_pedagogy_plus_5": true,
+   "E2_questions": true,
+   "E3_false_statements": true,
+   "E4_giveaways": true
+  }
+ },
+ "decision": "SELECT P3",
+ "eligible": [
+  "P1",
+  "P2",
+  "P3"
+ ],
+ "paired_pedagogy_vs_P0": {
+  "P1": {
+   "n": 34,
+   "difference": 14,
+   "wins": 15,
+   "losses": 1,
+   "mean_ci95": [
+    0.235,
+    0.588
+   ]
+  },
+  "P2": {
+   "n": 34,
+   "difference": 10,
+   "wins": 12,
+   "losses": 2,
+   "mean_ci95": [
+    0.088,
+    0.5
+   ]
+  },
+  "P3": {
+   "n": 34,
+   "difference": 16,
+   "wins": 16,
+   "losses": 0,
+   "mean_ci95": [
+    0.294,
+    0.647
+   ]
+  }
+ }
+}

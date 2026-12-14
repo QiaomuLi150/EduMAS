@@ -1,0 +1,94 @@
+{
+  "accounting": {
+    "admission_gate": "PASS",
+    "admitted_token_commitments": 30396,
+    "campaign_attempts_equal_journal": true,
+    "campaign_includes_maintenance": true,
+    "campaign_reserved_attempts_open": 0,
+    "campaign_used_attempts": 20,
+    "campaign_used_embeddings": 0,
+    "campaign_used_tokens": 15733,
+    "capture_encoder": 0,
+    "capture_equals_journal": true,
+    "capture_generation": 20,
+    "capture_never_exceeds_journal": true,
+    "encoder_input_commit_max_single": 0,
+    "encoder_input_commit_total": 0,
+    "invariant_ok": true,
+    "journal_encoder_in_terminal_receipts": 0,
+    "journal_encoder_maintenance_after_terminal": 0,
+    "journal_encoder_total": 0,
+    "journal_generation": 20,
+    "known_local_cap_denials": 0,
+    "offers": 4,
+    "unsent_journal_rows_retained": {
+      "encoder": 0,
+      "generation": 0
+    },
+    "within_ceilings": true
+  },
+  "campaign": {
+    "campaign": {
+      "active_slots": 0,
+      "admission_gate": "PASS",
+      "campaign_id": "d2_f566f42a6c",
+      "candidate_id": "8b47daabe428877ecf4b514564cab3c642075c23",
+      "invariant_ok": true,
+      "max_attempts": 32,
+      "max_concurrent": 1,
+      "max_embeddings": 0,
+      "max_tokens": 48000,
+      "overrun": {
+        "attempts": 0,
+        "tokens": 0
+      },
+      "reserved_attempts": 0,
+      "reserved_embeddings": 0,
+      "reserved_tokens": 0,
+      "turn_max_attempts": 8,
+      "turn_max_tokens": 12000,
+      "used_attempts": 20,
+      "used_embeddings": 0,
+      "used_tokens": 15733
+    },
+    "close_out": {
+      "consumed": {
+        "attempts": 20,
+        "embeddings": 0,
+        "tokens": 15733
+      },
+      "invariant_ok": true,
+      "kept_open": 0,
+      "latest_expiry": null,
+      "released_unused": 0,
+      "still_reserved": {
+        "attempts": 0,
+        "embeddings": 0,
+        "tokens": 0
+      },
+      "ttl_s": 21600.0
+    },
+    "offer_status_counts": {
+      "done": 4
+    },
+    "stop_reason": null
+  },
+  "checks": {
+    "all_receipts_and_joins": true,
+    "all_settled": true,
+    "exact_offer_order": true,
+    "no_campaign_stop": true,
+    "operation_capture_matches": true,
+    "provider_completions": true,
+    "serial": true,
+    "within_ceiling": true,
+    "zero_encoder_dispatch": true
+  },
+  "grades_are_scripted_controls": false,
+  "gross_attempts": 20,
+  "gross_token_commitments": 30396,
+  "mode": "live",
+  "packet_sha256": "df1dbd237156aaadcd5309f1c0b4135026cd7c12b5a143e4b2f81b6f5c281121",
+  "peak": 1,
+  "verdict": "PASS"
+}

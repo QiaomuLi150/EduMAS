@@ -1,0 +1,22 @@
+{
+ "files": {
+  "m15a/PILOT_LOCATORS.json": {
+   "sha256": "24d06c92d6391ca375e6af7ba6431456bd0790c163ce3100298fa8c9bc1587dd",
+   "source": "codex_assurance/reports/m15a/PILOT_LOCATORS.json"
+  },
+  "m15a/PILOT_LONGITUDINAL.json": {
+   "sha256": "4edf77ef25eac4ca156935601e02199c23e1607f7e2c80ab249805e89b06afa0",
+   "source": "codex_assurance/reports/m15a/PILOT_LONGITUDINAL.json"
+  },
+  "m15a2/OPERATIONAL_BATCH.json": {
+   "sha256": "81734e2fe3815a6b55be480332a2d9213773330edabb67a03d2bcce502fe383d",
+   "source": "codex_assurance/reports/m15a2/OPERATIONAL_BATCH.json"
+  }
+ },
+ "provenance": {
+  "bound_at": "2026-12-04 (M17-A)",
+  "content": "public dataset locators + synthetic longitudinal DEV pilot + operational batch ids; no protected labels",
+  "source_workspace": "codex_assurance/reports (Codex M15-A / M15-A.2)"
+ },
+ "purpose": "Explicitly bound copies of Codex-produced DEV fixtures (untracked in codex_assurance/reports/) that in-tree tests and dry-run scripts read. A checkout without the Codex workspace uses these copies; when the original is present it MUST be byte-identical (enforced at import)."
+}

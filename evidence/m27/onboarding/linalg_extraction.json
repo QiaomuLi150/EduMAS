@@ -1,0 +1,216 @@
+{
+ "candidates": 17,
+ "matching_a_reference_concept": 14,
+ "concept_precision": 0.824,
+ "reference_concepts": 8,
+ "reference_concepts_found": 6,
+ "concept_recall": 0.75,
+ "missed": [
+  "independence",
+  "vectors"
+ ],
+ "suggested_edges_between_reference_concepts": 4,
+ "correct_edges": 2,
+ "edge_precision": 0.5,
+ "edge_recall": 0.25,
+ "machine_seconds": 0.0,
+ "candidate_list": [
+  {
+   "key": "gr1_gauss_s_method",
+   "name": "Gauss's Method",
+   "chapter": "Solving linear systems"
+  },
+  {
+   "key": "gr1_describing_the_solution_set",
+   "name": "Describing the Solution Set",
+   "chapter": "Solving linear systems"
+  },
+  {
+   "key": "gr1_general_particular_homogeneous_general_particular_homoge",
+   "name": "General = Particular + Homogeneous General=Particular+Homogeneous",
+   "chapter": "Solving linear systems"
+  },
+  {
+   "key": "gr1_comparing_set_descriptions",
+   "name": "Comparing Set Descriptions",
+   "chapter": "Solving linear systems"
+  },
+  {
+   "key": "gr2_linear_geometry",
+   "name": "Linear Geometry",
+   "chapter": "Linear geometry"
+  },
+  {
+   "key": "vs1_vector_spaces_definition_and_examples",
+   "name": "Vector spaces: Definition and Examples",
+   "chapter": "Vector spaces"
+  },
+  {
+   "key": "vs1_subspaces_and_spanning_sets",
+   "name": "Subspaces and Spanning Sets",
+   "chapter": "Vector spaces"
+  },
+  {
+   "key": "vs2_linear_independence_definition_and_examples",
+   "name": "Linear independence: Definition and Examples",
+   "chapter": "Linear independence"
+  },
+  {
+   "key": "map3_representing_linear_maps_with_matrices",
+   "name": "Representing Linear Maps with Matrices",
+   "chapter": "Computing linear maps"
+  },
+  {
+   "key": "map3_any_matrix_represents_a_linear_map",
+   "name": "Any Matrix Represents a Linear Map",
+   "chapter": "Computing linear maps"
+  },
+  {
+   "key": "map4_sums_and_scalar_products",
+   "name": "Sums and Scalar Products",
+   "chapter": "Matrix operations"
+  },
+  {
+   "key": "map4_matrix_multiplication",
+   "name": "Matrix Multiplication",
+   "chapter": "Matrix operations"
+  },
+  {
+   "key": "map4_mechanics_of_matrix_multiplication",
+   "name": "Mechanics of Matrix Multiplication",
+   "chapter": "Matrix operations"
+  },
+  {
+   "key": "map4_inverses",
+   "name": "Inverses",
+   "chapter": "Matrix operations"
+  },
+  {
+   "key": "det1_def_inition",
+   "name": "Def inition",
+   "chapter": "Determinants"
+  },
+  {
+   "key": "det1_properties_of_determinants",
+   "name": "Properties of Determinants",
+   "chapter": "Determinants"
+  },
+  {
+   "key": "det1_the_permutation_expansion",
+   "name": "The Permutation Expansion",
+   "chapter": "Determinants"
+  }
+ ],
+ "edges": [
+  {
+   "from": "map3_representing_linear_maps_with_matrices",
+   "to": "vs1_vector_spaces_definition_and_examples",
+   "support": 1.0
+  },
+  {
+   "from": "map3_representing_linear_maps_with_matrices",
+   "to": "vs1_subspaces_and_spanning_sets",
+   "support": 1.0
+  },
+  {
+   "from": "map4_sums_and_scalar_products",
+   "to": "map3_representing_linear_maps_with_matrices",
+   "support": 1.0
+  },
+  {
+   "from": "map4_sums_and_scalar_products",
+   "to": "map3_any_matrix_represents_a_linear_map",
+   "support": 1.0
+  },
+  {
+   "from": "map4_matrix_multiplication",
+   "to": "map3_any_matrix_represents_a_linear_map",
+   "support": 1.0
+  },
+  {
+   "from": "map4_matrix_multiplication",
+   "to": "map4_sums_and_scalar_products",
+   "support": 1.0
+  },
+  {
+   "from": "map4_mechanics_of_matrix_multiplication",
+   "to": "map3_any_matrix_represents_a_linear_map",
+   "support": 1.0
+  },
+  {
+   "from": "map4_mechanics_of_matrix_multiplication",
+   "to": "map4_sums_and_scalar_products",
+   "support": 1.0
+  },
+  {
+   "from": "vs2_linear_independence_definition_and_examples",
+   "to": "vs1_vector_spaces_definition_and_examples",
+   "support": 0.88
+  },
+  {
+   "from": "vs2_linear_independence_definition_and_examples",
+   "to": "vs1_subspaces_and_spanning_sets",
+   "support": 0.88
+  },
+  {
+   "from": "map4_inverses",
+   "to": "map3_any_matrix_represents_a_linear_map",
+   "support": 0.88
+  },
+  {
+   "from": "map4_inverses",
+   "to": "map4_sums_and_scalar_products",
+   "support": 0.88
+  },
+  {
+   "from": "det1_properties_of_determinants",
+   "to": "gr1_gauss_s_method",
+   "support": 0.86
+  },
+  {
+   "from": "det1_properties_of_determinants",
+   "to": "map3_any_matrix_represents_a_linear_map",
+   "support": 0.86
+  },
+  {
+   "from": "det1_the_permutation_expansion",
+   "to": "map3_any_matrix_represents_a_linear_map",
+   "support": 0.85
+  },
+  {
+   "from": "det1_the_permutation_expansion",
+   "to": "map4_sums_and_scalar_products",
+   "support": 0.85
+  },
+  {
+   "from": "gr1_general_particular_homogeneous_general_particular_homoge",
+   "to": "gr1_describing_the_solution_set",
+   "support": 0.82
+  },
+  {
+   "from": "gr1_general_particular_homogeneous_general_particular_homoge",
+   "to": "gr1_gauss_s_method",
+   "support": 0.53
+  },
+  {
+   "from": "det1_def_inition",
+   "to": "map3_any_matrix_represents_a_linear_map",
+   "support": 0.67
+  },
+  {
+   "from": "det1_def_inition",
+   "to": "map4_sums_and_scalar_products",
+   "support": 0.67
+  },
+  {
+   "from": "map3_any_matrix_represents_a_linear_map",
+   "to": "vs1_vector_spaces_definition_and_examples",
+   "support": 0.56
+  },
+  {
+   "from": "map3_any_matrix_represents_a_linear_map",
+   "to": "vs1_subspaces_and_spanning_sets",
+   "support": 0.56
+  }
+ ]
+}

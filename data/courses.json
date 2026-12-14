@@ -1,0 +1,12 @@
+{
+ "version": "courses-1",
+ "default": "phys101",
+ "courses": {
+  "phys101": {"name": "Classical mechanics", "overlay": "edu_mechanics_v1.json", "aliases": ["physics", "mechanics"]},
+  "calc101": {"name": "Calculus I", "overlay": "edu_calculus_v1.json", "aliases": ["calculus", "calc"]}
+ },
+ "cross_links": [
+  {"concept": "phy.kinematics", "related": "calc.derivative_meaning", "why": "velocity is the derivative of position and acceleration the derivative of velocity"},
+  {"concept": "phy.work_energy", "related": "calc.integral", "why": "work by a varying force is the integral of force over distance"}
+ ]
+}

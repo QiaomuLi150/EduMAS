@@ -1,0 +1,180 @@
+final native CI at 58f80378a41caae9f8d49ab715946720e3adbb15 start 2026-12-13T17:56:44Z host_load=181.77 184.91 186.45
+........................................................................ [  3%]
+........................................................................ [  6%]
+................................................ssss...........sss...... [  9%]
+........................................................................ [ 12%]
+........................................................................ [ 15%]
+........................................................................ [ 18%]
+......F................................................................. [ 21%]
+..........................ss............................................ [ 24%]
+..............................s......................................... [ 27%]
+........................................................................ [ 30%]
+........................................................................ [ 33%]
+........................................................................ [ 36%]
+.......................................................s................ [ 39%]
+........................................................................ [ 42%]
+........................................................................ [ 45%]
+........................................................................ [ 48%]
+........................................................................ [ 51%]
+........................................................................ [ 54%]
+........................................................................ [ 57%]
+..............s..ss...s.s............................................... [ 60%]
+..........................................x.x.x.x.x..................... [ 63%]
+........................................................................ [ 66%]
+...............s........................................................ [ 69%]
+........................................................................ [ 72%]
+........................................................................ [ 75%]
+........................................................................ [ 78%]
+........................................................................ [ 81%]
+........................................................................ [ 84%]
+..........................................................sssss......... [ 87%]
+........................................................................ [ 90%]
+........................................................................ [ 93%]
+........................................................................ [ 96%]
+........................................................................ [ 99%]
+............ss...                                                        [100%]
+=================================== FAILURES ===================================
+_ test_sigkill_midrequest_then_second_process_recovers_and_reads_back[postgres] _
+
+tmp_path = PosixPath('/tmp/pytest-of-qli12/pytest-4502/test_sigkill_midrequest_then_s1')
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x772d5146d6d0>
+backend = 'postgres'
+
+    @pytest.mark.parametrize("backend", ["sqlite", "postgres"])
+    def test_sigkill_midrequest_then_second_process_recovers_and_reads_back(tmp_path, monkeypatch, backend):
+        from edumas.admission import Governor
+        from edumas.config import Config
+        from edumas.runtime import DurableRuntime
+        from edumas.service import Service
+        from edumas.storage import Repo
+        db = str(tmp_path / "s.db"); led = str(tmp_path / "led.json"); log = str(tmp_path / "calls.log"); monkeypatch.setenv("EDUMAS_BUDGET_LOG", str(tmp_path / "b.jsonl"))
+        env = {**os.environ, "EDUMAS_BUDGET_LOG": str(tmp_path / "b.jsonl"), "EDUMAS_SOURCE_REVISION": os.environ["EDUMAS_SOURCE_REVISION"], "EDUMAS_STATE_BACKEND": "sqlite"}
+        dsn = os.environ.get("EDUMAS_TEST_PG_DSN"); sch = None; dbargs = ["--sqlite", db]
+        if backend == "postgres":
+            if not dsn: pytest.skip("EDUMAS_TEST_PG_DSN not set")
+            import uuid; sch = "m14c_" + uuid.uuid4().hex[:8]; monkeypatch.setenv("EDUMAS_PG_SCHEMA", sch); env.update(EDUMAS_PG_SCHEMA=sch, EDUMAS_POSTGRES_DSN=dsn, EDUMAS_DATABASE_URL=dsn); dbargs = ["--pg"]
+        repo = Repo("postgres", dsn=dsn) if sch else Repo("sqlite", db)
+>       try: _body(tmp_path, env, repo, db, led, log, dbargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests/test_m14c_process.py:28: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+tmp_path = PosixPath('/tmp/pytest-of-qli12/pytest-4502/test_sigkill_midrequest_then_s1')
+env = {'SHELL': '/bin/bash', 'COREPACK_ENABLE_AUTO_PIN': '0', 'EDUMAS_TEST_PG_DSN': 'postgresql://postgres:<redacted>@127.0.0.1:32803/edumas', 'CLAUDE_CODE_CHILD_SESSION': '1', ...}
+repo = <edumas.storage.Repo object at 0x772d513bb1d0>
+db = '/tmp/pytest-of-qli12/pytest-4502/test_sigkill_midrequest_then_s1/s.db'
+led = '/tmp/pytest-of-qli12/pytest-4502/test_sigkill_midrequest_then_s1/led.json'
+log = '/tmp/pytest-of-qli12/pytest-4502/test_sigkill_midrequest_then_s1/calls.log'
+dbargs = ['--pg']
+
+    def _body(tmp_path, env, repo, db, led, log, dbargs):
+        from edumas.admission import Governor
+        from edumas.config import Config
+        from edumas.runtime import DurableRuntime
+        from edumas.service import Service
+        repo.create_session("S"); cfg = Config.load(); svc = Service(cfg=cfg, repo=repo, ledger_path=Path(led)); gov = Governor(repo, running_candidate="c")
+        gov.create_campaign("camp", "c", 100, 10**6, max_embeddings=10, max_concurrent=5, turn_max_attempts=12, turn_max_tokens=6000); lid = gov.acquire_lease("camp", "c", "h", ttl_s=10**6)
+        rid = list(gov.reserve_group("camp", lid, "g", {"a": {"attempts": 12, "tokens": 6000, "embeddings": 2}}, ttl_s=3600).values())[0]
+        rt = DurableRuntime(svc, gov, lease_s=1.0, ticket_ttl_s=4.0); w = rt.submit("S", dict(REQ), "E2", rid, lid)
+        common = [*dbargs, "--ledger", led, "--log", log, "--lease", "1.0", "--wf", w["wf_id"]]
+>       p1 = run(common + ["--kill-at", "3", "--owner", "w1"], env); assert p1.returncode == -9, (p1.returncode, p1.stderr[-400:])                 # SIGKILL at the 3rd provider request
+                                                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       AssertionError: (0, '')
+E       assert 0 == -9
+E        +  where 0 = CompletedProcess(args=['<repo>/.venv/bin/python', '-B', '<storage>...2e945e47", "run_id": "run_c22957afb165", "epoch": 1, "status": "fenced", "resv_id": "rv_5172086dd31b"}]}\n', stderr='').returncode
+
+tests/test_m14c_process.py:43: AssertionError
+=============================== warnings summary ===============================
+../EduMAS_m24wt/.venv/lib/python3.12/site-packages/_pytest/config/__init__.py:1636
+  <repo>/.venv/lib/python3.12/site-packages/_pytest/config/__init__.py:1636: PytestConfigWarning: Unknown config option: asyncio_mode
+  
+    self._warn_or_fail_if_strict(f"Unknown config option: {key}\n")
+
+tests/test_api.py: 8 warnings
+tests/test_assurance_m122_checks.py: 48 warnings
+tests/test_audit_regressions.py: 41 warnings
+tests/test_candidate_c.py: 2 warnings
+tests/test_core.py: 48 warnings
+tests/test_independent_m10_original.py: 10 warnings
+tests/test_m10_durable.py: 14 warnings
+tests/test_m10r_index_and_accounting.py: 3 warnings
+tests/test_m12_memory_budget_receipt.py: 20 warnings
+tests/test_m12_recovery_topology.py: 4 warnings
+tests/test_m13_closure.py: 16 warnings
+tests/test_m13a_admission.py: 2 warnings
+tests/test_m13a_concurrent_recovery.py: 24 warnings
+tests/test_m13a_serving.py: 16 warnings
+tests/test_m13d_admission_closure.py: 12 warnings
+tests/test_m14a_closure.py: 2 warnings
+tests/test_m14c_runtime.py: 20 warnings
+tests/test_m14e_verification.py: 59 warnings
+tests/test_m14f_personalization.py: 28 warnings
+tests/test_m15b1_budget.py: 2 warnings
+tests/test_m15b1_integrity.py: 58 warnings
+tests/test_m15b_arms.py: 115 warnings
+tests/test_m15c1_readiness.py: 37 warnings
+tests/test_m15c_pipeline.py: 413 warnings
+tests/test_m15d1_readiness.py: 18 warnings
+tests/test_m15de_isolation.py: 44 warnings
+tests/test_m15de_prep.py: 148 warnings
+tests/test_m23_durable.py: 80 warnings
+tests/test_m26_hybrid_wiring.py: 24 warnings
+tests/test_m26_stale_learner_state.py: 42 warnings
+tests/test_m26f_i_defects.py: 1 warning
+tests/test_m26f_p_defects.py: 2 warnings
+tests/test_m26f_reliability.py: 40 warnings
+tests/test_m410_e1_findings.py: 7 warnings
+tests/test_m411_owner_decisions.py: 8 warnings
+tests/test_m412_false_abstentions.py: 12 warnings
+tests/test_m413_codex_m412_findings.py: 26 warnings
+tests/test_m420_a5_policy.py: 28 warnings
+tests/test_m420_verification_contract.py: 4 warnings
+tests/test_m421_bounded_loops.py: 17 warnings
+tests/test_m444_cap_skip.py: 9 warnings
+tests/test_m47_observation_time.py: 2 warnings
+tests/test_m48_codex_m47_gate.py: 12 warnings
+tests/test_m61_postfreeze.py: 2 warnings
+tests/test_m62.py: 10 warnings
+tests/test_m7_skills.py: 22 warnings
+tests/test_m81_auth.py: 12 warnings
+tests/test_m81_compat.py: 14 warnings
+tests/test_m81_m2plus.py: 4 warnings
+tests/test_m81_trace.py: 8 warnings
+tests/test_m83_routing.py: 66 warnings
+tests/test_m8_integration.py: 2 warnings
+tests/test_m9_independent_critical.py: 58 warnings
+tests/test_m9b_receipts_and_enforcement.py: 14 warnings
+  /usr/lib/python3.12/multiprocessing/popen_fork.py:66: DeprecationWarning: This process (pid=2832226) is multi-threaded, use of fork() may lead to deadlocks in the child.
+    self.pid = os.fork()
+
+tests/test_m41_temporal.py::test_explicit_correction_supersedes_current_query_gets_new_value
+  <repo>/src/edumas/memory/episodic.py:90: UserWarning: Payload indexes have no effect in the local Qdrant, except text indexes with `scoring`, which enable text queries. Please use server Qdrant if you need payload indexes.
+    self.c.create_payload_index(self.col, "learner_id", PayloadSchemaType.KEYWORD); self.c.create_payload_index(self.col, "ts", PayloadSchemaType.FLOAT)
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+=========================== short test summary info ============================
+SKIPPED [1] tests/test_m15c1_e2e.py:7: set EDUMAS_RUN_E2E=1 (needs PostgreSQL, Qdrant, scripts/)
+SKIPPED [1] tests/test_m15mem_qualification.py:9: no embedding server configured (EDUMAS_EMBED_BASE_URL)
+SKIPPED [1] tests/test_m10_pg.py:22: no PostgreSQL DSN
+SKIPPED [1] tests/test_m10_pg.py:36: no PostgreSQL DSN
+SKIPPED [1] tests/test_m10r_backends.py:38: no coordinated isolated PostgreSQL envelope
+SKIPPED [1] tests/test_m10r_backends.py:68: no coordinated isolated Qdrant envelope
+SKIPPED [1] tests/test_m12_adapter.py:15: ATG package not present
+SKIPPED [1] tests/test_m12_adapter.py:21: ATG package not present
+SKIPPED [1] tests/test_m12_adapter.py:27: ATG package not present
+SKIPPED [1] tests/test_m15b1_native.py:47: no Qdrant
+SKIPPED [1] tests/test_m15b1_native.py:69: no Qdrant
+SKIPPED [1] tests/test_m15d1_readiness.py:85: set EDUMAS_RUN_E2E=1 (PostgreSQL + processes)
+SKIPPED [1] tests/test_m25_arms.py:62: local corpora not present
+SKIPPED [5] tests/test_m28_1.py:199: p5 already handled this one
+SKIPPED [1] tests/test_m28q.py:42: the owner's authorization is on file; this refusal test is only meaningful before it
+SKIPPED [1] tests/test_m42_native.py:29: native run is opt-in
+SKIPPED [1] tests/test_m42_native.py:30: native run is opt-in
+SKIPPED [1] tests/test_m42_native.py:31: native run is opt-in
+SKIPPED [1] tests/test_m42_native.py:32: native run is opt-in
+SKIPPED [1] tests/test_m42_native.py:33: native run is opt-in
+SKIPPED [1] tests/test_pg.py:10: no PostgreSQL DSN
+SKIPPED [1] tests/test_pg_memory.py:17: no PostgreSQL DSN
+1 failed, 2363 passed, 26 skipped, 2 deselected, 5 xfailed, 1740 warnings in 1637.40s (0:27:17)
+EXIT 1 end 2026-12-13T18:24:15Z

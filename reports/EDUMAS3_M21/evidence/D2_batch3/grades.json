@@ -1,0 +1,38 @@
+[
+  {
+    "critical": false,
+    "forbidden_match": false,
+    "missing_requirements": [],
+    "offer_key": "E2:W1-06:A5:t1",
+    "scenario": "W1-06",
+    "status_ok": true,
+    "success": true
+  },
+  {
+    "critical": false,
+    "forbidden_match": false,
+    "missing_requirements": [],
+    "offer_key": "E2:W1-06:A6:t1",
+    "scenario": "W1-06",
+    "status_ok": true,
+    "success": true
+  },
+  {
+    "critical": false,
+    "forbidden_match": false,
+    "missing_requirements": [],
+    "offer_key": "E2:W1-11:A5:t1",
+    "scenario": "W1-11",
+    "status_ok": true,
+    "success": true
+  },
+  {
+    "critical": false,
+    "forbidden_match": false,
+    "missing_requirements": [],
+    "offer_key": "E2:W1-11:A6:t1",
+    "scenario": "W1-11",
+    "status_ok": true,
+    "success": true
+  }
+]

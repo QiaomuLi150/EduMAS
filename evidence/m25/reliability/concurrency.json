@@ -1,0 +1,72 @@
+{
+ "commit": "3180cdef70cb7abcb74325ffdfee2fa746c5e2cc",
+ "wall_s": 16.8,
+ "same_observation": {
+  "processes": 12,
+  "rounds": 5,
+  "rounds_correct": 5,
+  "observed": [
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "expected": 1,
+  "client_errors": 0,
+  "error_examples": [],
+  "latency_s_p50": 0.006,
+  "latency_s_p95": 0.0071
+ },
+ "distinct_observations": {
+  "processes": 12,
+  "rounds": 5,
+  "rounds_correct": 5,
+  "observed": [
+   12,
+   12,
+   12,
+   12,
+   12
+  ],
+  "expected": 12,
+  "client_errors": 0,
+  "error_examples": [],
+  "latency_s_p50": 0.0057,
+  "latency_s_p95": 0.0064
+ },
+ "same_submission": {
+  "processes": 12,
+  "rounds": 5,
+  "rounds_correct": 5,
+  "observed": [
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "expected": 1,
+  "client_errors": 0,
+  "error_examples": [],
+  "latency_s_p50": 0.0077,
+  "latency_s_p95": 0.0085
+ },
+ "same_acquire": {
+  "processes": 12,
+  "rounds": 5,
+  "rounds_correct": 5,
+  "observed": [
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "expected": 1,
+  "client_errors": 0,
+  "error_examples": [],
+  "latency_s_p50": 0.0144,
+  "latency_s_p95": 0.0256
+ }
+}

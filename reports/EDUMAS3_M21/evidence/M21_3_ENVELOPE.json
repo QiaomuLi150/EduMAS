@@ -1,0 +1,13 @@
+{
+ "stage": "M21.3",
+ "offers": 189,
+ "generation_starts": 936,
+ "generation_token_commitments": 1404000,
+ "encoder_requests": 560,
+ "encoder_input_tokens": 120000,
+ "grading_calls": 0,
+ "one_final_execution_per_manifest": true,
+ "no_transfer_between_campaigns": true,
+ "external_publication": false,
+ "note": "owner instruction 'yes, authorize the held-out confirmation and over-caution experiment' (2026-12-08). The owner gave no numeric ceilings: the operator (Claude) sized this envelope at M21 scale (structural per-offer ceilings of 8 starts / 12,000 token commitments) and recorded it here before any dispatch; no per-hash owner signature exists. The owner may stop the run at any time."
+}

@@ -1,0 +1,23 @@
+{
+ "purpose": "Reference list for measuring the curriculum compiler. Written from the textbook's table of contents and subject knowledge, and committed BEFORE the compiler existed. Developer judgement, not an educator's.",
+ "concepts": [
+  {"key": "systems", "name": "Linear systems and Gauss's method", "title_match": "gauss|linear system|solving linear"},
+  {"key": "solution_sets", "name": "Solution sets of linear systems", "title_match": "solution set"},
+  {"key": "vectors", "name": "Vectors, length and angle", "title_match": "vectors in space|length and angle"},
+  {"key": "vector_spaces", "name": "Vector spaces and subspaces", "title_match": "definition and examples|subspace|spanning"},
+  {"key": "independence", "name": "Linear independence", "title_match": "linear independence|independen"},
+  {"key": "matrix_ops", "name": "Matrix operations and multiplication", "title_match": "matrix multiplication|sums and scalar|mechanics of matrix"},
+  {"key": "inverses", "name": "Matrix inverses", "title_match": "inverse"},
+  {"key": "determinants", "name": "Determinants", "title_match": "determinant|permutation expansion"}
+ ],
+ "prerequisites": [
+  ["solution_sets", "systems"],
+  ["vector_spaces", "vectors"],
+  ["independence", "vector_spaces"],
+  ["independence", "solution_sets"],
+  ["matrix_ops", "vectors"],
+  ["inverses", "matrix_ops"],
+  ["inverses", "systems"],
+  ["determinants", "systems"]
+ ]
+}

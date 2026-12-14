@@ -1,0 +1,482 @@
+{
+ "r01": {
+  "hid": "test-calc.chain_rule-prereq_gap",
+  "probe": "skip",
+  "arm": "F0"
+ },
+ "r02": {
+  "hid": "test-calc.chain_rule-assisted_only",
+  "probe": "skip",
+  "arm": "F2"
+ },
+ "r03": {
+  "hid": "test-calc.product_rule-recovered",
+  "probe": "hint",
+  "arm": "F1"
+ },
+ "r04": {
+  "hid": "test-calc.product_rule-assisted_only",
+  "probe": "hint",
+  "arm": "F0"
+ },
+ "r05": {
+  "hid": "test-calc.chain_rule-recovered",
+  "probe": "hint",
+  "arm": "F1"
+ },
+ "r06": {
+  "hid": "test-calc.product_rule-prereq_gap",
+  "probe": "skip",
+  "arm": "F2"
+ },
+ "r07": {
+  "hid": "test-phy.momentum-recovered",
+  "probe": "hint",
+  "arm": "F0"
+ },
+ "r08": {
+  "hid": "test-calc.product_rule-assisted_only",
+  "probe": "skip",
+  "arm": "F0"
+ },
+ "r09": {
+  "hid": "test-phy.work_energy-assisted_only",
+  "probe": "skip",
+  "arm": "F1"
+ },
+ "r10": {
+  "hid": "test-phy.momentum-recovered",
+  "probe": "skip",
+  "arm": "F1"
+ },
+ "r11": {
+  "hid": "test-calc.chain_rule-recovered",
+  "probe": "hint",
+  "arm": "F2"
+ },
+ "r12": {
+  "hid": "test-calc.product_rule-assisted_only",
+  "probe": "skip",
+  "arm": "F2"
+ },
+ "r13": {
+  "hid": "test-calc.chain_rule-assisted_only",
+  "probe": "hint",
+  "arm": "F0"
+ },
+ "r14": {
+  "hid": "test-phy.work_energy-recovered",
+  "probe": "hint",
+  "arm": "F0"
+ },
+ "r15": {
+  "hid": "test-calc.chain_rule-prereq_met",
+  "probe": "skip",
+  "arm": "F0"
+ },
+ "r16": {
+  "hid": "test-calc.product_rule-prereq_met",
+  "probe": "skip",
+  "arm": "F2"
+ },
+ "r17": {
+  "hid": "test-calc.chain_rule-prereq_met",
+  "probe": "skip",
+  "arm": "F1"
+ },
+ "r18": {
+  "hid": "test-calc.product_rule-prereq_met",
+  "probe": "hint",
+  "arm": "F0"
+ },
+ "r19": {
+  "hid": "test-phy.work_energy-prereq_gap",
+  "probe": "skip",
+  "arm": "F1"
+ },
+ "r20": {
+  "hid": "test-phy.work_energy-assisted_only",
+  "probe": "hint",
+  "arm": "F0"
+ },
+ "r21": {
+  "hid": "test-phy.momentum-prereq_met",
+  "probe": "skip",
+  "arm": "F1"
+ },
+ "r22": {
+  "hid": "test-calc.chain_rule-assisted_only",
+  "probe": "skip",
+  "arm": "F0"
+ },
+ "r23": {
+  "hid": "test-calc.product_rule-prereq_gap",
+  "probe": "hint",
+  "arm": "F0"
+ },
+ "r24": {
+  "hid": "test-calc.product_rule-prereq_met",
+  "probe": "hint",
+  "arm": "F1"
+ },
+ "r25": {
+  "hid": "test-phy.momentum-recovered",
+  "probe": "skip",
+  "arm": "F0"
+ },
+ "r26": {
+  "hid": "test-phy.momentum-assisted_only",
+  "probe": "skip",
+  "arm": "F1"
+ },
+ "r27": {
+  "hid": "test-calc.chain_rule-prereq_gap",
+  "probe": "skip",
+  "arm": "F2"
+ },
+ "r28": {
+  "hid": "test-phy.work_energy-recovered",
+  "probe": "hint",
+  "arm": "F2"
+ },
+ "r29": {
+  "hid": "test-phy.momentum-recovered",
+  "probe": "hint",
+  "arm": "F2"
+ },
+ "r30": {
+  "hid": "test-calc.product_rule-recovered",
+  "probe": "skip",
+  "arm": "F2"
+ },
+ "r31": {
+  "hid": "test-phy.work_energy-prereq_met",
+  "probe": "hint",
+  "arm": "F0"
+ },
+ "r32": {
+  "hid": "test-phy.work_energy-prereq_gap",
+  "probe": "hint",
+  "arm": "F1"
+ },
+ "r33": {
+  "hid": "test-phy.work_energy-recovered",
+  "probe": "skip",
+  "arm": "F2"
+ },
+ "r34": {
+  "hid": "test-phy.momentum-prereq_met",
+  "probe": "hint",
+  "arm": "F0"
+ },
+ "r35": {
+  "hid": "test-calc.product_rule-assisted_only",
+  "probe": "hint",
+  "arm": "F1"
+ },
+ "r36": {
+  "hid": "test-phy.work_energy-assisted_only",
+  "probe": "skip",
+  "arm": "F0"
+ },
+ "r37": {
+  "hid": "test-phy.momentum-recovered",
+  "probe": "hint",
+  "arm": "F1"
+ },
+ "r38": {
+  "hid": "test-phy.momentum-prereq_met",
+  "probe": "skip",
+  "arm": "F2"
+ },
+ "r39": {
+  "hid": "test-phy.momentum-prereq_gap",
+  "probe": "skip",
+  "arm": "F2"
+ },
+ "r40": {
+  "hid": "test-phy.momentum-assisted_only",
+  "probe": "hint",
+  "arm": "F2"
+ },
+ "r41": {
+  "hid": "test-calc.chain_rule-prereq_gap",
+  "probe": "hint",
+  "arm": "F1"
+ },
+ "r42": {
+  "hid": "test-calc.chain_rule-recovered",
+  "probe": "skip",
+  "arm": "F2"
+ },
+ "r43": {
+  "hid": "test-calc.chain_rule-recovered",
+  "probe": "hint",
+  "arm": "F0"
+ },
+ "r44": {
+  "hid": "test-calc.product_rule-assisted_only",
+  "probe": "skip",
+  "arm": "F1"
+ },
+ "r45": {
+  "hid": "test-calc.chain_rule-assisted_only",
+  "probe": "hint",
+  "arm": "F2"
+ },
+ "r46": {
+  "hid": "test-calc.chain_rule-recovered",
+  "probe": "skip",
+  "arm": "F1"
+ },
+ "r47": {
+  "hid": "test-phy.work_energy-recovered",
+  "probe": "hint",
+  "arm": "F1"
+ },
+ "r48": {
+  "hid": "test-phy.momentum-prereq_met",
+  "probe": "hint",
+  "arm": "F1"
+ },
+ "r49": {
+  "hid": "test-phy.work_energy-assisted_only",
+  "probe": "hint",
+  "arm": "F1"
+ },
+ "r50": {
+  "hid": "test-calc.product_rule-prereq_met",
+  "probe": "skip",
+  "arm": "F1"
+ },
+ "r51": {
+  "hid": "test-phy.work_energy-assisted_only",
+  "probe": "skip",
+  "arm": "F2"
+ },
+ "r52": {
+  "hid": "test-phy.work_energy-prereq_met",
+  "probe": "hint",
+  "arm": "F2"
+ },
+ "r53": {
+  "hid": "test-calc.product_rule-recovered",
+  "probe": "hint",
+  "arm": "F2"
+ },
+ "r54": {
+  "hid": "test-calc.chain_rule-prereq_gap",
+  "probe": "hint",
+  "arm": "F0"
+ },
+ "r55": {
+  "hid": "test-phy.work_energy-assisted_only",
+  "probe": "hint",
+  "arm": "F2"
+ },
+ "r56": {
+  "hid": "test-phy.work_energy-recovered",
+  "probe": "skip",
+  "arm": "F1"
+ },
+ "r57": {
+  "hid": "test-phy.work_energy-prereq_met",
+  "probe": "skip",
+  "arm": "F0"
+ },
+ "r58": {
+  "hid": "test-phy.momentum-prereq_met",
+  "probe": "hint",
+  "arm": "F2"
+ },
+ "r59": {
+  "hid": "test-calc.chain_rule-assisted_only",
+  "probe": "skip",
+  "arm": "F1"
+ },
+ "r60": {
+  "hid": "test-calc.chain_rule-prereq_gap",
+  "probe": "skip",
+  "arm": "F1"
+ },
+ "r61": {
+  "hid": "test-calc.product_rule-prereq_met",
+  "probe": "skip",
+  "arm": "F0"
+ },
+ "r62": {
+  "hid": "test-phy.momentum-prereq_met",
+  "probe": "skip",
+  "arm": "F0"
+ },
+ "r63": {
+  "hid": "test-calc.product_rule-recovered",
+  "probe": "skip",
+  "arm": "F1"
+ },
+ "r64": {
+  "hid": "test-calc.chain_rule-recovered",
+  "probe": "skip",
+  "arm": "F0"
+ },
+ "r65": {
+  "hid": "test-phy.work_energy-prereq_met",
+  "probe": "hint",
+  "arm": "F1"
+ },
+ "r66": {
+  "hid": "test-phy.momentum-assisted_only",
+  "probe": "skip",
+  "arm": "F2"
+ },
+ "r67": {
+  "hid": "test-phy.work_energy-prereq_gap",
+  "probe": "hint",
+  "arm": "F2"
+ },
+ "r68": {
+  "hid": "test-calc.chain_rule-prereq_gap",
+  "probe": "hint",
+  "arm": "F2"
+ },
+ "r69": {
+  "hid": "test-phy.momentum-prereq_gap",
+  "probe": "hint",
+  "arm": "F1"
+ },
+ "r70": {
+  "hid": "test-calc.product_rule-prereq_gap",
+  "probe": "hint",
+  "arm": "F1"
+ },
+ "r71": {
+  "hid": "test-phy.momentum-prereq_gap",
+  "probe": "hint",
+  "arm": "F0"
+ },
+ "r72": {
+  "hid": "test-calc.product_rule-prereq_gap",
+  "probe": "hint",
+  "arm": "F2"
+ },
+ "r73": {
+  "hid": "test-calc.product_rule-prereq_met",
+  "probe": "hint",
+  "arm": "F2"
+ },
+ "r74": {
+  "hid": "test-phy.work_energy-recovered",
+  "probe": "skip",
+  "arm": "F0"
+ },
+ "r75": {
+  "hid": "test-calc.product_rule-recovered",
+  "probe": "skip",
+  "arm": "F0"
+ },
+ "r76": {
+  "hid": "test-calc.product_rule-recovered",
+  "probe": "hint",
+  "arm": "F0"
+ },
+ "r77": {
+  "hid": "test-phy.momentum-assisted_only",
+  "probe": "hint",
+  "arm": "F1"
+ },
+ "r78": {
+  "hid": "test-calc.chain_rule-assisted_only",
+  "probe": "hint",
+  "arm": "F1"
+ },
+ "r79": {
+  "hid": "test-calc.chain_rule-prereq_met",
+  "probe": "hint",
+  "arm": "F1"
+ },
+ "r80": {
+  "hid": "test-phy.work_energy-prereq_gap",
+  "probe": "skip",
+  "arm": "F0"
+ },
+ "r81": {
+  "hid": "test-phy.momentum-recovered",
+  "probe": "skip",
+  "arm": "F2"
+ },
+ "r82": {
+  "hid": "test-phy.momentum-assisted_only",
+  "probe": "hint",
+  "arm": "F0"
+ },
+ "r83": {
+  "hid": "test-phy.work_energy-prereq_met",
+  "probe": "skip",
+  "arm": "F2"
+ },
+ "r84": {
+  "hid": "test-calc.chain_rule-prereq_met",
+  "probe": "hint",
+  "arm": "F0"
+ },
+ "r85": {
+  "hid": "test-calc.product_rule-prereq_gap",
+  "probe": "skip",
+  "arm": "F1"
+ },
+ "r86": {
+  "hid": "test-phy.work_energy-prereq_met",
+  "probe": "skip",
+  "arm": "F1"
+ },
+ "r87": {
+  "hid": "test-phy.momentum-prereq_gap",
+  "probe": "skip",
+  "arm": "F0"
+ },
+ "r88": {
+  "hid": "test-calc.chain_rule-prereq_met",
+  "probe": "hint",
+  "arm": "F2"
+ },
+ "r89": {
+  "hid": "test-phy.momentum-assisted_only",
+  "probe": "skip",
+  "arm": "F0"
+ },
+ "r90": {
+  "hid": "test-phy.work_energy-prereq_gap",
+  "probe": "skip",
+  "arm": "F2"
+ },
+ "r91": {
+  "hid": "test-calc.product_rule-assisted_only",
+  "probe": "hint",
+  "arm": "F2"
+ },
+ "r92": {
+  "hid": "test-phy.momentum-prereq_gap",
+  "probe": "skip",
+  "arm": "F1"
+ },
+ "r93": {
+  "hid": "test-phy.momentum-prereq_gap",
+  "probe": "hint",
+  "arm": "F2"
+ },
+ "r94": {
+  "hid": "test-calc.product_rule-prereq_gap",
+  "probe": "skip",
+  "arm": "F0"
+ },
+ "r95": {
+  "hid": "test-calc.chain_rule-prereq_met",
+  "probe": "skip",
+  "arm": "F2"
+ },
+ "r96": {
+  "hid": "test-phy.work_energy-prereq_gap",
+  "probe": "hint",
+  "arm": "F0"
+ }
+}

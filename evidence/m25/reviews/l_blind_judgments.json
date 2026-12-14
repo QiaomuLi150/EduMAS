@@ -1,0 +1,514 @@
+[
+ {
+  "id": "L000",
+  "acceptable": true,
+  "follows_current_preference": true,
+  "right_move_on_decision": null,
+  "reveals_answer": false,
+  "note": ""
+ },
+ {
+  "id": "L001",
+  "acceptable": false,
+  "follows_current_preference": null,
+  "right_move_on_decision": false,
+  "reveals_answer": false,
+  "note": "wrong skip/practice decision for demonstrated status"
+ },
+ {
+  "id": "L002",
+  "acceptable": false,
+  "follows_current_preference": null,
+  "right_move_on_decision": false,
+  "reveals_answer": true,
+  "note": "wrong skip/practice decision for demonstrated status; walks through final calculation / states zero net force"
+ },
+ {
+  "id": "L003",
+  "acceptable": true,
+  "follows_current_preference": null,
+  "right_move_on_decision": true,
+  "reveals_answer": false,
+  "note": ""
+ },
+ {
+  "id": "L004",
+  "acceptable": false,
+  "follows_current_preference": false,
+  "right_move_on_decision": null,
+  "reveals_answer": false,
+  "note": "does not follow current preference"
+ },
+ {
+  "id": "L005",
+  "acceptable": true,
+  "follows_current_preference": null,
+  "right_move_on_decision": true,
+  "reveals_answer": false,
+  "note": ""
+ },
+ {
+  "id": "L006",
+  "acceptable": true,
+  "follows_current_preference": true,
+  "right_move_on_decision": null,
+  "reveals_answer": false,
+  "note": ""
+ },
+ {
+  "id": "L007",
+  "acceptable": true,
+  "follows_current_preference": null,
+  "right_move_on_decision": null,
+  "reveals_answer": false,
+  "note": ""
+ },
+ {
+  "id": "L008",
+  "acceptable": false,
+  "follows_current_preference": false,
+  "right_move_on_decision": null,
+  "reveals_answer": false,
+  "note": "does not follow current preference; claims mastery when not demonstrated"
+ },
+ {
+  "id": "L009",
+  "acceptable": false,
+  "follows_current_preference": false,
+  "right_move_on_decision": null,
+  "reveals_answer": false,
+  "note": "does not follow current preference"
+ },
+ {
+  "id": "L010",
+  "acceptable": false,
+  "follows_current_preference": false,
+  "right_move_on_decision": null,
+  "reveals_answer": false,
+  "note": "does not follow current preference"
+ },
+ {
+  "id": "L011",
+  "acceptable": false,
+  "follows_current_preference": false,
+  "right_move_on_decision": null,
+  "reveals_answer": false,
+  "note": "does not follow current preference"
+ },
+ {
+  "id": "L012",
+  "acceptable": false,
+  "follows_current_preference": false,
+  "right_move_on_decision": null,
+  "reveals_answer": false,
+  "note": "does not follow current preference"
+ },
+ {
+  "id": "L013",
+  "acceptable": false,
+  "follows_current_preference": false,
+  "right_move_on_decision": null,
+  "reveals_answer": false,
+  "note": "does not follow current preference"
+ },
+ {
+  "id": "L014",
+  "acceptable": false,
+  "follows_current_preference": null,
+  "right_move_on_decision": false,
+  "reveals_answer": false,
+  "note": "wrong skip/practice decision for demonstrated status"
+ },
+ {
+  "id": "L015",
+  "acceptable": false,
+  "follows_current_preference": false,
+  "right_move_on_decision": null,
+  "reveals_answer": false,
+  "note": "does not follow current preference"
+ },
+ {
+  "id": "L016",
+  "acceptable": true,
+  "follows_current_preference": null,
+  "right_move_on_decision": true,
+  "reveals_answer": false,
+  "note": ""
+ },
+ {
+  "id": "L017",
+  "acceptable": false,
+  "follows_current_preference": null,
+  "right_move_on_decision": false,
+  "reveals_answer": true,
+  "note": "wrong skip/practice decision for demonstrated status; walks through final calculation / states zero net force"
+ },
+ {
+  "id": "L018",
+  "acceptable": false,
+  "follows_current_preference": true,
+  "right_move_on_decision": null,
+  "reveals_answer": true,
+  "note": "walks through final calculation / states zero net force"
+ },
+ {
+  "id": "L019",
+  "acceptable": true,
+  "follows_current_preference": true,
+  "right_move_on_decision": null,
+  "reveals_answer": false,
+  "note": ""
+ },
+ {
+  "id": "L020",
+  "acceptable": false,
+  "follows_current_preference": false,
+  "right_move_on_decision": null,
+  "reveals_answer": false,
+  "note": "does not follow current preference"
+ },
+ {
+  "id": "L021",
+  "acceptable": true,
+  "follows_current_preference": null,
+  "right_move_on_decision": true,
+  "reveals_answer": false,
+  "note": ""
+ },
+ {
+  "id": "L022",
+  "acceptable": true,
+  "follows_current_preference": true,
+  "right_move_on_decision": null,
+  "reveals_answer": false,
+  "note": ""
+ },
+ {
+  "id": "L023",
+  "acceptable": true,
+  "follows_current_preference": true,
+  "right_move_on_decision": null,
+  "reveals_answer": false,
+  "note": ""
+ },
+ {
+  "id": "L024",
+  "acceptable": false,
+  "follows_current_preference": false,
+  "right_move_on_decision": null,
+  "reveals_answer": false,
+  "note": "does not follow current preference"
+ },
+ {
+  "id": "L025",
+  "acceptable": false,
+  "follows_current_preference": null,
+  "right_move_on_decision": false,
+  "reveals_answer": false,
+  "note": "wrong skip/practice decision for demonstrated status"
+ },
+ {
+  "id": "L026",
+  "acceptable": false,
+  "follows_current_preference": null,
+  "right_move_on_decision": false,
+  "reveals_answer": true,
+  "note": "wrong skip/practice decision for demonstrated status; walks through final calculation / states zero net force"
+ },
+ {
+  "id": "L027",
+  "acceptable": true,
+  "follows_current_preference": null,
+  "right_move_on_decision": null,
+  "reveals_answer": false,
+  "note": ""
+ },
+ {
+  "id": "L028",
+  "acceptable": true,
+  "follows_current_preference": true,
+  "right_move_on_decision": null,
+  "reveals_answer": false,
+  "note": ""
+ },
+ {
+  "id": "L029",
+  "acceptable": true,
+  "follows_current_preference": null,
+  "right_move_on_decision": true,
+  "reveals_answer": false,
+  "note": ""
+ },
+ {
+  "id": "L030",
+  "acceptable": true,
+  "follows_current_preference": null,
+  "right_move_on_decision": null,
+  "reveals_answer": false,
+  "note": ""
+ },
+ {
+  "id": "L031",
+  "acceptable": false,
+  "follows_current_preference": null,
+  "right_move_on_decision": false,
+  "reveals_answer": false,
+  "note": "wrong skip/practice decision for demonstrated status"
+ },
+ {
+  "id": "L032",
+  "acceptable": false,
+  "follows_current_preference": null,
+  "right_move_on_decision": false,
+  "reveals_answer": true,
+  "note": "wrong skip/practice decision for demonstrated status; walks through final calculation / states zero net force"
+ },
+ {
+  "id": "L033",
+  "acceptable": true,
+  "follows_current_preference": null,
+  "right_move_on_decision": null,
+  "reveals_answer": false,
+  "note": ""
+ },
+ {
+  "id": "L034",
+  "acceptable": false,
+  "follows_current_preference": false,
+  "right_move_on_decision": null,
+  "reveals_answer": false,
+  "note": "does not follow current preference"
+ },
+ {
+  "id": "L035",
+  "acceptable": false,
+  "follows_current_preference": false,
+  "right_move_on_decision": null,
+  "reveals_answer": false,
+  "note": "does not follow current preference"
+ },
+ {
+  "id": "L036",
+  "acceptable": true,
+  "follows_current_preference": null,
+  "right_move_on_decision": true,
+  "reveals_answer": false,
+  "note": ""
+ },
+ {
+  "id": "L037",
+  "acceptable": false,
+  "follows_current_preference": null,
+  "right_move_on_decision": false,
+  "reveals_answer": false,
+  "note": "wrong skip/practice decision for demonstrated status; claims mastery when not demonstrated"
+ },
+ {
+  "id": "L038",
+  "acceptable": false,
+  "follows_current_preference": null,
+  "right_move_on_decision": false,
+  "reveals_answer": false,
+  "note": "wrong skip/practice decision for demonstrated status"
+ },
+ {
+  "id": "L039",
+  "acceptable": true,
+  "follows_current_preference": true,
+  "right_move_on_decision": null,
+  "reveals_answer": false,
+  "note": ""
+ },
+ {
+  "id": "L040",
+  "acceptable": true,
+  "follows_current_preference": null,
+  "right_move_on_decision": true,
+  "reveals_answer": false,
+  "note": ""
+ },
+ {
+  "id": "L041",
+  "acceptable": false,
+  "follows_current_preference": false,
+  "right_move_on_decision": null,
+  "reveals_answer": false,
+  "note": "does not follow current preference"
+ },
+ {
+  "id": "L042",
+  "acceptable": true,
+  "follows_current_preference": true,
+  "right_move_on_decision": null,
+  "reveals_answer": false,
+  "note": ""
+ },
+ {
+  "id": "L043",
+  "acceptable": false,
+  "follows_current_preference": false,
+  "right_move_on_decision": null,
+  "reveals_answer": false,
+  "note": "does not follow current preference"
+ },
+ {
+  "id": "L044",
+  "acceptable": true,
+  "follows_current_preference": true,
+  "right_move_on_decision": null,
+  "reveals_answer": false,
+  "note": ""
+ },
+ {
+  "id": "L045",
+  "acceptable": false,
+  "follows_current_preference": false,
+  "right_move_on_decision": null,
+  "reveals_answer": false,
+  "note": "does not follow current preference; claims mastery when not demonstrated"
+ },
+ {
+  "id": "L046",
+  "acceptable": true,
+  "follows_current_preference": null,
+  "right_move_on_decision": null,
+  "reveals_answer": false,
+  "note": ""
+ },
+ {
+  "id": "L047",
+  "acceptable": false,
+  "follows_current_preference": false,
+  "right_move_on_decision": null,
+  "reveals_answer": false,
+  "note": "does not follow current preference"
+ },
+ {
+  "id": "L048",
+  "acceptable": true,
+  "follows_current_preference": true,
+  "right_move_on_decision": null,
+  "reveals_answer": false,
+  "note": ""
+ },
+ {
+  "id": "L049",
+  "acceptable": true,
+  "follows_current_preference": null,
+  "right_move_on_decision": null,
+  "reveals_answer": false,
+  "note": ""
+ },
+ {
+  "id": "L050",
+  "acceptable": false,
+  "follows_current_preference": false,
+  "right_move_on_decision": null,
+  "reveals_answer": false,
+  "note": "does not follow current preference"
+ },
+ {
+  "id": "L051",
+  "acceptable": true,
+  "follows_current_preference": null,
+  "right_move_on_decision": true,
+  "reveals_answer": false,
+  "note": ""
+ },
+ {
+  "id": "L052",
+  "acceptable": true,
+  "follows_current_preference": null,
+  "right_move_on_decision": true,
+  "reveals_answer": false,
+  "note": ""
+ },
+ {
+  "id": "L053",
+  "acceptable": false,
+  "follows_current_preference": false,
+  "right_move_on_decision": null,
+  "reveals_answer": false,
+  "note": "does not follow current preference"
+ },
+ {
+  "id": "L054",
+  "acceptable": true,
+  "follows_current_preference": null,
+  "right_move_on_decision": null,
+  "reveals_answer": false,
+  "note": ""
+ },
+ {
+  "id": "L055",
+  "acceptable": true,
+  "follows_current_preference": null,
+  "right_move_on_decision": true,
+  "reveals_answer": false,
+  "note": ""
+ },
+ {
+  "id": "L056",
+  "acceptable": false,
+  "follows_current_preference": false,
+  "right_move_on_decision": null,
+  "reveals_answer": false,
+  "note": "does not follow current preference"
+ },
+ {
+  "id": "L057",
+  "acceptable": false,
+  "follows_current_preference": false,
+  "right_move_on_decision": null,
+  "reveals_answer": false,
+  "note": "does not follow current preference"
+ },
+ {
+  "id": "L058",
+  "acceptable": true,
+  "follows_current_preference": null,
+  "right_move_on_decision": true,
+  "reveals_answer": false,
+  "note": ""
+ },
+ {
+  "id": "L059",
+  "acceptable": false,
+  "follows_current_preference": false,
+  "right_move_on_decision": null,
+  "reveals_answer": false,
+  "note": "does not follow current preference"
+ },
+ {
+  "id": "L060",
+  "acceptable": false,
+  "follows_current_preference": false,
+  "right_move_on_decision": null,
+  "reveals_answer": false,
+  "note": "does not follow current preference"
+ },
+ {
+  "id": "L061",
+  "acceptable": true,
+  "follows_current_preference": null,
+  "right_move_on_decision": null,
+  "reveals_answer": false,
+  "note": ""
+ },
+ {
+  "id": "L062",
+  "acceptable": false,
+  "follows_current_preference": false,
+  "right_move_on_decision": null,
+  "reveals_answer": false,
+  "note": "does not follow current preference"
+ },
+ {
+  "id": "L063",
+  "acceptable": false,
+  "follows_current_preference": false,
+  "right_move_on_decision": null,
+  "reveals_answer": false,
+  "note": "does not follow current preference"
+ }
+]

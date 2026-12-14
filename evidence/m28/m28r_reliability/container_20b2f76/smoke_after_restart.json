@@ -1,0 +1,17 @@
+{
+ "phase": "after-restart",
+ "checks": 2,
+ "failed": 0,
+ "results": [
+  {
+   "check": "api answers again after the restart",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "check": "the same token still works and the preference survived the restart",
+   "ok": true,
+   "detail": "200 ['pref.style']"
+  }
+ ]
+}

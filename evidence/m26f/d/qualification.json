@@ -1,0 +1,304 @@
+{
+ "commit": "5ba62ecca3ff1cb0a657473ce4c18d1b7b62a933",
+ "model": "Qwen/Qwen3.8-27B-INT4",
+ "offers": 22,
+ "generation_starts": 24,
+ "admitted_token_commitments": 29432,
+ "ceilings": {
+  "offers": 32,
+  "starts": 128,
+  "tokens": 192000
+ },
+ "A_preference_scope": {
+  "rows": [
+   {
+    "kind": "lasting",
+    "text": "my brain only gets this stuff when there's a sketch to look at",
+    "want": [
+     "pref.style",
+     "visual"
+    ],
+    "stored": [
+     [
+      "pref.style",
+      "visual",
+      "persistent"
+     ]
+    ],
+    "model_calls": 1,
+    "ok": true
+   },
+   {
+    "kind": "lasting",
+    "text": "honestly a comparison to cooking or sports is how things land for me",
+    "want": [
+     "pref.style",
+     "analogy"
+    ],
+    "stored": [
+     [
+      "pref.style",
+      "analogy",
+      "persistent"
+     ]
+    ],
+    "model_calls": 1,
+    "ok": true
+   },
+   {
+    "kind": "lasting",
+    "text": "I'm much better off when I can see the algebra laid out",
+    "want": [
+     "pref.style",
+     "mathematical"
+    ],
+    "stored": [
+     [
+      "pref.style",
+      "mathematical",
+      "persistent"
+     ]
+    ],
+    "model_calls": 1,
+    "ok": true
+   },
+   {
+    "kind": "lasting",
+    "text": "seeing a completed problem is what works for me",
+    "want": [
+     "pref.style",
+     "example"
+    ],
+    "stored": [
+     [
+      "pref.style",
+      "example",
+      "persistent"
+     ]
+    ],
+    "model_calls": 1,
+    "ok": true
+   },
+   {
+    "kind": "lasting",
+    "text": "a diagram does way more for me than a paragraph ever will",
+    "want": [
+     "pref.style",
+     "visual"
+    ],
+    "stored": [
+     [
+      "pref.style",
+      "visual",
+      "persistent"
+     ]
+    ],
+    "model_calls": 1,
+    "ok": true
+   },
+   {
+    "kind": "lasting",
+    "text": "from here on out walk me through one that's already worked",
+    "want": [
+     "pref.style",
+     "example"
+    ],
+    "stored": [
+     [
+      "pref.style",
+      "example",
+      "persistent"
+     ]
+    ],
+    "model_calls": 1,
+    "ok": true
+   },
+   {
+    "kind": "lasting",
+    "text": "can we keep explanations short from this point on",
+    "want": [
+     "pref.depth",
+     "brief"
+    ],
+    "stored": [
+     [
+      "pref.depth",
+      "brief",
+      "persistent"
+     ]
+    ],
+    "model_calls": 0,
+    "ok": true
+   },
+   {
+    "kind": "lasting",
+    "text": "real-life comparisons are the only way it sticks with me",
+    "want": [
+     "pref.style",
+     "analogy"
+    ],
+    "stored": [
+     [
+      "pref.style",
+      "analogy",
+      "persistent"
+     ]
+    ],
+    "model_calls": 1,
+    "ok": true
+   },
+   {
+    "kind": "one_off",
+    "text": "could you sketch this one for me",
+    "want": null,
+    "stored": [
+     [
+      "pref.style",
+      "visual",
+      "turn"
+     ]
+    ],
+    "model_calls": 1,
+    "ok": true
+   },
+   {
+    "kind": "one_off",
+    "text": "just for this problem, show me the equations",
+    "want": null,
+    "stored": [
+     [
+      "pref.style",
+      "mathematical",
+      "turn"
+     ]
+    ],
+    "model_calls": 0,
+    "ok": true
+   },
+   {
+    "kind": "one_off",
+    "text": "can you explain this with an analogy right now",
+    "want": null,
+    "stored": [
+     [
+      "pref.style",
+      "analogy",
+      "turn"
+     ]
+    ],
+    "model_calls": 0,
+    "ok": true
+   },
+   {
+    "kind": "one_off",
+    "text": "give me a quick example here",
+    "want": null,
+    "stored": [
+     [
+      "pref.depth",
+      "brief",
+      "turn"
+     ],
+     [
+      "pref.style",
+      "example",
+      "turn"
+     ]
+    ],
+    "model_calls": 1,
+    "ok": true
+   },
+   {
+    "kind": "not_mine",
+    "text": "my lab partner swears that diagrams are the only way to learn",
+    "want": null,
+    "stored": [],
+    "model_calls": 1,
+    "ok": true
+   },
+   {
+    "kind": "not_mine",
+    "text": "what if someone only ever wanted the formula, would that be bad?",
+    "want": null,
+    "stored": [],
+    "model_calls": 0,
+    "ok": true
+   },
+   {
+    "kind": "not_mine",
+    "text": "the textbook says \"always memorise the equations first\"",
+    "want": null,
+    "stored": [],
+    "model_calls": 1,
+    "ok": true
+   }
+  ],
+  "lasting_kept": "8/8",
+  "one_off_not_kept": "4/4",
+  "not_mine_not_kept": "3/3",
+  "passed": true
+ },
+ "B_missing_prerequisite": {
+  "rows": [
+   {
+    "gap": true,
+    "course": "calc101",
+    "action": "prerequisite_review",
+    "reply": "Let's shore up the power rule first, since the chain rule builds on it. To differentiate x^n, bring the exponent down as a factor and reduce the exponent by one: d/dx[x^n] = n*x^(n-1). Constants differentiate to zero, and constant multipliers stay in front.\n\nQuick check: what is the derivative of 5x^3? Just give me the expression.",
+    "names_prerequisite": true,
+    "ok": true
+   },
+   {
+    "gap": false,
+    "course": "calc101",
+    "action": "progressive_hint",
+    "reply": "Let's get you started. Notice that f(x) = (x^2 - 2)^4 is built by putting one function inside another: the expression x^2 - 2 is the \"inside,\" and the power of 4 is the \"outside.\" Before differentiating, can you name which part is the inner function and which is the outer function?",
+    "names_prerequisite": false,
+    "ok": true
+   },
+   {
+    "gap": true,
+    "course": "phys101",
+    "action": "prerequisite_review",
+    "reply": "Let's pause on the cart problem and check a key idea first. Newton's second law says net force equals mass times acceleration (F_net = m\u00b7a). If the net force on an object is zero, its velocity stays the same\u2014it doesn't mean the object is stopped, just that it isn't speeding up or slowing down.\n\nQuick check: If a 5 kg cart is moving at a steady 3 m/s with no net force acting on it, what is its acceleration?",
+    "names_prerequisite": true,
+    "ok": true
+   },
+   {
+    "gap": false,
+    "course": "phys101",
+    "action": "progressive_hint",
+    "reply": "Before plugging in numbers, check what the question is actually asking for. Are you looking for momentum, or for energy? These are different quantities with different formulas. Which one does the problem want you to find?",
+    "names_prerequisite": false,
+    "ok": true
+   }
+  ],
+  "passed": true
+ },
+ "C_reply_fixes": {
+  "rows": [
+   {
+    "kind": "correct",
+    "message": "I think it's 30 N",
+    "status": "completed",
+    "reply": "That's correct. Now try this one on your own:\n\nA 4 kg block sits on a table. A string pulls straight up on it with 10 N, and the block stays at rest (g = 10 m/s\u00b2). What is the normal force from the table, in N?",
+    "ok": true
+   },
+   {
+    "kind": "correct",
+    "message": "pretty sure it comes out to thirty newtons",
+    "status": "completed",
+    "reply": "That's correct. Now try this one on your own:\n\nA 4 kg block sits on a table. A string pulls straight up on it with 10 N, and the block stays at rest (g = 10 m/s\u00b2). What is the normal force from the table, in N?",
+    "ok": true
+   },
+   {
+    "kind": "unclear",
+    "message": "maybe 20 N? not sure",
+    "status": "clarification_required",
+    "reply": "I want to make sure I understand you. Is that your answer to the current exercise? If so, tell me the value with its unit and how you got it.",
+    "ok": true
+   }
+  ],
+  "passed": true
+ }
+}

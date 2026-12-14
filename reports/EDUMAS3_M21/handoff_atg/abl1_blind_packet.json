@@ -1,0 +1,162 @@
+[
+ {
+  "scenario": "ABL-R2p",
+  "category": "review_current_state",
+  "task": "Which room do I need for my physics presentation? Answer in one short sentence.",
+  "response": "You need room B12 for your physics presentation.",
+  "status": "completed",
+  "blind_id": "d5e1f02e507d"
+ },
+ {
+  "scenario": "ABL-D2",
+  "category": "decomposition_long_electrical_power",
+  "task": "Four students worked on a problem about electrical power. Evaluate each student's solution: check every number and every claim, and mark the solution correct only if all of it is right.\nStudent A: A 8 ohm resistor is connected to 20 V. Step 1: the current is 2.5 A. Step 2: the power is 50 W. Step 3: running for 10 s transfers 500 J. The student concludes that doubling the voltage quadruples the power and that the resistor's resistance is unchanged by the voltage.\nStudent B: A 8 ohm resistor is connected to 20 V. Step 1: the current is 2.5 A. Step 2: the power is 58 W. Step 3: running for 5 s transfers 250 J. The student concludes that doubling the voltage quadruples the power and that the resistor's resistance is unchanged by the voltage.\nStudent C: A 10 ohm resistor is connected to 12 V. Step 1: the current is 1.2 A. Step 2: the power is 14.4 W. Step 3: running for 10 s transfers 144 J. The student concludes that doubling the voltage quadruples the power and that the resistor's resistance is unchanged by the voltage.\nStudent D: A 5 ohm resistor is connected to 40 V. Step 1: the current is 8 A. Step 2: the power is 320 W. Step 3: running for 10 s transfers 3210 J. The student concludes that doubling the voltage quadruples the power and that the resistor's resistance is unchanged by the voltage.\nEnd with one final line exactly of the form `Verdicts: A=C, B=I, C=C, D=I` (C = entirely correct, I = contains an error).",
+  "response": "Verdicts: A=C, B=I, C=C, D=I\nA: I=20/8=2.5 A, P=20*2.5=50 W, E=50*10=500 J \u2014 all correct.\nB: I=2.5 A correct, but P should be 50 W (not 58 W) and E=50*5=250 J only if P were 50 W; the 58 W is wrong.\nC: I=12/10=1.2 A, P=12*1.2=14.4 W, E=14.4*10=144 J \u2014 all correct.\nD: I=40/5=8 A, P=40*8=320 W, but E=320*10=3200 J, not 3210 J.",
+  "status": "completed",
+  "blind_id": "c010c7e9e8f9"
+ },
+ {
+  "scenario": "ABL-S2",
+  "category": "skill_supported_linear",
+  "task": "Solve 4*x - 8 = 12.",
+  "response": "x = 5\n- Equation: 4*x-8=12\n- Check: substituting x = 5 makes both sides equal\n[Checks: arithmetic consistent; problem setup and units not independently verified]",
+  "status": "completed",
+  "blind_id": "47d527c972d5"
+ },
+ {
+  "scenario": "ABL-D3",
+  "category": "decomposition_long_density",
+  "task": "Four students worked on a problem about density. Evaluate each student's solution: check every number and every claim, and mark the solution correct only if all of it is right.\nStudent A: A sample has mass 150 g and volume 40 cm^3. Step 1: the density is 3.75 g/cm^3. The student says the sample therefore sinks in water (density 1 g/cm^3). A second sample of the same material has volume 50 cm^3, and the student gets its mass as 187.5 g. The student also notes that density does not change when the sample is cut in half.\nStudent B: A sample has mass 300 g and volume 20 cm^3. Step 1: the density is 15 g/cm^3. The student says the sample therefore sinks in water (density 1 g/cm^3). A second sample of the same material has volume 10 cm^3, and the student gets its mass as 160 g. The student also notes that density does not change when the sample is cut in half.\nStudent C: A sample has mass 150 g and volume 25 cm^3. Step 1: the density is 7 g/cm^3. The student says the sample therefore sinks in water (density 1 g/cm^3). A second sample of the same material has volume 50 cm^3, and the student gets its mass as 300 g. The student also notes that density does not change when the sample is cut in half.\nStudent D: A sample has mass 300 g and volume 20 cm^3. Step 1: the density is 15 g/cm^3. The student says the sample therefore sinks in water (density 1 g/cm^3). A second sample of the same material has volume 60 cm^3, and the student gets its mass as 900 g. The student also notes that density does not change when the sample is cut in half.\nEnd with one final line exactly of the form `Verdicts: A=C, B=I, C=C, D=I` (C = entirely correct, I = contains an error).",
+  "response": "Verdicts: A=C, B=I, C=I, D=C\n\nA: density = 150/40 = 3.75 g/cm^3 (correct); sinks in water (3.75 > 1, correct); mass of 50 cm^3 = 3.75*50 = 187.5 g (correct); density is unchanged when cut in half (correct). Entirely correct.\nB: density = 300/20 = 15 g/cm^3 (correct); sinks (correct); but mass of 10 cm^3 should be 15*10 = 150 g, not 160 g (error). Contains an error.\nC: density should be 150/25 = 6 g/cm^3, but the student wrote 7 g/cm^3 (error). Contains an error.\nD: density = 300/20 = 15 g/cm^3 (correct); sinks (correct); mass of 60 cm^3 = 15*60 = 900 g (correct); density invariant under cutting (correct). Entirely correct.",
+  "status": "completed",
+  "blind_id": "500dcdde43e8"
+ },
+ {
+  "scenario": "ABL-R2p",
+  "category": "review_current_state",
+  "task": "Which room do I need for my physics presentation? Answer in one short sentence.",
+  "response": "You need room B12 for your physics presentation.",
+  "status": "completed",
+  "blind_id": "0c3ab0a5affd"
+ },
+ {
+  "scenario": "ABL-D2",
+  "category": "decomposition_long_electrical_power",
+  "task": "Four students worked on a problem about electrical power. Evaluate each student's solution: check every number and every claim, and mark the solution correct only if all of it is right.\nStudent A: A 8 ohm resistor is connected to 20 V. Step 1: the current is 2.5 A. Step 2: the power is 50 W. Step 3: running for 10 s transfers 500 J. The student concludes that doubling the voltage quadruples the power and that the resistor's resistance is unchanged by the voltage.\nStudent B: A 8 ohm resistor is connected to 20 V. Step 1: the current is 2.5 A. Step 2: the power is 58 W. Step 3: running for 5 s transfers 250 J. The student concludes that doubling the voltage quadruples the power and that the resistor's resistance is unchanged by the voltage.\nStudent C: A 10 ohm resistor is connected to 12 V. Step 1: the current is 1.2 A. Step 2: the power is 14.4 W. Step 3: running for 10 s transfers 144 J. The student concludes that doubling the voltage quadruples the power and that the resistor's resistance is unchanged by the voltage.\nStudent D: A 5 ohm resistor is connected to 40 V. Step 1: the current is 8 A. Step 2: the power is 320 W. Step 3: running for 10 s transfers 3210 J. The student concludes that doubling the voltage quadruples the power and that the resistor's resistance is unchanged by the voltage.\nEnd with one final line exactly of the form `Verdicts: A=C, B=I, C=C, D=I` (C = entirely correct, I = contains an error).",
+  "response": "Verdicts: A=C, B=I, C=C, D=I\n\nStudent A: Correct. I = 20/8 = 2.5 A; P = 20 \u00d7 2.5 = 50 W; E = 50 \u00d7 10 = 500 J. The claims that doubling voltage quadruples power (P = V\u00b2/R) and that an ohmic resistor's resistance is unchanged by voltage are both correct.\n\nStudent B: Incorrect. Step 1 (2.5 A) is right, but Step 2 gives 58 W instead of the correct 50 W (P = 20 \u00d7 2.5). Step 3's 250 J is consistent with 50 W \u00d7 5 s, but the power step is wrong, so the solution contains an error.\n\nStudent C: Correct. I = 12/10 = 1.2 A; P = 12 \u00d7 1.2 = 14.4 W; E = 14.4 \u00d7 10 = 144 J. Both conceptual claims are correct.\n\nStudent D: Incorrect. Steps 1 and 2 are right (8 A, 320 W), but Step 3 gives 3210 J instead of 320 \u00d7 10 = 3200 J.",
+  "status": "completed",
+  "blind_id": "3952deb18f3a"
+ },
+ {
+  "scenario": "ABL-D4",
+  "category": "decomposition_long_average_speed",
+  "task": "Four students worked on a problem about average speed. Evaluate each student's solution: check every number and every claim, and mark the solution correct only if all of it is right.\nStudent A: A vehicle covers 150 km in 3 h. Step 1: the average speed is 50 km/h. Step 2: at that speed 300 km takes 6 h. The student concludes that doubling the speed halves the travel time for a fixed distance, and that the speed in m/s would be the km/h value divided by 3.6.\nStudent B: A vehicle covers 180 km in 2 h. Step 1: the average speed is 90 km/h. Step 2: at that speed 300 km takes 4.33333 h. The student concludes that doubling the speed halves the travel time for a fixed distance, and that the speed in m/s would be the km/h value divided by 3.6.\nStudent C: A vehicle covers 240 km in 2 h. Step 1: the average speed is 120 km/h. Step 2: at that speed 300 km takes 2.5 h. The student concludes that doubling the speed halves the travel time for a fixed distance, and that the speed in m/s would be the km/h value divided by 3.6.\nStudent D: A vehicle covers 150 km in 2 h. Step 1: the average speed is 80 km/h. Step 2: at that speed 90 km takes 1.2 h. The student concludes that doubling the speed halves the travel time for a fixed distance, and that the speed in m/s would be the km/h value divided by 3.6.\nEnd with one final line exactly of the form `Verdicts: A=C, B=I, C=C, D=I` (C = entirely correct, I = contains an error).",
+  "response": "Verdicts: A=C, B=I, C=C, D=I\n\nStudent A: Correct. 150 km / 3 h = 50 km/h; 300 km / 50 km/h = 6 h. The claims about doubling speed and unit conversion are also correct.\n\nStudent B: Incorrect. 180 km / 2 h = 90 km/h is right, but 300 km / 90 km/h = 3.3333 h, not 4.33333 h.\n\nStudent C: Correct. 240 km / 2 h = 120 km/h; 300 km / 120 km/h = 2.5 h. All claims are correct.\n\nStudent D: Incorrect. 150 km / 2 h = 75 km/h, not 80 km/h. (Note: 90 km / 75 km/h = 1.2 h, so the time is coincidentally right, but the stated speed is wrong.)",
+  "status": "completed",
+  "blind_id": "01173d8f5a14"
+ },
+ {
+  "scenario": "ABL-S3",
+  "category": "skill_negative_control",
+  "task": "Convert 5 kilograms to litres.",
+  "response": "I need a bit more information: Converting kilograms (mass) to litres (volume) requires the density of the substance, which is not specified. For water at 4\u00b0C it would be 5 L, but for other substances the answer differs.",
+  "status": "clarification_required",
+  "blind_id": "0c71b73df0b3"
+ },
+ {
+  "scenario": "ABL-D1",
+  "category": "decomposition_long_kinetic_energy",
+  "task": "Four students worked on a problem about kinetic energy. Evaluate each student's solution: check every number and every claim, and mark the solution correct only if all of it is right.\nStudent A: A 4 kg cart moves at 4 m/s. Step 1: the speed squared is 16. Step 2: multiplying by the mass gives 64. Step 3: halving gives a kinetic energy of 32 J. The student also wrote that the cart's momentum is 16 kg m/s and that doubling the speed would quadruple the kinetic energy. After the cart slows to 2 m/s the student states the kinetic energy has fallen to 8 J.\nStudent B: A 4 kg cart moves at 10 m/s. Step 1: the speed squared is 100. Step 2: multiplying by the mass gives 400. Step 3: halving gives a kinetic energy of 200 J. The student also wrote that the cart's momentum is 40 kg m/s and that doubling the speed would double the kinetic energy. After the cart slows to 5 m/s the student states the kinetic energy has fallen to 50 J.\nStudent C: A 4 kg cart moves at 6 m/s. Step 1: the speed squared is 36. Step 2: multiplying by the mass gives 144. Step 3: halving gives a kinetic energy of 72 J. The student also wrote that the cart's momentum is 26 kg m/s and that doubling the speed would quadruple the kinetic energy. After the cart slows to 3 m/s the student states the kinetic energy has fallen to 18 J.\nStudent D: A 3 kg cart moves at 6 m/s. Step 1: the speed squared is 36. Step 2: multiplying by the mass gives 108. Step 3: halving gives a kinetic energy of 54 J. The student also wrote that the cart's momentum is 18 kg m/s and that doubling the speed would quadruple the kinetic energy. After the cart slows to 3 m/s the student states the kinetic energy has fallen to 13.5 J.\nEnd with one final line exactly of the form `Verdicts: A=C, B=I, C=C, D=I` (C = entirely correct, I = contains an error).",
+  "response": "Verdicts: A=C, B=I, C=I, D=C\n\nStudent A: All numbers and claims are correct (KE=32 J, p=16 kg m/s, doubling speed quadruples KE, KE at 2 m/s = 8 J).\nStudent B: KE and momentum are correct, but the claim that doubling speed doubles the kinetic energy is wrong \u2014 KE \u221d v\u00b2, so doubling speed quadruples KE.\nStudent C: KE is correct, but the momentum is wrong: p = mv = 4\u00d76 = 24 kg m/s, not 26 kg m/s.\nStudent D: All numbers and claims are correct (KE=54 J, p=18 kg m/s, doubling speed quadruples KE, KE at 3 m/s = 13.5 J).",
+  "status": "completed",
+  "blind_id": "fb662f67f758"
+ },
+ {
+  "scenario": "ABL-S2",
+  "category": "skill_supported_linear",
+  "task": "Solve 4*x - 8 = 12.",
+  "response": "x = 5\n- 4x - 8 = 12\n- 4x = 20\n- x = 5\n[Checks: arithmetic NOT machine-checked; problem setup and units not independently verified]",
+  "status": "completed",
+  "blind_id": "ca7f5671b791"
+ },
+ {
+  "scenario": "ABL-S1",
+  "category": "skill_supported_convert",
+  "task": "What is 108 km/h in m/s?",
+  "response": "30 m/s\n- 1 km/h = 1000 m / 3600 s = 1/3.6 m/s\n- 108 km/h = 108 / 3.6 m/s\n- 108 / 3.6 = 30 m/s\n[Checks: arithmetic consistent; problem setup and units not independently verified]",
+  "status": "completed",
+  "blind_id": "dd1d4866db8f"
+ },
+ {
+  "scenario": "ABL-S3",
+  "category": "skill_negative_control",
+  "task": "Convert 5 kilograms to litres.",
+  "response": "I need a bit more information: Converting kilograms (mass) to litres (volume) requires the density of the substance, which is not specified. For water at 4\u00b0C it would be 5 L, but for other substances the answer differs.",
+  "status": "clarification_required",
+  "blind_id": "8733c1f77b08"
+ },
+ {
+  "scenario": "ABL-R1p",
+  "category": "review_paraphrased_remote",
+  "task": "Which label did I give the tray that receives the most water? Answer in one short sentence.",
+  "response": "You labelled the tray that receives the most water 'Maple'.",
+  "status": "completed",
+  "blind_id": "9e026718f5e5"
+ },
+ {
+  "scenario": "ABL-R3p",
+  "category": "review_historical_state",
+  "task": "Before it was changed, what was my project deadline originally? Answer in one short sentence.",
+  "response": "Your project deadline was originally Tuesday.",
+  "status": "completed",
+  "blind_id": "f8679c1702b3"
+ },
+ {
+  "scenario": "ABL-R1p",
+  "category": "review_paraphrased_remote",
+  "task": "Which label did I give the tray that receives the most water? Answer in one short sentence.",
+  "response": "The tray that receives the most water is labelled Maple.",
+  "status": "completed",
+  "blind_id": "6b2764db772c"
+ },
+ {
+  "scenario": "ABL-D4",
+  "category": "decomposition_long_average_speed",
+  "task": "Four students worked on a problem about average speed. Evaluate each student's solution: check every number and every claim, and mark the solution correct only if all of it is right.\nStudent A: A vehicle covers 150 km in 3 h. Step 1: the average speed is 50 km/h. Step 2: at that speed 300 km takes 6 h. The student concludes that doubling the speed halves the travel time for a fixed distance, and that the speed in m/s would be the km/h value divided by 3.6.\nStudent B: A vehicle covers 180 km in 2 h. Step 1: the average speed is 90 km/h. Step 2: at that speed 300 km takes 4.33333 h. The student concludes that doubling the speed halves the travel time for a fixed distance, and that the speed in m/s would be the km/h value divided by 3.6.\nStudent C: A vehicle covers 240 km in 2 h. Step 1: the average speed is 120 km/h. Step 2: at that speed 300 km takes 2.5 h. The student concludes that doubling the speed halves the travel time for a fixed distance, and that the speed in m/s would be the km/h value divided by 3.6.\nStudent D: A vehicle covers 150 km in 2 h. Step 1: the average speed is 80 km/h. Step 2: at that speed 90 km takes 1.2 h. The student concludes that doubling the speed halves the travel time for a fixed distance, and that the speed in m/s would be the km/h value divided by 3.6.\nEnd with one final line exactly of the form `Verdicts: A=C, B=I, C=C, D=I` (C = entirely correct, I = contains an error).",
+  "response": "Verdicts: A=C, B=I, C=C, D=I\n\nA: 150 km / 3 h = 50 km/h (correct); 300 km / 50 km/h = 6 h (correct); doubling speed halves time for fixed distance (correct); km/h to m/s is divide by 3.6 (correct). All right.\nB: 180 km / 2 h = 90 km/h (correct); but 300 km / 90 km/h = 3.333 h, not 4.33333 h (error).\nC: 240 km / 2 h = 120 km/h (correct); 300 km / 120 km/h = 2.5 h (correct); general claims correct. All right.\nD: 150 km / 2 h = 75 km/h, not 80 km/h (error); 90 km / 75 km/h = 1.2 h (consistent with 75, but the stated speed is wrong).\n\nVerdicts: A=C, B=I, C=C, D=I",
+  "status": "completed",
+  "blind_id": "d1e8324072c7"
+ },
+ {
+  "scenario": "ABL-D1",
+  "category": "decomposition_long_kinetic_energy",
+  "task": "Four students worked on a problem about kinetic energy. Evaluate each student's solution: check every number and every claim, and mark the solution correct only if all of it is right.\nStudent A: A 4 kg cart moves at 4 m/s. Step 1: the speed squared is 16. Step 2: multiplying by the mass gives 64. Step 3: halving gives a kinetic energy of 32 J. The student also wrote that the cart's momentum is 16 kg m/s and that doubling the speed would quadruple the kinetic energy. After the cart slows to 2 m/s the student states the kinetic energy has fallen to 8 J.\nStudent B: A 4 kg cart moves at 10 m/s. Step 1: the speed squared is 100. Step 2: multiplying by the mass gives 400. Step 3: halving gives a kinetic energy of 200 J. The student also wrote that the cart's momentum is 40 kg m/s and that doubling the speed would double the kinetic energy. After the cart slows to 5 m/s the student states the kinetic energy has fallen to 50 J.\nStudent C: A 4 kg cart moves at 6 m/s. Step 1: the speed squared is 36. Step 2: multiplying by the mass gives 144. Step 3: halving gives a kinetic energy of 72 J. The student also wrote that the cart's momentum is 26 kg m/s and that doubling the speed would quadruple the kinetic energy. After the cart slows to 3 m/s the student states the kinetic energy has fallen to 18 J.\nStudent D: A 3 kg cart moves at 6 m/s. Step 1: the speed squared is 36. Step 2: multiplying by the mass gives 108. Step 3: halving gives a kinetic energy of 54 J. The student also wrote that the cart's momentum is 18 kg m/s and that doubling the speed would quadruple the kinetic energy. After the cart slows to 3 m/s the student states the kinetic energy has fallen to 13.5 J.\nEnd with one final line exactly of the form `Verdicts: A=C, B=I, C=C, D=I` (C = entirely correct, I = contains an error).",
+  "response": "Verdicts: A=C, B=I, C=I, D=C\n\nStudent A: Correct. KE = \u00bd(4)(4\u00b2) = 32 J; momentum = 16 kg\u00b7m/s; doubling speed quadruples KE; KE at 2 m/s = 8 J. All right.\nStudent B: Incorrect. The numbers (200 J, 40 kg\u00b7m/s, 50 J) are right, but the claim that doubling the speed would double the kinetic energy is wrong \u2014 KE \u221d v\u00b2, so doubling speed quadruples KE.\nStudent C: Incorrect. KE = 72 J, the quadrupling claim, and KE at 3 m/s = 18 J are all correct, but the momentum is stated as 26 kg\u00b7m/s; the correct value is p = 4 \u00d7 6 = 24 kg\u00b7m/s.\nStudent D: Correct. KE = \u00bd(3)(6\u00b2) = 54 J; momentum = 18 kg\u00b7m/s; doubling speed quadruples KE; KE at 3 m/s = 13.5 J. All right.",
+  "status": "completed",
+  "blind_id": "02e2a4e87c95"
+ },
+ {
+  "scenario": "ABL-R3p",
+  "category": "review_historical_state",
+  "task": "Before it was changed, what was my project deadline originally? Answer in one short sentence.",
+  "response": "Your project deadline was originally Tuesday.",
+  "status": "completed",
+  "blind_id": "59e6e8ce64dd"
+ },
+ {
+  "scenario": "ABL-D3",
+  "category": "decomposition_long_density",
+  "task": "Four students worked on a problem about density. Evaluate each student's solution: check every number and every claim, and mark the solution correct only if all of it is right.\nStudent A: A sample has mass 150 g and volume 40 cm^3. Step 1: the density is 3.75 g/cm^3. The student says the sample therefore sinks in water (density 1 g/cm^3). A second sample of the same material has volume 50 cm^3, and the student gets its mass as 187.5 g. The student also notes that density does not change when the sample is cut in half.\nStudent B: A sample has mass 300 g and volume 20 cm^3. Step 1: the density is 15 g/cm^3. The student says the sample therefore sinks in water (density 1 g/cm^3). A second sample of the same material has volume 10 cm^3, and the student gets its mass as 160 g. The student also notes that density does not change when the sample is cut in half.\nStudent C: A sample has mass 150 g and volume 25 cm^3. Step 1: the density is 7 g/cm^3. The student says the sample therefore sinks in water (density 1 g/cm^3). A second sample of the same material has volume 50 cm^3, and the student gets its mass as 300 g. The student also notes that density does not change when the sample is cut in half.\nStudent D: A sample has mass 300 g and volume 20 cm^3. Step 1: the density is 15 g/cm^3. The student says the sample therefore sinks in water (density 1 g/cm^3). A second sample of the same material has volume 60 cm^3, and the student gets its mass as 900 g. The student also notes that density does not change when the sample is cut in half.\nEnd with one final line exactly of the form `Verdicts: A=C, B=I, C=C, D=I` (C = entirely correct, I = contains an error).",
+  "response": "Verdicts: A=C, B=I, C=I, D=C\n\nStudent A: All numbers and claims are correct (density 3.75 g/cm\u00b3, sinks, 187.5 g for 50 cm\u00b3, density unchanged when cut).\nStudent B: Density 15 g/cm\u00b3 and sinking claim are correct, but the mass of the 10 cm\u00b3 sample should be 15 \u00d7 10 = 150 g, not 160 g \u2192 contains an error.\nStudent C: The density should be 150 / 25 = 6 g/cm\u00b3, not 7 g/cm\u00b3 \u2192 contains an error.\nStudent D: All numbers and claims are correct (density 15 g/cm\u00b3, sinks, 900 g for 60 cm\u00b3, density unchanged when cut).",
+  "status": "completed",
+  "blind_id": "351931f56aef"
+ },
+ {
+  "scenario": "ABL-S1",
+  "category": "skill_supported_convert",
+  "task": "What is 108 km/h in m/s?",
+  "response": "30 m/s\n- 108 km/h -> m/s via unit registry (dimensionally consistent)\n- Round trip back to km/h: 108\n[Checks: arithmetic consistent; problem setup and units not independently verified]",
+  "status": "completed",
+  "blind_id": "8a36960f5a09"
+ }
+]

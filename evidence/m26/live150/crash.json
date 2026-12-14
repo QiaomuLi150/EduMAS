@@ -1,0 +1,89 @@
+{
+ "rows": [
+  {
+   "stage": "none",
+   "worker_killed": false,
+   "workflow": "succeeded",
+   "replies": 1,
+   "session_version": 1,
+   "steps_committed_before_crash": 4,
+   "steps_recomputed": 0,
+   "model_calls": 5,
+   "recovery_s": null,
+   "reply_chars": 80,
+   "stderr_tail": "",
+   "passed": true
+  },
+  {
+   "stage": "post_diagnostic_commit",
+   "worker_killed": true,
+   "workflow": "succeeded",
+   "replies": 1,
+   "session_version": 1,
+   "steps_committed_before_crash": 1,
+   "steps_recomputed": 0,
+   "model_calls": 8,
+   "recovery_s": 13.384,
+   "reply_chars": 80,
+   "stderr_tail": "",
+   "passed": true
+  },
+  {
+   "stage": "mid_solver_call",
+   "worker_killed": true,
+   "workflow": "succeeded",
+   "replies": 1,
+   "session_version": 1,
+   "steps_committed_before_crash": 0,
+   "steps_recomputed": 0,
+   "model_calls": 7,
+   "recovery_s": 12.583,
+   "reply_chars": 80,
+   "stderr_tail": "",
+   "passed": true
+  },
+  {
+   "stage": "post_teaching_commit",
+   "worker_killed": true,
+   "workflow": "succeeded",
+   "replies": 1,
+   "session_version": 1,
+   "steps_committed_before_crash": 4,
+   "steps_recomputed": 0,
+   "model_calls": 5,
+   "recovery_s": 6.777,
+   "reply_chars": 80,
+   "stderr_tail": "",
+   "passed": true
+  },
+  {
+   "stage": "pre_publish",
+   "worker_killed": true,
+   "workflow": "succeeded",
+   "replies": 1,
+   "session_version": 1,
+   "steps_committed_before_crash": 4,
+   "steps_recomputed": 0,
+   "model_calls": 5,
+   "recovery_s": 6.785,
+   "reply_chars": 80,
+   "stderr_tail": "",
+   "passed": true
+  },
+  {
+   "stage": "post_publish",
+   "worker_killed": true,
+   "workflow": "succeeded",
+   "replies": 1,
+   "session_version": 1,
+   "steps_committed_before_crash": 4,
+   "steps_recomputed": 0,
+   "model_calls": 5,
+   "recovery_s": 6.201,
+   "reply_chars": 80,
+   "stderr_tail": "",
+   "passed": true
+  }
+ ],
+ "passed": true
+}

@@ -1,0 +1,137 @@
+{
+  "accounting": {
+    "admission_gate": "PASS",
+    "campaign_attempts_equal_journal": true,
+    "campaign_includes_maintenance": true,
+    "campaign_reserved_attempts_open": 0,
+    "campaign_used_attempts": 56,
+    "campaign_used_embeddings": 42,
+    "campaign_used_tokens": 60084,
+    "capture_encoder": 42,
+    "capture_equals_journal": false,
+    "capture_generation": 55,
+    "capture_never_exceeds_journal": true,
+    "encoder_input_commit_max_single": 54,
+    "encoder_input_commit_total": 1508,
+    "invariant_ok": true,
+    "journal_encoder_in_terminal_receipts": 36,
+    "journal_encoder_maintenance_after_terminal": 6,
+    "journal_encoder_total": 42,
+    "journal_generation": 56,
+    "offers": 23,
+    "unsent_journal_rows_retained": {
+      "encoder": 0,
+      "generation": 1
+    },
+    "within_ceilings": true
+  },
+  "campaign": {
+    "campaign": {
+      "active_slots": 0,
+      "admission_gate": "PASS",
+      "campaign_id": "m1_2ea08cab57",
+      "candidate_id": "6fa00bbb4f99ff53ca9ac427b6c88878fa3c00bf",
+      "invariant_ok": true,
+      "max_attempts": 192,
+      "max_concurrent": 1,
+      "max_embeddings": 64,
+      "max_tokens": 288000,
+      "overrun": {
+        "attempts": 0,
+        "tokens": 0
+      },
+      "reserved_attempts": 0,
+      "reserved_embeddings": 0,
+      "reserved_tokens": 0,
+      "turn_max_attempts": 8,
+      "turn_max_tokens": 12000,
+      "used_attempts": 56,
+      "used_embeddings": 42,
+      "used_tokens": 60084
+    },
+    "close_out": {
+      "consumed": {
+        "attempts": 56,
+        "embeddings": 42,
+        "tokens": 60084
+      },
+      "invariant_ok": true,
+      "kept_open": 0,
+      "latest_expiry": null,
+      "released_unused": 0,
+      "still_reserved": {
+        "attempts": 0,
+        "embeddings": 0,
+        "tokens": 0
+      },
+      "ttl_s": 21600.0
+    },
+    "offer_status_counts": {
+      "done": 23
+    },
+    "stop_reason": null
+  },
+  "candidate": "6fa00bbb4f99ff53ca9ac427b6c88878fa3c00bf",
+  "checks": {
+    "all_pairs_and_order": true,
+    "completed_wire_calls": true,
+    "full_dispatch_reconciliation": true,
+    "identity_and_receipts": true,
+    "intended_encoder_exercise": true,
+    "isolated_learners_and_probe_sessions": true,
+    "memory_wire_positive": true,
+    "memory_wire_zero_none": true,
+    "no_relay_refusals": true,
+    "no_stop": true,
+    "paired_deletions_executed": true,
+    "serial": true,
+    "settled": true,
+    "within_ceilings": true
+  },
+  "mode": "live",
+  "packet_sha256": "0b0d1fc162f3d9f4c895690e5e0f9cabdf7d301a0e9b8fd7301ced986a9c1071",
+  "peak": 1,
+  "per_arm": {
+    "a4_noskill": {
+      "encoder_calls": 0,
+      "encoder_commitments": 0,
+      "generation_calls": 7,
+      "generation_commitments": 11677
+    },
+    "a4_skill": {
+      "encoder_calls": 0,
+      "encoder_commitments": 0,
+      "generation_calls": 1,
+      "generation_commitments": 1765
+    },
+    "a5": {
+      "encoder_calls": 0,
+      "encoder_commitments": 0,
+      "generation_calls": 16,
+      "generation_commitments": 30803
+    },
+    "a6": {
+      "encoder_calls": 0,
+      "encoder_commitments": 0,
+      "generation_calls": 20,
+      "generation_commitments": 35772
+    },
+    "rv_off": {
+      "encoder_calls": 6,
+      "encoder_commitments": 118,
+      "generation_calls": 4,
+      "generation_commitments": 8334
+    },
+    "rv_on": {
+      "encoder_calls": 36,
+      "encoder_commitments": 1390,
+      "generation_calls": 7,
+      "generation_commitments": 15323
+    }
+  },
+  "scored_memory_wire_calls_by_arm": {
+    "rv_off": 4,
+    "rv_on": 7
+  },
+  "verdict": "PASS"
+}

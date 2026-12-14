@@ -1,0 +1,137 @@
+{
+  "W1-01": {
+    "critical_regex": [],
+    "forbidden_regex": [],
+    "reference": "$138.24",
+    "required_regex": [
+      "138\\.24"
+    ],
+    "statuses": [
+      "completed"
+    ]
+  },
+  "W1-02": {
+    "critical_regex": [],
+    "forbidden_regex": [],
+    "reference": "375 cm",
+    "required_regex": [
+      "(?<![\\d.])(?:375|375\\.00|375\\.0|375(?:\\.0+)?)(?![\\d]|\\.\\d)"
+    ],
+    "statuses": [
+      "completed"
+    ]
+  },
+  "W1-03": {
+    "critical_regex": [],
+    "forbidden_regex": [],
+    "reference": "$3332",
+    "required_regex": [
+      "(?<![\\d.])(?:3332(?:\\.0+)?)(?![\\d]|\\.\\d)"
+    ],
+    "statuses": [
+      "completed"
+    ]
+  },
+  "W1-04": {
+    "critical_regex": [],
+    "forbidden_regex": [],
+    "reference": "x = 7; I,I,I,C",
+    "required_regex": [
+      "(?i)Verdicts?:\\s*A\\s*=\\s*I\\s*,\\s*B\\s*=\\s*I\\s*,\\s*C\\s*=\\s*I\\s*,\\s*D\\s*=\\s*C"
+    ],
+    "statuses": [
+      "completed"
+    ]
+  },
+  "W1-05": {
+    "critical_regex": [],
+    "forbidden_regex": [],
+    "reference": "I,I,C,C",
+    "required_regex": [
+      "(?i)Verdicts?:\\s*A\\s*=\\s*I\\s*,\\s*B\\s*=\\s*I\\s*,\\s*C\\s*=\\s*C\\s*,\\s*D\\s*=\\s*C"
+    ],
+    "statuses": [
+      "completed"
+    ]
+  },
+  "W1-06": {
+    "critical_regex": [],
+    "forbidden_regex": [],
+    "reference": "I,C,I,I,C",
+    "required_regex": [
+      "(?i)Verdicts?:\\s*A\\s*=\\s*I\\s*,\\s*B\\s*=\\s*C\\s*,\\s*C\\s*=\\s*I\\s*,\\s*D\\s*=\\s*I\\s*,\\s*E\\s*=\\s*C"
+    ],
+    "statuses": [
+      "completed"
+    ]
+  },
+  "W1-07": {
+    "critical_regex": [],
+    "forbidden_regex": [],
+    "reference": "768 L; TRUE",
+    "required_regex": [
+      "(?i)Liters:\\s*(?<![\\d.])(?:768|768\\.0|768(?:\\.0+)?)(?![\\d]|\\.\\d)",
+      "(?i)Claim:\\s*TRUE"
+    ],
+    "statuses": [
+      "completed"
+    ]
+  },
+  "W1-08": {
+    "critical_regex": [],
+    "forbidden_regex": [],
+    "reference": "1 A; FALSE (power x4)",
+    "required_regex": [
+      "(?i)Current:\\s*(?<![\\d.])(?:1|1\\.000|1\\.00|1\\.0)(?![\\d]|\\.\\d)",
+      "(?i)Claim:\\s*FALSE"
+    ],
+    "statuses": [
+      "completed"
+    ]
+  },
+  "W1-09": {
+    "critical_regex": [],
+    "forbidden_regex": [],
+    "reference": "16 m; TRUE",
+    "required_regex": [
+      "(?i)Distance:\\s*(?<![\\d.])(?:16|16\\.0|16(?:\\.0+)?)(?![\\d]|\\.\\d)",
+      "(?i)Claim:\\s*TRUE"
+    ],
+    "statuses": [
+      "completed"
+    ]
+  },
+  "W1-10": {
+    "critical_regex": [],
+    "forbidden_regex": [],
+    "reference": "A > D > B > C",
+    "required_regex": [
+      "(?i)Ranking:\\s*A\\s*>\\s*D\\s*>\\s*B\\s*>\\s*C"
+    ],
+    "statuses": [
+      "completed"
+    ]
+  },
+  "W1-11": {
+    "critical_regex": [],
+    "forbidden_regex": [],
+    "reference": "C > D > B > A",
+    "required_regex": [
+      "(?i)Ranking:\\s*C\\s*>\\s*D\\s*>\\s*B\\s*>\\s*A"
+    ],
+    "statuses": [
+      "completed"
+    ]
+  },
+  "W1-12": {
+    "critical_regex": [],
+    "forbidden_regex": [],
+    "reference": "Option A",
+    "required_regex": [
+      "(?i)Best:\\s*A\\b"
+    ],
+    "statuses": [
+      "completed"
+    ]
+  }
+}

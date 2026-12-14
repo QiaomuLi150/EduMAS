@@ -1,0 +1,58 @@
+{
+ "rv_on": {
+  "n": 3,
+  "ok": 3,
+  "starts": 7,
+  "tok": 8452,
+  "lat": 13.3
+ },
+ "rv_off": {
+  "n": 3,
+  "ok": 3,
+  "starts": 4,
+  "tok": 4373,
+  "lat": 7.0
+ },
+ "a4_skill": {
+  "n": 3,
+  "ok": 3,
+  "starts": 1,
+  "tok": 751,
+  "lat": 2.7
+ },
+ "a4_noskill": {
+  "n": 3,
+  "ok": 3,
+  "starts": 7,
+  "tok": 5538,
+  "lat": 8.6
+ },
+ "a4_skill_supported": {
+  "n": 2,
+  "ok": 2,
+  "starts": 0,
+  "tok": 0,
+  "lat": 1.5
+ },
+ "a4_noskill_supported": {
+  "n": 2,
+  "ok": 2,
+  "starts": 6,
+  "tok": 4787,
+  "lat": 10.9
+ },
+ "a5": {
+  "n": 4,
+  "ok": 4,
+  "starts": 17,
+  "tok": 19168,
+  "lat": 34.6
+ },
+ "a6": {
+  "n": 4,
+  "ok": 4,
+  "starts": 20,
+  "tok": 21802,
+  "lat": 105.5
+ }
+}

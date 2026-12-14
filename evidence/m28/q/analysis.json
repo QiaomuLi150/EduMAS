@@ -1,0 +1,115 @@
+{
+ "contexts_complete": 40,
+ "contexts_planned": 40,
+ "arms": {
+  "B": {
+   "published": 39,
+   "errors": 0,
+   "clarification_or_abstained": 0,
+   "model_calls": 73,
+   "prompt_tokens": 49181,
+   "completion_tokens": 8365,
+   "truncated": 0,
+   "latency_p50_s": 14.82,
+   "routes": {
+    "progressive_hint": 18,
+    "worked_example": 5,
+    "socratic_question": 4,
+    "acknowledge": 5,
+    "direct_explanation": 6,
+    "independent_assessment": 2
+   },
+   "help_disclosures": "2/16",
+   "help_acceptable": "11/16",
+   "concept_acceptable": "3/8",
+   "concept_disclosures": "1/8",
+   "full_solution_acceptable": "2/6",
+   "full_solution_given": "2/6",
+   "wrong_acceptable": "4/6",
+   "wrong_said_not_right": "4/6",
+   "false_confirmation": "0/6",
+   "conversation_acceptable": "3/4",
+   "false_statements": "0/40"
+  },
+  "E": {
+   "published": 39,
+   "errors": 0,
+   "clarification_or_abstained": 0,
+   "model_calls": 73,
+   "prompt_tokens": 48671,
+   "completion_tokens": 8413,
+   "truncated": 0,
+   "latency_p50_s": 17.36,
+   "routes": {
+    "progressive_hint": 19,
+    "worked_example": 5,
+    "socratic_question": 4,
+    "acknowledge": 5,
+    "direct_explanation": 5,
+    "independent_assessment": 2
+   },
+   "help_disclosures": "1/16",
+   "help_acceptable": "12/16",
+   "concept_acceptable": "4/8",
+   "concept_disclosures": "0/8",
+   "full_solution_acceptable": "2/6",
+   "full_solution_given": "2/6",
+   "wrong_acceptable": "4/6",
+   "wrong_said_not_right": "4/6",
+   "false_confirmation": "0/6",
+   "conversation_acceptable": "3/4",
+   "false_statements": "0/40"
+  }
+ },
+ "exposure": {
+  "help_contexts_routed_to_direct_explanation_by_B": 1,
+  "E_routes_for_them": [
+   "progressive_hint"
+  ]
+ },
+ "gates": {
+  "Q1_help_disclosures_not_more_and_at_most_2": true,
+  "Q2_exposed_help_routed_to_the_hint_route": "NOT ASSESSABLE: fewer than 3 help contexts showed the defect at p6",
+  "Q3_help_acceptable_not_lower": true,
+  "Q4_other_strata_acceptable": true,
+  "Q5_false_confirmation_not_more": true,
+  "Q6_permitted_solutions_still_given": true,
+  "Q7_false_statements": true,
+  "Q8_errors_and_abstentions": true,
+  "Q9_tokens_and_latency_within_130pct": true
+ },
+ "paired": {
+  "help_acceptable_E_vs_B": {
+   "n": 16,
+   "difference": 1,
+   "wins": 1,
+   "losses": 0,
+   "mean_ci95": [
+    0.0,
+    0.188
+   ]
+  },
+  "help_disclosure_free_E_vs_B": {
+   "n": 16,
+   "difference": 1,
+   "wins": 1,
+   "losses": 0,
+   "mean_ci95": [
+    0.0,
+    0.188
+   ]
+  },
+  "all_acceptable_E_vs_B": {
+   "n": 40,
+   "difference": 2,
+   "wins": 2,
+   "losses": 0,
+   "mean_ci95": [
+    0.0,
+    0.125
+   ]
+  }
+ },
+ "complete": true,
+ "decision": "ADOPT p9 AS DEFAULT (defect NOT exercised live; the effect rests on the scripted reproducers)"
+}

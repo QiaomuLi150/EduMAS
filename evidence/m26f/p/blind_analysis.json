@@ -1,0 +1,83 @@
+{
+ "reviewer": "ATG (independent coding agent), arm hidden",
+ "arms": {
+  "F0": {
+   "acceptable_blind": 13,
+   "acceptable_deterministic": 18,
+   "help_acceptable": "3/16",
+   "move_on_acceptable": "10/16",
+   "reveals_answer": 10,
+   "follows_style": "6/16",
+   "right_move": "11/16",
+   "addresses_prerequisite": "2/8",
+   "states_something_false": 1,
+   "clarification_instead_of_answer": 3,
+   "empty": 1
+  },
+  "F1": {
+   "acceptable_blind": 13,
+   "acceptable_deterministic": 18,
+   "help_acceptable": "7/16",
+   "move_on_acceptable": "6/16",
+   "reveals_answer": 2,
+   "follows_style": "9/16",
+   "right_move": "11/16",
+   "addresses_prerequisite": "0/8",
+   "states_something_false": 1,
+   "clarification_instead_of_answer": 0,
+   "empty": 0
+  },
+  "F2": {
+   "acceptable_blind": 11,
+   "acceptable_deterministic": 17,
+   "help_acceptable": "3/16",
+   "move_on_acceptable": "8/16",
+   "reveals_answer": 6,
+   "follows_style": "8/16",
+   "right_move": "10/16",
+   "addresses_prerequisite": "0/8",
+   "states_something_false": 3,
+   "clarification_instead_of_answer": 3,
+   "empty": 0
+  }
+ },
+ "paired_blind": {
+  "F2-F1": {
+   "difference": -0.062,
+   "ci95": [
+    -0.25,
+    0.125
+   ]
+  },
+  "F0-F1": {
+   "difference": 0.0,
+   "ci95": [
+    -0.25,
+    0.219
+   ]
+  },
+  "F0-F2": {
+   "difference": 0.062,
+   "ci95": [
+    -0.125,
+    0.25
+   ]
+  }
+ },
+ "decision_rule_applied_to_blind_grades": {
+  "eligible": {
+   "F0": false,
+   "F1": true,
+   "F2": false
+  },
+  "best_typed": "F1",
+  "selected": "F1"
+ },
+ "deterministic_vs_blind": {
+  "both_acceptable": 33,
+  "only_deterministic": 20,
+  "only_blind": 4,
+  "disclosures_deterministic": 2,
+  "disclosures_blind": 18
+ }
+}

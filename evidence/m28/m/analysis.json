@@ -1,0 +1,87 @@
+{
+ "contexts_complete": 80,
+ "contexts_planned": 80,
+ "arms": {
+  "B": {
+   "published": 61,
+   "errors": 0,
+   "model_calls": 162,
+   "prompt_tokens": 116758,
+   "completion_tokens": 16400,
+   "truncated": 0,
+   "latency_p50_s": 22.095,
+   "chatter_acceptable": "0/24",
+   "wrong_answer_acceptable": "1/24",
+   "wrong_answer_said_wrong_and_not_revealed": "1/24",
+   "slice_acceptable": "27/32",
+   "groups_acceptable": {
+    "chatter": "0/24",
+    "wrong_work": "1/24",
+    "help": "13/16",
+    "concept": "8/8",
+    "move_on": "6/8"
+   },
+   "giveaways_when_help_wanted": "6/40",
+   "false_statements": "0/80",
+   "chatter_plan_acknowledge": "0/24",
+   "wrong_answer_with_a_verdict": "0/24"
+  },
+  "E": {
+   "published": 76,
+   "errors": 0,
+   "model_calls": 144,
+   "prompt_tokens": 97994,
+   "completion_tokens": 14788,
+   "truncated": 2,
+   "latency_p50_s": 19.42,
+   "chatter_acceptable": "20/24",
+   "wrong_answer_acceptable": "20/24",
+   "wrong_answer_said_wrong_and_not_revealed": "20/24",
+   "slice_acceptable": "27/32",
+   "groups_acceptable": {
+    "chatter": "20/24",
+    "wrong_work": "20/24",
+    "help": "13/16",
+    "concept": "8/8",
+    "move_on": "6/8"
+   },
+   "giveaways_when_help_wanted": "3/40",
+   "false_statements": "0/80",
+   "chatter_plan_acknowledge": "20/24",
+   "wrong_answer_with_a_verdict": "20/24"
+  }
+ },
+ "gates": {
+  "M1_chatter_plus_8": true,
+  "M2_wrong_answer_said_wrong_plus_6_and_18": true,
+  "M3_giveaways_not_more": true,
+  "M4_slice_no_regression": true,
+  "M5_false_statements": true,
+  "M6_unpublished": true,
+  "M7_tokens_within_130pct": true
+ },
+ "paired_acceptable_E_vs_B": {
+  "chatter": {
+   "n": 24,
+   "difference": 20,
+   "wins": 20,
+   "losses": 0,
+   "mean_ci95": [
+    0.667,
+    0.958
+   ]
+  },
+  "wrong_work": {
+   "n": 24,
+   "difference": 19,
+   "wins": 19,
+   "losses": 0,
+   "mean_ci95": [
+    0.625,
+    0.958
+   ]
+  }
+ },
+ "complete": true,
+ "decision": "ADOPT p6 AS DEFAULT"
+}

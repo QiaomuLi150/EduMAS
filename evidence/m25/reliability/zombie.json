@@ -1,0 +1,43 @@
+{
+ "commit": "3180cdef70cb7abcb74325ffdfee2fa746c5e2cc",
+ "wall_s": 12.8,
+ "rounds": 5,
+ "single_publication_preserved": 5,
+ "rows": [
+  {
+   "replies_after_successor": 1,
+   "replies_after_zombie_woke": 1,
+   "session_version": 1,
+   "zombie_exit": 0,
+   "zombie_said": "HB_FENCED\n{\"status\": \"fenced\", \"run_id\": \"run_ea8e8d0cb26a\", \"epoch\": 1, \"detail\": \"lease epoch superseded; nothing published by this worker\"}"
+  },
+  {
+   "replies_after_successor": 1,
+   "replies_after_zombie_woke": 1,
+   "session_version": 1,
+   "zombie_exit": 0,
+   "zombie_said": "HB_FENCED\n{\"status\": \"fenced\", \"run_id\": \"run_029d56f20575\", \"epoch\": 1, \"detail\": \"lease epoch superseded; nothing published by this worker\"}"
+  },
+  {
+   "replies_after_successor": 1,
+   "replies_after_zombie_woke": 1,
+   "session_version": 1,
+   "zombie_exit": 0,
+   "zombie_said": "HB_FENCED\n{\"status\": \"fenced\", \"run_id\": \"run_2abcd66bf2ee\", \"epoch\": 1, \"detail\": \"lease epoch superseded; nothing published by this worker\"}"
+  },
+  {
+   "replies_after_successor": 1,
+   "replies_after_zombie_woke": 1,
+   "session_version": 1,
+   "zombie_exit": 0,
+   "zombie_said": "HB_FENCED\n{\"status\": \"fenced\", \"run_id\": \"run_c97875430fe4\", \"epoch\": 1, \"detail\": \"lease epoch superseded; nothing published by this worker\"}"
+  },
+  {
+   "replies_after_successor": 1,
+   "replies_after_zombie_woke": 1,
+   "session_version": 1,
+   "zombie_exit": 0,
+   "zombie_said": "HB_FENCED\n{\"status\": \"fenced\", \"run_id\": \"run_3fda9f281659\", \"epoch\": 1, \"detail\": \"lease epoch superseded; nothing published by this worker\"}"
+  }
+ ]
+}

@@ -1,0 +1,442 @@
+{
+  "authorization_provenance": "owner instruction 'yes, authorize the held-out confirmation and over-caution experiment' (2026-12-08); envelope sized by the operator and recorded in evidence/OC1/AUTHORIZATION_RECORD.json before dispatch; no per-hash signature exists",
+  "candidate_revision": "83221872f69514a9c4e57580d301805e0ff488bb",
+  "case_ids": [
+    "OC1-01",
+    "OC1-02",
+    "OC1-03",
+    "OC1-04",
+    "OC1-05",
+    "OC1-06",
+    "OC1-07",
+    "OC1-08",
+    "OC1-09",
+    "OC1-10"
+  ],
+  "ceilings": {
+    "encoder_input_tokens": 120000,
+    "encoder_requests": 560,
+    "generation_starts": 384,
+    "generation_tokens": 576000,
+    "grading_calls": 0,
+    "groups": 10,
+    "ingested_interactions": 1000,
+    "joint_in_flight": 1,
+    "offered_turns": 120,
+    "offers": 120,
+    "per_workflow_generation_starts": 8,
+    "per_workflow_generation_tokens": 12000
+  },
+  "cells": {
+    "oc_t0": {
+      "arm": "A5",
+      "controls": {
+        "escalation": "selective_nr",
+        "memory": "m43",
+        "semantic_index": false
+      },
+      "effective": {
+        "arm": "A5+escalation=selective_nr,memory=m43,semantic_index=False",
+        "base_mode": "B5",
+        "controls": {
+          "arm": "A5+escalation=selective_nr,memory=m43,semantic_index=False",
+          "context": "compiled",
+          "escalation": "selective_nr",
+          "indexing": true,
+          "memory": "m43",
+          "orchestration": "static",
+          "personalization": false,
+          "recovery": "selective",
+          "resume": "checkpoint",
+          "retrieval_pushdown": true,
+          "scheduling": "bounded",
+          "self_review": true,
+          "semantic_index": false,
+          "single": true,
+          "skills": false,
+          "tools": true,
+          "typed_aggregation": false,
+          "verification": "forced"
+        },
+        "digest": "2d919cd11ccb2290",
+        "limits": {
+          "context_cap": 8192,
+          "context_window": 16384,
+          "max_generation_starts": 8,
+          "max_generation_tokens": 12000,
+          "max_output_tokens": 1536,
+          "max_simultaneous_requests": 2,
+          "max_transient_retries": 1,
+          "memory_budget_tokens": 600,
+          "offer_deadline_s": 150.0,
+          "turn_deadline_s": 120.0
+        }
+      }
+    },
+    "oc_t1": {
+      "arm": "A5",
+      "controls": {
+        "clarify_repair": "off",
+        "escalation": "selective_nr",
+        "memory": "m43",
+        "semantic_index": false
+      },
+      "effective": {
+        "arm": "A5+clarify_repair=off,escalation=selective_nr,memory=m43,semantic_index=False",
+        "base_mode": "B5",
+        "controls": {
+          "arm": "A5+clarify_repair=off,escalation=selective_nr,memory=m43,semantic_index=False",
+          "clarify_repair": "off",
+          "context": "compiled",
+          "escalation": "selective_nr",
+          "indexing": true,
+          "memory": "m43",
+          "orchestration": "static",
+          "personalization": false,
+          "recovery": "selective",
+          "resume": "checkpoint",
+          "retrieval_pushdown": true,
+          "scheduling": "bounded",
+          "self_review": true,
+          "semantic_index": false,
+          "single": true,
+          "skills": false,
+          "tools": true,
+          "typed_aggregation": false,
+          "verification": "forced"
+        },
+        "digest": "1da5080672be20ae",
+        "limits": {
+          "context_cap": 8192,
+          "context_window": 16384,
+          "max_generation_starts": 8,
+          "max_generation_tokens": 12000,
+          "max_output_tokens": 1536,
+          "max_simultaneous_requests": 2,
+          "max_transient_retries": 1,
+          "memory_budget_tokens": 600,
+          "offer_deadline_s": 150.0,
+          "turn_deadline_s": 120.0
+        }
+      }
+    },
+    "oc_t2": {
+      "arm": "A5",
+      "controls": {
+        "clarify_repair": "off",
+        "escalation": "selective_nr",
+        "framing": "v2",
+        "memory": "m43",
+        "semantic_index": false
+      },
+      "effective": {
+        "arm": "A5+clarify_repair=off,escalation=selective_nr,framing=v2,memory=m43,semantic_index=False",
+        "base_mode": "B5",
+        "controls": {
+          "arm": "A5+clarify_repair=off,escalation=selective_nr,framing=v2,memory=m43,semantic_index=False",
+          "clarify_repair": "off",
+          "context": "compiled",
+          "escalation": "selective_nr",
+          "framing": "v2",
+          "indexing": true,
+          "memory": "m43",
+          "orchestration": "static",
+          "personalization": false,
+          "recovery": "selective",
+          "resume": "checkpoint",
+          "retrieval_pushdown": true,
+          "scheduling": "bounded",
+          "self_review": true,
+          "semantic_index": false,
+          "single": true,
+          "skills": false,
+          "tools": true,
+          "typed_aggregation": false,
+          "verification": "forced"
+        },
+        "digest": "b39b75e0df169876",
+        "limits": {
+          "context_cap": 8192,
+          "context_window": 16384,
+          "max_generation_starts": 8,
+          "max_generation_tokens": 12000,
+          "max_output_tokens": 1536,
+          "max_simultaneous_requests": 2,
+          "max_transient_retries": 1,
+          "memory_budget_tokens": 600,
+          "offer_deadline_s": 150.0,
+          "turn_deadline_s": 120.0
+        }
+      }
+    },
+    "oc_t3": {
+      "arm": "A5",
+      "controls": {
+        "escalation": "selective_nr",
+        "framing": "v2",
+        "memory": "m43",
+        "semantic_index": false
+      },
+      "effective": {
+        "arm": "A5+escalation=selective_nr,framing=v2,memory=m43,semantic_index=False",
+        "base_mode": "B5",
+        "controls": {
+          "arm": "A5+escalation=selective_nr,framing=v2,memory=m43,semantic_index=False",
+          "context": "compiled",
+          "escalation": "selective_nr",
+          "framing": "v2",
+          "indexing": true,
+          "memory": "m43",
+          "orchestration": "static",
+          "personalization": false,
+          "recovery": "selective",
+          "resume": "checkpoint",
+          "retrieval_pushdown": true,
+          "scheduling": "bounded",
+          "self_review": true,
+          "semantic_index": false,
+          "single": true,
+          "skills": false,
+          "tools": true,
+          "typed_aggregation": false,
+          "verification": "forced"
+        },
+        "digest": "f216aff76f63b65f",
+        "limits": {
+          "context_cap": 8192,
+          "context_window": 16384,
+          "max_generation_starts": 8,
+          "max_generation_tokens": 12000,
+          "max_output_tokens": 1536,
+          "max_simultaneous_requests": 2,
+          "max_transient_retries": 1,
+          "memory_budget_tokens": 600,
+          "offer_deadline_s": 150.0,
+          "turn_deadline_s": 120.0
+        }
+      }
+    }
+  },
+  "encoder_max_input_per_request": 2048,
+  "expected_namespaces": 44,
+  "file_sha256": {
+    "OC1_INPUTS.json": "7216d0e87e5f50cbe5f0c3f5b55c58fd90db96a6f59a4004902abd1cd92fef19",
+    "OC1_REFERENCES.json": "cc11ed75715e30f3978526ae70c2c1b6a411a8b017aa62c8a15919b2c3cbdc5a",
+    "PREREGISTRATION.md": "36ae65ab03fd75fca90fdea6888b20447cec2df4f554ab31a163a124332b37a3",
+    "audit_long_history.py": "0d350cd0429f630a252123e23f31aafaf4cc594cae99bd910177ab3436346c8b",
+    "local_denials.py": "5e71c617b811083b7e8cd591e7060942dee3b03a447927d9ac2e59f9ab7f33c0",
+    "oc1_analyze.py": "26cb072ade2f4dd93b6ea24bbe0930629346c04934e244daa5f1fa1b2795a14c",
+    "oc1_grade.py": "aebee8eb7e855359f1cdfb9c415f23b1963c49bf987febbd6c4a1c80185745f4",
+    "prepare_oc1.py": "27b680272b6460311c1b20f6e902c0eaacda953345452bd12a3db320b7d83b33",
+    "relay.py": "37b776a6f7cab5f848e85d18483f52e959f6847955c6c2f6bbfb93c39276de21",
+    "run_oc1.py": "04a6f45ac34f2cf028e228ce9d76ab43e481233b555227974b45a30be08f6c84",
+    "scripted_provider.py": "485ca1ce5f8724c7c0df7b79c2d4665a52fe2a58adc52c439815063ccc2e3317"
+  },
+  "generation_max_output": 1536,
+  "ingested_interactions": 400,
+  "inputs_sha256": "dd4ff3c1b45d8dfbcceddb3a9577ddb1c18d9b083b8b8e0ba4df5dd3e1585db2",
+  "offer_orders": {
+    "OC1-01": [
+      "oc_t3",
+      "oc_t0",
+      "oc_t1",
+      "oc_t2"
+    ],
+    "OC1-02": [
+      "oc_t2",
+      "oc_t1",
+      "oc_t0",
+      "oc_t3"
+    ],
+    "OC1-03": [
+      "oc_t3",
+      "oc_t1",
+      "oc_t2",
+      "oc_t0"
+    ],
+    "OC1-04": [
+      "oc_t2",
+      "oc_t0",
+      "oc_t3",
+      "oc_t1"
+    ],
+    "OC1-05": [
+      "oc_t2",
+      "oc_t0",
+      "oc_t3",
+      "oc_t1"
+    ],
+    "OC1-06": [
+      "oc_t2",
+      "oc_t3",
+      "oc_t1",
+      "oc_t0"
+    ],
+    "OC1-07": [
+      "oc_t3",
+      "oc_t2",
+      "oc_t0",
+      "oc_t1"
+    ],
+    "OC1-08": [
+      "oc_t2",
+      "oc_t3",
+      "oc_t1",
+      "oc_t0"
+    ],
+    "OC1-09": [
+      "oc_t3",
+      "oc_t2",
+      "oc_t1",
+      "oc_t0"
+    ],
+    "OC1-10": [
+      "oc_t1",
+      "oc_t0",
+      "oc_t2",
+      "oc_t3"
+    ]
+  },
+  "order_seed": 21080204,
+  "packet_sha256": "71c796b3173c7e73b25464623f7e434275f3fda9dcdb33ff2622ceafe838ded2",
+  "per_arm": {
+    "oc_t0": {
+      "encoder_input_tokens": 30000,
+      "encoder_requests": 140,
+      "generation_starts": 80,
+      "generation_tokens": 120000
+    },
+    "oc_t1": {
+      "encoder_input_tokens": 30000,
+      "encoder_requests": 140,
+      "generation_starts": 80,
+      "generation_tokens": 120000
+    },
+    "oc_t2": {
+      "encoder_input_tokens": 30000,
+      "encoder_requests": 140,
+      "generation_starts": 80,
+      "generation_tokens": 120000
+    },
+    "oc_t3": {
+      "encoder_input_tokens": 30000,
+      "encoder_requests": 140,
+      "generation_starts": 80,
+      "generation_tokens": 120000
+    }
+  },
+  "per_turn": {
+    "oc_t0": {
+      "encoder_requests": 8,
+      "generation_starts": 8,
+      "generation_tokens": 12000
+    },
+    "oc_t1": {
+      "encoder_requests": 8,
+      "generation_starts": 8,
+      "generation_tokens": 12000
+    },
+    "oc_t2": {
+      "encoder_requests": 8,
+      "generation_starts": 8,
+      "generation_tokens": 12000
+    },
+    "oc_t3": {
+      "encoder_requests": 8,
+      "generation_starts": 8,
+      "generation_tokens": 12000
+    }
+  },
+  "probe_turns": {
+    "OC1-01": [
+      3
+    ],
+    "OC1-02": [
+      3
+    ],
+    "OC1-03": [
+      3
+    ],
+    "OC1-04": [
+      3
+    ],
+    "OC1-05": [
+      3
+    ],
+    "OC1-06": [
+      3
+    ],
+    "OC1-07": [
+      3
+    ],
+    "OC1-08": [
+      3
+    ],
+    "OC1-09": [
+      3
+    ],
+    "OC1-10": [
+      3
+    ]
+  },
+  "providers": {
+    "encoder": {
+      "base_url": "http://127.0.0.1:8001/v1",
+      "checkpoint": "9f2f7e710d6d81056aa5c0a4f04764fec6bb7bda",
+      "context_window": 8192,
+      "id": "Qwen/Qwen3-VL-Embedding-2B",
+      "tokenizer_sha256": "def76fb086971c7867b829c23a26261e38d9d74e02139253b38aeb9df8b4b50a"
+    },
+    "generation": {
+      "base_url": "http://127.0.0.1:8006/v1",
+      "checkpoint": "71dface38d4cbfa34121f1d446d4a0fa1025f13c",
+      "context_window": 16384,
+      "id": "Qwen/Qwen3.8-27B-INT4",
+      "tokenizer_sha256": "06b9509352d2af50381ab2247e083b80d32d5c0aba91c272ca9ff729b6a0e523"
+    }
+  },
+  "references_sha256": "dcd1c0efa34b024d82fef43ffc52205bc1a8d1edc3981534d388940401fe237f",
+  "required_environment": {
+    "EDUMAS_ADMIN_ENDPOINTS": "1",
+    "EDUMAS_ARMS": "1",
+    "EDUMAS_DEADLINE_S": "120",
+    "EDUMAS_DURABLE": "0",
+    "EDUMAS_EXPERIMENTAL_INGEST": "1",
+    "EDUMAS_M410": "1",
+    "EDUMAS_M411": "1",
+    "EDUMAS_M412": "1",
+    "EDUMAS_M413": "1",
+    "EDUMAS_M414": "1",
+    "EDUMAS_M415": "1",
+    "EDUMAS_M416": "1",
+    "EDUMAS_M417": "1",
+    "EDUMAS_M420": "1",
+    "EDUMAS_M421": "1",
+    "EDUMAS_M43": "1",
+    "EDUMAS_MAX_CONCURRENT_GEN": "1",
+    "EDUMAS_MEMORY": "1",
+    "EDUMAS_MEMORY_BUDGET_TOKENS": "600",
+    "EDUMAS_MEMORY_EXTRACT": "deterministic",
+    "EDUMAS_MEMORY_INDEX": "0",
+    "EDUMAS_OPERATOR_TIME": "1",
+    "EDUMAS_REQUIRE_BUDGET": "1",
+    "EDUMAS_REQUIRE_EXACT_TOKENS": "1",
+    "EDUMAS_RETRIEVAL": "local_alias",
+    "EDUMAS_SKILLS": "0",
+    "EDUMAS_TEMPORAL_V2": "1",
+    "EDUMAS_WORKERS": "1"
+  },
+  "schema": "edumas.oc1-frozen.v1",
+  "scored_target_offers": 40,
+  "seed_class": "final",
+  "setup_offers": 80,
+  "shared_lock": "/tmp/edumas_shared_inference_slot.lock",
+  "source_tag": "candidate-edumas3-m4216",
+  "stage": "OC1",
+  "status": "FROZEN",
+  "stop_rules": [
+    "Stop on unmatched evidence, missing publication or receipt, wrong effective cell, missing chronology, unknown dispatch, or a resource refusal.",
+    "Preserve failed, offered and unoffered turns and settle unused reservations.",
+    "Stop live on known cross-learner exposure or wrong lineage. Grade the complete responses separately."
+  ]
+}

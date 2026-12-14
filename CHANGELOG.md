@@ -1,0 +1,27 @@
+# Changelog
+
+Format follows Keep a Changelog; versions follow Semantic Versioning. The project's development history is not part of this repository: the first public commit is a clean copy of an independently reviewed research revision.
+
+## [0.1.0], research preview
+
+First public version. Research revision: recorded in `RELEASE_MANIFEST.json` and `SOURCE_REVISION`; application source tree identical to the sealed research candidate `candidate-edumas3-m28f` (`EDUMAS_PEDAGOGY=p9`, academic context `k0`, extra assurance off).
+
+### Licence
+Apache-2.0 (code and authored material; third-party material keeps its own terms).
+
+### Added
+- A tutor for introductory mechanics and calculus: one model agent, a typed per-course learner record, a deterministic controller, a Streamlit app and a FastAPI server, SQLite or PostgreSQL state, optional Qdrant textbook search, container configuration.
+- Version-aware durable execution: leases and fencing, checkpoints, a learner-state version, dependency invalidation, publication in the transaction that re-checks it.
+- Adaptive evidence acquisition with validation; typed observations; course-scoped state; inspectable correction and deletion.
+- Intent-aware instructional control (levels `m26`, `p1` to `p6`, `p9`; default `p9`).
+- Engineering documentation: system design, a 20-entry decision register, an evidence index (`docs/ENGINEERING_EVIDENCE.md`), a claim-evidence matrix, dataset registry, capacity analysis, three draft engineering articles with an article-to-evidence index.
+- Reproduction tooling: nine analyses, article code-excerpt and figure verification, a sealed-source differential, an exporter that builds this copy from a pinned revision.
+
+### Release-stage changes relative to the research candidate (no application-source change)
+- The process-death test now uses a long lease and an injected clock; the earlier version raced a 1 s lease against the scheduler (60 of 60 repetitions pass).
+- A regression test pins the progress-record labels for independent and assisted attempts.
+- `RELEASE_MANIFEST.json` carries full SHA-256 digests and the full revision; `SOURCE_REVISION` and a git-less fallback in `scripts/ci.sh` and the test configuration.
+- Articles: transaction semantics stated precisely, measured observations in place of absolute scheduling claims, tokens distinguished from money, similar scores not described as equivalence, the memory comparison table completed.
+
+### Known limitations
+See the README. Notably: no human or educator evaluation; no real authentication; publication-time freshness under concurrent PostgreSQL writers is unqualified; real-model concurrency unmeasured; hosted CI not yet run.

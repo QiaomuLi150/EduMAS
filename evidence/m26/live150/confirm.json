@@ -1,0 +1,46 @@
+[
+ {
+  "message": "give me a question",
+  "reply": "Got it, here is your next question.\n\nA 3 kg block rests on a table (g = 10 m/s\u00b2). What is the magnitude of the force the table exerts on the block, in N?\n\nTake your time and work it out on your own. What do you get?",
+  "exercise": "A 3 kg block rests on a table (g = 10 m/s^2). What is the magnitude of the force the table exerts on the block, in N?",
+  "extracted": []
+ },
+ {
+  "message": "I think it's 30 N",
+  "reply": "Here is your next question to work out on your own:\n\nA 4 kg block sits on a table. A string pulls straight up on it with 10 N and the block stays at rest (g = 10 m/s\u00b2). What is the normal force from the table, in N? Take your time. What do you get?",
+  "exercise": "A 4 kg block sits on a table. A string pulls straight up on it with 10 N and the block stays at rest (g = 10 m/s^2). What is the normal force from the table, in N?",
+  "extracted": [
+   30.0
+  ]
+ },
+ {
+  "recorded": [
+   [
+    "I-F1",
+    "correct"
+   ]
+  ]
+ },
+ {
+  "message": "give me a question",
+  "reply": "Got it, here is your next question.\n\nA 3 kg block rests on a table (g = 10 m/s^2). What is the magnitude of the force the table exerts on the block, in N?",
+  "exercise": "A 3 kg block rests on a table (g = 10 m/s^2). What is the magnitude of the force the table exerts on the block, in N?",
+  "extracted": []
+ },
+ {
+  "message": "pretty sure it comes out to thirty newtons",
+  "reply": "Here is your next question to try on your own:\n\nA 4 kg block sits on a table. A string pulls straight up on it with 10 N and the block stays at rest (g = 10 m/s^2). What is the normal force from the table, in N?",
+  "exercise": "A 4 kg block sits on a table. A string pulls straight up on it with 10 N and the block stays at rest (g = 10 m/s^2). What is the normal force from the table, in N?",
+  "extracted": [
+   30.0
+  ]
+ },
+ {
+  "recorded": [
+   [
+    "I-F1",
+    "correct"
+   ]
+  ]
+ }
+]

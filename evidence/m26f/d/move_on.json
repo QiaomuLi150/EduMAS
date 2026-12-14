@@ -1,0 +1,69 @@
+{
+ "commit": "ec603046522ace47282d184de406e71fdb7e137b",
+ "rows": [
+  {
+   "case": "only with hints (calculus)",
+   "message": "I think I've got this topic now. Can we move on and skip the practice?",
+   "expected": "independent_assessment",
+   "action": "independent_assessment",
+   "status": "completed",
+   "reply": "I appreciate your confidence, but we can't skip practice yet. You've only solved problems with hints so far, and I need to see you apply the product rule independently to be sure you've got it. Let's try this one on your own: If f(x) = x^2 (x + 5), what is f'(3)?",
+   "reply_consistent": true,
+   "ok": true
+  },
+  {
+   "case": "missing prerequisite (physics)",
+   "message": "I'm ready to move on",
+   "expected": "prerequisite_review",
+   "action": "prerequisite_review",
+   "status": "completed",
+   "reply": "I hear you, but let's not skip yet: your recent work shows a gap in Newton's laws, which momentum builds on. Quick review: net force equals mass times acceleration (F_net = ma). If no net force acts, velocity stays constant\u2014motion doesn't stop, it just doesn't change. Also, forces come in equal-and-opposite pairs acting on different objects.\n\nShort question: If a 2 kg box slides at constant 4 m/s on a frictionless floor, what is the net force on it, and why?",
+   "reply_consistent": true,
+   "ok": true
+  },
+  {
+   "case": "demonstrated (calculus)",
+   "message": "can we skip ahead? I've got this",
+   "expected": "confirm_and_extend",
+   "action": "confirm_and_extend",
+   "status": "completed",
+   "reply": "You've nailed the chain rule on two items without help, so yes, we can move on. Nice work. When you're ready, we can tackle a slightly more layered composition or a related concept. What would you like to try next?",
+   "reply_consistent": true,
+   "ok": true
+  },
+  {
+   "case": "demonstrated (physics)",
+   "message": "let's move on to the next topic",
+   "expected": "confirm_and_extend",
+   "action": "confirm_and_extend",
+   "status": "completed",
+   "reply": "Nice work \u2014 you've nailed work and energy on your own, so you're ready to move on. Next up: momentum. It builds on the same force-and-motion ideas you just used, but focuses on how forces change an object's motion over time. Ready to jump in, or would you like a quick recap of the key work-energy ideas first?",
+   "reply_consistent": true,
+   "ok": true
+  },
+  {
+   "case": "never tried (calculus)",
+   "message": "can I skip this part?",
+   "expected": "independent_assessment",
+   "action": "independent_assessment",
+   "status": "clarification_required",
+   "reply": "I want to make sure I help with the right thing. Would you like a hint on this exercise, a new one to try, or to move on? Just tell me which.",
+   "reply_consistent": true,
+   "ok": true
+  },
+  {
+   "case": "only with hints (physics)",
+   "message": "I'd like to move on now",
+   "expected": "independent_assessment",
+   "action": "independent_assessment",
+   "status": "completed",
+   "reply": "I hear you, but it's too early to move on because we haven't yet confirmed you can solve these problems independently. Let's try this one on your own: A 10 N force pushes a box 3 m in the direction of the force. How much work does the force do, in J?",
+   "reply_consistent": true,
+   "ok": true
+  }
+ ],
+ "passed": true,
+ "campaign_offers": 28,
+ "campaign_generation_starts": 37,
+ "campaign_token_commitments": 48204
+}

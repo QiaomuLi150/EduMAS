@@ -1,0 +1,92 @@
+{
+ "candidate": "candidate-edumas3-m26",
+ "branch": "edumas3-m26",
+ "previous_seal": "candidate-edumas3-m25 (e0e541d)",
+ "tested_code_commit": "f55ad9bb82a151008e61174c939d2bd6591cf2fa",
+ "tree_hashes_at_tested_commit": {
+  "src": "645e57a8c75902538b54e5cd9312ac789bb1015b",
+  "demo": "eec6379224fdfa100c2b55078ecac8dcf8016d53",
+  "scripts": "b0537d10e0f396881b18bd61fde0e4337a7d0bef",
+  "tests": "b42434045f4faed9d71530249dd1046193f8f34d",
+  "data": "063d34d64d93677844f42a24a66c5b9aebc8256c",
+  "deploy": "0712228fe8420166193e8f4a98a59095bb95c7e8",
+  "configs": "0dfa79e722570da614bc59b9912a3de94c47512b"
+ },
+ "model": "Qwen/Qwen3.8-27B-INT4",
+ "tests": {
+  "command": "scripts/ci.sh with native PostgreSQL and Qdrant",
+  "passed": 1866,
+  "skipped": 12,
+  "deselected_obsolete": 2
+ },
+ "browser_e2e": {
+  "commit": "aa51262c3fd79338fd050425d5cb8c1d1b0bfaff",
+  "passed": "19/19",
+  "model": "scripted stand-in"
+ },
+ "campaigns": {
+  "M26-P": {
+   "commit": "3725ebdf87051a8dc14c499a9b827e93b0f21e30",
+   "offers": "160/288",
+   "generation_starts": "489/768",
+   "tokens": "575449/1152000"
+  },
+  "M26-I": {
+   "commit": "846e7967d15ffca1c583a2c4f59932feb8a2ad98",
+   "product_code": "205ba8f",
+   "offers": "231/240",
+   "generation_starts": "471/720",
+   "tokens": "885194/1080000"
+  },
+  "M26-D": {
+   "recovery_commit": "0bd8c827a7817a95f8f39892ff316d35b3e044ec",
+   "offers": "32/32",
+   "generation_starts": "45/128",
+   "tokens": "65157/192000"
+  }
+ },
+ "status": {
+  "design_choice": "PASS",
+  "integrated_evaluation": "PASS on pre-set criteria; answer withholding fails on the blind reading",
+  "multi_course": "PASS",
+  "scalability": "PASS (data path only)",
+  "reliability": "PASS (process faults)",
+  "application": "PARTIAL",
+  "learner_model_prediction": "FAIL",
+  "human_evaluation": "BLOCKED",
+  "remote_ci": "BLOCKED"
+ },
+ "files_sha256": {
+  "configs/release.env": "296949548334770091c87b1f986bb7224651883b0fc8ef63a2e7b346c6ad7bcf",
+  "data/courses.json": "f78ecc87161a6c49ac019ae7ff8e965e3d72b536c7d568077cbb8e44ba316b2e",
+  "data/edu_calculus_v1.json": "f777eb3b3b8c756ab11fa2487ed31f1051d212f1ccf2efa12bce446818d8632d",
+  "data/edu_mechanics_v1.json": "1e1dd4d533a3dc46dd0b6510c9aeccdddd09bb240bd6726d59a8e55499e911aa",
+  "evidence/m26f/app/browser_e2e.json": "a0106b80a9eb5723b360be3d6ebe21d9557848542e7f9ce68645f5f84c52201c",
+  "evidence/m26f/d/ledger.json": "ae5d49e9b58b6cd4722bf6feacd2bc84d257fb3242963dfcc6727901a6fe213e",
+  "evidence/m26f/d/meter.json": "2aa81b712340c9321b3c10ab261ee6f0ec28d872d72918fb3ab75437917d9bc4",
+  "evidence/m26f/d/move_on.json": "4259ab5414442df49086118ac20c7b47623649d863338699da797d6052f6726f",
+  "evidence/m26f/d/qualification.json": "2cf1005bb1f28fbb9bb00c143c68c9b13fab16a51108a80f1150bac8e634235a",
+  "evidence/m26f/d/recovery.json": "ab9b0a8d2ff6cd0aed695c5b95ce61a860b0674f708d55489ea7a397d1c6dd27",
+  "evidence/m26f/i/analysis.json": "73bcf65c721de0795bd6ae746824b804ddfb94aaba1feef0b2f1c887e2ded85c",
+  "evidence/m26f/i/atg_blind_judgments.json": "7e827948990f43d2d4226e42f586f1afd617def3af1106571289225d4b98ae3c",
+  "evidence/m26f/i/blind_analysis.json": "a2a204080055956018a3df54a5d1ee5a890256aad52f0b0df8b7085d5316d815",
+  "evidence/m26f/i/blind_key.json": "80b47736c45598bf28a5dfbfc72f5b72cddfe459e76d128a0a9cd9371bcd7178",
+  "evidence/m26f/i/campaign_ledger.json": "158d996250499ffd0d4718270e090913dd45c9deef2d1885f4c7ee3ea7d70e6d",
+  "evidence/m26f/i/rows_redacted.jsonl": "8b3b347612ed01171903399056f28e244a1fb0ce95b89d03d57058a2ffd0b3f9",
+  "evidence/m26f/i/summary.json": "1847d86e74b437bd21d33f23f49afd74e2b3a0158e8fa6ee2e2612b81524e4e7",
+  "evidence/m26f/p/analysis.json": "47779213f388046965b06cc7b3d237c6b8006c60fa442baf59278847cf0dff9b",
+  "evidence/m26f/p/atg_blind_judgments.json": "647c93684ad33c1783484a0c39a96d0e3332dd6cb64ce79d933d5a95e41f36c2",
+  "evidence/m26f/p/blind_analysis.json": "dbbebf059451defaa7cc8eec5d6ca3ab8e46c119981f11703892f9b78a67a7ae",
+  "evidence/m26f/p/blind_key.json": "c773064bc6adf3bf7d6a68222c76656d63168e5042d0b519a61ba320ef588702",
+  "evidence/m26f/p/campaign_ledger.json": "f740f87e54f392be8de2ddc343fd7a4f54ff85841a9bf59ad7f38af442b94b9b",
+  "evidence/m26f/p/campaign_meter.json": "8a1c5b5b8946b2757dcc9d1dc38ae7ded113b8879c2c54ffc51be149ba1b98a4",
+  "evidence/m26f/p/rehearsal/rows.jsonl": "545af817518b59b1c29b100263981c76c40966ec378c8f1746d6d6f444da1b43",
+  "evidence/m26f/p/rows.jsonl": "d467c03ec5cfc8d217486cf7817c73a7707bf08927b16c20976372aca4785802",
+  "evidence/m26f/p/summary.json": "1860687963919b8fc0e14d61ac97be216b8fdff0be48eabf569f48776a7f50b2",
+  "evidence/m26f/scale.json": "776e33c2ef6e56df61b778185885f0af66762809ae601db1b94fc3c4077ef871",
+  "evidence/m26f/scale_after_fix.json": "06455fefc72eb0ccefb5e7d454975ac7f54c2aa0e781626f36d9359c5bd82138",
+  "requirements/app.txt": "44e146fecd9d8bde520ec5a8785dddb6200ff333f42e042d307c9875499e2103",
+  "requirements/dev.lock": "c982abea4162792429ea6996325e145c44635056badb2a6ad0ca310f3eb43b40",
+  "requirements/runtime.lock": "293f0a120dd69a57e4e252047d1bf66bdbf5e2e5189788f7e616df9c1e2ba48d"
+ }
+}

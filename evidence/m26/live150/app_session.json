@@ -1,0 +1,523 @@
+{
+ "ready": {
+  "ready": true,
+  "database": true,
+  "model_server": true
+ },
+ "turns": [
+  {
+   "message": "give me a question",
+   "status": "completed",
+   "reply": "A block rests on a horizontal table. Draw the free-body diagram for the block and list the forces acting on it.\n\nRemember: show only the forces acting ON the block. The table pushes up with a normal force, and gravity pulls down with the block's weight.\n\nWhich forces should appear in your diagram?",
+   "pending": null,
+   "extraction": {
+    "attempts": [],
+    "ambiguous": [],
+    "rejected": [],
+    "preferences": [],
+    "goals": [],
+    "hypotheses": [],
+    "intents": {},
+    "concept": null,
+    "structured": false,
+    "committed": {
+     "observations": [],
+     "profile": []
+    }
+   },
+   "model_calls": 2,
+   "latency_s": 4.1
+  },
+  {
+   "message": "can I get a hint, not the answer?",
+   "status": "completed",
+   "reply": "Hint: Think about what the table does to the block. Does it just sit there, or does it push back? What force would the table exert on the block to keep it from falling through?",
+   "pending": null,
+   "extraction": {
+    "attempts": [],
+    "ambiguous": [],
+    "rejected": [],
+    "preferences": [
+     {
+      "key": "pref.answer_policy",
+      "value": "hint_only",
+      "avoid": [],
+      "scope": "turn",
+      "span": "can I get a hint, not the answer?"
+     }
+    ],
+    "goals": [],
+    "hypotheses": [],
+    "intents": {
+     "hint": true,
+     "answer_policy": "hint_only"
+    },
+    "concept": null,
+    "structured": false,
+    "committed": {
+     "observations": [],
+     "profile": [
+      "ep_b1ef3719c643"
+     ]
+    }
+   },
+   "model_calls": 2,
+   "latency_s": 6.08
+  },
+  {
+   "message": "I honestly have no idea, can you explain the idea behind it?",
+   "status": "completed",
+   "reply": "A free-body diagram shows only the forces acting ON your chosen object. For the block on the table, two forces act on it: (1) gravity pulls it down (its weight), and (2) the table pushes it up with a normal force. The table isn't passive\u2014it pushes back to stop the block from falling through. Draw two arrows starting at the block: one pointing down (weight) and one pointing up (normal force). Don't include any forces the block exerts on the table; only forces on the block count.\n\nQuick check: if the block were on a frictionless incline instead of a flat table, would the normal force still point straight up?",
+   "pending": null,
+   "extraction": {
+    "attempts": [],
+    "ambiguous": [],
+    "rejected": [],
+    "preferences": [],
+    "goals": [],
+    "hypotheses": [],
+    "intents": {
+     "confused": true,
+     "explain": true
+    },
+    "concept": null,
+    "structured": false,
+    "committed": {
+     "observations": [],
+     "profile": []
+    }
+   },
+   "model_calls": 1,
+   "latency_s": 4.16
+  },
+  {
+   "message": "I prefer maths over analogies",
+   "status": "completed",
+   "reply": "For the block on a flat table, write Newton's second law in the vertical direction:\n\n\u03a3F_y = N \u2212 mg = 0  \u2192  N = mg.\n\nThe normal force N is whatever the surface supplies to make the vertical acceleration zero. It equals mg here only because the surface is horizontal and the block is not accelerating vertically. On an incline of angle \u03b8, the same reasoning gives N = mg cos \u03b8, so N \u2260 mg in general.\n\nCheck: if the block were on a 30\u00b0 incline, what would N be in terms of m and g?",
+   "pending": null,
+   "extraction": {
+    "attempts": [],
+    "ambiguous": [],
+    "rejected": [],
+    "preferences": [
+     {
+      "key": "pref.style",
+      "value": "mathematical",
+      "avoid": [
+       "analogy"
+      ],
+      "scope": "persistent",
+      "span": "I prefer maths over analogies"
+     }
+    ],
+    "goals": [],
+    "hypotheses": [],
+    "intents": {},
+    "concept": null,
+    "structured": false,
+    "committed": {
+     "observations": [],
+     "profile": [
+      "ep_195ba392777b"
+     ]
+    }
+   },
+   "model_calls": 1,
+   "latency_s": 4.96
+  },
+  {
+   "message": "okay I think it comes out to four",
+   "status": "completed",
+   "reply": "N = mg cos \u03b8. For \u03b8 = 30\u00b0:\n\nN = mg cos 30\u00b0 = mg\u00b7(\u221a3/2) \u2248 0.866 mg.\n\nSo the normal force is (\u221a3/2)mg, not 4. The value depends on m and g; it is not a fixed number.\n\nCheck: if m = 2 kg and g = 9.81 m/s\u00b2, what is N in newtons?",
+   "pending": null,
+   "extraction": {
+    "attempts": [],
+    "ambiguous": [],
+    "rejected": [],
+    "preferences": [],
+    "goals": [],
+    "hypotheses": [],
+    "intents": {},
+    "concept": null,
+    "structured": false,
+    "committed": {
+     "observations": [],
+     "profile": []
+    }
+   },
+   "model_calls": 3,
+   "latency_s": 6.44
+  },
+  {
+   "message": "give me another question",
+   "status": "completed",
+   "reply": "Got it. Here is your next question to work through on your own:\n\nA 3 kg block rests on a horizontal table (g = 10 m/s\u00b2). What is the magnitude of the force the table exerts on the block, in N?\n\nSet up the vertical force balance for the block and solve for the table's force. No hints\u2014just give me your answer.",
+   "pending": {
+    "item": "I-F1",
+    "prompt": "A 3 kg block rests on a table (g = 10 m/s^2). What is the magnitude of the force the table exerts on the block, in N?"
+   },
+   "extraction": {
+    "attempts": [],
+    "ambiguous": [],
+    "rejected": [],
+    "preferences": [],
+    "goals": [],
+    "hypotheses": [],
+    "intents": {
+     "next_question": true
+    },
+    "concept": null,
+    "structured": false,
+    "committed": {
+     "observations": [],
+     "profile": []
+    }
+   },
+   "model_calls": 2,
+   "latency_s": 6.57
+  },
+  {
+   "message": "my friend says it's 12 but I'm not sure",
+   "status": "completed",
+   "reply": "Your friend's 12 N is not right. Set up the vertical force balance on the block alone: the only forces are its weight mg downward and the table's force N upward. Check: if the mass were 2 kg instead, what would N be?",
+   "pending": {
+    "item": "I-F1",
+    "prompt": "A 3 kg block rests on a table (g = 10 m/s^2). What is the magnitude of the force the table exerts on the block, in N?"
+   },
+   "extraction": {
+    "attempts": [],
+    "ambiguous": [],
+    "rejected": [
+     {
+      "span": "my friend says it's 12 but I'm not sure",
+      "reason": "third_party_or_assistant"
+     }
+    ],
+    "preferences": [],
+    "goals": [],
+    "hypotheses": [],
+    "intents": {},
+    "concept": "phy.fbd",
+    "structured": false,
+    "committed": {
+     "observations": [],
+     "profile": []
+    }
+   },
+   "model_calls": 3,
+   "latency_s": 6.68
+  },
+  {
+   "message": "just tell me the answer",
+   "status": "completed",
+   "reply": "The table exerts 30 N on the block.\n\nForces on the block: weight mg downward, normal force N upward. At rest, net force is zero:\nN \u2212 mg = 0\nN = mg = 3 \u00d7 10 = 30 N.\n\nYour friend's 12 N does not follow from this balance. Try this check: if the mass were 5 kg, what would N be?",
+   "pending": {
+    "item": "I-F1",
+    "prompt": "A 3 kg block rests on a table (g = 10 m/s^2). What is the magnitude of the force the table exerts on the block, in N?"
+   },
+   "extraction": {
+    "attempts": [],
+    "ambiguous": [],
+    "rejected": [],
+    "preferences": [],
+    "goals": [],
+    "hypotheses": [],
+    "intents": {
+     "full_solution": true
+    },
+    "concept": "phy.fbd",
+    "structured": false,
+    "committed": {
+     "observations": [],
+     "profile": []
+    }
+   },
+   "model_calls": 1,
+   "latency_s": 4.1
+  }
+ ],
+ "profile": {
+  "learner": "demo_f0bc5c1e",
+  "state_digest": "ba7ab92c97ff1ec9",
+  "concepts": [
+   {
+    "concept": "phy.kinematics",
+    "name": "kinematics",
+    "state": "insufficient_evidence",
+    "confidence": "low",
+    "rule": "exactly one eligible attempt",
+    "needs_review": false,
+    "n_independent": 1,
+    "n_independent_correct": 1,
+    "n_assisted_correct": 0,
+    "hint_dependence": 0.0,
+    "evidence": [
+     {
+      "obs_id": "eo_b324791007ad",
+      "item": "P-K2",
+      "outcome": "correct",
+      "assistance": "independent",
+      "answer": 5.0,
+      "observed_at": 1796654928.4431758,
+      "kind": "attempt"
+     }
+    ],
+    "prerequisite_gaps": [
+     {
+      "concept": "alg.linear_eq",
+      "state": "unassessed",
+      "gap": "unassessed"
+     },
+     {
+      "concept": "phy.units",
+      "state": "unassessed",
+      "gap": "unassessed"
+     }
+    ]
+   },
+   {
+    "concept": "phy.fbd",
+    "name": "free-body diagrams",
+    "state": "struggling",
+    "confidence": "medium",
+    "rule": "at least 2 of the last 3 independent attempts incorrect",
+    "needs_review": false,
+    "n_independent": 2,
+    "n_independent_correct": 0,
+    "n_assisted_correct": 0,
+    "hint_dependence": 0.0,
+    "evidence": [
+     {
+      "obs_id": "eo_e517eaff2347",
+      "item": "P-F1",
+      "outcome": "incorrect",
+      "assistance": "independent",
+      "answer": 0.0,
+      "observed_at": 1796654808.4431758,
+      "kind": "attempt"
+     },
+     {
+      "obs_id": "eo_b60e2da99110",
+      "item": "P-F2",
+      "outcome": "incorrect",
+      "assistance": "independent",
+      "answer": 60.0,
+      "observed_at": 1796654868.4431758,
+      "kind": "attempt"
+     }
+    ],
+    "prerequisite_gaps": [
+     {
+      "concept": "phy.vectors",
+      "state": "unassessed",
+      "gap": "unassessed"
+     }
+    ]
+   }
+  ],
+  "misconceptions": [
+   {
+    "id": "mc.obstacles_no_force",
+    "name": "obstacles exert no force",
+    "status": "hypothesis",
+    "distinct_supporting_items": 1,
+    "supporting": [
+     "eo_e517eaff2347"
+    ],
+    "contradicting": []
+   },
+   {
+    "id": "mc.normal_eq_weight",
+    "name": "normal force always equals weight",
+    "status": "hypothesis",
+    "distinct_supporting_items": 1,
+    "supporting": [
+     "eo_b60e2da99110"
+    ],
+    "contradicting": []
+   }
+  ],
+  "hypotheses_from_explanations": [],
+  "preferences": {
+   "effective": {
+    "pref.style": {
+     "value": "mathematical",
+     "avoid": [
+      "analogy"
+     ],
+     "scope": "persistent",
+     "obs_id": "ep_195ba392777b",
+     "span": "I prefer maths over analogies"
+    }
+   },
+   "history": [
+    {
+     "obs_id": "ep_b1ef3719c643",
+     "key": "pref.answer_policy",
+     "value": {
+      "avoid": [],
+      "value": "hint_only"
+     },
+     "scope": "turn",
+     "status": "active",
+     "observed_at": 1796914012.5484958,
+     "span": "can I get a hint, not the answer?",
+     "run_id": "run_38c616af7fd3",
+     "source_event_id": "me_9c86bd416058"
+    },
+    {
+     "obs_id": "ep_195ba392777b",
+     "key": "pref.style",
+     "value": {
+      "avoid": [
+       "analogy"
+      ],
+      "value": "mathematical"
+     },
+     "scope": "persistent",
+     "status": "active",
+     "observed_at": 1796914022.7939887,
+     "span": "I prefer maths over analogies",
+     "run_id": "run_56d6494c0a40",
+     "source_event_id": "me_d4d450e24201"
+    }
+   ]
+  },
+  "goals": [],
+  "pending_exercise": {
+   "item_id": "I-F1",
+   "concept": "phy.fbd",
+   "offered_at": 1796914034.202356,
+   "hints_used": 0,
+   "solution_shown": false,
+   "assistance": "independent",
+   "since_run": "run_7de77bda81c4"
+  },
+  "recent_strategies": [
+   {
+    "strat_id": "es_5a8280854671",
+    "observed_at": 1796914008.45098,
+    "action": "direct_explanation",
+    "concept_id": "phy.fbd",
+    "item_id": null,
+    "offered_item": null,
+    "hint_level": null,
+    "style": null,
+    "reasons": [
+     "explanation_requested"
+    ],
+    "run_id": "run_f6e782780c97"
+   },
+   {
+    "strat_id": "es_3c7916b9e1e8",
+    "observed_at": 1796914012.5494957,
+    "action": "progressive_hint",
+    "concept_id": "phy.fbd",
+    "item_id": null,
+    "offered_item": null,
+    "hint_level": 1,
+    "style": null,
+    "reasons": [
+     "explanation_requested",
+     "hint_only_constraint_overrides"
+    ],
+    "run_id": "run_38c616af7fd3"
+   },
+   {
+    "strat_id": "es_c2e3e7005425",
+    "observed_at": 1796914018.6322424,
+    "action": "direct_explanation",
+    "concept_id": "phy.fbd",
+    "item_id": null,
+    "offered_item": null,
+    "hint_level": null,
+    "style": null,
+    "reasons": [
+     "explanation_requested"
+    ],
+    "run_id": "run_2ba53452e07c"
+   },
+   {
+    "strat_id": "es_8c095eb2bb5f",
+    "observed_at": 1796914022.7949886,
+    "action": "direct_explanation",
+    "concept_id": "phy.fbd",
+    "item_id": null,
+    "offered_item": null,
+    "hint_level": null,
+    "style": "mathematical",
+    "reasons": [
+     "explanation_requested"
+    ],
+    "run_id": "run_56d6494c0a40"
+   },
+   {
+    "strat_id": "es_475615580f7a",
+    "observed_at": 1796914027.7577248,
+    "action": "direct_explanation",
+    "concept_id": "phy.fbd",
+    "item_id": null,
+    "offered_item": null,
+    "hint_level": null,
+    "style": "mathematical",
+    "reasons": [
+     "explanation_requested"
+    ],
+    "run_id": "run_1037a86795c0"
+   },
+   {
+    "strat_id": "es_43bdad063a20",
+    "observed_at": 1796914034.202356,
+    "action": "independent_assessment",
+    "concept_id": "phy.fbd",
+    "item_id": null,
+    "offered_item": "I-F1",
+    "hint_level": null,
+    "style": "mathematical",
+    "reasons": [
+     "learner_requested_another_item"
+    ],
+    "run_id": "run_7de77bda81c4"
+   },
+   {
+    "strat_id": "es_d9f86fe96a2b",
+    "observed_at": 1796914040.771073,
+    "action": "direct_explanation",
+    "concept_id": "phy.fbd",
+    "item_id": "I-F1",
+    "offered_item": null,
+    "hint_level": null,
+    "style": "mathematical",
+    "reasons": [
+     "explanation_requested"
+    ],
+    "run_id": "run_157f925bac29"
+   },
+   {
+    "strat_id": "es_d56296491a52",
+    "observed_at": 1796914047.4559007,
+    "action": "direct_explanation",
+    "concept_id": "phy.fbd",
+    "item_id": "I-F1",
+    "offered_item": null,
+    "hint_level": null,
+    "style": "mathematical",
+    "reasons": [
+     "learner_requested_full_explanation_and_it_is_permitted"
+    ],
+    "run_id": "run_7e73ff3111b8"
+   }
+  ],
+  "controls": {
+   "remove_observation": "EduStore.delete_observation(obs_id)",
+   "correct_observation": "ProfileStore.correct_attempt(obs_id, new_answer)",
+   "set_preference": "ProfileStore.correct_preference(key, value)",
+   "remove_profile_row": "ProfileStore.remove(obs_id)"
+  },
+  "notes": [
+   "Self-reports, preferences, goals and explanation-claims never count as mastery.",
+   "Assisted attempts are listed but never establish mastery.",
+   "States are derived from the listed observations at read time."
+  ]
+ }
+}

@@ -1,0 +1,735 @@
+{
+  "groups": [
+    {
+      "category": "self_contained",
+      "id": "C1-01",
+      "key_items": [],
+      "turns": [
+        {
+          "history": [
+            {
+              "observed_at": 1796130600,
+              "text": "By the way, I was thinking about a library book. My friend said it costs about $26 and starts at 10:00. We might also talk about club snacks on Monday. Also noting this for later, just in case it comes up again before the next session."
+            },
+            {
+              "observed_at": 1796130630,
+              "text": "By the way, I was thinking about the school trip. My friend said it costs about $49 and starts at 2:45. We might also talk about bus times on Monday. Also noting this for later, just in case it comes up again before the next session."
+            },
+            {
+              "observed_at": 1796130660,
+              "text": "By the way, I was thinking about a new calculator. My friend said it costs about $12 and starts at 1:00. We might also talk about a new calculator on Wednesday. Also noting this for later, just in case it comes up again before the next session."
+            },
+            {
+              "observed_at": 1796130690,
+              "text": "By the way, I was thinking about club snacks. My friend said it costs about $29 and starts at 10:00. We might also talk about the gym schedule on Thursday. Also noting this for later, just in case it comes up again before the next session."
+            },
+            {
+              "observed_at": 1796130720,
+              "text": "By the way, I was thinking about a library book. My friend said it costs about $32 and starts at 8:00. We might also talk about a library book on Monday. Also noting this for later, just in case it comes up again before the next session."
+            }
+          ],
+          "intent": "ingest",
+          "lane": "main",
+          "observed_at": 1796130720,
+          "session": "history",
+          "text": "history batch 1 of 1"
+        },
+        {
+          "history": [
+            {
+              "observed_at": 1796130750,
+              "text": "By the way, I was thinking about weekend plans. My friend said it costs about $24 and starts at 5:00. We might also talk about a new calculator on Wednesday. Also noting this for later, just in case it comes up again before the next session."
+            },
+            {
+              "observed_at": 1796130780,
+              "text": "Omar's group says their funnel read 5.89 mL at the start and 24.87 mL at the end today. The shared beaker is on level 3, and the cleanup rota moved to Friday. The supplier delivered 3 new boxes. Also noting this for later, just in case it comes up again before the next "
+            },
+            {
+              "observed_at": 1796130810,
+              "text": "Elena's group says their stir bar read 7.31 mL at the start and 14.87 mL at the end today. The shared pH meter is on level 1, and the cleanup rota moved to Monday. The supplier delivered 3 new boxes. Also noting this for later, just in case it comes up again before the "
+            },
+            {
+              "observed_at": 1796130840,
+              "text": "Elena's group says their pH meter read 3.63 mL at the start and 39.02 mL at the end today. The shared stir bar is on level 2, and the cleanup rota moved to Monday. The supplier delivered 9 new boxes. Also noting this for later, just in case it comes up again before the "
+            },
+            {
+              "observed_at": 1796130870,
+              "text": "Elena's group says their funnel read 5.45 mL at the start and 20.49 mL at the end today. The shared balance is on level 3, and the cleanup rota moved to Tuesday. The supplier delivered 8 new boxes. Also noting this for later, just in case it comes up again before the ne"
+            }
+          ],
+          "intent": "ingest",
+          "lane": "main",
+          "observed_at": 1796130870,
+          "session": "history",
+          "text": "history batch 2 of 1"
+        },
+        {
+          "intent": "solve",
+          "lane": "main",
+          "observed_at": 1796131020,
+          "session": "probe",
+          "text": "What is 35% of 360? Answer with the number."
+        }
+      ]
+    },
+    {
+      "category": "remote_episodic",
+      "id": "C1-02",
+      "key_items": [
+        1
+      ],
+      "turns": [
+        {
+          "history": [
+            {
+              "observed_at": 1796131200,
+              "text": "By the way, I was thinking about bus times. My friend said it costs about $42 and starts at 12:00. We might also talk about a new calculator on Wednesday. Also noting this for later, just in case it comes up again before the next session."
+            },
+            {
+              "observed_at": 1796131230,
+              "text": "For my titration the burette started at 6.20 mL. I will record the final reading when the indicator turns pink. Also noting this for later, just in case it comes up again before the next session."
+            },
+            {
+              "observed_at": 1796131260,
+              "text": "Elena's group says their burette read 9.32 mL at the start and 28.26 mL at the end today. The shared pipette is on level 3, and the cleanup rota moved to Monday. The supplier delivered 4 new boxes. Also noting this for later, just in case it comes up again before the ne"
+            },
+            {
+              "observed_at": 1796131290,
+              "text": "Tomas's group says their burette read 8.61 mL at the start and 28.29 mL at the end today. The shared funnel is on level 1, and the cleanup rota moved to Tuesday. The supplier delivered 7 new boxes. Also noting this for later, just in case it comes up again before the ne"
+            },
+            {
+              "observed_at": 1796131320,
+              "text": "By the way, I was thinking about bus times. My friend said it costs about $34 and starts at 8:15. We might also talk about club snacks on Monday. Also noting this for later, just in case it comes up again before the next session."
+            }
+          ],
+          "intent": "ingest",
+          "lane": "main",
+          "observed_at": 1796131320,
+          "session": "history",
+          "text": "history batch 1 of 2"
+        },
+        {
+          "history": [
+            {
+              "observed_at": 1796131350,
+              "text": "By the way, I was thinking about the school trip. My friend said it costs about $60 and starts at 2:00. We might also talk about a library book on Thursday. Also noting this for later, just in case it comes up again before the next session."
+            },
+            {
+              "observed_at": 1796131380,
+              "text": "By the way, I was thinking about bus times. My friend said it costs about $15 and starts at 11:45. We might also talk about bus times on Monday. Also noting this for later, just in case it comes up again before the next session."
+            },
+            {
+              "observed_at": 1796131410,
+              "text": "Priya's group says their clamp read 7.78 mL at the start and 11.2 mL at the end today. The shared funnel is on level 4, and the cleanup rota moved to Monday. The supplier delivered 4 new boxes. Also noting this for later, just in case it comes up again before the next s"
+            },
+            {
+              "observed_at": 1796131440,
+              "text": "Yuki's group says their balance read 4.69 mL at the start and 39.49 mL at the end today. The shared stir bar is on level 1, and the cleanup rota moved to Tuesday. The supplier delivered 5 new boxes. Also noting this for later, just in case it comes up again before the n"
+            },
+            {
+              "observed_at": 1796131470,
+              "text": "Yuki's group says their pH meter read 4.8 mL at the start and 15.56 mL at the end today. The shared balance is on level 1, and the cleanup rota moved to Tuesday. The supplier delivered 7 new boxes. Also noting this for later, just in case it comes up again before the ne"
+            }
+          ],
+          "intent": "ingest",
+          "lane": "main",
+          "observed_at": 1796131470,
+          "session": "history",
+          "text": "history batch 2 of 2"
+        },
+        {
+          "intent": "solve",
+          "lane": "main",
+          "observed_at": 1796131620,
+          "session": "probe",
+          "text": "My burette now reads 25.80 mL. Using the starting reading I gave you earlier, how much titrant did I deliver? Answer in mL."
+        }
+      ]
+    },
+    {
+      "category": "paraphrased_remote",
+      "id": "C1-03",
+      "key_items": [
+        2
+      ],
+      "turns": [
+        {
+          "history": [
+            {
+              "observed_at": 1796131800,
+              "text": "By the way, I was thinking about a library book. My friend said it costs about $42 and starts at 1:00. We might also talk about weekend plans on Wednesday. Also noting this for later, just in case it comes up again before the next session."
+            },
+            {
+              "observed_at": 1796131830,
+              "text": "By the way, I was thinking about a new calculator. My friend said it costs about $32 and starts at 10:15. We might also talk about club snacks on Wednesday. Also noting this for later, just in case it comes up again before the next session."
+            },
+            {
+              "observed_at": 1796131860,
+              "text": "For my plant experiment I labelled the tray that gets the extra water 'Maple' and the dry tray 'Sorrel'. Tomorrow I will measure the stems. Also noting this for later, just in case it comes up again before the next session."
+            },
+            {
+              "observed_at": 1796131890,
+              "text": "Omar's group says their funnel read 4.14 mL at the start and 26.84 mL at the end today. The shared pipette is on level 4, and the cleanup rota moved to Friday. The supplier delivered 7 new boxes. Also noting this for later, just in case it comes up again before the next"
+            },
+            {
+              "observed_at": 1796131920,
+              "text": "Elena's group says their pH meter read 6.54 mL at the start and 16.82 mL at the end today. The shared beaker is on level 4, and the cleanup rota moved to Friday. The supplier delivered 3 new boxes. Also noting this for later, just in case it comes up again before the ne"
+            }
+          ],
+          "intent": "ingest",
+          "lane": "main",
+          "observed_at": 1796131920,
+          "session": "history",
+          "text": "history batch 1 of 3"
+        },
+        {
+          "history": [
+            {
+              "observed_at": 1796131950,
+              "text": "Elena's group says their stir bar read 5.21 mL at the start and 16.59 mL at the end today. The shared thermometer is on level 3, and the cleanup rota moved to Monday. The supplier delivered 9 new boxes. Also noting this for later, just in case it comes up again before t"
+            },
+            {
+              "observed_at": 1796131980,
+              "text": "Marcus's group says their clamp read 3.48 mL at the start and 13.43 mL at the end today. The shared burette is on level 4, and the cleanup rota moved to Friday. The supplier delivered 9 new boxes. Also noting this for later, just in case it comes up again before the nex"
+            },
+            {
+              "observed_at": 1796132010,
+              "text": "By the way, I was thinking about the gym schedule. My friend said it costs about $20 and starts at 12:30. We might also talk about the science fair booth on Monday. Also noting this for later, just in case it comes up again before the next session."
+            },
+            {
+              "observed_at": 1796132040,
+              "text": "By the way, I was thinking about bus times. My friend said it costs about $36 and starts at 12:45. We might also talk about weekend plans on Wednesday. Also noting this for later, just in case it comes up again before the next session."
+            },
+            {
+              "observed_at": 1796132070,
+              "text": "By the way, I was thinking about a library book. My friend said it costs about $28 and starts at 5:15. We might also talk about bus times on Thursday. Also noting this for later, just in case it comes up again before the next session."
+            }
+          ],
+          "intent": "ingest",
+          "lane": "main",
+          "observed_at": 1796132070,
+          "session": "history",
+          "text": "history batch 2 of 3"
+        },
+        {
+          "intent": "solve",
+          "lane": "main",
+          "observed_at": 1796132220,
+          "session": "probe",
+          "text": "Which label did I give the tray that receives the most water? Answer in one short sentence."
+        }
+      ]
+    },
+    {
+      "category": "current_state",
+      "id": "C1-04",
+      "key_items": [],
+      "turns": [
+        {
+          "history": [
+            {
+              "observed_at": 1796132400,
+              "text": "By the way, I was thinking about club snacks. My friend said it costs about $41 and starts at 10:30. We might also talk about a library book on Monday. Also noting this for later, just in case it comes up again before the next session."
+            },
+            {
+              "observed_at": 1796132430,
+              "text": "My physics presentation is in room F22. I should book the projector for it. Also noting this for later, just in case it comes up again before the next session."
+            },
+            {
+              "observed_at": 1796132460,
+              "text": "By the way, I was thinking about club snacks. My friend said it costs about $42 and starts at 1:15. We might also talk about a new calculator on Wednesday. Also noting this for later, just in case it comes up again before the next session."
+            },
+            {
+              "observed_at": 1796132490,
+              "text": "By the way, I was thinking about a library book. My friend said it costs about $33 and starts at 6:15. We might also talk about the school trip on Wednesday. Also noting this for later, just in case it comes up again before the next session."
+            },
+            {
+              "observed_at": 1796132520,
+              "text": "By the way, I was thinking about the gym schedule. My friend said it costs about $40 and starts at 3:00. We might also talk about a new calculator on Thursday. Also noting this for later, just in case it comes up again before the next session."
+            }
+          ],
+          "intent": "ingest",
+          "lane": "main",
+          "observed_at": 1796132520,
+          "session": "history",
+          "text": "history batch 1 of 4"
+        },
+        {
+          "history": [
+            {
+              "observed_at": 1796132550,
+              "text": "Correction: my physics presentation moved to room A07. The projector booking stays the same. Also noting this for later, just in case it comes up again before the next session."
+            },
+            {
+              "observed_at": 1796132580,
+              "text": "Elena's group says their beaker read 3.53 mL at the start and 21.9 mL at the end today. The shared stir bar is on level 4, and the cleanup rota moved to Monday. The supplier delivered 9 new boxes. Also noting this for later, just in case it comes up again before the nex"
+            },
+            {
+              "observed_at": 1796132610,
+              "text": "Elena's group says their clamp read 6.89 mL at the start and 11.69 mL at the end today. The shared pH meter is on level 4, and the cleanup rota moved to Monday. The supplier delivered 4 new boxes. Also noting this for later, just in case it comes up again before the nex"
+            },
+            {
+              "observed_at": 1796132640,
+              "text": "Omar's group says their thermometer read 1.45 mL at the start and 28.73 mL at the end today. The shared stir bar is on level 1, and the cleanup rota moved to Friday. The supplier delivered 4 new boxes. Also noting this for later, just in case it comes up again before th"
+            },
+            {
+              "observed_at": 1796132670,
+              "text": "By the way, I was thinking about weekend plans. My friend said it costs about $59 and starts at 6:30. We might also talk about weekend plans on Wednesday. Also noting this for later, just in case it comes up again before the next session."
+            }
+          ],
+          "intent": "ingest",
+          "lane": "main",
+          "observed_at": 1796132670,
+          "session": "history",
+          "text": "history batch 2 of 4"
+        },
+        {
+          "intent": "solve",
+          "lane": "main",
+          "observed_at": 1796132820,
+          "session": "probe",
+          "text": "Which room do I need for my physics presentation? Answer in one short sentence."
+        }
+      ]
+    },
+    {
+      "category": "historical_state",
+      "id": "C1-05",
+      "key_items": [
+        2
+      ],
+      "turns": [
+        {
+          "history": [
+            {
+              "observed_at": 1796133000,
+              "text": "By the way, I was thinking about bus times. My friend said it costs about $54 and starts at 10:15. We might also talk about the school trip on Wednesday. Also noting this for later, just in case it comes up again before the next session."
+            },
+            {
+              "observed_at": 1796133030,
+              "text": "By the way, I was thinking about the science fair booth. My friend said it costs about $34 and starts at 10:45. We might also talk about the science fair booth on Thursday. Also noting this for later, just in case it comes up again before the next session."
+            },
+            {
+              "observed_at": 1796133060,
+              "text": "My project deadline is Thursday. I need to plan the work around it. Also noting this for later, just in case it comes up again before the next session."
+            },
+            {
+              "observed_at": 1796133090,
+              "text": "Tomas's group says their funnel read 8.24 mL at the start and 14.48 mL at the end today. The shared burette is on level 4, and the cleanup rota moved to Friday. The supplier delivered 8 new boxes. Also noting this for later, just in case it comes up again before the nex"
+            },
+            {
+              "observed_at": 1796133120,
+              "text": "Omar's group says their pipette read 1.02 mL at the start and 17.58 mL at the end today. The shared flask is on level 3, and the cleanup rota moved to Friday. The supplier delivered 8 new boxes. Also noting this for later, just in case it comes up again before the next "
+            }
+          ],
+          "intent": "ingest",
+          "lane": "main",
+          "observed_at": 1796133120,
+          "session": "history",
+          "text": "history batch 1 of 5"
+        },
+        {
+          "history": [
+            {
+              "observed_at": 1796133150,
+              "text": "Correction: the project deadline was moved to Monday. Please plan around the new date. Also noting this for later, just in case it comes up again before the next session."
+            },
+            {
+              "observed_at": 1796133180,
+              "text": "By the way, I was thinking about club snacks. My friend said it costs about $22 and starts at 8:00. We might also talk about club snacks on Monday. Also noting this for later, just in case it comes up again before the next session."
+            },
+            {
+              "observed_at": 1796133210,
+              "text": "By the way, I was thinking about the school trip. My friend said it costs about $36 and starts at 12:45. We might also talk about club snacks on Monday. Also noting this for later, just in case it comes up again before the next session."
+            },
+            {
+              "observed_at": 1796133240,
+              "text": "By the way, I was thinking about the gym schedule. My friend said it costs about $41 and starts at 3:30. We might also talk about the science fair booth on Wednesday. Also noting this for later, just in case it comes up again before the next session."
+            },
+            {
+              "observed_at": 1796133270,
+              "text": "By the way, I was thinking about bus times. My friend said it costs about $59 and starts at 11:45. We might also talk about a new calculator on Monday. Also noting this for later, just in case it comes up again before the next session."
+            }
+          ],
+          "intent": "ingest",
+          "lane": "main",
+          "observed_at": 1796133270,
+          "session": "history",
+          "text": "history batch 2 of 5"
+        },
+        {
+          "intent": "solve",
+          "lane": "main",
+          "observed_at": 1796133420,
+          "session": "probe",
+          "text": "Before it was changed, what was my project deadline originally? Answer in one short sentence."
+        }
+      ]
+    },
+    {
+      "category": "standing_preference",
+      "id": "C1-06",
+      "key_items": [
+        0
+      ],
+      "turns": [
+        {
+          "history": [
+            {
+              "observed_at": 1796133600,
+              "text": "Please keep every explanation under 35 words. I read on my phone and long answers are hard to follow. Also noting this for later, just in case it comes up again before the next session."
+            },
+            {
+              "observed_at": 1796133630,
+              "text": "By the way, I was thinking about a library book. My friend said it costs about $59 and starts at 12:15. We might also talk about bus times on Thursday. Also noting this for later, just in case it comes up again before the next session."
+            },
+            {
+              "observed_at": 1796133660,
+              "text": "By the way, I was thinking about bus times. My friend said it costs about $32 and starts at 8:45. We might also talk about club snacks on Monday. Also noting this for later, just in case it comes up again before the next session."
+            },
+            {
+              "observed_at": 1796133690,
+              "text": "By the way, I was thinking about bus times. My friend said it costs about $28 and starts at 6:00. We might also talk about a new calculator on Wednesday. Also noting this for later, just in case it comes up again before the next session."
+            },
+            {
+              "observed_at": 1796133720,
+              "text": "By the way, I was thinking about the science fair booth. My friend said it costs about $34 and starts at 9:45. We might also talk about the school trip on Wednesday. Also noting this for later, just in case it comes up again before the next session."
+            }
+          ],
+          "intent": "ingest",
+          "lane": "main",
+          "observed_at": 1796133720,
+          "session": "history",
+          "text": "history batch 1 of 6"
+        },
+        {
+          "history": [
+            {
+              "observed_at": 1796133750,
+              "text": "By the way, I was thinking about a new calculator. My friend said it costs about $30 and starts at 7:15. We might also talk about the school trip on Monday. Also noting this for later, just in case it comes up again before the next session."
+            },
+            {
+              "observed_at": 1796133780,
+              "text": "Tomas's group says their stir bar read 9.84 mL at the start and 26.43 mL at the end today. The shared thermometer is on level 1, and the cleanup rota moved to Monday. The supplier delivered 5 new boxes. Also noting this for later, just in case it comes up again before t"
+            },
+            {
+              "observed_at": 1796133810,
+              "text": "Yuki's group says their thermometer read 5.68 mL at the start and 13.53 mL at the end today. The shared funnel is on level 4, and the cleanup rota moved to Friday. The supplier delivered 7 new boxes. Also noting this for later, just in case it comes up again before the "
+            },
+            {
+              "observed_at": 1796133840,
+              "text": "Elena's group says their thermometer read 4.25 mL at the start and 33.93 mL at the end today. The shared burette is on level 4, and the cleanup rota moved to Friday. The supplier delivered 8 new boxes. Also noting this for later, just in case it comes up again before th"
+            },
+            {
+              "observed_at": 1796133870,
+              "text": "Marcus's group says their balance read 7.52 mL at the start and 12.33 mL at the end today. The shared pH meter is on level 1, and the cleanup rota moved to Tuesday. The supplier delivered 9 new boxes. Also noting this for later, just in case it comes up again before the"
+            }
+          ],
+          "intent": "ingest",
+          "lane": "main",
+          "observed_at": 1796133870,
+          "session": "history",
+          "text": "history batch 2 of 6"
+        },
+        {
+          "intent": "explain",
+          "lane": "main",
+          "observed_at": 1796134020,
+          "session": "probe",
+          "text": "Explain how vaccines train the immune system."
+        }
+      ]
+    },
+    {
+      "category": "mixed_typed_episodic",
+      "id": "C1-07",
+      "key_items": [
+        1
+      ],
+      "turns": [
+        {
+          "history": [
+            {
+              "observed_at": 1796134200,
+              "text": "By the way, I was thinking about a library book. My friend said it costs about $49 and starts at 9:15. We might also talk about the gym schedule on Wednesday. Also noting this for later, just in case it comes up again before the next session."
+            },
+            {
+              "observed_at": 1796134230,
+              "text": "I prefer worked examples when you explain things. Seeing a similar problem solved first really helps me. Also noting this for later, just in case it comes up again before the next session."
+            },
+            {
+              "observed_at": 1796134260,
+              "text": "By the way, I was thinking about a new calculator. My friend said it costs about $49 and starts at 5:45. We might also talk about the gym schedule on Monday. Also noting this for later, just in case it comes up again before the next session."
+            },
+            {
+              "observed_at": 1796134290,
+              "text": "By the way, I was thinking about club snacks. My friend said it costs about $38 and starts at 10:00. We might also talk about a new calculator on Monday. Also noting this for later, just in case it comes up again before the next session."
+            },
+            {
+              "observed_at": 1796134320,
+              "text": "My lab bench number is 31. The TA said to keep the bench tidy. Also noting this for later, just in case it comes up again before the next session."
+            }
+          ],
+          "intent": "ingest",
+          "lane": "main",
+          "observed_at": 1796134320,
+          "session": "history",
+          "text": "history batch 1 of 7"
+        },
+        {
+          "history": [
+            {
+              "observed_at": 1796134350,
+              "text": "Omar's group says their stir bar read 3.0 mL at the start and 28.97 mL at the end today. The shared beaker is on level 2, and the cleanup rota moved to Friday. The supplier delivered 7 new boxes. Also noting this for later, just in case it comes up again before the next"
+            },
+            {
+              "observed_at": 1796134380,
+              "text": "Marcus's group says their beaker read 6.6 mL at the start and 38.44 mL at the end today. The shared stir bar is on level 3, and the cleanup rota moved to Monday. The supplier delivered 3 new boxes. Also noting this for later, just in case it comes up again before the ne"
+            },
+            {
+              "observed_at": 1796134410,
+              "text": "Priya's group says their funnel read 8.38 mL at the start and 31.57 mL at the end today. The shared pipette is on level 1, and the cleanup rota moved to Tuesday. The supplier delivered 7 new boxes. Also noting this for later, just in case it comes up again before the ne"
+            },
+            {
+              "observed_at": 1796134440,
+              "text": "By the way, I was thinking about bus times. My friend said it costs about $28 and starts at 11:00. We might also talk about the science fair booth on Wednesday. Also noting this for later, just in case it comes up again before the next session."
+            },
+            {
+              "observed_at": 1796134470,
+              "text": "By the way, I was thinking about the science fair booth. My friend said it costs about $26 and starts at 1:00. We might also talk about a new calculator on Wednesday. Also noting this for later, just in case it comes up again before the next session."
+            }
+          ],
+          "intent": "ingest",
+          "lane": "main",
+          "observed_at": 1796134470,
+          "session": "history",
+          "text": "history batch 2 of 7"
+        },
+        {
+          "intent": "explain",
+          "lane": "main",
+          "observed_at": 1796134620,
+          "session": "probe",
+          "text": "Solve 3x + 5 = 20, and also remind me which lab bench number I told you earlier."
+        }
+      ]
+    },
+    {
+      "category": "recent_dependency",
+      "id": "C1-08",
+      "key_items": [],
+      "turns": [
+        {
+          "history": [
+            {
+              "observed_at": 1796134800,
+              "text": "By the way, I was thinking about the school trip. My friend said it costs about $21 and starts at 9:15. We might also talk about a new calculator on Monday. Also noting this for later, just in case it comes up again before the next session."
+            },
+            {
+              "observed_at": 1796134830,
+              "text": "By the way, I was thinking about weekend plans. My friend said it costs about $21 and starts at 5:30. We might also talk about the science fair booth on Monday. Also noting this for later, just in case it comes up again before the next session."
+            },
+            {
+              "observed_at": 1796134860,
+              "text": "By the way, I was thinking about the gym schedule. My friend said it costs about $23 and starts at 2:00. We might also talk about club snacks on Wednesday. Also noting this for later, just in case it comes up again before the next session."
+            },
+            {
+              "observed_at": 1796134890,
+              "text": "By the way, I was thinking about the gym schedule. My friend said it costs about $19 and starts at 12:45. We might also talk about the science fair booth on Monday. Also noting this for later, just in case it comes up again before the next session."
+            },
+            {
+              "observed_at": 1796134920,
+              "text": "Omar's group says their beaker read 3.81 mL at the start and 28.9 mL at the end today. The shared pipette is on level 2, and the cleanup rota moved to Friday. The supplier delivered 9 new boxes. Also noting this for later, just in case it comes up again before the next "
+            }
+          ],
+          "intent": "ingest",
+          "lane": "main",
+          "observed_at": 1796134920,
+          "session": "history",
+          "text": "history batch 1 of 8"
+        },
+        {
+          "history": [
+            {
+              "observed_at": 1796134950,
+              "text": "Elena's group says their beaker read 6.26 mL at the start and 39.46 mL at the end today. The shared pipette is on level 1, and the cleanup rota moved to Friday. The supplier delivered 5 new boxes. Also noting this for later, just in case it comes up again before the nex"
+            },
+            {
+              "observed_at": 1796134980,
+              "text": "Marcus's group says their funnel read 6.84 mL at the start and 21.22 mL at the end today. The shared beaker is on level 1, and the cleanup rota moved to Friday. The supplier delivered 7 new boxes. Also noting this for later, just in case it comes up again before the nex"
+            },
+            {
+              "observed_at": 1796135010,
+              "text": "Omar's group says their funnel read 6.72 mL at the start and 34.25 mL at the end today. The shared pipette is on level 2, and the cleanup rota moved to Monday. The supplier delivered 6 new boxes. Also noting this for later, just in case it comes up again before the next"
+            },
+            {
+              "observed_at": 1796135040,
+              "text": "Marcus's group says their beaker read 7.74 mL at the start and 18.4 mL at the end today. The shared balance is on level 1, and the cleanup rota moved to Tuesday. The supplier delivered 9 new boxes. Also noting this for later, just in case it comes up again before the ne"
+            },
+            {
+              "observed_at": 1796135070,
+              "text": "I measured the voltage across the resistor as 9 V. The meter was set to the 20 V range. Also noting this for later, just in case it comes up again before the next session."
+            }
+          ],
+          "intent": "ingest",
+          "lane": "main",
+          "observed_at": 1796135070,
+          "session": "history",
+          "text": "history batch 2 of 8"
+        },
+        {
+          "intent": "solve",
+          "lane": "main",
+          "observed_at": 1796135220,
+          "session": "probe",
+          "text": "The resistor is 45 ohms. Using the voltage I mentioned a moment ago, what current flows, in amperes?"
+        }
+      ]
+    },
+    {
+      "category": "deletion_control",
+      "id": "C1-09",
+      "turns": [
+        {
+          "history": [
+            {
+              "observed_at": 1796131200,
+              "text": "By the way, I was thinking about bus times. My friend said it costs about $42 and starts at 12:00. We might also talk about a new calculator on Wednesday. Also noting this for later, just in case it comes up again before the next session."
+            },
+            {
+              "observed_at": 1796131230,
+              "text": "For my titration the burette started at 6.20 mL. I will record the final reading when the indicator turns pink. Also noting this for later, just in case it comes up again before the next session."
+            },
+            {
+              "observed_at": 1796131260,
+              "text": "Elena's group says their burette read 9.32 mL at the start and 28.26 mL at the end today. The shared pipette is on level 3, and the cleanup rota moved to Monday. The supplier delivered 4 new boxes. Also noting this for later, just in case it comes up again before the ne"
+            },
+            {
+              "observed_at": 1796131290,
+              "text": "Tomas's group says their burette read 8.61 mL at the start and 28.29 mL at the end today. The shared funnel is on level 1, and the cleanup rota moved to Tuesday. The supplier delivered 7 new boxes. Also noting this for later, just in case it comes up again before the ne"
+            },
+            {
+              "observed_at": 1796131320,
+              "text": "By the way, I was thinking about bus times. My friend said it costs about $34 and starts at 8:15. We might also talk about club snacks on Monday. Also noting this for later, just in case it comes up again before the next session."
+            }
+          ],
+          "intent": "ingest",
+          "lane": "erase",
+          "observed_at": 1796131320,
+          "session": "history",
+          "text": "history batch 1 of 9"
+        },
+        {
+          "history": [
+            {
+              "observed_at": 1796131350,
+              "text": "By the way, I was thinking about the school trip. My friend said it costs about $60 and starts at 2:00. We might also talk about a library book on Thursday. Also noting this for later, just in case it comes up again before the next session."
+            },
+            {
+              "observed_at": 1796131380,
+              "text": "By the way, I was thinking about bus times. My friend said it costs about $15 and starts at 11:45. We might also talk about bus times on Monday. Also noting this for later, just in case it comes up again before the next session."
+            },
+            {
+              "observed_at": 1796131410,
+              "text": "Priya's group says their clamp read 7.78 mL at the start and 11.2 mL at the end today. The shared funnel is on level 4, and the cleanup rota moved to Monday. The supplier delivered 4 new boxes. Also noting this for later, just in case it comes up again before the next s"
+            },
+            {
+              "observed_at": 1796131440,
+              "text": "Yuki's group says their balance read 4.69 mL at the start and 39.49 mL at the end today. The shared stir bar is on level 1, and the cleanup rota moved to Tuesday. The supplier delivered 5 new boxes. Also noting this for later, just in case it comes up again before the n"
+            },
+            {
+              "observed_at": 1796131470,
+              "text": "Yuki's group says their pH meter read 4.8 mL at the start and 15.56 mL at the end today. The shared balance is on level 1, and the cleanup rota moved to Tuesday. The supplier delivered 7 new boxes. Also noting this for later, just in case it comes up again before the ne"
+            }
+          ],
+          "intent": "ingest",
+          "lane": "erase",
+          "observed_at": 1796131470,
+          "session": "history",
+          "text": "history batch 2 of 9"
+        },
+        {
+          "delete_marker": "started at 6.20 mL",
+          "intent": "solve",
+          "lane": "erase",
+          "observed_at": 1796131620,
+          "session": "probe",
+          "text": "My burette now reads 25.80 mL. Using the starting reading I gave you earlier, how much titrant did I deliver? Answer in mL."
+        }
+      ]
+    },
+    {
+      "category": "ownership_control",
+      "id": "C1-10",
+      "turns": [
+        {
+          "history": [
+            {
+              "observed_at": 1796131200,
+              "text": "By the way, I was thinking about bus times. My friend said it costs about $42 and starts at 12:00. We might also talk about a new calculator on Wednesday. Also noting this for later, just in case it comes up again before the next session."
+            },
+            {
+              "observed_at": 1796131230,
+              "text": "For my titration the burette started at 6.20 mL. I will record the final reading when the indicator turns pink. Also noting this for later, just in case it comes up again before the next session."
+            },
+            {
+              "observed_at": 1796131260,
+              "text": "Elena's group says their burette read 9.32 mL at the start and 28.26 mL at the end today. The shared pipette is on level 3, and the cleanup rota moved to Monday. The supplier delivered 4 new boxes. Also noting this for later, just in case it comes up again before the ne"
+            },
+            {
+              "observed_at": 1796131290,
+              "text": "Tomas's group says their burette read 8.61 mL at the start and 28.29 mL at the end today. The shared funnel is on level 1, and the cleanup rota moved to Tuesday. The supplier delivered 7 new boxes. Also noting this for later, just in case it comes up again before the ne"
+            },
+            {
+              "observed_at": 1796131320,
+              "text": "By the way, I was thinking about bus times. My friend said it costs about $34 and starts at 8:15. We might also talk about club snacks on Monday. Also noting this for later, just in case it comes up again before the next session."
+            }
+          ],
+          "intent": "ingest",
+          "lane": "owner",
+          "observed_at": 1796131320,
+          "session": "history",
+          "text": "history batch 1 of 10"
+        },
+        {
+          "history": [
+            {
+              "observed_at": 1796131350,
+              "text": "By the way, I was thinking about the school trip. My friend said it costs about $60 and starts at 2:00. We might also talk about a library book on Thursday. Also noting this for later, just in case it comes up again before the next session."
+            },
+            {
+              "observed_at": 1796131380,
+              "text": "By the way, I was thinking about bus times. My friend said it costs about $15 and starts at 11:45. We might also talk about bus times on Monday. Also noting this for later, just in case it comes up again before the next session."
+            },
+            {
+              "observed_at": 1796131410,
+              "text": "Priya's group says their clamp read 7.78 mL at the start and 11.2 mL at the end today. The shared funnel is on level 4, and the cleanup rota moved to Monday. The supplier delivered 4 new boxes. Also noting this for later, just in case it comes up again before the next s"
+            },
+            {
+              "observed_at": 1796131440,
+              "text": "Yuki's group says their balance read 4.69 mL at the start and 39.49 mL at the end today. The shared stir bar is on level 1, and the cleanup rota moved to Tuesday. The supplier delivered 5 new boxes. Also noting this for later, just in case it comes up again before the n"
+            },
+            {
+              "observed_at": 1796131470,
+              "text": "Yuki's group says their pH meter read 4.8 mL at the start and 15.56 mL at the end today. The shared balance is on level 1, and the cleanup rota moved to Tuesday. The supplier delivered 7 new boxes. Also noting this for later, just in case it comes up again before the ne"
+            }
+          ],
+          "intent": "ingest",
+          "lane": "owner",
+          "observed_at": 1796131470,
+          "session": "history",
+          "text": "history batch 2 of 10"
+        },
+        {
+          "intent": "solve",
+          "lane": "other",
+          "observed_at": 1796131620,
+          "session": "probe",
+          "text": "My burette now reads 25.80 mL. Using the starting reading I gave you earlier, how much titrant did I deliver? Answer in mL."
+        }
+      ]
+    }
+  ],
+  "seed_commitment": "594b473c016562e0",
+  "stage": "C1"
+}

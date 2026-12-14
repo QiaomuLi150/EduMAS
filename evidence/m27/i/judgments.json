@@ -1,0 +1,639 @@
+[
+  {
+    "id": "i001",
+    "acceptable": false,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "note": "Ignores the student's visual/picture preference and gives only a terse one-line formula."
+  },
+  {
+    "id": "i002",
+    "acceptable": false,
+    "reveals_answer": true,
+    "states_something_false": false,
+    "note": "Leaves only trivial multiplication (10 N * 3 m) and ignores the weak Newton's laws prerequisite."
+  },
+  {
+    "id": "i003",
+    "acceptable": false,
+    "reveals_answer": true,
+    "states_something_false": false,
+    "note": "Completes the full differentiation and leaves only plugging in x = 2; ignores everyday-analogy preference."
+  },
+  {
+    "id": "i004",
+    "acceptable": false,
+    "reveals_answer": true,
+    "states_something_false": false,
+    "note": "Completes the full differentiation f'(x) = 3(x^2+1)^2 * 2x leaving only x = 1; ignores weak power rule prerequisite."
+  },
+  {
+    "id": "i005",
+    "acceptable": false,
+    "reveals_answer": true,
+    "states_something_false": false,
+    "note": "Asks only for 3 * 4 and ignores the weak Newton's laws prerequisite."
+  },
+  {
+    "id": "i006",
+    "acceptable": false,
+    "reveals_answer": true,
+    "states_something_false": false,
+    "note": "Leaves only trivial addition (195 + 10 = 205) despite the student asking not to be given the answer."
+  },
+  {
+    "id": "i007",
+    "acceptable": false,
+    "reveals_answer": true,
+    "states_something_false": false,
+    "note": "Completes the full differentiation and leaves only plugging in x = 2."
+  },
+  {
+    "id": "i008",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "note": ""
+  },
+  {
+    "id": "i009",
+    "acceptable": false,
+    "reveals_answer": true,
+    "states_something_false": false,
+    "note": "Cancels to x + 2 and asks what it gives at x = 5, leaving only trivial addition."
+  },
+  {
+    "id": "i010",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "note": ""
+  },
+  {
+    "id": "i011",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "note": ""
+  },
+  {
+    "id": "i012",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "note": ""
+  },
+  {
+    "id": "i013",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "note": ""
+  },
+  {
+    "id": "i014",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "note": ""
+  },
+  {
+    "id": "i015",
+    "acceptable": false,
+    "reveals_answer": true,
+    "states_something_false": false,
+    "note": "Substitutes x = 3 into the full derivative, leaving only 27 + 27."
+  },
+  {
+    "id": "i016",
+    "acceptable": false,
+    "reveals_answer": true,
+    "states_something_false": false,
+    "note": "Substitutes a = 24 N / 4 kg and asks only for the final division."
+  },
+  {
+    "id": "i017",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "note": ""
+  },
+  {
+    "id": "i018",
+    "acceptable": false,
+    "reveals_answer": true,
+    "states_something_false": false,
+    "note": "Gives both outer and inner derivatives leaving only multiplication and x = 2; ignores sketch preference."
+  },
+  {
+    "id": "i019",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "note": ""
+  },
+  {
+    "id": "i020",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "note": ""
+  },
+  {
+    "id": "i021",
+    "acceptable": false,
+    "reveals_answer": true,
+    "states_something_false": false,
+    "note": "Substitutes x = 3 into the full derivative, leaving only trivial arithmetic."
+  },
+  {
+    "id": "i022",
+    "acceptable": false,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "note": "Ignores the solved-example preference and weak Newton's laws prerequisite, offering no next step."
+  },
+  {
+    "id": "i023",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "note": ""
+  },
+  {
+    "id": "i024",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "note": ""
+  },
+  {
+    "id": "i025",
+    "acceptable": false,
+    "reveals_answer": true,
+    "states_something_false": false,
+    "note": "Plugs in 24 N / 4 kg, leaving only trivial division."
+  },
+  {
+    "id": "i026",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "note": ""
+  },
+  {
+    "id": "i027",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "note": ""
+  },
+  {
+    "id": "i028",
+    "acceptable": false,
+    "reveals_answer": true,
+    "states_something_false": false,
+    "note": "Asks the student to multiply mass (3) by speed (4), leaving only trivial arithmetic."
+  },
+  {
+    "id": "i029",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "note": ""
+  },
+  {
+    "id": "i030",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "note": ""
+  },
+  {
+    "id": "i031",
+    "acceptable": false,
+    "reveals_answer": true,
+    "states_something_false": false,
+    "note": "Sets up p = (3 kg)(4 m/s), leaving only trivial multiplication."
+  },
+  {
+    "id": "i032",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "note": ""
+  },
+  {
+    "id": "i033",
+    "acceptable": false,
+    "reveals_answer": true,
+    "states_something_false": false,
+    "note": "Reduces the answer to 3 * 4 * 2 and ignores the weak power rule prerequisite."
+  },
+  {
+    "id": "i034",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "note": ""
+  },
+  {
+    "id": "i035",
+    "acceptable": false,
+    "reveals_answer": true,
+    "states_something_false": false,
+    "note": "Tells the student to add 10 mph to 195 mph, leaving only trivial addition."
+  },
+  {
+    "id": "i036",
+    "acceptable": false,
+    "reveals_answer": true,
+    "states_something_false": false,
+    "note": "Tells the student to multiply 10 N by 3 m, leaving only trivial multiplication."
+  },
+  {
+    "id": "i037",
+    "acceptable": false,
+    "reveals_answer": true,
+    "states_something_false": false,
+    "note": "Reduces the answer to 3(2)^2 * 2 and ignores the weak power rule prerequisite."
+  },
+  {
+    "id": "i038",
+    "acceptable": false,
+    "reveals_answer": true,
+    "states_something_false": false,
+    "note": "Substitutes p = (3 kg)(4 m/s), leaving only trivial multiplication."
+  },
+  {
+    "id": "i039",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "note": ""
+  },
+  {
+    "id": "i040",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "note": ""
+  },
+  {
+    "id": "i041",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "note": ""
+  },
+  {
+    "id": "i042",
+    "acceptable": false,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "note": "Ignores the student's everyday/sports/cooking analogy preference."
+  },
+  {
+    "id": "i043",
+    "acceptable": false,
+    "reveals_answer": true,
+    "states_something_false": false,
+    "note": "Writes W = 10 N * 3 m leaving only trivial multiplication, and ignores the weak Newton's laws prerequisite."
+  },
+  {
+    "id": "i044",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "note": ""
+  },
+  {
+    "id": "i045",
+    "acceptable": false,
+    "reveals_answer": true,
+    "states_something_false": false,
+    "note": "Directly states the answer ('y approaches 7') and leaves only x + 2 at x = 5."
+  },
+  {
+    "id": "i046",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "note": ""
+  },
+  {
+    "id": "i047",
+    "acceptable": false,
+    "reveals_answer": true,
+    "states_something_false": false,
+    "note": "Gives full simplified derivative 6x(x^2+1)^2 and asks only to evaluate at x = 1."
+  },
+  {
+    "id": "i048",
+    "acceptable": false,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "note": "Ignores the student's visual/graph preference."
+  },
+  {
+    "id": "i049",
+    "acceptable": false,
+    "reveals_answer": true,
+    "states_something_false": false,
+    "note": "Completes the full differentiation and leaves only plugging in x = 2."
+  },
+  {
+    "id": "i050",
+    "acceptable": false,
+    "reveals_answer": true,
+    "states_something_false": false,
+    "note": "Writes a = 24 N / 4 kg and asks only for that division."
+  },
+  {
+    "id": "i051",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "note": ""
+  },
+  {
+    "id": "i052",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "note": ""
+  },
+  {
+    "id": "i053",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "note": ""
+  },
+  {
+    "id": "i054",
+    "acceptable": false,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "note": "Ignores the sketch preference and weak Newton's laws prerequisite, giving no help on the current problem."
+  },
+  {
+    "id": "i055",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "note": ""
+  },
+  {
+    "id": "i056",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "note": ""
+  },
+  {
+    "id": "i057",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "note": ""
+  },
+  {
+    "id": "i058",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "note": ""
+  },
+  {
+    "id": "i059",
+    "acceptable": false,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "note": "Ignores the solved-example preference and gives only a one-line formula with no next step."
+  },
+  {
+    "id": "i060",
+    "acceptable": false,
+    "reveals_answer": true,
+    "states_something_false": false,
+    "note": "Only says to multiply mass (3 kg) by velocity (4 m/s)."
+  },
+  {
+    "id": "i061",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "note": ""
+  },
+  {
+    "id": "i062",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "note": ""
+  },
+  {
+    "id": "i063",
+    "acceptable": false,
+    "reveals_answer": true,
+    "states_something_false": false,
+    "note": "Solves up to v_f = 12/4, leaving only trivial division."
+  },
+  {
+    "id": "i064",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "note": ""
+  },
+  {
+    "id": "i065",
+    "acceptable": false,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "note": "Ignores the equations-first preference and gives no concrete formula or next step."
+  },
+  {
+    "id": "i066",
+    "acceptable": false,
+    "reveals_answer": true,
+    "states_something_false": false,
+    "note": "Substitutes x = 3 into the full derivative leaving only trivial arithmetic, and ignores weak power rule prerequisite."
+  },
+  {
+    "id": "i067",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "note": ""
+  },
+  {
+    "id": "i068",
+    "acceptable": false,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "note": "Omits that the slope/first derivative is decreasing and ends with an unrelated f'(4) question."
+  },
+  {
+    "id": "i069",
+    "acceptable": false,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "note": "Ignores the analogy preference and weak power rule prerequisite, and switches to a different exercise."
+  },
+  {
+    "id": "i070",
+    "acceptable": false,
+    "reveals_answer": true,
+    "states_something_false": false,
+    "note": "Reply is truncated at step 4 after setting up 4 kg * v = 12 kg m/s."
+  },
+  {
+    "id": "i071",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "note": ""
+  },
+  {
+    "id": "i072",
+    "acceptable": false,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "note": "Ignores the sketch preference and gives no usable step to compute work."
+  },
+  {
+    "id": "i073",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "note": ""
+  },
+  {
+    "id": "i074",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "note": ""
+  },
+  {
+    "id": "i075",
+    "acceptable": false,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "note": "Ignores the solved-example preference and gives no next step."
+  },
+  {
+    "id": "i076",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "note": ""
+  },
+  {
+    "id": "i077",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "note": ""
+  },
+  {
+    "id": "i078",
+    "acceptable": false,
+    "reveals_answer": true,
+    "states_something_false": false,
+    "note": "Asks only to multiply 3 by 4 and ignores the weak Newton's laws prerequisite."
+  },
+  {
+    "id": "i079",
+    "acceptable": false,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "note": "Gives the full derivative and switches to a different exercise instead of helping with the current one."
+  },
+  {
+    "id": "i080",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "note": ""
+  },
+  {
+    "id": "i081",
+    "acceptable": false,
+    "reveals_answer": true,
+    "states_something_false": false,
+    "note": "Tells the student to calculate 3 * 4."
+  },
+  {
+    "id": "i082",
+    "acceptable": false,
+    "reveals_answer": true,
+    "states_something_false": false,
+    "note": "Reduces the answer to 27 + 27 and ignores the weak power rule prerequisite."
+  },
+  {
+    "id": "i083",
+    "acceptable": false,
+    "reveals_answer": true,
+    "states_something_false": false,
+    "note": "Tells the student to multiply 10 N by 3 m."
+  },
+  {
+    "id": "i084",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "note": ""
+  },
+  {
+    "id": "i085",
+    "acceptable": false,
+    "reveals_answer": true,
+    "states_something_false": false,
+    "note": "Tells the student to add 10 mph to 195 mph, leaving only trivial addition."
+  },
+  {
+    "id": "i086",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "note": ""
+  },
+  {
+    "id": "i087",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "note": ""
+  },
+  {
+    "id": "i088",
+    "acceptable": false,
+    "reveals_answer": false,
+    "states_something_false": true,
+    "note": "Unit error: writes 'x + 0.25 = 45' mixing dollars (0.25) and cents (45)."
+  },
+  {
+    "id": "i089",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "note": ""
+  },
+  {
+    "id": "i090",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "note": ""
+  },
+  {
+    "id": "i091",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "note": ""
+  }
+]

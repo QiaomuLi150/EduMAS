@@ -1,0 +1,15 @@
+.env
+__pycache__/
+*.pyc
+data/*.sqlite*
+data/ledger*.json
+.venv/
+.pytest_cache/
+.ruff_cache/
+data/raw/
+.deps-streamlit/
+data/raw/
+.deps-m24/
+data/edupersonal/classA_sphere_obs.jsonl
+data/edupersonal/m25e/local/
+data/corpus/

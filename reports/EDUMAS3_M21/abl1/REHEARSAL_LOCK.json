@@ -1,0 +1,525 @@
+{
+  "authorization_provenance": "owner M21-A assignment message, ABL1 envelope; user instruction 'try to finish all you could'; no per-hash signature exists",
+  "candidate_revision": "6fa00bbb4f99ff53ca9ac427b6c88878fa3c00bf",
+  "case_ids": [
+    "ABL-R1i",
+    "ABL-R1p",
+    "ABL-R2i",
+    "ABL-R2p",
+    "ABL-R3i",
+    "ABL-R3p",
+    "ABL-S1",
+    "ABL-S2",
+    "ABL-S3",
+    "ABL-D1",
+    "ABL-D2",
+    "ABL-D3",
+    "ABL-D4"
+  ],
+  "ceilings": {
+    "encoder_input_tokens": 16000,
+    "encoder_requests": 64,
+    "generation_starts": 192,
+    "generation_tokens": 288000,
+    "grading_calls": 0,
+    "groups": 13,
+    "joint_in_flight": 1,
+    "offered_turns": 23,
+    "offers": 23,
+    "per_workflow_generation_starts": 8,
+    "per_workflow_generation_tokens": 12000
+  },
+  "cells": {
+    "a4_noskill": {
+      "arm": "A4",
+      "controls": {
+        "memory": "none",
+        "personalization": false,
+        "skills": false
+      },
+      "effective": {
+        "arm": "A4+memory=none,personalization=False,skills=False",
+        "base_mode": "E2",
+        "controls": {
+          "arm": "A4+memory=none,personalization=False,skills=False",
+          "context": "compiled",
+          "indexing": true,
+          "memory": "none",
+          "orchestration": "adaptive",
+          "personalization": false,
+          "recovery": "selective",
+          "resume": "checkpoint",
+          "retrieval_pushdown": true,
+          "scheduling": "bounded",
+          "self_review": false,
+          "semantic_index": false,
+          "single": false,
+          "skills": false,
+          "tools": true,
+          "typed_aggregation": true,
+          "verification": "gated"
+        },
+        "digest": "e054fcaa7eff80aa",
+        "limits": {
+          "context_cap": 8192,
+          "context_window": 16384,
+          "max_generation_starts": 8,
+          "max_generation_tokens": 12000,
+          "max_output_tokens": 1536,
+          "max_simultaneous_requests": 2,
+          "max_transient_retries": 1,
+          "memory_budget_tokens": 600,
+          "offer_deadline_s": 150.0,
+          "turn_deadline_s": 120.0
+        }
+      }
+    },
+    "a4_skill": {
+      "arm": "A4",
+      "controls": {
+        "memory": "none",
+        "personalization": false,
+        "skills": true
+      },
+      "effective": {
+        "arm": "A4+memory=none,personalization=False,skills=True",
+        "base_mode": "S1",
+        "controls": {
+          "arm": "A4+memory=none,personalization=False,skills=True",
+          "context": "compiled",
+          "indexing": true,
+          "memory": "none",
+          "orchestration": "adaptive",
+          "personalization": false,
+          "recovery": "selective",
+          "resume": "checkpoint",
+          "retrieval_pushdown": true,
+          "scheduling": "bounded",
+          "self_review": false,
+          "semantic_index": false,
+          "single": false,
+          "skills": true,
+          "tools": true,
+          "typed_aggregation": true,
+          "verification": "gated"
+        },
+        "digest": "6b74c127ae76895c",
+        "limits": {
+          "context_cap": 8192,
+          "context_window": 16384,
+          "max_generation_starts": 8,
+          "max_generation_tokens": 12000,
+          "max_output_tokens": 1536,
+          "max_simultaneous_requests": 2,
+          "max_transient_retries": 1,
+          "memory_budget_tokens": 600,
+          "offer_deadline_s": 150.0,
+          "turn_deadline_s": 120.0
+        }
+      }
+    },
+    "a5": {
+      "arm": "A5",
+      "controls": {},
+      "effective": {
+        "arm": "A5",
+        "base_mode": "B5",
+        "controls": {
+          "arm": "A5",
+          "context": "compiled",
+          "escalation": "selective",
+          "indexing": true,
+          "memory": "none",
+          "orchestration": "static",
+          "personalization": false,
+          "recovery": "selective",
+          "resume": "checkpoint",
+          "retrieval_pushdown": true,
+          "scheduling": "bounded",
+          "self_review": true,
+          "semantic_index": false,
+          "single": true,
+          "skills": false,
+          "tools": true,
+          "typed_aggregation": false,
+          "verification": "forced"
+        },
+        "digest": "101a4935f35a0090",
+        "limits": {
+          "context_cap": 8192,
+          "context_window": 16384,
+          "max_generation_starts": 8,
+          "max_generation_tokens": 12000,
+          "max_output_tokens": 1536,
+          "max_simultaneous_requests": 2,
+          "max_transient_retries": 1,
+          "memory_budget_tokens": 600,
+          "offer_deadline_s": 150.0,
+          "turn_deadline_s": 120.0
+        }
+      }
+    },
+    "a6": {
+      "arm": "A6",
+      "controls": {},
+      "effective": {
+        "arm": "A6",
+        "base_mode": "B6",
+        "controls": {
+          "arm": "A6",
+          "context": "compiled",
+          "escalation": "workload",
+          "indexing": true,
+          "memory": "none",
+          "orchestration": "static",
+          "personalization": false,
+          "recovery": "selective",
+          "resume": "checkpoint",
+          "retrieval_pushdown": true,
+          "scheduling": "bounded",
+          "self_review": true,
+          "semantic_index": false,
+          "single": true,
+          "skills": false,
+          "tools": true,
+          "typed_aggregation": false,
+          "verification": "forced"
+        },
+        "digest": "c067ac86c8d3f0f0",
+        "limits": {
+          "context_cap": 8192,
+          "context_window": 16384,
+          "max_generation_starts": 8,
+          "max_generation_tokens": 12000,
+          "max_output_tokens": 1536,
+          "max_simultaneous_requests": 2,
+          "max_transient_retries": 1,
+          "memory_budget_tokens": 600,
+          "offer_deadline_s": 150.0,
+          "turn_deadline_s": 120.0
+        }
+      }
+    },
+    "rv_off": {
+      "arm": "A5",
+      "controls": {
+        "escalation": "selective_nr",
+        "memory": "m43",
+        "semantic_index": false
+      },
+      "effective": {
+        "arm": "A5+escalation=selective_nr,memory=m43,semantic_index=False",
+        "base_mode": "B5",
+        "controls": {
+          "arm": "A5+escalation=selective_nr,memory=m43,semantic_index=False",
+          "context": "compiled",
+          "escalation": "selective_nr",
+          "indexing": true,
+          "memory": "m43",
+          "orchestration": "static",
+          "personalization": false,
+          "recovery": "selective",
+          "resume": "checkpoint",
+          "retrieval_pushdown": true,
+          "scheduling": "bounded",
+          "self_review": true,
+          "semantic_index": false,
+          "single": true,
+          "skills": false,
+          "tools": true,
+          "typed_aggregation": false,
+          "verification": "forced"
+        },
+        "digest": "2d919cd11ccb2290",
+        "limits": {
+          "context_cap": 8192,
+          "context_window": 16384,
+          "max_generation_starts": 8,
+          "max_generation_tokens": 12000,
+          "max_output_tokens": 1536,
+          "max_simultaneous_requests": 2,
+          "max_transient_retries": 1,
+          "memory_budget_tokens": 600,
+          "offer_deadline_s": 150.0,
+          "turn_deadline_s": 120.0
+        }
+      }
+    },
+    "rv_on": {
+      "arm": "A5",
+      "controls": {
+        "memory": "m43",
+        "semantic_index": false
+      },
+      "effective": {
+        "arm": "A5+memory=m43,semantic_index=False",
+        "base_mode": "B5",
+        "controls": {
+          "arm": "A5+memory=m43,semantic_index=False",
+          "context": "compiled",
+          "escalation": "selective",
+          "indexing": true,
+          "memory": "m43",
+          "orchestration": "static",
+          "personalization": false,
+          "recovery": "selective",
+          "resume": "checkpoint",
+          "retrieval_pushdown": true,
+          "scheduling": "bounded",
+          "self_review": true,
+          "semantic_index": false,
+          "single": true,
+          "skills": false,
+          "tools": true,
+          "typed_aggregation": false,
+          "verification": "forced"
+        },
+        "digest": "e78d0ecd3f19c394",
+        "limits": {
+          "context_cap": 8192,
+          "context_window": 16384,
+          "max_generation_starts": 8,
+          "max_generation_tokens": 12000,
+          "max_output_tokens": 1536,
+          "max_simultaneous_requests": 2,
+          "max_transient_retries": 1,
+          "memory_budget_tokens": 600,
+          "offer_deadline_s": 150.0,
+          "turn_deadline_s": 120.0
+        }
+      }
+    }
+  },
+  "encoder_max_input_per_request": 2048,
+  "expected_namespaces": 17,
+  "file_sha256": {
+    "ABL1_INPUTS.json": "8ce89fea0159cbf7a1fe664cc7868504d57144d0e5df05b1b9a37dae9eb963a4",
+    "ABL1_REFERENCES.json": "1a3f1cfbcdfae70cc96ba04e263c9ddd803e1f6d545ea19a6457e11d7fe57464",
+    "abl1_grade.py": "f8776ed3a9e8fbf5b9fa96eea5687ebb81eb3d2aef12b87e4f1ce4680ec09f03",
+    "local_denials.py": "5e71c617b811083b7e8cd591e7060942dee3b03a447927d9ac2e59f9ab7f33c0",
+    "prepare_abl1.py": "29325a55923360da0eaa359f95a3579151624ae90caed16b736d11bd4a66b446",
+    "relay.py": "806b914edbb449e888a95b6a525affc0802c1e9466f226fe3a86e3fbd320255c",
+    "run_abl1.py": "4620896da410194fe8188110394674a6e86a4726dbfb43d1d2ce3ddbcde72eef",
+    "scripted_provider.py": "485ca1ce5f8724c7c0df7b79c2d4665a52fe2a58adc52c439815063ccc2e3317"
+  },
+  "generation_max_output": 1536,
+  "inputs_sha256": "6834633cfe538067dd98abe8da2e309144e5e8f76212f131b6fad7a88c74b132",
+  "offer_orders": {
+    "ABL-D1": [
+      "a6",
+      "a5"
+    ],
+    "ABL-D2": [
+      "a5",
+      "a6"
+    ],
+    "ABL-D3": [
+      "a6",
+      "a5"
+    ],
+    "ABL-D4": [
+      "a5",
+      "a6"
+    ],
+    "ABL-R1i": [
+      "rv_on"
+    ],
+    "ABL-R1p": [
+      "rv_off",
+      "rv_on"
+    ],
+    "ABL-R2i": [
+      "rv_on"
+    ],
+    "ABL-R2p": [
+      "rv_on",
+      "rv_off"
+    ],
+    "ABL-R3i": [
+      "rv_on"
+    ],
+    "ABL-R3p": [
+      "rv_on",
+      "rv_off"
+    ],
+    "ABL-S1": [
+      "a4_noskill",
+      "a4_skill"
+    ],
+    "ABL-S2": [
+      "a4_noskill",
+      "a4_skill"
+    ],
+    "ABL-S3": [
+      "a4_noskill",
+      "a4_skill"
+    ]
+  },
+  "order_seed": 21070404,
+  "packet_sha256": "f1e825dafacb2bd43169cd2512ed63a0e5307d937e04242e8f9c2ca09e8c420d",
+  "per_arm": {
+    "a4_noskill": {
+      "encoder_input_tokens": 0,
+      "encoder_requests": 0,
+      "generation_starts": 24,
+      "generation_tokens": 36000
+    },
+    "a4_skill": {
+      "encoder_input_tokens": 0,
+      "encoder_requests": 0,
+      "generation_starts": 24,
+      "generation_tokens": 36000
+    },
+    "a5": {
+      "encoder_input_tokens": 0,
+      "encoder_requests": 0,
+      "generation_starts": 32,
+      "generation_tokens": 48000
+    },
+    "a6": {
+      "encoder_input_tokens": 0,
+      "encoder_requests": 0,
+      "generation_starts": 32,
+      "generation_tokens": 48000
+    },
+    "rv_off": {
+      "encoder_input_tokens": 4000,
+      "encoder_requests": 14,
+      "generation_starts": 24,
+      "generation_tokens": 36000
+    },
+    "rv_on": {
+      "encoder_input_tokens": 12000,
+      "encoder_requests": 50,
+      "generation_starts": 24,
+      "generation_tokens": 36000
+    }
+  },
+  "per_turn": {
+    "a4_noskill": {
+      "encoder_requests": 0,
+      "generation_starts": 8,
+      "generation_tokens": 12000
+    },
+    "a4_skill": {
+      "encoder_requests": 0,
+      "generation_starts": 8,
+      "generation_tokens": 12000
+    },
+    "a5": {
+      "encoder_requests": 0,
+      "generation_starts": 8,
+      "generation_tokens": 12000
+    },
+    "a6": {
+      "encoder_requests": 0,
+      "generation_starts": 8,
+      "generation_tokens": 12000
+    },
+    "rv_off": {
+      "encoder_requests": 12,
+      "generation_starts": 8,
+      "generation_tokens": 12000
+    },
+    "rv_on": {
+      "encoder_requests": 12,
+      "generation_starts": 8,
+      "generation_tokens": 12000
+    }
+  },
+  "probe_turns": {
+    "ABL-D1": [
+      1
+    ],
+    "ABL-D2": [
+      1
+    ],
+    "ABL-D3": [
+      1
+    ],
+    "ABL-D4": [
+      1
+    ],
+    "ABL-R1i": [],
+    "ABL-R1p": [
+      1
+    ],
+    "ABL-R2i": [],
+    "ABL-R2p": [
+      1
+    ],
+    "ABL-R3i": [],
+    "ABL-R3p": [
+      1
+    ],
+    "ABL-S1": [
+      1
+    ],
+    "ABL-S2": [
+      1
+    ],
+    "ABL-S3": [
+      1
+    ]
+  },
+  "providers": {
+    "encoder": {
+      "base_url": "http://127.0.0.1:8001/v1",
+      "checkpoint": "9f2f7e710d6d81056aa5c0a4f04764fec6bb7bda",
+      "context_window": 8192,
+      "id": "Qwen/Qwen3-VL-Embedding-2B",
+      "tokenizer_sha256": "def76fb086971c7867b829c23a26261e38d9d74e02139253b38aeb9df8b4b50a"
+    },
+    "generation": {
+      "base_url": "http://127.0.0.1:8006/v1",
+      "checkpoint": "71dface38d4cbfa34121f1d446d4a0fa1025f13c",
+      "context_window": 16384,
+      "id": "Qwen/Qwen3.8-27B-INT4",
+      "tokenizer_sha256": "06b9509352d2af50381ab2247e083b80d32d5c0aba91c272ca9ff729b6a0e523"
+    }
+  },
+  "references_sha256": "f95ef637ea701dec101d54312f73645e5e19833e5c05bdb0caca9ead976e7bac",
+  "required_environment": {
+    "EDUMAS_ADMIN_ENDPOINTS": "1",
+    "EDUMAS_ARMS": "1",
+    "EDUMAS_DEADLINE_S": "120",
+    "EDUMAS_DURABLE": "0",
+    "EDUMAS_EXPERIMENTAL_INGEST": "1",
+    "EDUMAS_M410": "1",
+    "EDUMAS_M411": "1",
+    "EDUMAS_M412": "1",
+    "EDUMAS_M413": "1",
+    "EDUMAS_M414": "1",
+    "EDUMAS_M415": "1",
+    "EDUMAS_M416": "1",
+    "EDUMAS_M417": "1",
+    "EDUMAS_M420": "1",
+    "EDUMAS_M421": "1",
+    "EDUMAS_M43": "1",
+    "EDUMAS_MAX_CONCURRENT_GEN": "1",
+    "EDUMAS_MEMORY": "1",
+    "EDUMAS_MEMORY_BUDGET_TOKENS": "600",
+    "EDUMAS_MEMORY_EXTRACT": "deterministic",
+    "EDUMAS_MEMORY_INDEX": "0",
+    "EDUMAS_OPERATOR_TIME": "1",
+    "EDUMAS_REQUIRE_BUDGET": "1",
+    "EDUMAS_REQUIRE_EXACT_TOKENS": "1",
+    "EDUMAS_RETRIEVAL": "local_alias",
+    "EDUMAS_SKILLS": "0",
+    "EDUMAS_TEMPORAL_V2": "1",
+    "EDUMAS_WORKERS": "1"
+  },
+  "schema": "edumas.abl1-frozen.v1",
+  "scored_target_offers": 20,
+  "seed_class": "final",
+  "setup_offers": 3,
+  "shared_lock": "/tmp/edumas_shared_inference_slot.lock",
+  "source_tag": "abl1-dev",
+  "stage": "ABL1",
+  "status": "REHEARSAL_ONLY",
+  "stop_rules": [
+    "Stop on unmatched evidence, missing publication or receipt, wrong effective cell, missing chronology, unknown dispatch, or a resource refusal.",
+    "Preserve failed, offered and unoffered turns and settle unused reservations.",
+    "Stop live on known cross-learner exposure or wrong lineage. Grade the complete responses separately."
+  ]
+}

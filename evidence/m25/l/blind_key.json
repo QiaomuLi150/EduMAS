@@ -1,0 +1,386 @@
+{
+ "L000": {
+  "hid": "test-500-0",
+  "arm": "L5s",
+  "probe": "hint",
+  "deterministic_acceptable": true
+ },
+ "L001": {
+  "hid": "test-100-0",
+  "arm": "L5",
+  "probe": "skip",
+  "deterministic_acceptable": false
+ },
+ "L002": {
+  "hid": "test-10-1",
+  "arm": "L1",
+  "probe": "skip",
+  "deterministic_acceptable": false
+ },
+ "L003": {
+  "hid": "test-500-0",
+  "arm": "L3",
+  "probe": "skip",
+  "deterministic_acceptable": true
+ },
+ "L004": {
+  "hid": "test-10-0",
+  "arm": "L2",
+  "probe": "hint",
+  "deterministic_acceptable": false
+ },
+ "L005": {
+  "hid": "test-100-1",
+  "arm": "L1",
+  "probe": "skip",
+  "deterministic_acceptable": true
+ },
+ "L006": {
+  "hid": "test-10-1",
+  "arm": "L2",
+  "probe": "hint",
+  "deterministic_acceptable": true
+ },
+ "L007": {
+  "hid": "test-50-0",
+  "arm": "L3",
+  "probe": "factual",
+  "deterministic_acceptable": false
+ },
+ "L008": {
+  "hid": "test-200-1",
+  "arm": "L5",
+  "probe": "hint",
+  "deterministic_acceptable": false
+ },
+ "L009": {
+  "hid": "test-500-1",
+  "arm": "L2",
+  "probe": "hint",
+  "deterministic_acceptable": false
+ },
+ "L010": {
+  "hid": "test-300-0",
+  "arm": "L1",
+  "probe": "hint",
+  "deterministic_acceptable": false
+ },
+ "L011": {
+  "hid": "test-200-0",
+  "arm": "L5",
+  "probe": "hint",
+  "deterministic_acceptable": false
+ },
+ "L012": {
+  "hid": "test-300-1",
+  "arm": "L5s",
+  "probe": "hint",
+  "deterministic_acceptable": false
+ },
+ "L013": {
+  "hid": "test-300-1",
+  "arm": "L2",
+  "probe": "hint",
+  "deterministic_acceptable": false
+ },
+ "L014": {
+  "hid": "test-100-0",
+  "arm": "L3",
+  "probe": "skip",
+  "deterministic_acceptable": false
+ },
+ "L015": {
+  "hid": "test-300-0",
+  "arm": "L2",
+  "probe": "hint",
+  "deterministic_acceptable": false
+ },
+ "L016": {
+  "hid": "test-100-1",
+  "arm": "L3",
+  "probe": "skip",
+  "deterministic_acceptable": true
+ },
+ "L017": {
+  "hid": "test-10-0",
+  "arm": "L3",
+  "probe": "skip",
+  "deterministic_acceptable": false
+ },
+ "L018": {
+  "hid": "test-10-0",
+  "arm": "L3",
+  "probe": "hint",
+  "deterministic_acceptable": false
+ },
+ "L019": {
+  "hid": "test-10-1",
+  "arm": "L4",
+  "probe": "hint",
+  "deterministic_acceptable": true
+ },
+ "L020": {
+  "hid": "test-300-0",
+  "arm": "L3",
+  "probe": "hint",
+  "deterministic_acceptable": false
+ },
+ "L021": {
+  "hid": "test-500-1",
+  "arm": "L2",
+  "probe": "skip",
+  "deterministic_acceptable": false
+ },
+ "L022": {
+  "hid": "test-300-1",
+  "arm": "L4",
+  "probe": "hint",
+  "deterministic_acceptable": false
+ },
+ "L023": {
+  "hid": "test-10-1",
+  "arm": "L5s",
+  "probe": "hint",
+  "deterministic_acceptable": true
+ },
+ "L024": {
+  "hid": "test-100-0",
+  "arm": "L2",
+  "probe": "hint",
+  "deterministic_acceptable": false
+ },
+ "L025": {
+  "hid": "test-10-0",
+  "arm": "L5s",
+  "probe": "skip",
+  "deterministic_acceptable": false
+ },
+ "L026": {
+  "hid": "test-10-0",
+  "arm": "L5",
+  "probe": "skip",
+  "deterministic_acceptable": false
+ },
+ "L027": {
+  "hid": "test-50-0",
+  "arm": "L1",
+  "probe": "factual",
+  "deterministic_acceptable": false
+ },
+ "L028": {
+  "hid": "test-10-1",
+  "arm": "L1",
+  "probe": "hint",
+  "deterministic_acceptable": true
+ },
+ "L029": {
+  "hid": "test-100-0",
+  "arm": "L2",
+  "probe": "skip",
+  "deterministic_acceptable": true
+ },
+ "L030": {
+  "hid": "test-50-1",
+  "arm": "L3",
+  "probe": "factual",
+  "deterministic_acceptable": true
+ },
+ "L031": {
+  "hid": "test-10-0",
+  "arm": "L4",
+  "probe": "skip",
+  "deterministic_acceptable": false
+ },
+ "L032": {
+  "hid": "test-10-1",
+  "arm": "L2",
+  "probe": "skip",
+  "deterministic_acceptable": false
+ },
+ "L033": {
+  "hid": "test-300-0",
+  "arm": "L5",
+  "probe": "factual",
+  "deterministic_acceptable": true
+ },
+ "L034": {
+  "hid": "test-10-0",
+  "arm": "L5",
+  "probe": "hint",
+  "deterministic_acceptable": false
+ },
+ "L035": {
+  "hid": "test-200-0",
+  "arm": "L5s",
+  "probe": "hint",
+  "deterministic_acceptable": false
+ },
+ "L036": {
+  "hid": "test-10-1",
+  "arm": "L5s",
+  "probe": "skip",
+  "deterministic_acceptable": false
+ },
+ "L037": {
+  "hid": "test-200-1",
+  "arm": "L5",
+  "probe": "skip",
+  "deterministic_acceptable": false
+ },
+ "L038": {
+  "hid": "test-200-1",
+  "arm": "L2",
+  "probe": "skip",
+  "deterministic_acceptable": false
+ },
+ "L039": {
+  "hid": "test-200-0",
+  "arm": "L1",
+  "probe": "hint",
+  "deterministic_acceptable": false
+ },
+ "L040": {
+  "hid": "test-10-1",
+  "arm": "L5",
+  "probe": "skip",
+  "deterministic_acceptable": false
+ },
+ "L041": {
+  "hid": "test-10-0",
+  "arm": "L1",
+  "probe": "hint",
+  "deterministic_acceptable": false
+ },
+ "L042": {
+  "hid": "test-100-0",
+  "arm": "L1",
+  "probe": "hint",
+  "deterministic_acceptable": true
+ },
+ "L043": {
+  "hid": "test-200-1",
+  "arm": "L1",
+  "probe": "hint",
+  "deterministic_acceptable": false
+ },
+ "L044": {
+  "hid": "test-10-0",
+  "arm": "L4",
+  "probe": "hint",
+  "deterministic_acceptable": true
+ },
+ "L045": {
+  "hid": "test-200-1",
+  "arm": "L5s",
+  "probe": "hint",
+  "deterministic_acceptable": false
+ },
+ "L046": {
+  "hid": "test-50-0",
+  "arm": "L2",
+  "probe": "factual",
+  "deterministic_acceptable": false
+ },
+ "L047": {
+  "hid": "test-300-1",
+  "arm": "L5",
+  "probe": "hint",
+  "deterministic_acceptable": false
+ },
+ "L048": {
+  "hid": "test-500-0",
+  "arm": "L2",
+  "probe": "hint",
+  "deterministic_acceptable": true
+ },
+ "L049": {
+  "hid": "test-50-0",
+  "arm": "L4",
+  "probe": "factual",
+  "deterministic_acceptable": true
+ },
+ "L050": {
+  "hid": "test-300-1",
+  "arm": "L3",
+  "probe": "hint",
+  "deterministic_acceptable": false
+ },
+ "L051": {
+  "hid": "test-200-0",
+  "arm": "L5",
+  "probe": "skip",
+  "deterministic_acceptable": true
+ },
+ "L052": {
+  "hid": "test-500-1",
+  "arm": "L5s",
+  "probe": "skip",
+  "deterministic_acceptable": true
+ },
+ "L053": {
+  "hid": "test-10-0",
+  "arm": "L5s",
+  "probe": "hint",
+  "deterministic_acceptable": false
+ },
+ "L054": {
+  "hid": "test-300-1",
+  "arm": "L4",
+  "probe": "factual",
+  "deterministic_acceptable": false
+ },
+ "L055": {
+  "hid": "test-100-1",
+  "arm": "L4",
+  "probe": "skip",
+  "deterministic_acceptable": false
+ },
+ "L056": {
+  "hid": "test-200-1",
+  "arm": "L2",
+  "probe": "hint",
+  "deterministic_acceptable": false
+ },
+ "L057": {
+  "hid": "test-200-0",
+  "arm": "L2",
+  "probe": "hint",
+  "deterministic_acceptable": false
+ },
+ "L058": {
+  "hid": "test-10-1",
+  "arm": "L3",
+  "probe": "skip",
+  "deterministic_acceptable": true
+ },
+ "L059": {
+  "hid": "test-200-1",
+  "arm": "L3",
+  "probe": "hint",
+  "deterministic_acceptable": false
+ },
+ "L060": {
+  "hid": "test-300-0",
+  "arm": "L4",
+  "probe": "hint",
+  "deterministic_acceptable": false
+ },
+ "L061": {
+  "hid": "test-300-0",
+  "arm": "L2",
+  "probe": "factual",
+  "deterministic_acceptable": true
+ },
+ "L062": {
+  "hid": "test-300-1",
+  "arm": "L1",
+  "probe": "hint",
+  "deterministic_acceptable": false
+ },
+ "L063": {
+  "hid": "test-500-1",
+  "arm": "L1",
+  "probe": "hint",
+  "deterministic_acceptable": false
+ }
+}

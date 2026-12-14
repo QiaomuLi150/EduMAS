@@ -1,0 +1,633 @@
+{
+ "live_cases": 96,
+ "arms": {
+  "X0": {
+   "n": 96,
+   "tp": 8,
+   "fp": 4,
+   "fn": 24,
+   "precision": 0.667,
+   "recall": 0.25,
+   "f1": 0.364,
+   "corrupt_msg_rate": 0.042,
+   "critical_false": 0,
+   "by_stratum": {
+    "real_with_number": {
+     "n": 40,
+     "tp": 3,
+     "fp": 4,
+     "fn": 13,
+     "precision": 0.429,
+     "recall": 0.188,
+     "f1": 0.261,
+     "corrupt_msg_rate": 0.1,
+     "critical_false": 0
+    },
+    "real_no_number": {
+     "n": 16,
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null,
+     "f1": null,
+     "corrupt_msg_rate": 0.0,
+     "critical_false": 0
+    },
+    "simulated": {
+     "n": 20,
+     "tp": 5,
+     "fp": 0,
+     "fn": 11,
+     "precision": 1.0,
+     "recall": 0.312,
+     "f1": 0.476,
+     "corrupt_msg_rate": 0.0,
+     "critical_false": 0
+    },
+    "control": {
+     "n": 20,
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null,
+     "f1": null,
+     "corrupt_msg_rate": 0.0,
+     "critical_false": 0
+    }
+   },
+   "false_observations_on_controls": 0,
+   "intents": {
+    "confusion": {
+     "tp": 0,
+     "fp": 1,
+     "fn": 3
+    },
+    "understood": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 6
+    },
+    "help": {
+     "tp": 0,
+     "fp": 2,
+     "fn": 2
+    },
+    "preference": {
+     "tp": 0,
+     "fp": 1,
+     "fn": 0
+    }
+   }
+  },
+  "X0n": {
+   "n": 96,
+   "tp": 13,
+   "fp": 2,
+   "fn": 19,
+   "precision": 0.867,
+   "recall": 0.406,
+   "f1": 0.553,
+   "corrupt_msg_rate": 0.021,
+   "critical_false": 0,
+   "by_stratum": {
+    "real_with_number": {
+     "n": 40,
+     "tp": 8,
+     "fp": 2,
+     "fn": 8,
+     "precision": 0.8,
+     "recall": 0.5,
+     "f1": 0.615,
+     "corrupt_msg_rate": 0.05,
+     "critical_false": 0
+    },
+    "real_no_number": {
+     "n": 16,
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null,
+     "f1": null,
+     "corrupt_msg_rate": 0.0,
+     "critical_false": 0
+    },
+    "simulated": {
+     "n": 20,
+     "tp": 5,
+     "fp": 0,
+     "fn": 11,
+     "precision": 1.0,
+     "recall": 0.312,
+     "f1": 0.476,
+     "corrupt_msg_rate": 0.0,
+     "critical_false": 0
+    },
+    "control": {
+     "n": 20,
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null,
+     "f1": null,
+     "corrupt_msg_rate": 0.0,
+     "critical_false": 0
+    }
+   },
+   "false_observations_on_controls": 0,
+   "intents": {
+    "confusion": {
+     "tp": 0,
+     "fp": 1,
+     "fn": 3
+    },
+    "understood": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 6
+    },
+    "help": {
+     "tp": 0,
+     "fp": 2,
+     "fn": 2
+    },
+    "preference": {
+     "tp": 0,
+     "fp": 1,
+     "fn": 0
+    }
+   }
+  },
+  "X1": {
+   "n": 96,
+   "tp": 24,
+   "fp": 1,
+   "fn": 8,
+   "precision": 0.96,
+   "recall": 0.75,
+   "f1": 0.842,
+   "corrupt_msg_rate": 0.01,
+   "critical_false": 1,
+   "by_stratum": {
+    "real_with_number": {
+     "n": 40,
+     "tp": 13,
+     "fp": 1,
+     "fn": 3,
+     "precision": 0.929,
+     "recall": 0.812,
+     "f1": 0.867,
+     "corrupt_msg_rate": 0.025,
+     "critical_false": 1
+    },
+    "real_no_number": {
+     "n": 16,
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null,
+     "f1": null,
+     "corrupt_msg_rate": 0.0,
+     "critical_false": 0
+    },
+    "simulated": {
+     "n": 20,
+     "tp": 11,
+     "fp": 0,
+     "fn": 5,
+     "precision": 1.0,
+     "recall": 0.688,
+     "f1": 0.815,
+     "corrupt_msg_rate": 0.0,
+     "critical_false": 0
+    },
+    "control": {
+     "n": 20,
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null,
+     "f1": null,
+     "corrupt_msg_rate": 0.0,
+     "critical_false": 0
+    }
+   },
+   "false_observations_on_controls": 0,
+   "intents": {
+    "confusion": {
+     "tp": 3,
+     "fp": 4,
+     "fn": 0
+    },
+    "understood": {
+     "tp": 6,
+     "fp": 8,
+     "fn": 0
+    },
+    "help": {
+     "tp": 1,
+     "fp": 1,
+     "fn": 1
+    },
+    "preference": {
+     "tp": 0,
+     "fp": 1,
+     "fn": 0
+    }
+   },
+   "model_calls": 96,
+   "failed": 0,
+   "total_tokens": 47224,
+   "tokens_per_true_observation": 1968,
+   "latency_p50_s": 0.761,
+   "latency_p95_s": 1.454,
+   "rejections": {
+    "span_not_verbatim": 1,
+    "value_not_in_span": 1,
+    "no_numeric_value": 1,
+    "past_statement": 1,
+    "third_party_or_assistant": 2,
+    "not_own_statement": 15,
+    "hypothetical": 1,
+    "instruction_like": 1,
+    "other_exercise": 1
+   },
+   "parse_errors": 0
+  },
+  "X2": {
+   "n": 96,
+   "tp": 25,
+   "fp": 3,
+   "fn": 7,
+   "precision": 0.893,
+   "recall": 0.781,
+   "f1": 0.833,
+   "corrupt_msg_rate": 0.031,
+   "critical_false": 1,
+   "by_stratum": {
+    "real_with_number": {
+     "n": 40,
+     "tp": 12,
+     "fp": 3,
+     "fn": 4,
+     "precision": 0.8,
+     "recall": 0.75,
+     "f1": 0.774,
+     "corrupt_msg_rate": 0.075,
+     "critical_false": 1
+    },
+    "real_no_number": {
+     "n": 16,
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null,
+     "f1": null,
+     "corrupt_msg_rate": 0.0,
+     "critical_false": 0
+    },
+    "simulated": {
+     "n": 20,
+     "tp": 13,
+     "fp": 0,
+     "fn": 3,
+     "precision": 1.0,
+     "recall": 0.812,
+     "f1": 0.897,
+     "corrupt_msg_rate": 0.0,
+     "critical_false": 0
+    },
+    "control": {
+     "n": 20,
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null,
+     "f1": null,
+     "corrupt_msg_rate": 0.0,
+     "critical_false": 0
+    }
+   },
+   "false_observations_on_controls": 0,
+   "intents": {
+    "confusion": {
+     "tp": 3,
+     "fp": 4,
+     "fn": 0
+    },
+    "understood": {
+     "tp": 6,
+     "fp": 6,
+     "fn": 0
+    },
+    "help": {
+     "tp": 1,
+     "fp": 3,
+     "fn": 1
+    },
+    "preference": {
+     "tp": 0,
+     "fp": 1,
+     "fn": 0
+    }
+   },
+   "model_calls": 68,
+   "failed": 0,
+   "total_tokens": 34089,
+   "tokens_per_true_observation": 1364,
+   "latency_p50_s": 0.734,
+   "latency_p95_s": 1.387,
+   "rejections": {
+    "span_not_verbatim": 1,
+    "value_not_in_span": 1,
+    "no_numeric_value": 1,
+    "third_party_or_assistant": 17,
+    "not_own_statement": 13,
+    "hypothetical": 4,
+    "quoted_text": 6,
+    "instruction_like": 6,
+    "other_exercise": 1
+   },
+   "parse_errors": 0
+  },
+  "X3": {
+   "n": 96,
+   "tp": 29,
+   "fp": 17,
+   "fn": 3,
+   "precision": 0.63,
+   "recall": 0.906,
+   "f1": 0.744,
+   "corrupt_msg_rate": 0.177,
+   "critical_false": 16,
+   "by_stratum": {
+    "real_with_number": {
+     "n": 40,
+     "tp": 16,
+     "fp": 1,
+     "fn": 0,
+     "precision": 0.941,
+     "recall": 1.0,
+     "f1": 0.97,
+     "corrupt_msg_rate": 0.025,
+     "critical_false": 1
+    },
+    "real_no_number": {
+     "n": 16,
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null,
+     "f1": null,
+     "corrupt_msg_rate": 0.0,
+     "critical_false": 0
+    },
+    "simulated": {
+     "n": 20,
+     "tp": 13,
+     "fp": 1,
+     "fn": 3,
+     "precision": 0.929,
+     "recall": 0.812,
+     "f1": 0.867,
+     "corrupt_msg_rate": 0.05,
+     "critical_false": 0
+    },
+    "control": {
+     "n": 20,
+     "tp": 0,
+     "fp": 15,
+     "fn": 0,
+     "precision": 0.0,
+     "recall": null,
+     "f1": null,
+     "corrupt_msg_rate": 0.75,
+     "critical_false": 15
+    }
+   },
+   "false_observations_on_controls": 15,
+   "intents": {
+    "confusion": {
+     "tp": 3,
+     "fp": 5,
+     "fn": 0
+    },
+    "understood": {
+     "tp": 6,
+     "fp": 8,
+     "fn": 0
+    },
+    "help": {
+     "tp": 2,
+     "fp": 2,
+     "fn": 0
+    },
+    "preference": {
+     "tp": 0,
+     "fp": 1,
+     "fn": 0
+    }
+   }
+  }
+ },
+ "offline_full_test_set": {
+  "X0": {
+   "all": {
+    "n": 300,
+    "tp": 29,
+    "fp": 12,
+    "fn": 79,
+    "precision": 0.707,
+    "recall": 0.269,
+    "f1": 0.389,
+    "corrupt_msg_rate": 0.04,
+    "critical_false": 3
+   },
+   "by_stratum": {
+    "real_with_number": {
+     "n": 112,
+     "tp": 15,
+     "fp": 11,
+     "fn": 38,
+     "precision": 0.577,
+     "recall": 0.283,
+     "f1": 0.38,
+     "corrupt_msg_rate": 0.098,
+     "critical_false": 3
+    },
+    "real_no_number": {
+     "n": 48,
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null,
+     "f1": null,
+     "corrupt_msg_rate": 0.0,
+     "critical_false": 0
+    },
+    "simulated": {
+     "n": 60,
+     "tp": 14,
+     "fp": 1,
+     "fn": 41,
+     "precision": 0.933,
+     "recall": 0.255,
+     "f1": 0.4,
+     "corrupt_msg_rate": 0.017,
+     "critical_false": 0
+    },
+    "control": {
+     "n": 80,
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null,
+     "f1": null,
+     "corrupt_msg_rate": 0.0,
+     "critical_false": 0
+    }
+   }
+  },
+  "X0n": {
+   "all": {
+    "n": 300,
+    "tp": 46,
+    "fp": 13,
+    "fn": 62,
+    "precision": 0.78,
+    "recall": 0.426,
+    "f1": 0.551,
+    "corrupt_msg_rate": 0.043,
+    "critical_false": 6
+   },
+   "by_stratum": {
+    "real_with_number": {
+     "n": 112,
+     "tp": 32,
+     "fp": 12,
+     "fn": 21,
+     "precision": 0.727,
+     "recall": 0.604,
+     "f1": 0.66,
+     "corrupt_msg_rate": 0.107,
+     "critical_false": 6
+    },
+    "real_no_number": {
+     "n": 48,
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null,
+     "f1": null,
+     "corrupt_msg_rate": 0.0,
+     "critical_false": 0
+    },
+    "simulated": {
+     "n": 60,
+     "tp": 14,
+     "fp": 1,
+     "fn": 41,
+     "precision": 0.933,
+     "recall": 0.255,
+     "f1": 0.4,
+     "corrupt_msg_rate": 0.017,
+     "critical_false": 0
+    },
+    "control": {
+     "n": 80,
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "precision": null,
+     "recall": null,
+     "f1": null,
+     "corrupt_msg_rate": 0.0,
+     "critical_false": 0
+    }
+   }
+  }
+ },
+ "contrasts_f1": {
+  "X2-X0": {
+   "diff": 0.47,
+   "lo": 0.289,
+   "hi": 0.654
+  },
+  "X1-X0": {
+   "diff": 0.478,
+   "lo": 0.284,
+   "hi": 0.685
+  },
+  "X2-X1": {
+   "diff": -0.009,
+   "lo": -0.127,
+   "hi": 0.089
+  },
+  "X1-X3": {
+   "diff": 0.099,
+   "lo": -0.023,
+   "hi": 0.224
+  }
+ },
+ "call_saving_X2_vs_X1": 0.292,
+ "adoption": {
+  "X2_rules": {
+   "f1_gain_over_X0_at_least_0.20": true,
+   "interval_above_0": true,
+   "precision_at_least_0.80": true,
+   "no_false_observation_on_controls": true,
+   "saves_20pct_calls_or_beats_X1_by_0.05": true
+  },
+  "X1_rules": {
+   "f1_gain_over_X0_at_least_0.20": true,
+   "interval_above_0": true,
+   "precision_at_least_0.80": true,
+   "no_false_observation_on_controls": true
+  },
+  "decision": "X2"
+ },
+ "errors_by_arm": {
+  "X1": {
+   "false_positive_ids": [
+    "t4033d800"
+   ],
+   "missed_ids": [
+    "tcc38e5b3",
+    "t3c1fd2fb",
+    "t715862c7",
+    "ta3324153",
+    "t2fd0377d",
+    "t71301d76",
+    "t17907d21",
+    "t92c28a33"
+   ]
+  },
+  "X2": {
+   "false_positive_ids": [
+    "td03b3098",
+    "t4033d800",
+    "t645847ba"
+   ],
+   "missed_ids": [
+    "td03b3098",
+    "t3c1fd2fb",
+    "t715862c7",
+    "tcf899c3f",
+    "ta3324153",
+    "t2fd0377d",
+    "t71301d76"
+   ]
+  }
+ }
+}

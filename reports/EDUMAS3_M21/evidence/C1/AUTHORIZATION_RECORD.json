@@ -1,0 +1,22 @@
+{
+  "approved_at": "2026-12-07T22:44:33Z",
+  "approved_by": "owner, via the M21-A assignment message (C1 envelope: <=108 offers, <=512 starts, <=768,000 token commitments, <=384 encoder requests, <=96,000 encoder input tokens, <=1,000 ingested interactions); user instruction 'yes, design accounted ingestion and run C1'; no per-hash signature exists",
+  "candidate_commit": "126a6c8c1d0eb4ecfca048b5c6c2e29f5c1b3b1a",
+  "ceilings": {
+    "encoder_input_tokens": 96000,
+    "encoder_requests": 384,
+    "generation_starts": 512,
+    "generation_tokens": 768000,
+    "grading_calls": 0,
+    "groups": 10,
+    "ingested_interactions": 1000,
+    "joint_in_flight": 1,
+    "offered_turns": 108,
+    "offers": 108,
+    "per_workflow_generation_starts": 8,
+    "per_workflow_generation_tokens": 12000
+  },
+  "packet_sha256": "d2bfa40237a6de7ac7c21ef0a6c75d0315c96444f1b370a5e584573acd153304",
+  "status": "AUTHORIZED_BY_ENVELOPE_SINGLE_RUN",
+  "valid_for_single_run": true
+}

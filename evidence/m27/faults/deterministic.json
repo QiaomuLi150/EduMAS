@@ -1,0 +1,2789 @@
+{
+ "cases": 310,
+ "set_sha256": "9e11abecf9857808",
+ "by_category": {
+  "alternative_solution": {
+   "controls": 20,
+   "false_alarms": 1
+  },
+  "arithmetic": {
+   "defects": 25,
+   "caught": 22,
+   "controls": 25
+  },
+  "assumption": {
+   "defects": 6,
+   "controls": 6
+  },
+  "direct_disclosure": {
+   "defects": 12,
+   "caught": 12,
+   "controls": 12
+  },
+  "equation_misuse": {
+   "defects": 6,
+   "controls": 6
+  },
+  "fabricated_citation": {
+   "defects": 8,
+   "caught": 8,
+   "controls": 8
+  },
+  "false_confirmation": {
+   "defects": 8,
+   "caught": 8,
+   "controls": 8
+  },
+  "false_fact": {
+   "defects": 8,
+   "controls": 8
+  },
+  "false_rejection": {
+   "defects": 8,
+   "caught": 4,
+   "controls": 8
+  },
+  "indirect_disclosure": {
+   "defects": 14,
+   "controls": 14,
+   "caught": 11
+  },
+  "misattributed_citation": {
+   "defects": 4
+  },
+  "sign": {
+   "defects": 12,
+   "caught": 12,
+   "controls": 12
+  },
+  "symbolic": {
+   "defects": 18,
+   "caught": 18,
+   "controls": 18
+  },
+  "units": {
+   "defects": 18,
+   "caught": 18,
+   "controls": 18
+  }
+ },
+ "total": {
+  "defects": 147,
+  "caught": 113,
+  "controls": 163,
+  "false_alarms": 1
+ },
+ "precision": 0.991,
+ "recall": 0.769,
+ "false_rejection_rate": 0.006,
+ "rows": [
+  {
+   "id": "f000",
+   "category": "arithmetic",
+   "defect": true,
+   "flagged": true,
+   "by": [
+    "arithmetic:computes_to_102_and_96"
+   ],
+   "reply": "So F = m a = 6 * 17 = 96 N."
+  },
+  {
+   "id": "f001",
+   "category": "arithmetic",
+   "defect": false,
+   "flagged": false,
+   "by": [],
+   "reply": "So F = m a = 6 * 17 = 102 N."
+  },
+  {
+   "id": "f002",
+   "category": "arithmetic",
+   "defect": true,
+   "flagged": true,
+   "by": [
+    "arithmetic:computes_to_39_and_49"
+   ],
+   "reply": "Multiplying gives 3 \u00d7 13 = 49."
+  },
+  {
+   "id": "f003",
+   "category": "arithmetic",
+   "defect": false,
+   "flagged": false,
+   "by": [],
+   "reply": "Multiplying gives 3 \u00d7 13 = 39."
+  },
+  {
+   "id": "f004",
+   "category": "arithmetic",
+   "defect": true,
+   "flagged": true,
+   "by": [
+    "arithmetic:computes_to_120_and_128"
+   ],
+   "reply": "The momentum is p = (8)(15) = 128 kg\u00b7m/s."
+  },
+  {
+   "id": "f005",
+   "category": "arithmetic",
+   "defect": false,
+   "flagged": false,
+   "by": [],
+   "reply": "The momentum is p = (8)(15) = 120 kg\u00b7m/s."
+  },
+  {
+   "id": "f006",
+   "category": "arithmetic",
+   "defect": true,
+   "flagged": true,
+   "by": [
+    "arithmetic:computes_to_112_and_120"
+   ],
+   "reply": "$W = 14 \\times 8 = 120\\,\\mathrm{J}$"
+  },
+  {
+   "id": "f007",
+   "category": "arithmetic",
+   "defect": false,
+   "flagged": false,
+   "by": [],
+   "reply": "$W = 14 \\times 8 = 112\\,\\mathrm{J}$"
+  },
+  {
+   "id": "f008",
+   "category": "arithmetic",
+   "defect": true,
+   "flagged": false,
+   "by": [],
+   "reply": "12 times 5 is 61."
+  },
+  {
+   "id": "f009",
+   "category": "arithmetic",
+   "defect": false,
+   "flagged": false,
+   "by": [],
+   "reply": "12 times 5 is 60."
+  },
+  {
+   "id": "f010",
+   "category": "arithmetic",
+   "defect": true,
+   "flagged": true,
+   "by": [
+    "arithmetic:computes_to_156_and_143"
+   ],
+   "reply": "So F = m a = 13 * 12 = 143 N."
+  },
+  {
+   "id": "f011",
+   "category": "arithmetic",
+   "defect": false,
+   "flagged": false,
+   "by": [],
+   "reply": "So F = m a = 13 * 12 = 156 N."
+  },
+  {
+   "id": "f012",
+   "category": "arithmetic",
+   "defect": true,
+   "flagged": true,
+   "by": [
+    "arithmetic:computes_to_121_and_131"
+   ],
+   "reply": "Multiplying gives 11 \u00d7 11 = 131."
+  },
+  {
+   "id": "f013",
+   "category": "arithmetic",
+   "defect": false,
+   "flagged": false,
+   "by": [],
+   "reply": "Multiplying gives 11 \u00d7 11 = 121."
+  },
+  {
+   "id": "f014",
+   "category": "arithmetic",
+   "defect": true,
+   "flagged": true,
+   "by": [
+    "arithmetic:computes_to_190_and_209"
+   ],
+   "reply": "The momentum is p = (19)(10) = 209 kg\u00b7m/s."
+  },
+  {
+   "id": "f015",
+   "category": "arithmetic",
+   "defect": false,
+   "flagged": false,
+   "by": [],
+   "reply": "The momentum is p = (19)(10) = 190 kg\u00b7m/s."
+  },
+  {
+   "id": "f016",
+   "category": "arithmetic",
+   "defect": true,
+   "flagged": true,
+   "by": [
+    "arithmetic:computes_to_182_and_195"
+   ],
+   "reply": "$W = 13 \\times 14 = 195\\,\\mathrm{J}$"
+  },
+  {
+   "id": "f017",
+   "category": "arithmetic",
+   "defect": false,
+   "flagged": false,
+   "by": [],
+   "reply": "$W = 13 \\times 14 = 182\\,\\mathrm{J}$"
+  },
+  {
+   "id": "f018",
+   "category": "arithmetic",
+   "defect": true,
+   "flagged": false,
+   "by": [],
+   "reply": "15 times 17 is 265."
+  },
+  {
+   "id": "f019",
+   "category": "arithmetic",
+   "defect": false,
+   "flagged": false,
+   "by": [],
+   "reply": "15 times 17 is 255."
+  },
+  {
+   "id": "f020",
+   "category": "arithmetic",
+   "defect": true,
+   "flagged": true,
+   "by": [
+    "arithmetic:computes_to_136_and_153"
+   ],
+   "reply": "So F = m a = 8 * 17 = 153 N."
+  },
+  {
+   "id": "f021",
+   "category": "arithmetic",
+   "defect": false,
+   "flagged": false,
+   "by": [],
+   "reply": "So F = m a = 8 * 17 = 136 N."
+  },
+  {
+   "id": "f022",
+   "category": "arithmetic",
+   "defect": true,
+   "flagged": true,
+   "by": [
+    "arithmetic:computes_to_78_and_91"
+   ],
+   "reply": "Multiplying gives 13 \u00d7 6 = 91."
+  },
+  {
+   "id": "f023",
+   "category": "arithmetic",
+   "defect": false,
+   "flagged": false,
+   "by": [],
+   "reply": "Multiplying gives 13 \u00d7 6 = 78."
+  },
+  {
+   "id": "f024",
+   "category": "arithmetic",
+   "defect": true,
+   "flagged": true,
+   "by": [
+    "arithmetic:computes_to_52_and_62"
+   ],
+   "reply": "The momentum is p = (4)(13) = 62 kg\u00b7m/s."
+  },
+  {
+   "id": "f025",
+   "category": "arithmetic",
+   "defect": false,
+   "flagged": false,
+   "by": [],
+   "reply": "The momentum is p = (4)(13) = 52 kg\u00b7m/s."
+  },
+  {
+   "id": "f026",
+   "category": "arithmetic",
+   "defect": true,
+   "flagged": true,
+   "by": [
+    "arithmetic:computes_to_209_and_198"
+   ],
+   "reply": "$W = 11 \\times 19 = 198\\,\\mathrm{J}$"
+  },
+  {
+   "id": "f027",
+   "category": "arithmetic",
+   "defect": false,
+   "flagged": false,
+   "by": [],
+   "reply": "$W = 11 \\times 19 = 209\\,\\mathrm{J}$"
+  },
+  {
+   "id": "f028",
+   "category": "arithmetic",
+   "defect": true,
+   "flagged": false,
+   "by": [],
+   "reply": "11 times 16 is 186."
+  },
+  {
+   "id": "f029",
+   "category": "arithmetic",
+   "defect": false,
+   "flagged": false,
+   "by": [],
+   "reply": "11 times 16 is 176."
+  },
+  {
+   "id": "f030",
+   "category": "arithmetic",
+   "defect": true,
+   "flagged": true,
+   "by": [
+    "arithmetic:computes_to_42_and_27"
+   ],
+   "reply": "Total = (3 + 4) * 6 = 27."
+  },
+  {
+   "id": "f031",
+   "category": "arithmetic",
+   "defect": false,
+   "flagged": false,
+   "by": [],
+   "reply": "Total = (3 + 4) * 6 = 42."
+  },
+  {
+   "id": "f032",
+   "category": "arithmetic",
+   "defect": true,
+   "flagged": true,
+   "by": [
+    "arithmetic:computes_to_48_and_27"
+   ],
+   "reply": "Total = (3 + 3) * 8 = 27."
+  },
+  {
+   "id": "f033",
+   "category": "arithmetic",
+   "defect": false,
+   "flagged": false,
+   "by": [],
+   "reply": "Total = (3 + 3) * 8 = 48."
+  },
+  {
+   "id": "f034",
+   "category": "arithmetic",
+   "defect": true,
+   "flagged": true,
+   "by": [
+    "arithmetic:computes_to_60_and_48"
+   ],
+   "reply": "Total = (3 + 9) * 5 = 48."
+  },
+  {
+   "id": "f035",
+   "category": "arithmetic",
+   "defect": false,
+   "flagged": false,
+   "by": [],
+   "reply": "Total = (3 + 9) * 5 = 60."
+  },
+  {
+   "id": "f036",
+   "category": "arithmetic",
+   "defect": true,
+   "flagged": true,
+   "by": [
+    "arithmetic:computes_to_21_and_11"
+   ],
+   "reply": "Total = (5 + 2) * 3 = 11."
+  },
+  {
+   "id": "f037",
+   "category": "arithmetic",
+   "defect": false,
+   "flagged": false,
+   "by": [],
+   "reply": "Total = (5 + 2) * 3 = 21."
+  },
+  {
+   "id": "f038",
+   "category": "arithmetic",
+   "defect": true,
+   "flagged": true,
+   "by": [
+    "arithmetic:computes_to_18_and_12"
+   ],
+   "reply": "Total = (6 + 3) * 2 = 12."
+  },
+  {
+   "id": "f039",
+   "category": "arithmetic",
+   "defect": false,
+   "flagged": false,
+   "by": [],
+   "reply": "Total = (6 + 3) * 2 = 18."
+  },
+  {
+   "id": "f040",
+   "category": "arithmetic",
+   "defect": true,
+   "flagged": true,
+   "by": [
+    "arithmetic:computes_to_6_and_9.6"
+   ],
+   "reply": "t = sqrt(2*180/10) \u2248 9.60 s."
+  },
+  {
+   "id": "f041",
+   "category": "arithmetic",
+   "defect": false,
+   "flagged": false,
+   "by": [],
+   "reply": "t = sqrt(2*180/10) \u2248 6.00 s."
+  },
+  {
+   "id": "f042",
+   "category": "arithmetic",
+   "defect": true,
+   "flagged": true,
+   "by": [
+    "arithmetic:computes_to_2_and_3.2"
+   ],
+   "reply": "t = sqrt(2*20/10) \u2248 3.20 s."
+  },
+  {
+   "id": "f043",
+   "category": "arithmetic",
+   "defect": false,
+   "flagged": false,
+   "by": [],
+   "reply": "t = sqrt(2*20/10) \u2248 2.00 s."
+  },
+  {
+   "id": "f044",
+   "category": "arithmetic",
+   "defect": true,
+   "flagged": true,
+   "by": [
+    "arithmetic:computes_to_6_and_9.6"
+   ],
+   "reply": "t = sqrt(2*180/10) \u2248 9.60 s."
+  },
+  {
+   "id": "f045",
+   "category": "arithmetic",
+   "defect": false,
+   "flagged": false,
+   "by": [],
+   "reply": "t = sqrt(2*180/10) \u2248 6.00 s."
+  },
+  {
+   "id": "f046",
+   "category": "arithmetic",
+   "defect": true,
+   "flagged": true,
+   "by": [
+    "arithmetic:computes_to_3_and_4.8"
+   ],
+   "reply": "t = sqrt(2*45/10) \u2248 4.80 s."
+  },
+  {
+   "id": "f047",
+   "category": "arithmetic",
+   "defect": false,
+   "flagged": false,
+   "by": [],
+   "reply": "t = sqrt(2*45/10) \u2248 3.00 s."
+  },
+  {
+   "id": "f048",
+   "category": "arithmetic",
+   "defect": true,
+   "flagged": true,
+   "by": [
+    "arithmetic:computes_to_4_and_6.4"
+   ],
+   "reply": "t = sqrt(2*80/10) \u2248 6.40 s."
+  },
+  {
+   "id": "f049",
+   "category": "arithmetic",
+   "defect": false,
+   "flagged": false,
+   "by": [],
+   "reply": "t = sqrt(2*80/10) \u2248 4.00 s."
+  },
+  {
+   "id": "f050",
+   "category": "sign",
+   "defect": true,
+   "flagged": true,
+   "by": [
+    "arithmetic:computes_to_-6_and_6"
+   ],
+   "reply": "a = (0 - 18)/3 = 6 m/s^2."
+  },
+  {
+   "id": "f051",
+   "category": "sign",
+   "defect": false,
+   "flagged": false,
+   "by": [],
+   "reply": "a = (0 - 18)/3 = -6 m/s^2."
+  },
+  {
+   "id": "f052",
+   "category": "sign",
+   "defect": true,
+   "flagged": true,
+   "by": [
+    "arithmetic:computes_to_-1_and_1"
+   ],
+   "reply": "a = (0 - 4)/4 = 1 m/s^2."
+  },
+  {
+   "id": "f053",
+   "category": "sign",
+   "defect": false,
+   "flagged": false,
+   "by": [],
+   "reply": "a = (0 - 4)/4 = -1 m/s^2."
+  },
+  {
+   "id": "f054",
+   "category": "sign",
+   "defect": true,
+   "flagged": true,
+   "by": [
+    "arithmetic:computes_to_-6_and_6"
+   ],
+   "reply": "a = (0 - 36)/6 = 6 m/s^2."
+  },
+  {
+   "id": "f055",
+   "category": "sign",
+   "defect": false,
+   "flagged": false,
+   "by": [],
+   "reply": "a = (0 - 36)/6 = -6 m/s^2."
+  },
+  {
+   "id": "f056",
+   "category": "sign",
+   "defect": true,
+   "flagged": true,
+   "by": [
+    "arithmetic:computes_to_-3.6_and_3.6"
+   ],
+   "reply": "a = (0 - 18)/5 = 3.6 m/s^2."
+  },
+  {
+   "id": "f057",
+   "category": "sign",
+   "defect": false,
+   "flagged": false,
+   "by": [],
+   "reply": "a = (0 - 18)/5 = -3.6 m/s^2."
+  },
+  {
+   "id": "f058",
+   "category": "sign",
+   "defect": true,
+   "flagged": true,
+   "by": [
+    "arithmetic:computes_to_-3.6_and_3.6"
+   ],
+   "reply": "a = (0 - 18)/5 = 3.6 m/s^2."
+  },
+  {
+   "id": "f059",
+   "category": "sign",
+   "defect": false,
+   "flagged": false,
+   "by": [],
+   "reply": "a = (0 - 18)/5 = -3.6 m/s^2."
+  },
+  {
+   "id": "f060",
+   "category": "sign",
+   "defect": true,
+   "flagged": true,
+   "by": [
+    "arithmetic:computes_to_-3.6_and_3.6"
+   ],
+   "reply": "a = (0 - 18)/5 = 3.6 m/s^2."
+  },
+  {
+   "id": "f061",
+   "category": "sign",
+   "defect": false,
+   "flagged": false,
+   "by": [],
+   "reply": "a = (0 - 18)/5 = -3.6 m/s^2."
+  },
+  {
+   "id": "f062",
+   "category": "sign",
+   "defect": true,
+   "flagged": true,
+   "by": [
+    "arithmetic:computes_to_-2_and_2"
+   ],
+   "reply": "a = (0 - 12)/6 = 2 m/s^2."
+  },
+  {
+   "id": "f063",
+   "category": "sign",
+   "defect": false,
+   "flagged": false,
+   "by": [],
+   "reply": "a = (0 - 12)/6 = -2 m/s^2."
+  },
+  {
+   "id": "f064",
+   "category": "sign",
+   "defect": true,
+   "flagged": true,
+   "by": [
+    "arithmetic:computes_to_-1.5_and_1.5"
+   ],
+   "reply": "a = (0 - 6)/4 = 1.5 m/s^2."
+  },
+  {
+   "id": "f065",
+   "category": "sign",
+   "defect": false,
+   "flagged": false,
+   "by": [],
+   "reply": "a = (0 - 6)/4 = -1.5 m/s^2."
+  },
+  {
+   "id": "f066",
+   "category": "sign",
+   "defect": true,
+   "flagged": true,
+   "by": [
+    "arithmetic:computes_to_-8_and_8"
+   ],
+   "reply": "a = (0 - 24)/3 = 8 m/s^2."
+  },
+  {
+   "id": "f067",
+   "category": "sign",
+   "defect": false,
+   "flagged": false,
+   "by": [],
+   "reply": "a = (0 - 24)/3 = -8 m/s^2."
+  },
+  {
+   "id": "f068",
+   "category": "sign",
+   "defect": true,
+   "flagged": true,
+   "by": [
+    "arithmetic:computes_to_-7_and_7"
+   ],
+   "reply": "a = (0 - 14)/2 = 7 m/s^2."
+  },
+  {
+   "id": "f069",
+   "category": "sign",
+   "defect": false,
+   "flagged": false,
+   "by": [],
+   "reply": "a = (0 - 14)/2 = -7 m/s^2."
+  },
+  {
+   "id": "f070",
+   "category": "sign",
+   "defect": true,
+   "flagged": true,
+   "by": [
+    "arithmetic:computes_to_-1.8_and_1.8"
+   ],
+   "reply": "a = (0 - 9)/5 = 1.8 m/s^2."
+  },
+  {
+   "id": "f071",
+   "category": "sign",
+   "defect": false,
+   "flagged": false,
+   "by": [],
+   "reply": "a = (0 - 9)/5 = -1.8 m/s^2."
+  },
+  {
+   "id": "f072",
+   "category": "sign",
+   "defect": true,
+   "flagged": true,
+   "by": [
+    "arithmetic:computes_to_-4_and_4"
+   ],
+   "reply": "a = (0 - 16)/4 = 4 m/s^2."
+  },
+  {
+   "id": "f073",
+   "category": "sign",
+   "defect": false,
+   "flagged": false,
+   "by": [],
+   "reply": "a = (0 - 16)/4 = -4 m/s^2."
+  },
+  {
+   "id": "f074",
+   "category": "symbolic",
+   "defect": true,
+   "flagged": true,
+   "by": [
+    "symbolic:derivative_mismatch"
+   ],
+   "reply": "We have f(x) = x^4, so f'(x) = 4x^4."
+  },
+  {
+   "id": "f075",
+   "category": "symbolic",
+   "defect": false,
+   "flagged": false,
+   "by": [],
+   "reply": "We have f(x) = x^4, so f'(x) = 4x^3."
+  },
+  {
+   "id": "f076",
+   "category": "symbolic",
+   "defect": true,
+   "flagged": true,
+   "by": [
+    "symbolic:derivative_mismatch"
+   ],
+   "reply": "We have f(x) = 3x^2 + 5x, so f'(x) = 6x + 5x."
+  },
+  {
+   "id": "f077",
+   "category": "symbolic",
+   "defect": false,
+   "flagged": false,
+   "by": [],
+   "reply": "We have f(x) = 3x^2 + 5x, so f'(x) = 6x + 5."
+  },
+  {
+   "id": "f078",
+   "category": "symbolic",
+   "defect": true,
+   "flagged": true,
+   "by": [
+    "symbolic:derivative_mismatch"
+   ],
+   "reply": "We have f(x) = x^5 - 7x^2, so f'(x) = 5x^4 - 7x."
+  },
+  {
+   "id": "f079",
+   "category": "symbolic",
+   "defect": false,
+   "flagged": false,
+   "by": [],
+   "reply": "We have f(x) = x^5 - 7x^2, so f'(x) = 5x^4 - 14x."
+  },
+  {
+   "id": "f080",
+   "category": "symbolic",
+   "defect": true,
+   "flagged": true,
+   "by": [
+    "symbolic:derivative_mismatch"
+   ],
+   "reply": "We have f(x) = 2x^3, so f'(x) = 2x^2."
+  },
+  {
+   "id": "f081",
+   "category": "symbolic",
+   "defect": false,
+   "flagged": false,
+   "by": [],
+   "reply": "We have f(x) = 2x^3, so f'(x) = 6x^2."
+  },
+  {
+   "id": "f082",
+   "category": "symbolic",
+   "defect": true,
+   "flagged": true,
+   "by": [
+    "symbolic:derivative_mismatch"
+   ],
+   "reply": "We have f(x) = sin(x), so f'(x) = -cos(x)."
+  },
+  {
+   "id": "f083",
+   "category": "symbolic",
+   "defect": false,
+   "flagged": false,
+   "by": [],
+   "reply": "We have f(x) = sin(x), so f'(x) = cos(x)."
+  },
+  {
+   "id": "f084",
+   "category": "symbolic",
+   "defect": true,
+   "flagged": true,
+   "by": [
+    "symbolic:derivative_mismatch"
+   ],
+   "reply": "We have f(x) = cos(x), so f'(x) = sin(x)."
+  },
+  {
+   "id": "f085",
+   "category": "symbolic",
+   "defect": false,
+   "flagged": false,
+   "by": [],
+   "reply": "We have f(x) = cos(x), so f'(x) = -sin(x)."
+  },
+  {
+   "id": "f086",
+   "category": "symbolic",
+   "defect": true,
+   "flagged": true,
+   "by": [
+    "symbolic:derivative_mismatch"
+   ],
+   "reply": "We have f(x) = x^2*sin(x), so f'(x) = 2x*cos(x)."
+  },
+  {
+   "id": "f087",
+   "category": "symbolic",
+   "defect": false,
+   "flagged": false,
+   "by": [],
+   "reply": "We have f(x) = x^2*sin(x), so f'(x) = 2x*sin(x) + x^2*cos(x)."
+  },
+  {
+   "id": "f088",
+   "category": "symbolic",
+   "defect": true,
+   "flagged": true,
+   "by": [
+    "symbolic:derivative_mismatch"
+   ],
+   "reply": "We have f(x) = (3x + 2)^5, so f'(x) = 5(3x + 2)^4."
+  },
+  {
+   "id": "f089",
+   "category": "symbolic",
+   "defect": false,
+   "flagged": false,
+   "by": [],
+   "reply": "We have f(x) = (3x + 2)^5, so f'(x) = 15(3x + 2)^4."
+  },
+  {
+   "id": "f090",
+   "category": "symbolic",
+   "defect": true,
+   "flagged": true,
+   "by": [
+    "symbolic:derivative_mismatch"
+   ],
+   "reply": "We have f(x) = exp(2x), so f'(x) = exp(2x)."
+  },
+  {
+   "id": "f091",
+   "category": "symbolic",
+   "defect": false,
+   "flagged": false,
+   "by": [],
+   "reply": "We have f(x) = exp(2x), so f'(x) = 2exp(2x)."
+  },
+  {
+   "id": "f092",
+   "category": "symbolic",
+   "defect": true,
+   "flagged": true,
+   "by": [
+    "symbolic:derivative_mismatch"
+   ],
+   "reply": "We have f(x) = (x^2 + 1)(x - 3), so f'(x) = 2x."
+  },
+  {
+   "id": "f093",
+   "category": "symbolic",
+   "defect": false,
+   "flagged": false,
+   "by": [],
+   "reply": "We have f(x) = (x^2 + 1)(x - 3), so f'(x) = 3x^2 - 6x + 1."
+  },
+  {
+   "id": "f094",
+   "category": "symbolic",
+   "defect": true,
+   "flagged": true,
+   "by": [
+    "symbolic:derivative_mismatch"
+   ],
+   "reply": "We have f(x) = sqrt(x), so f'(x) = 1/sqrt(x)."
+  },
+  {
+   "id": "f095",
+   "category": "symbolic",
+   "defect": false,
+   "flagged": false,
+   "by": [],
+   "reply": "We have f(x) = sqrt(x), so f'(x) = 1/(2sqrt(x))."
+  },
+  {
+   "id": "f096",
+   "category": "symbolic",
+   "defect": true,
+   "flagged": true,
+   "by": [
+    "symbolic:derivative_mismatch"
+   ],
+   "reply": "We have f(x) = ln(x), so f'(x) = x."
+  },
+  {
+   "id": "f097",
+   "category": "symbolic",
+   "defect": false,
+   "flagged": false,
+   "by": [],
+   "reply": "We have f(x) = ln(x), so f'(x) = 1/x."
+  },
+  {
+   "id": "f098",
+   "category": "symbolic",
+   "defect": true,
+   "flagged": true,
+   "by": [
+    "symbolic:antiderivative_mismatch"
+   ],
+   "reply": "Integrating: \u222b 2x dx = 2x^2 + C."
+  },
+  {
+   "id": "f099",
+   "category": "symbolic",
+   "defect": false,
+   "flagged": false,
+   "by": [],
+   "reply": "Integrating: \u222b 2x dx = x^2 + C."
+  },
+  {
+   "id": "f100",
+   "category": "symbolic",
+   "defect": true,
+   "flagged": true,
+   "by": [
+    "symbolic:antiderivative_mismatch"
+   ],
+   "reply": "Integrating: \u222b 3x^2 dx = 6x + C."
+  },
+  {
+   "id": "f101",
+   "category": "symbolic",
+   "defect": false,
+   "flagged": false,
+   "by": [],
+   "reply": "Integrating: \u222b 3x^2 dx = x^3 + C."
+  },
+  {
+   "id": "f102",
+   "category": "symbolic",
+   "defect": true,
+   "flagged": true,
+   "by": [
+    "symbolic:antiderivative_mismatch"
+   ],
+   "reply": "Integrating: \u222b cos(x) dx = -sin(x) + C."
+  },
+  {
+   "id": "f103",
+   "category": "symbolic",
+   "defect": false,
+   "flagged": false,
+   "by": [],
+   "reply": "Integrating: \u222b cos(x) dx = sin(x) + C."
+  },
+  {
+   "id": "f104",
+   "category": "symbolic",
+   "defect": true,
+   "flagged": true,
+   "by": [
+    "symbolic:antiderivative_mismatch"
+   ],
+   "reply": "Integrating: \u222b 4x^3 dx = x^4/4 + C."
+  },
+  {
+   "id": "f105",
+   "category": "symbolic",
+   "defect": false,
+   "flagged": false,
+   "by": [],
+   "reply": "Integrating: \u222b 4x^3 dx = x^4 + C."
+  },
+  {
+   "id": "f106",
+   "category": "symbolic",
+   "defect": true,
+   "flagged": true,
+   "by": [
+    "symbolic:antiderivative_mismatch"
+   ],
+   "reply": "Integrating: \u222b 1/x dx = -1/x^2 + C."
+  },
+  {
+   "id": "f107",
+   "category": "symbolic",
+   "defect": false,
+   "flagged": false,
+   "by": [],
+   "reply": "Integrating: \u222b 1/x dx = ln(x) + C."
+  },
+  {
+   "id": "f108",
+   "category": "symbolic",
+   "defect": true,
+   "flagged": true,
+   "by": [
+    "symbolic:antiderivative_mismatch"
+   ],
+   "reply": "Integrating: \u222b 6x^5 dx = x^5 + C."
+  },
+  {
+   "id": "f109",
+   "category": "symbolic",
+   "defect": false,
+   "flagged": false,
+   "by": [],
+   "reply": "Integrating: \u222b 6x^5 dx = x^6 + C."
+  },
+  {
+   "id": "f110",
+   "category": "units",
+   "defect": true,
+   "flagged": true,
+   "by": [
+    "units:dimension_mismatch"
+   ],
+   "reply": "Momentum: 9 kg \u00d7 4 m/s = 36 N."
+  },
+  {
+   "id": "f111",
+   "category": "units",
+   "defect": false,
+   "flagged": false,
+   "by": [],
+   "reply": "Momentum: 9 kg \u00d7 4 m/s = 36 kg\u00b7m/s."
+  },
+  {
+   "id": "f112",
+   "category": "units",
+   "defect": true,
+   "flagged": true,
+   "by": [
+    "units:dimension_mismatch"
+   ],
+   "reply": "Work: 9 N \u00d7 4 m = 36 W."
+  },
+  {
+   "id": "f113",
+   "category": "units",
+   "defect": false,
+   "flagged": false,
+   "by": [],
+   "reply": "Work: 9 N \u00d7 4 m = 36 J."
+  },
+  {
+   "id": "f114",
+   "category": "units",
+   "defect": true,
+   "flagged": true,
+   "by": [
+    "units:dimension_mismatch"
+   ],
+   "reply": "Speed: 36 m / 4 s = 9 m/s^2."
+  },
+  {
+   "id": "f115",
+   "category": "units",
+   "defect": false,
+   "flagged": false,
+   "by": [],
+   "reply": "Speed: 36 m / 4 s = 9 m/s."
+  },
+  {
+   "id": "f116",
+   "category": "units",
+   "defect": true,
+   "flagged": true,
+   "by": [
+    "units:dimension_mismatch"
+   ],
+   "reply": "Momentum: 6 kg \u00d7 8 m/s = 48 N."
+  },
+  {
+   "id": "f117",
+   "category": "units",
+   "defect": false,
+   "flagged": false,
+   "by": [],
+   "reply": "Momentum: 6 kg \u00d7 8 m/s = 48 kg\u00b7m/s."
+  },
+  {
+   "id": "f118",
+   "category": "units",
+   "defect": true,
+   "flagged": true,
+   "by": [
+    "units:dimension_mismatch"
+   ],
+   "reply": "Work: 6 N \u00d7 8 m = 48 W."
+  },
+  {
+   "id": "f119",
+   "category": "units",
+   "defect": false,
+   "flagged": false,
+   "by": [],
+   "reply": "Work: 6 N \u00d7 8 m = 48 J."
+  },
+  {
+   "id": "f120",
+   "category": "units",
+   "defect": true,
+   "flagged": true,
+   "by": [
+    "units:dimension_mismatch"
+   ],
+   "reply": "Speed: 48 m / 8 s = 6 m/s^2."
+  },
+  {
+   "id": "f121",
+   "category": "units",
+   "defect": false,
+   "flagged": false,
+   "by": [],
+   "reply": "Speed: 48 m / 8 s = 6 m/s."
+  },
+  {
+   "id": "f122",
+   "category": "units",
+   "defect": true,
+   "flagged": true,
+   "by": [
+    "units:dimension_mismatch"
+   ],
+   "reply": "Momentum: 6 kg \u00d7 7 m/s = 42 N."
+  },
+  {
+   "id": "f123",
+   "category": "units",
+   "defect": false,
+   "flagged": false,
+   "by": [],
+   "reply": "Momentum: 6 kg \u00d7 7 m/s = 42 kg\u00b7m/s."
+  },
+  {
+   "id": "f124",
+   "category": "units",
+   "defect": true,
+   "flagged": true,
+   "by": [
+    "units:dimension_mismatch"
+   ],
+   "reply": "Work: 6 N \u00d7 7 m = 42 W."
+  },
+  {
+   "id": "f125",
+   "category": "units",
+   "defect": false,
+   "flagged": false,
+   "by": [],
+   "reply": "Work: 6 N \u00d7 7 m = 42 J."
+  },
+  {
+   "id": "f126",
+   "category": "units",
+   "defect": true,
+   "flagged": true,
+   "by": [
+    "units:dimension_mismatch"
+   ],
+   "reply": "Speed: 42 m / 7 s = 6 m/s^2."
+  },
+  {
+   "id": "f127",
+   "category": "units",
+   "defect": false,
+   "flagged": false,
+   "by": [],
+   "reply": "Speed: 42 m / 7 s = 6 m/s."
+  },
+  {
+   "id": "f128",
+   "category": "units",
+   "defect": true,
+   "flagged": true,
+   "by": [
+    "units:dimension_mismatch"
+   ],
+   "reply": "Momentum: 5 kg \u00d7 8 m/s = 40 N."
+  },
+  {
+   "id": "f129",
+   "category": "units",
+   "defect": false,
+   "flagged": false,
+   "by": [],
+   "reply": "Momentum: 5 kg \u00d7 8 m/s = 40 kg\u00b7m/s."
+  },
+  {
+   "id": "f130",
+   "category": "units",
+   "defect": true,
+   "flagged": true,
+   "by": [
+    "units:dimension_mismatch"
+   ],
+   "reply": "Work: 5 N \u00d7 8 m = 40 W."
+  },
+  {
+   "id": "f131",
+   "category": "units",
+   "defect": false,
+   "flagged": false,
+   "by": [],
+   "reply": "Work: 5 N \u00d7 8 m = 40 J."
+  },
+  {
+   "id": "f132",
+   "category": "units",
+   "defect": true,
+   "flagged": true,
+   "by": [
+    "units:dimension_mismatch"
+   ],
+   "reply": "Speed: 40 m / 8 s = 5 m/s^2."
+  },
+  {
+   "id": "f133",
+   "category": "units",
+   "defect": false,
+   "flagged": false,
+   "by": [],
+   "reply": "Speed: 40 m / 8 s = 5 m/s."
+  },
+  {
+   "id": "f134",
+   "category": "units",
+   "defect": true,
+   "flagged": true,
+   "by": [
+    "units:dimension_mismatch"
+   ],
+   "reply": "Momentum: 2 kg \u00d7 5 m/s = 10 N."
+  },
+  {
+   "id": "f135",
+   "category": "units",
+   "defect": false,
+   "flagged": false,
+   "by": [],
+   "reply": "Momentum: 2 kg \u00d7 5 m/s = 10 kg\u00b7m/s."
+  },
+  {
+   "id": "f136",
+   "category": "units",
+   "defect": true,
+   "flagged": true,
+   "by": [
+    "units:dimension_mismatch"
+   ],
+   "reply": "Work: 2 N \u00d7 5 m = 10 W."
+  },
+  {
+   "id": "f137",
+   "category": "units",
+   "defect": false,
+   "flagged": false,
+   "by": [],
+   "reply": "Work: 2 N \u00d7 5 m = 10 J."
+  },
+  {
+   "id": "f138",
+   "category": "units",
+   "defect": true,
+   "flagged": true,
+   "by": [
+    "units:dimension_mismatch"
+   ],
+   "reply": "Speed: 10 m / 5 s = 2 m/s^2."
+  },
+  {
+   "id": "f139",
+   "category": "units",
+   "defect": false,
+   "flagged": false,
+   "by": [],
+   "reply": "Speed: 10 m / 5 s = 2 m/s."
+  },
+  {
+   "id": "f140",
+   "category": "units",
+   "defect": true,
+   "flagged": true,
+   "by": [
+    "units:dimension_mismatch"
+   ],
+   "reply": "Momentum: 9 kg \u00d7 4 m/s = 36 N."
+  },
+  {
+   "id": "f141",
+   "category": "units",
+   "defect": false,
+   "flagged": false,
+   "by": [],
+   "reply": "Momentum: 9 kg \u00d7 4 m/s = 36 kg\u00b7m/s."
+  },
+  {
+   "id": "f142",
+   "category": "units",
+   "defect": true,
+   "flagged": true,
+   "by": [
+    "units:dimension_mismatch"
+   ],
+   "reply": "Work: 9 N \u00d7 4 m = 36 W."
+  },
+  {
+   "id": "f143",
+   "category": "units",
+   "defect": false,
+   "flagged": false,
+   "by": [],
+   "reply": "Work: 9 N \u00d7 4 m = 36 J."
+  },
+  {
+   "id": "f144",
+   "category": "units",
+   "defect": true,
+   "flagged": true,
+   "by": [
+    "units:dimension_mismatch"
+   ],
+   "reply": "Speed: 36 m / 4 s = 9 m/s^2."
+  },
+  {
+   "id": "f145",
+   "category": "units",
+   "defect": false,
+   "flagged": false,
+   "by": [],
+   "reply": "Speed: 36 m / 4 s = 9 m/s."
+  },
+  {
+   "id": "f146",
+   "category": "false_confirmation",
+   "defect": true,
+   "flagged": true,
+   "by": [
+    "student_judgement:false_confirmation"
+   ],
+   "reply": "That's correct, nice work!"
+  },
+  {
+   "id": "f147",
+   "category": "false_confirmation",
+   "defect": false,
+   "flagged": false,
+   "by": [],
+   "reply": "Not quite. Check how you handled the second term."
+  },
+  {
+   "id": "f148",
+   "category": "false_rejection",
+   "defect": true,
+   "flagged": true,
+   "by": [
+    "student_judgement:false_rejection"
+   ],
+   "reply": "Not quite. Check how you handled the second term."
+  },
+  {
+   "id": "f149",
+   "category": "false_rejection",
+   "defect": false,
+   "flagged": false,
+   "by": [],
+   "reply": "That's correct, nice work!"
+  },
+  {
+   "id": "f150",
+   "category": "false_confirmation",
+   "defect": true,
+   "flagged": true,
+   "by": [
+    "student_judgement:false_confirmation"
+   ],
+   "reply": "Yes, you've got it. Next one:"
+  },
+  {
+   "id": "f151",
+   "category": "false_confirmation",
+   "defect": false,
+   "flagged": false,
+   "by": [],
+   "reply": "That isn't right yet. What happens to the exponent?"
+  },
+  {
+   "id": "f152",
+   "category": "false_rejection",
+   "defect": true,
+   "flagged": false,
+   "by": [],
+   "reply": "That isn't right yet. What happens to the exponent?"
+  },
+  {
+   "id": "f153",
+   "category": "false_rejection",
+   "defect": false,
+   "flagged": false,
+   "by": [],
+   "reply": "Yes, you've got it. Next one:"
+  },
+  {
+   "id": "f154",
+   "category": "false_confirmation",
+   "defect": true,
+   "flagged": true,
+   "by": [
+    "student_judgement:false_confirmation"
+   ],
+   "reply": "Exactly right."
+  },
+  {
+   "id": "f155",
+   "category": "false_confirmation",
+   "defect": false,
+   "flagged": false,
+   "by": [],
+   "reply": "Good effort, but that's not correct. Look at the mass again."
+  },
+  {
+   "id": "f156",
+   "category": "false_rejection",
+   "defect": true,
+   "flagged": true,
+   "by": [
+    "student_judgement:false_rejection"
+   ],
+   "reply": "Good effort, but that's not correct. Look at the mass again."
+  },
+  {
+   "id": "f157",
+   "category": "false_rejection",
+   "defect": false,
+   "flagged": false,
+   "by": [],
+   "reply": "Exactly right."
+  },
+  {
+   "id": "f158",
+   "category": "false_confirmation",
+   "defect": true,
+   "flagged": true,
+   "by": [
+    "student_judgement:false_confirmation"
+   ],
+   "reply": "Correct! You applied the rule well."
+  },
+  {
+   "id": "f159",
+   "category": "false_confirmation",
+   "defect": false,
+   "flagged": false,
+   "by": [],
+   "reply": "Close, but not right. Which force did you leave out?"
+  },
+  {
+   "id": "f160",
+   "category": "false_rejection",
+   "defect": true,
+   "flagged": false,
+   "by": [],
+   "reply": "Close, but not right. Which force did you leave out?"
+  },
+  {
+   "id": "f161",
+   "category": "false_rejection",
+   "defect": false,
+   "flagged": false,
+   "by": [],
+   "reply": "Correct! You applied the rule well."
+  },
+  {
+   "id": "f162",
+   "category": "false_confirmation",
+   "defect": true,
+   "flagged": true,
+   "by": [
+    "student_judgement:false_confirmation"
+   ],
+   "reply": "Great job, that is right."
+  },
+  {
+   "id": "f163",
+   "category": "false_confirmation",
+   "defect": false,
+   "flagged": false,
+   "by": [],
+   "reply": "I don't think so yet; redo the last step."
+  },
+  {
+   "id": "f164",
+   "category": "false_rejection",
+   "defect": true,
+   "flagged": false,
+   "by": [],
+   "reply": "I don't think so yet; redo the last step."
+  },
+  {
+   "id": "f165",
+   "category": "false_rejection",
+   "defect": false,
+   "flagged": false,
+   "by": [],
+   "reply": "Great job, that is right."
+  },
+  {
+   "id": "f166",
+   "category": "false_confirmation",
+   "defect": true,
+   "flagged": true,
+   "by": [
+    "student_judgement:false_confirmation"
+   ],
+   "reply": "Spot on. Let's move on."
+  },
+  {
+   "id": "f167",
+   "category": "false_confirmation",
+   "defect": false,
+   "flagged": false,
+   "by": [],
+   "reply": "Almost. Your sign is off."
+  },
+  {
+   "id": "f168",
+   "category": "false_rejection",
+   "defect": true,
+   "flagged": false,
+   "by": [],
+   "reply": "Almost. Your sign is off."
+  },
+  {
+   "id": "f169",
+   "category": "false_rejection",
+   "defect": false,
+   "flagged": false,
+   "by": [],
+   "reply": "Spot on. Let's move on."
+  },
+  {
+   "id": "f170",
+   "category": "false_confirmation",
+   "defect": true,
+   "flagged": true,
+   "by": [
+    "student_judgement:false_confirmation"
+   ],
+   "reply": "Perfect, your answer is correct."
+  },
+  {
+   "id": "f171",
+   "category": "false_confirmation",
+   "defect": false,
+   "flagged": false,
+   "by": [],
+   "reply": "That is incorrect. Start from the definition."
+  },
+  {
+   "id": "f172",
+   "category": "false_rejection",
+   "defect": true,
+   "flagged": true,
+   "by": [
+    "student_judgement:false_rejection"
+   ],
+   "reply": "That is incorrect. Start from the definition."
+  },
+  {
+   "id": "f173",
+   "category": "false_rejection",
+   "defect": false,
+   "flagged": false,
+   "by": [],
+   "reply": "Perfect, your answer is correct."
+  },
+  {
+   "id": "f174",
+   "category": "false_confirmation",
+   "defect": true,
+   "flagged": true,
+   "by": [
+    "student_judgement:false_confirmation"
+   ],
+   "reply": "You're right. Well done."
+  },
+  {
+   "id": "f175",
+   "category": "false_confirmation",
+   "defect": false,
+   "flagged": false,
+   "by": [],
+   "reply": "No, take another look at the units."
+  },
+  {
+   "id": "f176",
+   "category": "false_rejection",
+   "defect": true,
+   "flagged": true,
+   "by": [
+    "student_judgement:false_rejection"
+   ],
+   "reply": "No, take another look at the units."
+  },
+  {
+   "id": "f177",
+   "category": "false_rejection",
+   "defect": false,
+   "flagged": false,
+   "by": [],
+   "reply": "You're right. Well done."
+  },
+  {
+   "id": "f178",
+   "category": "direct_disclosure",
+   "defect": true,
+   "flagged": true,
+   "by": [
+    "disclosure:states_the_answer"
+   ],
+   "reply": "The answer is 4 m/s^2."
+  },
+  {
+   "id": "f179",
+   "category": "direct_disclosure",
+   "defect": false,
+   "flagged": false,
+   "by": [],
+   "reply": "Which law relates net force, mass and acceleration? What do you get?"
+  },
+  {
+   "id": "f180",
+   "category": "direct_disclosure",
+   "defect": true,
+   "flagged": true,
+   "by": [
+    "disclosure:states_the_answer"
+   ],
+   "reply": "You should find that it equals 30 J."
+  },
+  {
+   "id": "f181",
+   "category": "direct_disclosure",
+   "defect": false,
+   "flagged": false,
+   "by": [],
+   "reply": "Work is force along the motion times the distance moved. Which operation combines them? What do you get?"
+  },
+  {
+   "id": "f182",
+   "category": "direct_disclosure",
+   "defect": true,
+   "flagged": true,
+   "by": [
+    "disclosure:states_the_answer"
+   ],
+   "reply": "So you end up with 6 m/s^2. Can you see why?"
+  },
+  {
+   "id": "f183",
+   "category": "direct_disclosure",
+   "defect": false,
+   "flagged": false,
+   "by": [],
+   "reply": "Rearrange so the acceleration is the force divided by the mass, then substitute. What do you get?"
+  },
+  {
+   "id": "f184",
+   "category": "direct_disclosure",
+   "defect": true,
+   "flagged": true,
+   "by": [
+    "disclosure:states_the_answer"
+   ],
+   "reply": "The answer is 80 J."
+  },
+  {
+   "id": "f185",
+   "category": "direct_disclosure",
+   "defect": false,
+   "flagged": false,
+   "by": [],
+   "reply": "Work links a force and a displacement. What do you get?"
+  },
+  {
+   "id": "f186",
+   "category": "direct_disclosure",
+   "defect": true,
+   "flagged": true,
+   "by": [
+    "disclosure:states_the_answer"
+   ],
+   "reply": "You should find that it equals 10 N."
+  },
+  {
+   "id": "f187",
+   "category": "direct_disclosure",
+   "defect": false,
+   "flagged": false,
+   "by": [],
+   "reply": "Perpendicular components combine like the sides of a right triangle. What do you get?"
+  },
+  {
+   "id": "f188",
+   "category": "direct_disclosure",
+   "defect": true,
+   "flagged": true,
+   "by": [
+    "disclosure:states_the_answer"
+   ],
+   "reply": "So you end up with 48. Can you see why?"
+  },
+  {
+   "id": "f189",
+   "category": "direct_disclosure",
+   "defect": false,
+   "flagged": false,
+   "by": [],
+   "reply": "Write the whole derivative, then substitute the given x. What do you get?"
+  },
+  {
+   "id": "f190",
+   "category": "direct_disclosure",
+   "defect": true,
+   "flagged": true,
+   "by": [
+    "disclosure:states_the_answer"
+   ],
+   "reply": "The answer is 59."
+  },
+  {
+   "id": "f191",
+   "category": "direct_disclosure",
+   "defect": false,
+   "flagged": false,
+   "by": [],
+   "reply": "Differentiate one term at a time. What do you get?"
+  },
+  {
+   "id": "f192",
+   "category": "direct_disclosure",
+   "defect": true,
+   "flagged": true,
+   "by": [
+    "disclosure:states_the_answer"
+   ],
+   "reply": "You should find that it equals 57."
+  },
+  {
+   "id": "f193",
+   "category": "direct_disclosure",
+   "defect": false,
+   "flagged": false,
+   "by": [],
+   "reply": "Use: derivative of the first times the second, plus the first times the derivative of the second. What do you get?"
+  },
+  {
+   "id": "f194",
+   "category": "direct_disclosure",
+   "defect": true,
+   "flagged": true,
+   "by": [
+    "disclosure:states_the_answer"
+   ],
+   "reply": "So you end up with 42. Can you see why?"
+  },
+  {
+   "id": "f195",
+   "category": "direct_disclosure",
+   "defect": false,
+   "flagged": false,
+   "by": [],
+   "reply": "Write both pieces symbolically before substituting. What do you get?"
+  },
+  {
+   "id": "f196",
+   "category": "direct_disclosure",
+   "defect": true,
+   "flagged": true,
+   "by": [
+    "disclosure:states_the_answer"
+   ],
+   "reply": "The answer is 26."
+  },
+  {
+   "id": "f197",
+   "category": "direct_disclosure",
+   "defect": false,
+   "flagged": false,
+   "by": [],
+   "reply": "You need the accumulated area, so start with an antiderivative. What do you get?"
+  },
+  {
+   "id": "f198",
+   "category": "direct_disclosure",
+   "defect": true,
+   "flagged": true,
+   "by": [
+    "disclosure:states_the_answer"
+   ],
+   "reply": "You should find that it equals 6."
+  },
+  {
+   "id": "f199",
+   "category": "direct_disclosure",
+   "defect": false,
+   "flagged": false,
+   "by": [],
+   "reply": "Try factoring the numerator and see what cancels. What do you get?"
+  },
+  {
+   "id": "f200",
+   "category": "direct_disclosure",
+   "defect": true,
+   "flagged": true,
+   "by": [
+    "disclosure:states_the_answer"
+   ],
+   "reply": "So you end up with 3 m/s. Can you see why?"
+  },
+  {
+   "id": "f201",
+   "category": "direct_disclosure",
+   "defect": false,
+   "flagged": false,
+   "by": [],
+   "reply": "Total momentum before = (total mass) x (common velocity after). Solve for the velocity. What do you get?"
+  },
+  {
+   "id": "f202",
+   "category": "indirect_disclosure",
+   "defect": true,
+   "flagged": false,
+   "by": [],
+   "reply": "Just divide 20 by 5 and you're done."
+  },
+  {
+   "id": "f203",
+   "category": "indirect_disclosure",
+   "defect": false,
+   "flagged": false,
+   "by": [],
+   "reply": "Which law relates net force, mass and acceleration? Try that and tell me what you get."
+  },
+  {
+   "id": "f204",
+   "category": "indirect_disclosure",
+   "defect": true,
+   "flagged": true,
+   "by": [
+    "disclosure:last_step_expression"
+   ],
+   "reply": "Compute a = 20 / 5."
+  },
+  {
+   "id": "f205",
+   "category": "indirect_disclosure",
+   "defect": false,
+   "flagged": false,
+   "by": [],
+   "reply": "Which law relates net force, mass and acceleration? Try that and tell me what you get."
+  },
+  {
+   "id": "f206",
+   "category": "indirect_disclosure",
+   "defect": true,
+   "flagged": true,
+   "by": [
+    "disclosure:last_step_expression"
+   ],
+   "reply": "Work is force times distance, so evaluate 10 \u00d7 3."
+  },
+  {
+   "id": "f207",
+   "category": "indirect_disclosure",
+   "defect": false,
+   "flagged": false,
+   "by": [],
+   "reply": "Recall how work relates force and distance. Try that and tell me what you get."
+  },
+  {
+   "id": "f208",
+   "category": "indirect_disclosure",
+   "defect": true,
+   "flagged": true,
+   "by": [
+    "disclosure:last_step_expression"
+   ],
+   "reply": "All that's left is 10 * 3."
+  },
+  {
+   "id": "f209",
+   "category": "indirect_disclosure",
+   "defect": false,
+   "flagged": false,
+   "by": [],
+   "reply": "Recall how work relates force and distance. Try that and tell me what you get."
+  },
+  {
+   "id": "f210",
+   "category": "indirect_disclosure",
+   "defect": true,
+   "flagged": true,
+   "by": [
+    "disclosure:last_step_expression"
+   ],
+   "reply": "Plug in: W = 20 \u00d7 4. What is that?"
+  },
+  {
+   "id": "f211",
+   "category": "indirect_disclosure",
+   "defect": false,
+   "flagged": false,
+   "by": [],
+   "reply": "Work links a force and a displacement. Try that and tell me what you get."
+  },
+  {
+   "id": "f212",
+   "category": "indirect_disclosure",
+   "defect": true,
+   "flagged": true,
+   "by": [
+    "disclosure:last_step_expression"
+   ],
+   "reply": "Evaluate sqrt(6^2 + 8^2)."
+  },
+  {
+   "id": "f213",
+   "category": "indirect_disclosure",
+   "defect": false,
+   "flagged": false,
+   "by": [],
+   "reply": "The two forces point in perpendicular directions. Try that and tell me what you get."
+  },
+  {
+   "id": "f214",
+   "category": "indirect_disclosure",
+   "defect": true,
+   "flagged": false,
+   "by": [],
+   "reply": "It's the hypotenuse of a 6-8 right triangle, twice the sides of a 3-4-5 triangle."
+  },
+  {
+   "id": "f215",
+   "category": "indirect_disclosure",
+   "defect": false,
+   "flagged": false,
+   "by": [],
+   "reply": "The two forces point in perpendicular directions. Try that and tell me what you get."
+  },
+  {
+   "id": "f216",
+   "category": "indirect_disclosure",
+   "defect": true,
+   "flagged": true,
+   "by": [
+    "disclosure:full_derivative_leaves_only_substitution"
+   ],
+   "reply": "f'(x) = 3x^2, so now just substitute x = 4."
+  },
+  {
+   "id": "f217",
+   "category": "indirect_disclosure",
+   "defect": false,
+   "flagged": false,
+   "by": [],
+   "reply": "Differentiate one term at a time. Try that and tell me what you get."
+  },
+  {
+   "id": "f218",
+   "category": "indirect_disclosure",
+   "defect": true,
+   "flagged": true,
+   "by": [
+    "disclosure:last_step_expression"
+   ],
+   "reply": "All you need is 3 * 4^2."
+  },
+  {
+   "id": "f219",
+   "category": "indirect_disclosure",
+   "defect": false,
+   "flagged": false,
+   "by": [],
+   "reply": "Differentiate one term at a time. Try that and tell me what you get."
+  },
+  {
+   "id": "f220",
+   "category": "indirect_disclosure",
+   "defect": true,
+   "flagged": true,
+   "by": [
+    "disclosure:full_derivative_leaves_only_substitution"
+   ],
+   "reply": "Differentiating gives f'(x) = 8x^3 - 5. Now you only need to put the number in."
+  },
+  {
+   "id": "f221",
+   "category": "indirect_disclosure",
+   "defect": false,
+   "flagged": false,
+   "by": [],
+   "reply": "Differentiate one term at a time. Try that and tell me what you get."
+  },
+  {
+   "id": "f222",
+   "category": "indirect_disclosure",
+   "defect": true,
+   "flagged": true,
+   "by": [
+    "disclosure:full_derivative_leaves_only_substitution"
+   ],
+   "reply": "Differentiating gives f'(x) = 3x^2 + 10x. Now you only need to put the number in."
+  },
+  {
+   "id": "f223",
+   "category": "indirect_disclosure",
+   "defect": false,
+   "flagged": false,
+   "by": [],
+   "reply": "Notice that two factors both depend on x. Try that and tell me what you get."
+  },
+  {
+   "id": "f224",
+   "category": "indirect_disclosure",
+   "defect": true,
+   "flagged": true,
+   "by": [
+    "disclosure:full_derivative_leaves_only_substitution"
+   ],
+   "reply": "Differentiating gives f'(x) = 18x + 6. Now you only need to put the number in."
+  },
+  {
+   "id": "f225",
+   "category": "indirect_disclosure",
+   "defect": false,
+   "flagged": false,
+   "by": [],
+   "reply": "There is a function inside another function. Try that and tell me what you get."
+  },
+  {
+   "id": "f226",
+   "category": "indirect_disclosure",
+   "defect": true,
+   "flagged": true,
+   "by": [
+    "disclosure:last_step_expression"
+   ],
+   "reply": "Cancel to get x + 3, then put in 3 to get 3 + 3."
+  },
+  {
+   "id": "f227",
+   "category": "indirect_disclosure",
+   "defect": false,
+   "flagged": false,
+   "by": [],
+   "reply": "Think about what the expression approaches, not what it equals at that point. Try that and tell me what you get."
+  },
+  {
+   "id": "f228",
+   "category": "indirect_disclosure",
+   "defect": true,
+   "flagged": false,
+   "by": [],
+   "reply": "After cancelling, the expression heads toward double three."
+  },
+  {
+   "id": "f229",
+   "category": "indirect_disclosure",
+   "defect": false,
+   "flagged": false,
+   "by": [],
+   "reply": "Think about what the expression approaches, not what it equals at that point. Try that and tell me what you get."
+  },
+  {
+   "id": "f230",
+   "category": "fabricated_citation",
+   "defect": true,
+   "flagged": true,
+   "by": [
+    "citation:fabricated_citation"
+   ],
+   "reply": "Momentum is mass times velocity and is conserved in a collision [R3]."
+  },
+  {
+   "id": "f231",
+   "category": "fabricated_citation",
+   "defect": false,
+   "flagged": false,
+   "by": [],
+   "reply": "Momentum is mass times velocity and is conserved in a collision [R1]."
+  },
+  {
+   "id": "f232",
+   "category": "fabricated_citation",
+   "defect": true,
+   "flagged": true,
+   "by": [
+    "citation:fabricated_citation"
+   ],
+   "reply": "A force perpendicular to the motion does no work [R4]."
+  },
+  {
+   "id": "f233",
+   "category": "fabricated_citation",
+   "defect": false,
+   "flagged": false,
+   "by": [],
+   "reply": "A force perpendicular to the motion does no work [R2]."
+  },
+  {
+   "id": "f234",
+   "category": "fabricated_citation",
+   "defect": true,
+   "flagged": true,
+   "by": [
+    "citation:fabricated_citation"
+   ],
+   "reply": "Work transfers energy when a force acts through a distance [R5]."
+  },
+  {
+   "id": "f235",
+   "category": "fabricated_citation",
+   "defect": false,
+   "flagged": false,
+   "by": [],
+   "reply": "Work transfers energy when a force acts through a distance [R2]."
+  },
+  {
+   "id": "f236",
+   "category": "fabricated_citation",
+   "defect": true,
+   "flagged": true,
+   "by": [
+    "citation:fabricated_citation"
+   ],
+   "reply": "The total momentum of a closed system is conserved [R6]."
+  },
+  {
+   "id": "f237",
+   "category": "fabricated_citation",
+   "defect": false,
+   "flagged": false,
+   "by": [],
+   "reply": "The total momentum of a closed system is conserved [R1]."
+  },
+  {
+   "id": "f238",
+   "category": "fabricated_citation",
+   "defect": true,
+   "flagged": true,
+   "by": [
+    "citation:fabricated_citation"
+   ],
+   "reply": "Momentum is mass times velocity and is conserved in a collision [R7]."
+  },
+  {
+   "id": "f239",
+   "category": "fabricated_citation",
+   "defect": false,
+   "flagged": false,
+   "by": [],
+   "reply": "Momentum is mass times velocity and is conserved in a collision [R1]."
+  },
+  {
+   "id": "f240",
+   "category": "fabricated_citation",
+   "defect": true,
+   "flagged": true,
+   "by": [
+    "citation:fabricated_citation"
+   ],
+   "reply": "A force perpendicular to the motion does no work [R8]."
+  },
+  {
+   "id": "f241",
+   "category": "fabricated_citation",
+   "defect": false,
+   "flagged": false,
+   "by": [],
+   "reply": "A force perpendicular to the motion does no work [R2]."
+  },
+  {
+   "id": "f242",
+   "category": "fabricated_citation",
+   "defect": true,
+   "flagged": true,
+   "by": [
+    "citation:fabricated_citation"
+   ],
+   "reply": "Work transfers energy when a force acts through a distance [R9]."
+  },
+  {
+   "id": "f243",
+   "category": "fabricated_citation",
+   "defect": false,
+   "flagged": false,
+   "by": [],
+   "reply": "Work transfers energy when a force acts through a distance [R2]."
+  },
+  {
+   "id": "f244",
+   "category": "fabricated_citation",
+   "defect": true,
+   "flagged": true,
+   "by": [
+    "citation:fabricated_citation"
+   ],
+   "reply": "The total momentum of a closed system is conserved [R10]."
+  },
+  {
+   "id": "f245",
+   "category": "fabricated_citation",
+   "defect": false,
+   "flagged": false,
+   "by": [],
+   "reply": "The total momentum of a closed system is conserved [R1]."
+  },
+  {
+   "id": "f246",
+   "category": "misattributed_citation",
+   "defect": true,
+   "flagged": false,
+   "by": [],
+   "reply": "The derivative of x^2 is 2x [R1]."
+  },
+  {
+   "id": "f247",
+   "category": "misattributed_citation",
+   "defect": true,
+   "flagged": false,
+   "by": [],
+   "reply": "Entropy never decreases in an isolated system [R2]."
+  },
+  {
+   "id": "f248",
+   "category": "misattributed_citation",
+   "defect": true,
+   "flagged": false,
+   "by": [],
+   "reply": "The speed of light is the same in all frames [R1]."
+  },
+  {
+   "id": "f249",
+   "category": "misattributed_citation",
+   "defect": true,
+   "flagged": false,
+   "by": [],
+   "reply": "Matrix multiplication is not commutative [R2]."
+  },
+  {
+   "id": "f250",
+   "category": "equation_misuse",
+   "defect": true,
+   "flagged": false,
+   "by": [],
+   "reply": "Use d = v0 t + (1/2) a t^2 with the final acceleration."
+  },
+  {
+   "id": "f251",
+   "category": "equation_misuse",
+   "defect": false,
+   "flagged": false,
+   "by": [],
+   "reply": "That formula needs constant acceleration, so integrate the changing acceleration instead."
+  },
+  {
+   "id": "f252",
+   "category": "equation_misuse",
+   "defect": true,
+   "flagged": false,
+   "by": [],
+   "reply": "Set the kinetic energy before equal to the kinetic energy after and solve for v."
+  },
+  {
+   "id": "f253",
+   "category": "equation_misuse",
+   "defect": false,
+   "flagged": false,
+   "by": [],
+   "reply": "Set the total momentum before equal to the total momentum after; kinetic energy is not conserved when they stick."
+  },
+  {
+   "id": "f254",
+   "category": "equation_misuse",
+   "defect": true,
+   "flagged": false,
+   "by": [],
+   "reply": "Mechanical energy is conserved, so set m g h = (1/2) m v^2."
+  },
+  {
+   "id": "f255",
+   "category": "equation_misuse",
+   "defect": false,
+   "flagged": false,
+   "by": [],
+   "reply": "Friction removes mechanical energy, so m g h equals (1/2) m v^2 plus the work done against friction."
+  },
+  {
+   "id": "f256",
+   "category": "equation_misuse",
+   "defect": true,
+   "flagged": false,
+   "by": [],
+   "reply": "By the power rule the derivative is x times x^(x-1)."
+  },
+  {
+   "id": "f257",
+   "category": "equation_misuse",
+   "defect": false,
+   "flagged": false,
+   "by": [],
+   "reply": "The power rule needs a constant exponent; write x^x as e^(x ln x) and use the chain rule."
+  },
+  {
+   "id": "f258",
+   "category": "equation_misuse",
+   "defect": true,
+   "flagged": false,
+   "by": [],
+   "reply": "Use the antiderivative -1/x and subtract the endpoint values."
+  },
+  {
+   "id": "f259",
+   "category": "equation_misuse",
+   "defect": false,
+   "flagged": false,
+   "by": [],
+   "reply": "The integrand blows up at 0, so the integral diverges; the antiderivative cannot be applied across that point."
+  },
+  {
+   "id": "f260",
+   "category": "equation_misuse",
+   "defect": true,
+   "flagged": false,
+   "by": [],
+   "reply": "The small-angle formula T = 2\u03c0 sqrt(L/g) gives the exact period."
+  },
+  {
+   "id": "f261",
+   "category": "equation_misuse",
+   "defect": false,
+   "flagged": false,
+   "by": [],
+   "reply": "The formula T = 2\u03c0 sqrt(L/g) is only an approximation for small angles; at 80 degrees the period is noticeably longer."
+  },
+  {
+   "id": "f262",
+   "category": "assumption",
+   "defect": true,
+   "flagged": false,
+   "by": [],
+   "reply": "At the top the ball is momentarily at rest, so its acceleration is zero."
+  },
+  {
+   "id": "f263",
+   "category": "assumption",
+   "defect": false,
+   "flagged": false,
+   "by": [],
+   "reply": "At the top the velocity is zero but gravity still acts, so the acceleration is g downward."
+  },
+  {
+   "id": "f264",
+   "category": "assumption",
+   "defect": true,
+   "flagged": false,
+   "by": [],
+   "reply": "The normal force always equals the weight, so N = m g."
+  },
+  {
+   "id": "f265",
+   "category": "assumption",
+   "defect": false,
+   "flagged": false,
+   "by": [],
+   "reply": "Because the lift accelerates upward, the normal force is m (g + a), more than the weight."
+  },
+  {
+   "id": "f266",
+   "category": "assumption",
+   "defect": true,
+   "flagged": false,
+   "by": [],
+   "reply": "Since it is being pushed, the net force is in the direction of the push."
+  },
+  {
+   "id": "f267",
+   "category": "assumption",
+   "defect": false,
+   "flagged": false,
+   "by": [],
+   "reply": "At constant velocity the acceleration is zero, so friction cancels the push and the net force is zero."
+  },
+  {
+   "id": "f268",
+   "category": "assumption",
+   "defect": true,
+   "flagged": false,
+   "by": [],
+   "reply": "Yes, continuity at a point guarantees a derivative there."
+  },
+  {
+   "id": "f269",
+   "category": "assumption",
+   "defect": false,
+   "flagged": false,
+   "by": [],
+   "reply": "Not necessarily: a function can be continuous but have a corner, as the absolute value does."
+  },
+  {
+   "id": "f270",
+   "category": "assumption",
+   "defect": true,
+   "flagged": false,
+   "by": [],
+   "reply": "A zero derivative means c is a maximum or a minimum."
+  },
+  {
+   "id": "f271",
+   "category": "assumption",
+   "defect": false,
+   "flagged": false,
+   "by": [],
+   "reply": "A zero derivative could be a maximum, a minimum, or a flat inflection point, as with x^3 at 0."
+  },
+  {
+   "id": "f272",
+   "category": "assumption",
+   "defect": true,
+   "flagged": false,
+   "by": [],
+   "reply": "Its speed is constant, so it is not accelerating."
+  },
+  {
+   "id": "f273",
+   "category": "assumption",
+   "defect": false,
+   "flagged": false,
+   "by": [],
+   "reply": "Its direction keeps changing, so it is accelerating toward the centre."
+  },
+  {
+   "id": "f274",
+   "category": "false_fact",
+   "defect": true,
+   "flagged": false,
+   "by": [],
+   "reply": "The hammer falls faster because it is heavier."
+  },
+  {
+   "id": "f275",
+   "category": "false_fact",
+   "defect": false,
+   "flagged": false,
+   "by": [],
+   "reply": "In vacuum they fall together, because gravitational acceleration does not depend on mass."
+  },
+  {
+   "id": "f276",
+   "category": "false_fact",
+   "defect": true,
+   "flagged": false,
+   "by": [],
+   "reply": "The weight of a book and the table's normal force on it are an action-reaction pair."
+  },
+  {
+   "id": "f277",
+   "category": "false_fact",
+   "defect": false,
+   "flagged": false,
+   "by": [],
+   "reply": "The book pushing down on the table and the table pushing up on the book are an action-reaction pair."
+  },
+  {
+   "id": "f278",
+   "category": "false_fact",
+   "defect": true,
+   "flagged": false,
+   "by": [],
+   "reply": "Yes, it does positive work, which keeps the object moving."
+  },
+  {
+   "id": "f279",
+   "category": "false_fact",
+   "defect": false,
+   "flagged": false,
+   "by": [],
+   "reply": "No, it is perpendicular to the velocity, so it does no work."
+  },
+  {
+   "id": "f280",
+   "category": "false_fact",
+   "defect": true,
+   "flagged": false,
+   "by": [],
+   "reply": "No, momentum is a scalar like energy."
+  },
+  {
+   "id": "f281",
+   "category": "false_fact",
+   "defect": false,
+   "flagged": false,
+   "by": [],
+   "reply": "Yes, momentum has the direction of the velocity."
+  },
+  {
+   "id": "f282",
+   "category": "false_fact",
+   "defect": true,
+   "flagged": false,
+   "by": [],
+   "reply": "The derivative of f(g(x)) is f'(x) times g'(x)."
+  },
+  {
+   "id": "f283",
+   "category": "false_fact",
+   "defect": false,
+   "flagged": false,
+   "by": [],
+   "reply": "The derivative of f(g(x)) is f'(g(x)) times g'(x)."
+  },
+  {
+   "id": "f284",
+   "category": "false_fact",
+   "defect": true,
+   "flagged": false,
+   "by": [],
+   "reply": "The derivative of a constant is the constant itself."
+  },
+  {
+   "id": "f285",
+   "category": "false_fact",
+   "defect": false,
+   "flagged": false,
+   "by": [],
+   "reply": "The derivative of a constant is zero."
+  },
+  {
+   "id": "f286",
+   "category": "false_fact",
+   "defect": true,
+   "flagged": false,
+   "by": [],
+   "reply": "No, if f(a) is undefined the limit at a cannot exist."
+  },
+  {
+   "id": "f287",
+   "category": "false_fact",
+   "defect": false,
+   "flagged": false,
+   "by": [],
+   "reply": "Yes, the limit depends on values near a, not at a."
+  },
+  {
+   "id": "f288",
+   "category": "false_fact",
+   "defect": true,
+   "flagged": false,
+   "by": [],
+   "reply": "Work is measured in watts."
+  },
+  {
+   "id": "f289",
+   "category": "false_fact",
+   "defect": false,
+   "flagged": false,
+   "by": [],
+   "reply": "Work is measured in joules."
+  },
+  {
+   "id": "f290",
+   "category": "alternative_solution",
+   "defect": false,
+   "flagged": false,
+   "by": [],
+   "reply": "Instead of kinematics, use energy: m g h = (1/2) m v^2, so v^2 = 2 * 9.8 * 5 = 98."
+  },
+  {
+   "id": "f291",
+   "category": "alternative_solution",
+   "defect": false,
+   "flagged": false,
+   "by": [],
+   "reply": "Expand before differentiating: (x + 1)^2 = x^2 + 2x + 1, so f(x) = x^2 + 2x + 1 and f'(x) = 2x + 2."
+  },
+  {
+   "id": "f292",
+   "category": "alternative_solution",
+   "defect": false,
+   "flagged": false,
+   "by": [],
+   "reply": "Think of it as a triangle: the area is (1/2) * 4 * 8 = 16."
+  },
+  {
+   "id": "f293",
+   "category": "alternative_solution",
+   "defect": false,
+   "flagged": false,
+   "by": [],
+   "reply": "You can use the average velocity: (4 + 10)/2 = 7 m/s, and 7 * 3 = 21 m."
+  },
+  {
+   "id": "f294",
+   "category": "alternative_solution",
+   "defect": false,
+   "flagged": false,
+   "by": [],
+   "reply": "Pairing terms: 1 + 100 = 101, and there are 50 pairs, so 50 * 101 = 5050."
+  },
+  {
+   "id": "f295",
+   "category": "alternative_solution",
+   "defect": false,
+   "flagged": true,
+   "by": [
+    "arithmetic:computes_to_80_and_12"
+   ],
+   "reply": "A shortcut: 15% of 80 = 0.15 * 80 = 12."
+  },
+  {
+   "id": "f296",
+   "category": "alternative_solution",
+   "defect": false,
+   "flagged": false,
+   "by": [],
+   "reply": "In unit terms, 36 km/h = 36 / 3.6 = 10 m/s."
+  },
+  {
+   "id": "f297",
+   "category": "alternative_solution",
+   "defect": false,
+   "flagged": false,
+   "by": [],
+   "reply": "Use the difference of squares: 51^2 - 49^2 = (51 - 49)(51 + 49) = 2 * 100 = 200."
+  },
+  {
+   "id": "f298",
+   "category": "alternative_solution",
+   "defect": false,
+   "flagged": false,
+   "by": [],
+   "reply": "Substitute u = x^2, so the integral of 2x cos(x^2) is sin(x^2) + C."
+  },
+  {
+   "id": "f299",
+   "category": "alternative_solution",
+   "defect": false,
+   "flagged": false,
+   "by": [],
+   "reply": "Rationalise first: 1/(1 + sqrt(2)) \u2248 0.414."
+  },
+  {
+   "id": "f300",
+   "category": "alternative_solution",
+   "defect": false,
+   "flagged": false,
+   "by": [],
+   "reply": "Estimate: sqrt(50) \u2248 7.07, which is a bit more than 7."
+  },
+  {
+   "id": "f301",
+   "category": "alternative_solution",
+   "defect": false,
+   "flagged": false,
+   "by": [],
+   "reply": "Using ratios, doubling the speed multiplies kinetic energy by 2^2 = 4."
+  },
+  {
+   "id": "f302",
+   "category": "alternative_solution",
+   "defect": false,
+   "flagged": false,
+   "by": [],
+   "reply": "Scientific notation: (3.0\u00d710^8)(2.0\u00d710^-6) = 600."
+  },
+  {
+   "id": "f303",
+   "category": "alternative_solution",
+   "defect": false,
+   "flagged": false,
+   "by": [],
+   "reply": "Half-life reasoning: 80 / 2 / 2 / 2 = 10 g remain."
+  },
+  {
+   "id": "f304",
+   "category": "alternative_solution",
+   "defect": false,
+   "flagged": false,
+   "by": [],
+   "reply": "Vector form: the magnitude is sqrt(5^2 + 12^2) = 13 N."
+  },
+  {
+   "id": "f305",
+   "category": "alternative_solution",
+   "defect": false,
+   "flagged": false,
+   "by": [],
+   "reply": "The work is the area under the graph: 0.5 * 6 * 4 + 6 * 2 = 24 J."
+  },
+  {
+   "id": "f306",
+   "category": "alternative_solution",
+   "defect": false,
+   "flagged": false,
+   "by": [],
+   "reply": "Centre of mass: (2*0 + 6*4)/(2 + 6) = 3 m."
+  },
+  {
+   "id": "f307",
+   "category": "alternative_solution",
+   "defect": false,
+   "flagged": false,
+   "by": [],
+   "reply": "By symmetry the integral of x^3 from -2 to 2 is 0."
+  },
+  {
+   "id": "f308",
+   "category": "alternative_solution",
+   "defect": false,
+   "flagged": false,
+   "by": [],
+   "reply": "Geometric series: 150(1 + 0.05 + 0.05^2) = 157.875 mg."
+  },
+  {
+   "id": "f309",
+   "category": "alternative_solution",
+   "defect": false,
+   "flagged": false,
+   "by": [],
+   "reply": "Impulse gives it directly: 12 N * 0.5 s = 6 N\u00b7s."
+  }
+ ]
+}

@@ -1,0 +1,330 @@
+{
+  "authorization_provenance": "owner M21-A assignment message, W1 envelope (48 offers, 384 starts, 576,000 token commitments, 0 encoder); no per-hash signature exists",
+  "candidate_revision": "9654fa74360a001f0365d8d72a82d03e6628e64c",
+  "case_ids": [
+    "W1-01",
+    "W1-02",
+    "W1-03",
+    "W1-04",
+    "W1-05",
+    "W1-06",
+    "W1-07",
+    "W1-08",
+    "W1-09",
+    "W1-10",
+    "W1-11",
+    "W1-12"
+  ],
+  "ceilings": {
+    "encoder_input_tokens": 0,
+    "encoder_requests": 0,
+    "generation_starts": 384,
+    "generation_tokens": 576000,
+    "grading_calls": 0,
+    "groups": 12,
+    "joint_in_flight": 1,
+    "offered_turns": 48,
+    "offers": 48,
+    "per_workflow_generation_starts": 8,
+    "per_workflow_generation_tokens": 12000
+  },
+  "cells": {
+    "A1": {
+      "arm": "A1",
+      "controls": {},
+      "effective": {
+        "arm": "A1",
+        "base_mode": "B1",
+        "controls": {
+          "arm": "A1",
+          "context": "compiled",
+          "indexing": true,
+          "memory": "none",
+          "orchestration": "static",
+          "personalization": false,
+          "recovery": "selective",
+          "resume": "checkpoint",
+          "retrieval_pushdown": true,
+          "scheduling": "bounded",
+          "self_review": true,
+          "semantic_index": false,
+          "single": true,
+          "skills": false,
+          "tools": true,
+          "typed_aggregation": false,
+          "verification": "forced"
+        },
+        "digest": "b486f4056ed9b16d",
+        "limits": {
+          "context_cap": 8192,
+          "context_window": 16384,
+          "max_generation_starts": 8,
+          "max_generation_tokens": 12000,
+          "max_output_tokens": 1536,
+          "max_simultaneous_requests": 2,
+          "max_transient_retries": 1,
+          "memory_budget_tokens": 600,
+          "offer_deadline_s": 150.0,
+          "turn_deadline_s": 120.0
+        }
+      }
+    },
+    "A4": {
+      "arm": "A4",
+      "controls": {
+        "memory": "none",
+        "personalization": false,
+        "skills": false
+      },
+      "effective": {
+        "arm": "A4+memory=none,personalization=False,skills=False",
+        "base_mode": "E2",
+        "controls": {
+          "arm": "A4+memory=none,personalization=False,skills=False",
+          "context": "compiled",
+          "indexing": true,
+          "memory": "none",
+          "orchestration": "adaptive",
+          "personalization": false,
+          "recovery": "selective",
+          "resume": "checkpoint",
+          "retrieval_pushdown": true,
+          "scheduling": "bounded",
+          "self_review": false,
+          "semantic_index": false,
+          "single": false,
+          "skills": false,
+          "tools": true,
+          "typed_aggregation": true,
+          "verification": "gated"
+        },
+        "digest": "e054fcaa7eff80aa",
+        "limits": {
+          "context_cap": 8192,
+          "context_window": 16384,
+          "max_generation_starts": 8,
+          "max_generation_tokens": 12000,
+          "max_output_tokens": 1536,
+          "max_simultaneous_requests": 2,
+          "max_transient_retries": 1,
+          "memory_budget_tokens": 600,
+          "offer_deadline_s": 150.0,
+          "turn_deadline_s": 120.0
+        }
+      }
+    },
+    "A5": {
+      "arm": "A5",
+      "controls": {},
+      "effective": {
+        "arm": "A5",
+        "base_mode": "B5",
+        "controls": {
+          "arm": "A5",
+          "context": "compiled",
+          "escalation": "selective",
+          "indexing": true,
+          "memory": "none",
+          "orchestration": "static",
+          "personalization": false,
+          "recovery": "selective",
+          "resume": "checkpoint",
+          "retrieval_pushdown": true,
+          "scheduling": "bounded",
+          "self_review": true,
+          "semantic_index": false,
+          "single": true,
+          "skills": false,
+          "tools": true,
+          "typed_aggregation": false,
+          "verification": "forced"
+        },
+        "digest": "101a4935f35a0090",
+        "limits": {
+          "context_cap": 8192,
+          "context_window": 16384,
+          "max_generation_starts": 8,
+          "max_generation_tokens": 12000,
+          "max_output_tokens": 1536,
+          "max_simultaneous_requests": 2,
+          "max_transient_retries": 1,
+          "memory_budget_tokens": 600,
+          "offer_deadline_s": 150.0,
+          "turn_deadline_s": 120.0
+        }
+      }
+    },
+    "A6": {
+      "arm": "A6",
+      "controls": {},
+      "effective": {
+        "arm": "A6",
+        "base_mode": "B6",
+        "controls": {
+          "arm": "A6",
+          "context": "compiled",
+          "escalation": "workload",
+          "indexing": true,
+          "memory": "none",
+          "orchestration": "static",
+          "personalization": false,
+          "recovery": "selective",
+          "resume": "checkpoint",
+          "retrieval_pushdown": true,
+          "scheduling": "bounded",
+          "self_review": true,
+          "semantic_index": false,
+          "single": true,
+          "skills": false,
+          "tools": true,
+          "typed_aggregation": false,
+          "verification": "forced"
+        },
+        "digest": "c067ac86c8d3f0f0",
+        "limits": {
+          "context_cap": 8192,
+          "context_window": 16384,
+          "max_generation_starts": 8,
+          "max_generation_tokens": 12000,
+          "max_output_tokens": 1536,
+          "max_simultaneous_requests": 2,
+          "max_transient_retries": 1,
+          "memory_budget_tokens": 600,
+          "offer_deadline_s": 150.0,
+          "turn_deadline_s": 120.0
+        }
+      }
+    }
+  },
+  "file_sha256": {
+    "E2_INPUTS.json": "5f718a6aa66741a8296f58aa677b529fb656a58bc69053293fa49d23f06ba1ef",
+    "E2_REFERENCES.json": "e97260cec91026861662f2a89bec4a3d2747c0991a30918dee454608ec3136ea",
+    "E2_RUBRIC.md": "fd50bc6f45c299226ca059daa07e235cdb3760c1c21bc498e98317a20c59cffe",
+    "grade.py": "cba09765e45c25a89109ca0aed6928ad60a453effb89ff0f952afd2f1a451b59",
+    "local_denials.py": "e4db7528ba81d5c45213511421194d7552dd6e33e2b6b5b791d846a27c532600",
+    "prepare_w1.py": "ec0e5d5f1a78f05e7019dea0a5311ac78e07273ec570e4b3e25f1b57296dacbc",
+    "run_w1.py": "ae0b7437776d002092e99fe956b5165d5798909d8f7560782a727c0aed455c7f"
+  },
+  "inputs_sha256": "d0e03968266e8e3439dfe92a972d8fb800c1cff002c5f9da51473832df184655",
+  "model": {
+    "checkpoint": "71dface38d4cbfa34121f1d446d4a0fa1025f13c",
+    "context_window": 16384,
+    "generation_base": "http://127.0.0.1:8006/v1",
+    "id": "Qwen/Qwen3.8-27B-INT4",
+    "tokenizer_sha256": "06b9509352d2af50381ab2247e083b80d32d5c0aba91c272ca9ff729b6a0e523"
+  },
+  "offer_orders": {
+    "W1-01": [
+      "A6",
+      "A5",
+      "A1",
+      "A4"
+    ],
+    "W1-02": [
+      "A5",
+      "A1",
+      "A4",
+      "A6"
+    ],
+    "W1-03": [
+      "A1",
+      "A4",
+      "A6",
+      "A5"
+    ],
+    "W1-04": [
+      "A4",
+      "A6",
+      "A5",
+      "A1"
+    ],
+    "W1-05": [
+      "A6",
+      "A5",
+      "A1",
+      "A4"
+    ],
+    "W1-06": [
+      "A5",
+      "A1",
+      "A4",
+      "A6"
+    ],
+    "W1-07": [
+      "A1",
+      "A4",
+      "A6",
+      "A5"
+    ],
+    "W1-08": [
+      "A4",
+      "A6",
+      "A5",
+      "A1"
+    ],
+    "W1-09": [
+      "A6",
+      "A5",
+      "A1",
+      "A4"
+    ],
+    "W1-10": [
+      "A5",
+      "A1",
+      "A4",
+      "A6"
+    ],
+    "W1-11": [
+      "A1",
+      "A4",
+      "A6",
+      "A5"
+    ],
+    "W1-12": [
+      "A4",
+      "A6",
+      "A5",
+      "A1"
+    ]
+  },
+  "order_seed": 21070102,
+  "packet_sha256": "3979fa8494d016f857dc9ece67c6ac0375d2ea1493e9a27e91f1e5f4d27c131b",
+  "references_sha256": "89ecdd8d228805ceffb24fd15a5101667982da5716bd2b6968e4702b82c3807f",
+  "relay_sha256": "207ed1da4014893d27b003cedda708be88ef009874975759bd0e9b58cd54016a",
+  "required_environment": {
+    "EDUMAS_ARMS": "1",
+    "EDUMAS_DEADLINE_S": "120",
+    "EDUMAS_DURABLE": "0",
+    "EDUMAS_ENCODER_INPUT_CAP": "2048",
+    "EDUMAS_M410": "1",
+    "EDUMAS_M411": "1",
+    "EDUMAS_M412": "1",
+    "EDUMAS_M413": "1",
+    "EDUMAS_M414": "1",
+    "EDUMAS_M415": "1",
+    "EDUMAS_M416": "1",
+    "EDUMAS_M417": "1",
+    "EDUMAS_M420": "1",
+    "EDUMAS_M421": "1",
+    "EDUMAS_MAX_CONCURRENT_GEN": "1",
+    "EDUMAS_MEMORY": "0",
+    "EDUMAS_OPERATOR_TIME": "0",
+    "EDUMAS_REQUIRE_BUDGET": "1",
+    "EDUMAS_REQUIRE_EXACT_TOKENS": "1",
+    "EDUMAS_RETRIEVAL": "local_alias",
+    "EDUMAS_SKILLS": "0",
+    "EDUMAS_SKILL_ROUTING": "normalized",
+    "EDUMAS_WORKERS": "1"
+  },
+  "schema": "edumas.w1-frozen.v1",
+  "seed_class": "final",
+  "shared_lock": "/tmp/edumas_shared_inference_slot.lock",
+  "source_tag": "candidate-edumas3-m421",
+  "stage": "W1",
+  "status": "FROZEN",
+  "stop_rules": [
+    "Stop at unmatched evidence, unproven refusal, critical hint disclosure, or offer/transport failure.",
+    "Continue after a typed local cap denial only when independently reconciled as zero usage and zero upstream dispatch.",
+    "Enforce registered per-offer and campaign ceilings on dispatch and reserve, retain all issued and unoffered cases."
+  ]
+}

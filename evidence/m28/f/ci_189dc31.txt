@@ -1,0 +1,130 @@
+# Full suite at 189dc31 (scripts/ci.sh, native PostgreSQL 16 + Qdrant), run 2026-12-13 00:45-01:10 UTC
+# host load average at the end: about 190-200 (shared machine). The progress dots are omitted; the failure and the summary are complete.
+# Re-runs of the failing test in isolation, same code: 3 passed of 4 attempts; whole file tests/test_m14c_process.py: 2 passed. See reports/EDUMAS3_M28/M28_2B_RESULT.md.
+
+=================================== FAILURES ===================================
+_ test_sigkill_midrequest_then_second_process_recovers_and_reads_back[sqlite] __
+
+tmp_path = PosixPath('/tmp/pytest-of-qli12/pytest-4391/test_sigkill_midrequest_then_s0')
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x734cfbeae960>
+backend = 'sqlite'
+
+    @pytest.mark.parametrize("backend", ["sqlite", "postgres"])
+    def test_sigkill_midrequest_then_second_process_recovers_and_reads_back(tmp_path, monkeypatch, backend):
+        from edumas.admission import Governor
+        from edumas.config import Config
+        from edumas.runtime import DurableRuntime
+        from edumas.service import Service
+        from edumas.storage import Repo
+        db = str(tmp_path / "s.db"); led = str(tmp_path / "led.json"); log = str(tmp_path / "calls.log"); monkeypatch.setenv("EDUMAS_BUDGET_LOG", str(tmp_path / "b.jsonl"))
+        env = {**os.environ, "EDUMAS_BUDGET_LOG": str(tmp_path / "b.jsonl"), "EDUMAS_SOURCE_REVISION": os.environ["EDUMAS_SOURCE_REVISION"], "EDUMAS_STATE_BACKEND": "sqlite"}
+        dsn = os.environ.get("EDUMAS_TEST_PG_DSN"); sch = None; dbargs = ["--sqlite", db]
+        if backend == "postgres":
+            if not dsn: pytest.skip("EDUMAS_TEST_PG_DSN not set")
+            import uuid; sch = "m14c_" + uuid.uuid4().hex[:8]; monkeypatch.setenv("EDUMAS_PG_SCHEMA", sch); env.update(EDUMAS_PG_SCHEMA=sch, EDUMAS_POSTGRES_DSN=dsn, EDUMAS_DATABASE_URL=dsn); dbargs = ["--pg"]
+        repo = Repo("postgres", dsn=dsn) if sch else Repo("sqlite", db)
+>       try: _body(tmp_path, env, repo, db, led, log, dbargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests/test_m14c_process.py:28: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+tmp_path = PosixPath('/tmp/pytest-of-qli12/pytest-4391/test_sigkill_midrequest_then_s0')
+env = {'SHELL': '/bin/bash', 'COREPACK_ENABLE_AUTO_PIN': '0', 'EDUMAS_TEST_PG_DSN': 'postgresql://postgres:<throwaway>@127.0.0.1:32803/edumas', 'CLAUDE_CODE_CHILD_SESSION': '1', ...}
+repo = <edumas.storage.Repo object at 0x734cfbeac4d0>
+db = '/tmp/pytest-of-qli12/pytest-4391/test_sigkill_midrequest_then_s0/s.db'
+led = '/tmp/pytest-of-qli12/pytest-4391/test_sigkill_midrequest_then_s0/led.json'
+log = '/tmp/pytest-of-qli12/pytest-4391/test_sigkill_midrequest_then_s0/calls.log'
+dbargs = ['--sqlite', '/tmp/pytest-of-qli12/pytest-4391/test_sigkill_midrequest_then_s0/s.db']
+
+    def _body(tmp_path, env, repo, db, led, log, dbargs):
+        from edumas.admission import Governor
+        from edumas.config import Config
+        from edumas.runtime import DurableRuntime
+        from edumas.service import Service
+        repo.create_session("S"); cfg = Config.load(); svc = Service(cfg=cfg, repo=repo, ledger_path=Path(led)); gov = Governor(repo, running_candidate="c")
+        gov.create_campaign("camp", "c", 100, 10**6, max_embeddings=10, max_concurrent=5, turn_max_attempts=12, turn_max_tokens=6000); lid = gov.acquire_lease("camp", "c", "h", ttl_s=10**6)
+        rid = list(gov.reserve_group("camp", lid, "g", {"a": {"attempts": 12, "tokens": 6000, "embeddings": 2}}, ttl_s=3600).values())[0]
+        rt = DurableRuntime(svc, gov, lease_s=1.0, ticket_ttl_s=4.0); w = rt.submit("S", dict(REQ), "E2", rid, lid)
+        common = [*dbargs, "--ledger", led, "--log", log, "--lease", "1.0", "--wf", w["wf_id"]]
+>       p1 = run(common + ["--kill-at", "3", "--owner", "w1"], env); assert p1.returncode == -9, (p1.returncode, p1.stderr[-400:])                 # SIGKILL at the 3rd provider request
+                                                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       AssertionError: (0, '')
+E       assert 0 == -9
+E        +  where 0 = CompletedProcess(args=['<repo>/.venv/bin/python', '-B', '<storage>...fbc6f640", "run_id": "run_a35145ba9ea6", "epoch": 1, "status": "fenced", "resv_id": "rv_ff3f43485993"}]}\n', stderr='').returncode
+
+tests/test_m14c_process.py:43: AssertionError
+=============================== warnings summary ===============================
+.venv/lib/python3.12/site-packages/_pytest/config/__init__.py:1636
+  <repo>/.venv/lib/python3.12/site-packages/_pytest/config/__init__.py:1636: PytestConfigWarning: Unknown config option: asyncio_mode
+  
+    self._warn_or_fail_if_strict(f"Unknown config option: {key}\n")
+
+tests/test_api.py: 8 warnings
+tests/test_assurance_m122_checks.py: 48 warnings
+tests/test_audit_regressions.py: 41 warnings
+tests/test_candidate_c.py: 2 warnings
+tests/test_core.py: 48 warnings
+tests/test_independent_m10_original.py: 10 warnings
+tests/test_m10_durable.py: 14 warnings
+tests/test_m10_pg.py: 2 warnings
+tests/test_m10r_index_and_accounting.py: 3 warnings
+tests/test_m12_memory_budget_receipt.py: 20 warnings
+tests/test_m12_recovery_topology.py: 4 warnings
+tests/test_m13_closure.py: 16 warnings
+tests/test_m13a_admission.py: 2 warnings
+tests/test_m13a_concurrent_recovery.py: 24 warnings
+tests/test_m13a_serving.py: 16 warnings
+tests/test_m13d_admission_closure.py: 12 warnings
+tests/test_m14a_closure.py: 2 warnings
+tests/test_m14c_runtime.py: 20 warnings
+tests/test_m14e_verification.py: 59 warnings
+tests/test_m14f_personalization.py: 28 warnings
+tests/test_m15b1_budget.py: 2 warnings
+tests/test_m15b1_integrity.py: 58 warnings
+tests/test_m15b1_native.py: 4 warnings
+tests/test_m15b_arms.py: 115 warnings
+tests/test_m15c1_readiness.py: 37 warnings
+tests/test_m15c_pipeline.py: 413 warnings
+tests/test_m15d1_readiness.py: 18 warnings
+tests/test_m15de_isolation.py: 44 warnings
+tests/test_m15de_prep.py: 148 warnings
+tests/test_m23_durable.py: 92 warnings
+tests/test_m26_hybrid_wiring.py: 24 warnings
+tests/test_m26_stale_learner_state.py: 48 warnings
+tests/test_m26f_i_defects.py: 1 warning
+tests/test_m26f_p_defects.py: 2 warnings
+tests/test_m26f_reliability.py: 46 warnings
+tests/test_m410_e1_findings.py: 7 warnings
+tests/test_m411_owner_decisions.py: 8 warnings
+tests/test_m412_false_abstentions.py: 12 warnings
+tests/test_m413_codex_m412_findings.py: 26 warnings
+tests/test_m420_a5_policy.py: 28 warnings
+tests/test_m420_verification_contract.py: 4 warnings
+tests/test_m421_bounded_loops.py: 17 warnings
+tests/test_m444_cap_skip.py: 9 warnings
+tests/test_m47_observation_time.py: 2 warnings
+tests/test_m48_codex_m47_gate.py: 12 warnings
+tests/test_m61_postfreeze.py: 2 warnings
+tests/test_m62.py: 10 warnings
+tests/test_m7_skills.py: 22 warnings
+tests/test_m81_auth.py: 12 warnings
+tests/test_m81_compat.py: 14 warnings
+tests/test_m81_m2plus.py: 4 warnings
+tests/test_m81_trace.py: 8 warnings
+tests/test_m83_routing.py: 66 warnings
+tests/test_m8_integration.py: 2 warnings
+tests/test_m9_independent_critical.py: 58 warnings
+tests/test_m9b_receipts_and_enforcement.py: 14 warnings
+  /usr/lib/python3.12/multiprocessing/popen_fork.py:66: DeprecationWarning: This process (pid=1644021) is multi-threaded, use of fork() may lead to deadlocks in the child.
+    self.pid = os.fork()
+
+tests/test_m15mem_qualification.py::test_plan_is_deterministic_exact_and_within_caps
+  <repo>/src/edumas/memory/baselines.py:29: UserWarning: Payload indexes have no effect in the local Qdrant, except text indexes with `scoring`, which enable text queries. Please use server Qdrant if you need payload indexes.
+    for f in ("learner_id", "role"): self.c.create_payload_index(self.col, f, PayloadSchemaType.KEYWORD)
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+=========================== short test summary info ============================
+FAILED tests/test_m14c_process.py::test_sigkill_midrequest_then_second_process_recovers_and_reads_back[sqlite]
+1 failed, 2306 passed, 17 skipped, 2 deselected, 1770 warnings in 1868.21s (0:31:08)
+CI_EXIT=1

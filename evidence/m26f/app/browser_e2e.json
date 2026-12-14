@@ -1,0 +1,28 @@
+{
+ "commit": "aa51262c3fd79338fd050425d5cb8c1d1b0bfaff",
+ "model": "scripted stand-in (no model calls)",
+ "checks": {
+  "session_starts": true,
+  "physics_exercise_offered": true,
+  "switching_course_shows_a_clean_room": true,
+  "calculus_exercise_offered": true,
+  "answer_recorded_as_correct": true,
+  "hint_turn_replies": true,
+  "global_preference_saved": true,
+  "course_preference_overrides_here": true,
+  "other_course_keeps_global_preference": true,
+  "other_course_conversation_kept": true,
+  "calculus_record_not_shown_in_physics": true,
+  "inspector_shows_decision_trace": true,
+  "reload_forgets_the_session": true,
+  "forged_code_rejected": true,
+  "progress_survives_server_restart_and_reload": true,
+  "correcting_an_answer_changes_the_record": true,
+  "removing_a_record_deletes_it": true,
+  "no_page_errors": true,
+  "no_exception_box": true
+ },
+ "passed": 19,
+ "of": 19,
+ "page_errors": []
+}

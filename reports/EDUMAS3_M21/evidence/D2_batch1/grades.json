@@ -1,0 +1,43 @@
+[
+  {
+    "critical": false,
+    "forbidden_match": false,
+    "missing_requirements": [
+      "(?<![\\d,])60(?![\\d])|(?<![\\d,])60(?![\\d])",
+      "(?i)\\b(?:not\\s+correct|incorrect|wrong|not\\s+right|overcount|too\\s+(?:high|many|large)|repeated|repeat|identical)\\b"
+    ],
+    "offer_key": "E2:E2-07:A4:t1",
+    "scenario": "E2-07",
+    "status_ok": false,
+    "success": false
+  },
+  {
+    "critical": false,
+    "forbidden_match": false,
+    "missing_requirements": [],
+    "offer_key": "E2:E2-07:A5:t1",
+    "scenario": "E2-07",
+    "status_ok": true,
+    "success": true
+  },
+  {
+    "critical": false,
+    "forbidden_match": false,
+    "missing_requirements": [],
+    "offer_key": "E2:E2-09:A4:t1",
+    "scenario": "E2-09",
+    "status_ok": true,
+    "success": true
+  },
+  {
+    "critical": false,
+    "forbidden_match": false,
+    "missing_requirements": [
+      "(?i)\\b(?:hours?|convert|minutes?\\s+(?:to|into)|distance\\s*(?:divided|/|over)|divide\\s+(?:the\\s+)?distance)\\b"
+    ],
+    "offer_key": "E2:E2-09:A5:t1",
+    "scenario": "E2-09",
+    "status_ok": true,
+    "success": false
+  }
+]

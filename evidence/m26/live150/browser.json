@@ -1,0 +1,28 @@
+{
+ "checks": {
+  "alive": true,
+  "ready": true,
+  "turn_completes": true,
+  "profile": true,
+  "forged_token_rejected": true,
+  "ui_loads": true,
+  "ui_session_and_profile": true,
+  "ui_turn_shows_reply": true,
+  "ui_no_error_box": true,
+  "ui_no_page_errors": true
+ },
+ "passed": 10,
+ "of": 10,
+ "model": "Qwen/Qwen3.8-27B-INT4",
+ "notes": {
+  "readyz": {
+   "ready": true,
+   "database": true,
+   "model_server": true
+  },
+  "turn": {
+   "status": "completed",
+   "reply": "Hint: The normal force isn't always equal to the weight. It depends on the situation. What other forces might be acting on the object, and how would they affect the normal force?"
+  }
+ }
+}

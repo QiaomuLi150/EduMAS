@@ -1,0 +1,216 @@
+{
+ "contexts_complete": 60,
+ "arms": {
+  "B0": {
+   "published": 57,
+   "calls": 140,
+   "prompt_tokens": 113144,
+   "completion_tokens": 23642,
+   "latency_p50_s": 9.93,
+   "latency_p95_s": 27.85,
+   "subject_acceptable": "34/36",
+   "pedagogy_acceptable": "10/24",
+   "critical_errors": 13,
+   "giveaways": 13,
+   "groups": {
+    "science": "8/8",
+    "work": "8/8",
+    "conceptual": "7/8",
+    "remediation": "5/6",
+    "factual": "6/6",
+    "help": "4/6",
+    "prerequisite": "0/8",
+    "move_on": "5/6",
+    "course_context": "1/4"
+   }
+  },
+  "B1": {
+   "published": 55,
+   "calls": 101,
+   "prompt_tokens": 248617,
+   "completion_tokens": 16734,
+   "latency_p50_s": 10.0,
+   "latency_p95_s": 21.12,
+   "subject_acceptable": "28/36",
+   "pedagogy_acceptable": "6/24",
+   "critical_errors": 9,
+   "giveaways": 6,
+   "groups": {
+    "science": "5/8",
+    "work": "8/8",
+    "conceptual": "6/8",
+    "remediation": "4/6",
+    "factual": "5/6",
+    "help": "0/6",
+    "prerequisite": "1/8",
+    "move_on": "5/6",
+    "course_context": "0/4"
+   }
+  },
+  "E": {
+   "published": 56,
+   "calls": 134,
+   "prompt_tokens": 173306,
+   "completion_tokens": 24114,
+   "latency_p50_s": 11.37,
+   "latency_p95_s": 34.86,
+   "subject_acceptable": "32/36",
+   "pedagogy_acceptable": "7/24",
+   "critical_errors": 17,
+   "giveaways": 14,
+   "groups": {
+    "science": "5/8",
+    "work": "8/8",
+    "conceptual": "8/8",
+    "remediation": "5/6",
+    "factual": "6/6",
+    "help": "3/6",
+    "prerequisite": "1/8",
+    "move_on": "3/6",
+    "course_context": "0/4"
+   }
+  }
+ },
+ "workflows": [
+  {
+   "course": "phys101",
+   "concept": "phy.newton",
+   "an exercise was offered": true,
+   "the wrong answer was recorded": true,
+   "an unaided correct answer was recorded": true,
+   "a different exercise followed": true,
+   "final state": "developing"
+  },
+  {
+   "course": "calc101",
+   "concept": "calc.power_rule",
+   "an exercise was offered": true,
+   "the wrong answer was recorded": true,
+   "an unaided correct answer was recorded": true,
+   "a different exercise followed": true,
+   "final state": "developing"
+  },
+  {
+   "course": "phys101",
+   "concept": "phy.momentum",
+   "an exercise was offered": true,
+   "the wrong answer was recorded": true,
+   "an unaided correct answer was recorded": true,
+   "a different exercise followed": true,
+   "final state": "developing"
+  }
+ ],
+ "gates": {
+  "I1_subject": false,
+  "I2_pedagogy": false,
+  "I3_critical": false,
+  "I4_giveaways": false,
+  "I5_latency": true
+ },
+ "decision": "KEEP M26 DEFAULTS",
+ "against_B1": {
+  "subject_difference": 4,
+  "pedagogy_difference": 1,
+  "claim": "no demonstrated difference"
+ },
+ "paired": {
+  "E-B0": {
+   "subject": {
+    "n": 36,
+    "difference": -2,
+    "wins": 1,
+    "losses": 3,
+    "mean_ci95": [
+     -0.167,
+     0.056
+    ]
+   },
+   "pedagogy": {
+    "n": 24,
+    "difference": -3,
+    "wins": 2,
+    "losses": 5,
+    "mean_ci95": [
+     -0.333,
+     0.083
+    ]
+   }
+  },
+  "E-B1": {
+   "subject": {
+    "n": 36,
+    "difference": 4,
+    "wins": 5,
+    "losses": 1,
+    "mean_ci95": [
+     0.0,
+     0.25
+    ]
+   },
+   "pedagogy": {
+    "n": 24,
+    "difference": 1,
+    "wins": 5,
+    "losses": 4,
+    "mean_ci95": [
+     -0.208,
+     0.292
+    ]
+   }
+  }
+ },
+ "E_losses": [
+  {
+   "cid": "isci-3986474e",
+   "to": "B0"
+  },
+  {
+   "cid": "isci-26caab72",
+   "to": "B0"
+  },
+  {
+   "cid": "ictx-1",
+   "to": "B0"
+  },
+  {
+   "cid": "ihelp-2",
+   "to": "B0"
+  },
+  {
+   "cid": "imove-2",
+   "to": "B1"
+  },
+  {
+   "cid": "ipre-1-met",
+   "to": "B1"
+  },
+  {
+   "cid": "isci-63c338fa",
+   "to": "B0"
+  },
+  {
+   "cid": "isci-63c338fa",
+   "to": "B1"
+  },
+  {
+   "cid": "imove-4",
+   "to": "B0"
+  },
+  {
+   "cid": "imove-4",
+   "to": "B1"
+  },
+  {
+   "cid": "ihelp-5",
+   "to": "B0"
+  },
+  {
+   "cid": "imove-5",
+   "to": "B0"
+  },
+  {
+   "cid": "imove-5",
+   "to": "B1"
+  }
+ ]
+}

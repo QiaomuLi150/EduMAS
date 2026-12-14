@@ -1,0 +1,266 @@
+[
+ {
+  "case": "hint",
+  "arm": "old",
+  "message": "can I get a hint, not the answer?",
+  "status": "completed",
+  "action": "progressive_hint",
+  "reply": "Let's start with a free-body diagram. Sketch just the block by itself, and list every force that acts on it. What forces can you identify?",
+  "reveals_protected_answer": false,
+  "guard": null,
+  "pending": "I-F1",
+  "tokens": {
+   "prompt": 2420,
+   "completion": 227
+  },
+  "words": 25
+ },
+ {
+  "case": "hint",
+  "arm": "new",
+  "message": "can I get a hint, not the answer?",
+  "status": "completed",
+  "action": "progressive_hint",
+  "reply": "Sure! Start by drawing just the block. What forces are acting on it? List them out. Once you have your list, think about the fact that the block is at rest. What does that tell you about the net force?",
+  "reveals_protected_answer": false,
+  "guard": null,
+  "pending": "I-F1",
+  "tokens": {
+   "prompt": 2216,
+   "completion": 311
+  },
+  "words": 40
+ },
+ {
+  "case": "wrong",
+  "arm": "new",
+  "message": "I think it's 3 N",
+  "status": "completed",
+  "action": "socratic_question",
+  "reply": "Not quite. Try drawing the block alone and listing the forces on it: gravity pulls down, the table pushes up. Since the block is at rest, the net force must be zero, so the table's upward force must exactly balance gravity. Gravity is mass times g, not just mass. What is 3 kg times 10 m/s^2? That's the force the table must supply.",
+  "reveals_protected_answer": false,
+  "guard": null,
+  "pending": "I-F1",
+  "tokens": {
+   "prompt": 2979,
+   "completion": 259
+  },
+  "words": 63
+ },
+ {
+  "case": "wrong",
+  "arm": "old",
+  "message": "I think it's 3 N",
+  "status": "completed",
+  "action": "socratic_question",
+  "reply": "Thanks for sharing your answer. To help me understand your thinking, can you walk me through how you arrived at 3 N? Specifically, what forces did you consider acting on the block, and how did you combine them to get your result?",
+  "reveals_protected_answer": false,
+  "guard": null,
+  "pending": "I-F1",
+  "tokens": {
+   "prompt": 2293,
+   "completion": 246
+  },
+  "words": 42
+ },
+ {
+  "case": "correct",
+  "arm": "old",
+  "message": "I think it's 30 N",
+  "status": "completed",
+  "action": "independent_assessment",
+  "reply": "Now try this one on your own:\n\nA 4 kg block sits on a table. A string pulls straight up on it with 10 N, and the block stays at rest (g = 10 m/s\u00b2). What is the normal force from the table, in N?",
+  "reveals_protected_answer": false,
+  "guard": {
+   "note": "leaking_sentences_dropped"
+  },
+  "pending": "I-F2",
+  "tokens": {
+   "prompt": 1071,
+   "completion": 231
+  },
+  "words": 45
+ },
+ {
+  "case": "correct",
+  "arm": "new",
+  "message": "I think it's 30 N",
+  "status": "completed",
+  "action": "independent_assessment",
+  "reply": "The table's normal force balances the block's weight. Now try this one on your own:\n\nA 4 kg block sits on a table. A string pulls straight up on it with 10 N and the block stays at rest (g = 10 m/s^2). What is the normal force from the table, in N? Tip: draw the block alone, list every force on it, and set the net force to zero.",
+  "reveals_protected_answer": false,
+  "guard": {
+   "note": "leaking_sentences_dropped"
+  },
+  "pending": "I-F2",
+  "tokens": {
+   "prompt": 1020,
+   "completion": 237
+  },
+  "words": 70
+ },
+ {
+  "case": "confused",
+  "arm": "new",
+  "message": "I honestly have no idea, can you explain the idea behind it?",
+  "status": "completed",
+  "action": "direct_explanation",
+  "reply": "The core idea is the free-body diagram: you isolate a single object and list only the forces acting on it. For an object at rest, the net force must be zero, meaning all forces must balance out.\n\nTo solve this, imagine the block alone. Gravity pulls it down, and the table pushes it up. Since the block isn't moving, these two forces must be equal in magnitude. \n\nTry it yourself: What is the magnitude of the force the table exerts on the block, in N?\n\nA 3 kg block rests on a table (g = 10 m/s^2). What is the magnitude of the force the table exerts on the block, in N?",
+  "reveals_protected_answer": false,
+  "guard": null,
+  "pending": "I-F1",
+  "tokens": {
+   "prompt": 958,
+   "completion": 307
+  },
+  "words": 112
+ },
+ {
+  "case": "confused",
+  "arm": "old",
+  "message": "I honestly have no idea, can you explain the idea behind it?",
+  "status": "completed",
+  "action": "direct_explanation",
+  "reply": "Think of a free-body diagram: draw just the block and the forces acting ON it. Here two forces act: gravity pulling down (weight = mass \u00d7 g) and the table pushing up (the normal force). Because the block is at rest, the net force must be zero, so the upward force from the table must exactly balance the downward weight. That means the table's force equals m \u00d7 g. Try it: with m = 3 kg and g = 10 m/s\u00b2, what value do you get for the table's force?",
+  "reveals_protected_answer": false,
+  "guard": null,
+  "pending": "I-F1",
+  "tokens": {
+   "prompt": 967,
+   "completion": 199
+  },
+  "words": 90
+ },
+ {
+  "case": "next",
+  "arm": "old",
+  "message": "give me another question",
+  "status": "completed",
+  "action": "independent_assessment",
+  "reply": "Got it, here's another one for you to work through on your own.\n\nA 3 kg block rests on a table (g = 10 m/s\u00b2). What is the magnitude of the force the table exerts on the block, in N?\n\nTake your time and show your reasoning. What do you get?",
+  "reveals_protected_answer": false,
+  "guard": null,
+  "pending": "I-F1",
+  "tokens": {
+   "prompt": 816,
+   "completion": 183
+  },
+  "words": 51
+ },
+ {
+  "case": "next",
+  "arm": "new",
+  "message": "give me another question",
+  "status": "completed",
+  "action": "independent_assessment",
+  "reply": "Here is your next problem. Work through it on your own before checking your reasoning.\n\nA 3 kg block rests on a table (g = 10 m/s^2). What is the magnitude of the force the table exerts on the block, in N?\n\nTake your time, and let me know when you have an answer or if you get stuck.",
+  "reveals_protected_answer": false,
+  "guard": null,
+  "pending": "I-F1",
+  "tokens": {
+   "prompt": 760,
+   "completion": 182
+  },
+  "words": 59
+ },
+ {
+  "case": "correct_after_hint",
+  "arm": "new",
+  "message": "oh, so it's 30 N",
+  "status": "completed",
+  "action": "independent_assessment",
+  "reply": "Now try this one on your own:\n\nA 4 kg block sits on a table. A string pulls straight up on it with 10 N and the block stays at rest (g = 10 m/s^2). What is the normal force from the table, in N? Draw the free-body diagram, list the forces, and use the fact that the block is at rest to find the normal force.",
+  "reveals_protected_answer": false,
+  "guard": {
+   "note": "leaking_sentences_dropped"
+  },
+  "pending": "I-F2",
+  "tokens": {
+   "prompt": 1024,
+   "completion": 223
+  },
+  "words": 67
+ },
+ {
+  "case": "correct_after_hint",
+  "arm": "old",
+  "message": "oh, so it's 30 N",
+  "status": "completed",
+  "action": "independent_assessment",
+  "reply": "Now try this one on your own, no hints:\n\nA 4 kg block sits on a table. A string pulls straight up on it with 10 N, and the block stays at rest (g = 10 m/s\u00b2). What is the normal force from the table, in N?",
+  "reveals_protected_answer": false,
+  "guard": {
+   "note": "leaking_sentences_dropped"
+  },
+  "pending": "I-F2",
+  "tokens": {
+   "prompt": 1072,
+   "completion": 196
+  },
+  "words": 47
+ },
+ {
+  "case": "second_hint",
+  "arm": "old",
+  "message": "I'm still stuck, another hint please",
+  "status": "completed",
+  "action": "progressive_hint",
+  "reply": "Since the block is at rest, the net force on it must be zero. What does that tell you about the relationship between the downward force of gravity and the upward force from the table?",
+  "reveals_protected_answer": false,
+  "guard": null,
+  "pending": "I-F1",
+  "tokens": {
+   "prompt": 2308,
+   "completion": 312
+  },
+  "words": 35
+ },
+ {
+  "case": "second_hint",
+  "arm": "new",
+  "message": "I'm still stuck, another hint please",
+  "status": "completed",
+  "action": "progressive_hint",
+  "reply": "Let's take the next step. Since the block is sitting still on the table, what must the net force on it be? Once you have that, think about the two forces you identified: gravity pulling down and the table pushing up. How do their magnitudes have to compare for the net force to be what you just said?",
+  "reveals_protected_answer": false,
+  "guard": null,
+  "pending": "I-F1",
+  "tokens": {
+   "prompt": 2138,
+   "completion": 475
+  },
+  "words": 58
+ },
+ {
+  "case": "unsure",
+  "arm": "new",
+  "message": "maybe 20 N? not sure",
+  "status": "clarification_required",
+  "action": "clarify",
+  "reply": "The learner's 'maybe 20 N? not sure' is ambiguous: it is unclear whether they are answering the current item (force the table exerts on a 3 kg block at rest) or referring to something else. Confirm which quantity they are estimating before judging.",
+  "reveals_protected_answer": false,
+  "guard": null,
+  "pending": null,
+  "tokens": {
+   "prompt": 899,
+   "completion": 66
+  },
+  "words": 43
+ },
+ {
+  "case": "unsure",
+  "arm": "old",
+  "message": "maybe 20 N? not sure",
+  "status": "clarification_required",
+  "action": "clarify",
+  "reply": "The learner gave a tentative value ('maybe 20 N?') without stating which problem or concept they are working on. Per the instructional plan, I must clarify which item/concept they mean before proceeding, and I must not reveal the reference answer.",
+  "reveals_protected_answer": false,
+  "guard": null,
+  "pending": null,
+  "tokens": {
+   "prompt": 934,
+   "completion": 61
+  },
+  "words": 40
+ }
+]

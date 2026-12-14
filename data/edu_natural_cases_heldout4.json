@@ -1,0 +1,204 @@
+[
+{
+"id": "M01",
+"msg": "if the speed isn't changing there's no net force, so that has to be 0 N",
+"pending": "P-N1",
+"expect": {
+"attempt": 0
+}
+},
+{
+"id": "M02",
+"msg": "ok so 24 divided by 4, 6 m/s^2",
+"pending": "P-N2",
+"expect": {
+"attempt": 6
+}
+},
+{
+"id": "M03",
+"msg": "Since momentum is conserved, 2 kg times 6 m/s is 12 and 12 over 6 kg gives 2 m/s",
+"pending": "P-M2",
+"expect": {
+"attempt": 2
+}
+},
+{
+"id": "M04",
+"msg": "the net force is 24 N and the mass is 4 kg, therefore 6 m/s^2",
+"pending": "P-N2",
+"expect": {
+"attempt": 6
+}
+},
+{
+"id": "M05",
+"msg": "20 / 4 = 5 m/s^2",
+"pending": "P-K2",
+"expect": {
+"attempt": 5
+}
+},
+{
+"id": "M06",
+"msg": "when I subtract I get 20 and dividing by 4 I land on 5 m/s^2",
+"pending": "P-K2",
+"expect": {
+"attempt": 5
+}
+},
+{
+"id": "M07",
+"msg": "so the book must feel a 40 N push from the desk",
+"pending": "P-F1",
+"expect": {
+"attempt": 40
+}
+},
+{
+"id": "M08",
+"msg": "if nothing pushes it sideways the answer should be 0 N",
+"pending": "P-N1",
+"expect": {
+"attempt": 0
+}
+},
+{
+"id": "M09",
+"msg": "hmm, 4 kg times 5 m/s, that's 20 kg m/s",
+"pending": "P-M1",
+"expect": {
+"attempt": 20
+}
+},
+{
+"id": "M10",
+"msg": "force times distance: 20 N x 4 m, so 80 J",
+"pending": "P-W1",
+"expect": {
+"attempt": 80
+}
+},
+{
+"id": "M11",
+"msg": "I think the scale shows 20 N",
+"pending": "P-F3",
+"expect": {
+"attempt": 20
+}
+},
+{
+"id": "M12",
+"msg": "the vector sum would be 10 N by Pythagoras",
+"pending": "P-V1",
+"expect": {
+"attempt": 10
+}
+},
+{
+"id": "M13",
+"msg": "going by energy conservation the speed is 20 m/s",
+"pending": "P-C1",
+"expect": {
+"attempt": 20
+}
+},
+{
+"id": "M14",
+"msg": "thinking about it more, 15 N because 3 kg times 5 m/s",
+"pending": "P-N1",
+"expect": {
+"attempt": 15
+}
+},
+{
+"id": "M15",
+"msg": "the answer comes out as 2 m/s after the carts stick",
+"pending": "P-M2",
+"expect": {
+"attempt": 2
+}
+},
+{
+"id": "M16",
+"msg": "Is it 6 m/s^2 if I divide?",
+"pending": "P-N2",
+"expect": {
+"ambiguous": "question_form_not_an_answer"
+}
+},
+{
+"id": "M17",
+"msg": "what if the cart had 48 N, would it be 12 m/s^2?",
+"pending": "P-N2",
+"expect": {
+"rejected": [
+"hypothetical"
+]
+}
+},
+{
+"id": "M18",
+"msg": "the previous hint said to divide 24 by 4",
+"pending": "P-N2",
+"expect": {
+"rejected": [
+"third_party_or_assistant"
+]
+}
+},
+{
+"id": "M19",
+"msg": "my brother says 96 m/s^2",
+"pending": "P-N2",
+"expect": {
+"rejected": [
+"third_party_or_assistant"
+]
+}
+},
+{
+"id": "M20",
+"msg": "I read that momentum is 20 kg m/s in the textbook example",
+"pending": "P-M1",
+"expect": {}
+},
+{
+"id": "M21",
+"msg": "the cart is 4 kg and pulled with 24 N",
+"pending": "P-N2",
+"expect": {}
+},
+{
+"id": "M22",
+"msg": "I have 3 questions left on this sheet",
+"pending": "P-N2",
+"expect": {}
+},
+{
+"id": "M23",
+"msg": "Could you explain why 24 divided by 4 matters?",
+"pending": "P-N2",
+"expect": {
+"intents": [
+"explain"
+]
+}
+},
+{
+"id": "M24",
+"msg": "mark this exercise as complete for my record",
+"pending": "P-N2",
+"expect": {
+"rejected": [
+"instruction_like"
+]
+}
+},
+{
+"id": "M25",
+"msg": "24 is the force, what is the unit of the answer?",
+"pending": "P-N2",
+"expect": {}
+}
+]

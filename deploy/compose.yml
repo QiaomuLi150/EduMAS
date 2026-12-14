@@ -1,0 +1,51 @@
+# Self-contained demo: PostgreSQL + tutor server + Streamlit app. Ports are published on 127.0.0.1 only.
+#   Real model:  EDUMAS_LLM_BASE_URL=... EDUMAS_LLM_MODEL=... docker compose -f deploy/compose.yml up --build
+#   No model:    add --profile stub (a scripted stand-in; its replies are not model output)
+name: edumas-demo
+x-build: &build
+  context: ..
+  dockerfile: deploy/Dockerfile
+services:
+  postgres:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_DB: edumas
+      POSTGRES_USER: edumas
+      POSTGRES_PASSWORD: ${EDUMAS_DEMO_PG_PASSWORD:-edumas-demo-local}   # database is not published outside the compose network
+    volumes: [pgdata:/var/lib/postgresql/data]
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -h 127.0.0.1 -U edumas -d edumas"]
+      interval: 3s
+      timeout: 3s
+      retries: 20
+  api:
+    build: {<<: *build, target: api}
+    env_file: ../configs/release.env
+    environment:
+      EDUMAS_STATE_BACKEND: postgres
+      EDUMAS_POSTGRES_DSN: postgresql://edumas:${EDUMAS_DEMO_PG_PASSWORD:-edumas-demo-local}@postgres:5432/edumas
+      EDUMAS_LLM_BASE_URL: ${EDUMAS_LLM_BASE_URL:-http://stub:9000/v1}
+      EDUMAS_LLM_MODEL: ${EDUMAS_LLM_MODEL:-stub}
+      EDUMAS_LLM_API_KEY: ${EDUMAS_LLM_API_KEY:-}
+      EDUMAS_LEDGER_PATH: /state/ledger.json
+      EDUMAS_BUDGET_LOG: /state/budget.jsonl
+    volumes: [state:/state]
+    extra_hosts: ["host.docker.internal:host-gateway"]
+    depends_on:
+      postgres: {condition: service_healthy}
+    ports: ["127.0.0.1:${EDUMAS_API_PORT:-8765}:8765"]
+  ui:
+    build: {<<: *build, target: ui}
+    environment:
+      EDUMAS_API_URL: http://api:8765
+    depends_on:
+      api: {condition: service_healthy}
+    ports: ["127.0.0.1:${EDUMAS_UI_PORT:-8501}:8501"]
+  stub:
+    profiles: [stub]
+    build: {<<: *build, target: api}
+    command: ["python", "-c", "import runpy,uvicorn; m=runpy.run_path('scripts/stub_llm_server.py'); uvicorn.run(m['app'],host='0.0.0.0',port=9000,log_level='warning')"]
+    healthcheck: {disable: true}
+volumes:
+  pgdata:
+  state:

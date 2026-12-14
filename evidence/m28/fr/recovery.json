@@ -1,0 +1,78 @@
+{
+ "commit": "4eaa48308dbce3bca4b863a1e47cdf1eb20d9ee5",
+ "rehearsal": false,
+ "rows": [
+  {
+   "case": "kill",
+   "workflow": "succeeded",
+   "replies": 1,
+   "reply": "1048 isn't the right value, but no worries\u2014let's figure out where it came from. To help, walk me through your steps: when you differentiated f(x) = x^3, what did you write for f'(x), and how did you get 1048 from there? For example, if you had f(x) = x^2, you'd bring the 2 down and lower the power to get 2x. Did you do something similar here? What was your first move?",
+   "answers_recorded": 1,
+   "delivered": 1,
+   "replans": 0,
+   "epochs": 2,
+   "model_calls": 2,
+   "first_worker_exit": -9,
+   "first_worker_result": null,
+   "second_worker_result": {
+    "status": "completed",
+    "detail": ""
+   },
+   "passed": true
+  },
+  {
+   "case": "change",
+   "workflow": "succeeded",
+   "replies": 1,
+   "reply": "Think of it like unpacking a gift: you open one layer at a time, not the whole box at once. For a function, that means handling each term separately when you find the derivative. So, if you were to break your function into its individual pieces, what would the first step be for just one of those pieces?",
+   "answers_recorded": 0,
+   "delivered": 1,
+   "replans": 1,
+   "epochs": 1,
+   "model_calls": 2,
+   "worker_result": {
+    "status": "completed",
+    "detail": ""
+   },
+   "passed": true
+  },
+  {
+   "case": "delete",
+   "workflow": "failed",
+   "replies": 0,
+   "reply": "",
+   "answers_recorded": 0,
+   "delivered": 0,
+   "replans": 0,
+   "epochs": 1,
+   "model_calls": 1,
+   "worker_result": {
+    "status": "failed",
+    "detail": ""
+   },
+   "passed": true
+  },
+  {
+   "case": "zombie",
+   "workflow": "succeeded",
+   "replies": 1,
+   "reply": "I have to be straight with you: 1048 isn't the right answer for f'(4) when f(x)=x^3. No worries\u2014let's figure out where the path went off track. To help me, walk me through your steps: when you differentiated x^3, what expression did you get for f'(x), and then what did you plug in for x? For example, if you had f(x)=x^2, you'd bring the 2 down to get 2x, then plug in your x-value. What did you do with the exponent 3?",
+   "answers_recorded": 1,
+   "delivered": 1,
+   "replans": 0,
+   "epochs": 2,
+   "model_calls": 2,
+   "first_worker_exit": 1,
+   "first_worker_result": null,
+   "second_worker_result": {
+    "status": "completed",
+    "detail": ""
+   },
+   "passed": true
+  }
+ ],
+ "passed": true,
+ "campaign_offers": 4,
+ "campaign_generation_starts": 7,
+ "campaign_token_commitments": 13977
+}

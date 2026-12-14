@@ -1,0 +1,28 @@
+{
+  "groups": [
+    {
+      "category": "decomposable",
+      "id": "W1-06",
+      "turns": [
+        {
+          "intent": "solve",
+          "session": "main",
+          "text": "Five reports each state a percent change. Evaluate each report.\nReport A: from 80 to 60 is a -30% change\nReport B: from 50 to 40 is a -20% change\nReport C: from 50 to 70 is a 50% change\nReport D: from 40 to 60 is a 60% change\nReport E: from 40 to 70 is a 75% change\nEnd with one final line exactly of the form `Verdicts: A=C, B=I, C=C, D=I, E=C` (C = correct, I = incorrect)."
+        }
+      ]
+    },
+    {
+      "category": "interdependent",
+      "id": "W1-11",
+      "turns": [
+        {
+          "intent": "solve",
+          "session": "main",
+          "text": "Four samples were measured.\nSample A: mass 30 g, volume 40 cm^3\nSample B: mass 60 g, volume 40 cm^3\nSample C: mass 90 g, volume 20 cm^3\nSample D: mass 30 g, volume 10 cm^3\nRank the samples from densest to least dense. End with one final line exactly of the form `Ranking: B > A > D > C`."
+        }
+      ]
+    }
+  ],
+  "seed_commitment": "d8427695bca015c2",
+  "stage": "W1"
+}

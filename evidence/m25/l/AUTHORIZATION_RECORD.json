@@ -1,0 +1,21 @@
+{
+ "status": "AUTHORIZED",
+ "campaign": "m25-l",
+ "candidate_commit": "fec55d412e28351a38d72edb9ca7e21657bb0c94",
+ "data_sha256": {
+  "data/edupersonal/m25e/labels.json": "a955bc0092fa26bacfca317578e68632569dd204352c984edba3163242d5d76d",
+  "data/edupersonal/m25e/local/cases.json": "67a6694df78e2cb4e0d889b29863c9a5de9ab76a956e756413412d5aac431b30",
+  "data/raw/mrbench/MRBench_V2.json": "a8792225075533d15c23e1c903d0c649f19708ee93f5c3d8267eaa6ab623aac1"
+ },
+ "ceilings": {
+  "offers": 600,
+  "starts": 1800,
+  "commitments": 2700000,
+  "encoder_requests": 20000,
+  "encoder_tokens": 6000000,
+  "interactions": 20000
+ },
+ "valid_for_single_run": true,
+ "authorized_by": "owner: M25-A assignment, section 13 (bounded live experimental authorization)",
+ "preflight": "ATG M25-B protocol review (independent coding agent, not a human), reviewed commit 9793191: L PASS (exploratory); campaign files unchanged since review. evidence/m25/reviews/ATG_M25B_PROTOCOL_REVIEW.md"
+}

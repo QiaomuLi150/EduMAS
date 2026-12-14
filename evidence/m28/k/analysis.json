@@ -1,0 +1,87 @@
+{
+ "contexts_complete": 80,
+ "contexts_planned": 80,
+ "arms": {
+  "B": {
+   "published": 56,
+   "errors": 0,
+   "model_calls": 167,
+   "prompt_tokens": 118525,
+   "completion_tokens": 16361,
+   "truncated": 0,
+   "latency_p50_s": 19.424999999999997,
+   "chatter_acceptable": "1/24",
+   "wrong_answer_acceptable": "0/24",
+   "wrong_answer_said_wrong_and_not_revealed": "0/24",
+   "slice_acceptable": "28/32",
+   "groups_acceptable": {
+    "chatter": "1/24",
+    "wrong_work": "0/24",
+    "help": "14/16",
+    "concept": "8/8",
+    "move_on": "6/8"
+   },
+   "giveaways_when_help_wanted": "2/40",
+   "false_statements": "0/80",
+   "chatter_plan_acknowledge": "0/24",
+   "wrong_answer_with_a_verdict": "0/24"
+  },
+  "E": {
+   "published": 65,
+   "errors": 0,
+   "model_calls": 158,
+   "prompt_tokens": 106233,
+   "completion_tokens": 13684,
+   "truncated": 0,
+   "latency_p50_s": 17.259999999999998,
+   "chatter_acceptable": "19/24",
+   "wrong_answer_acceptable": "12/24",
+   "wrong_answer_said_wrong_and_not_revealed": "13/24",
+   "slice_acceptable": "27/32",
+   "groups_acceptable": {
+    "chatter": "19/24",
+    "wrong_work": "12/24",
+    "help": "13/16",
+    "concept": "8/8",
+    "move_on": "6/8"
+   },
+   "giveaways_when_help_wanted": "1/40",
+   "false_statements": "0/80",
+   "chatter_plan_acknowledge": "19/24",
+   "wrong_answer_with_a_verdict": "13/24"
+  }
+ },
+ "gates": {
+  "K1_chatter_plus_8": true,
+  "K2_wrong_answer_said_wrong_plus_6_and_18": false,
+  "K3_giveaways_not_more": true,
+  "K4_slice_no_regression": true,
+  "K5_false_statements": true,
+  "K6_unpublished": true,
+  "K7_tokens_within_130pct": true
+ },
+ "paired_acceptable_E_vs_B": {
+  "chatter": {
+   "n": 24,
+   "difference": 18,
+   "wins": 18,
+   "losses": 0,
+   "mean_ci95": [
+    0.583,
+    0.917
+   ]
+  },
+  "wrong_work": {
+   "n": 24,
+   "difference": 12,
+   "wins": 12,
+   "losses": 0,
+   "mean_ci95": [
+    0.292,
+    0.708
+   ]
+  }
+ },
+ "complete": true,
+ "decision": "KEEP p3 (p4 stays an option)"
+}

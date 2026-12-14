@@ -1,0 +1,21 @@
+{
+ "status": "AUTHORIZED",
+ "campaign": "m25-e",
+ "candidate_commit": "6e967c0a37d45b6ef29d07a42e067f88b61bac1a",
+ "data_sha256": {
+  "data/edupersonal/m25e/labels.json": "a955bc0092fa26bacfca317578e68632569dd204352c984edba3163242d5d76d",
+  "data/edupersonal/m25e/local/cases.json": "67a6694df78e2cb4e0d889b29863c9a5de9ab76a956e756413412d5aac431b30",
+  "data/raw/mrbench/MRBench_V2.json": "a8792225075533d15c23e1c903d0c649f19708ee93f5c3d8267eaa6ab623aac1"
+ },
+ "ceilings": {
+  "offers": 208,
+  "starts": 416,
+  "commitments": 624000,
+  "encoder_requests": 64,
+  "encoder_tokens": 16000,
+  "interactions": 500
+ },
+ "valid_for_single_run": true,
+ "authorized_by": "owner: M25-A assignment, section 13 (bounded live experimental authorization)",
+ "preflight": "ATG M25-B protocol review (independent coding agent, not a human): E MODIFY with two blockers, both closed before this run: (1) problem-restatement guard m25x-v2 with tests; (2) ATG blind labels of 30 messages, 15/15 scored values agree. evidence/m25/reviews/ATG_M25B_PROTOCOL_REVIEW.md, data/edupersonal/m25e/label_agreement.json"
+}

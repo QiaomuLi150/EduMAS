@@ -1,0 +1,21 @@
+{
+  "approved_at": "2026-12-07T20:21:55Z",
+  "approved_by": "owner, via the M21-A assignment message (D2 envelope: <=12 offers, <=96 starts, <=144,000 token commitments, <=32 encoder requests); no per-hash signature exists; this record binds that envelope to this packet",
+  "candidate_commit": "8b47daabe428877ecf4b514564cab3c642075c23",
+  "ceilings": {
+    "encoder_input_tokens": 0,
+    "encoder_requests": 0,
+    "generation_starts": 32,
+    "generation_tokens": 48000,
+    "grading_calls": 0,
+    "groups": 2,
+    "joint_in_flight": 1,
+    "offered_turns": 4,
+    "offers": 4,
+    "per_workflow_generation_starts": 8,
+    "per_workflow_generation_tokens": 12000
+  },
+  "packet_sha256": "df1dbd237156aaadcd5309f1c0b4135026cd7c12b5a143e4b2f81b6f5c281121",
+  "status": "AUTHORIZED_BY_ENVELOPE_SINGLE_RUN",
+  "valid_for_single_run": true
+}

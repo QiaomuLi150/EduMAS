@@ -1,0 +1,10 @@
+*
+!src/**
+!demo/**
+!requirements/**
+!configs/**
+!data/concept_graph_v1.json
+!data/edu_*.json
+!data/courses.json
+!scripts/stub_llm_server.py
+**/__pycache__

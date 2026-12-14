@@ -1,0 +1,499 @@
+{
+ "ready": {
+  "ready": true,
+  "database": true,
+  "model_server": true
+ },
+ "turns": [
+  {
+   "message": "give me a question",
+   "status": "clarification_required",
+   "reply": "Please specify the subject, topic, and difficulty level for the question you would like me to generate.",
+   "pending": null,
+   "extraction": {
+    "attempts": [],
+    "ambiguous": [],
+    "rejected": [],
+    "preferences": [],
+    "goals": [],
+    "hypotheses": [],
+    "intents": {},
+    "concept": null,
+    "structured": false,
+    "committed": {
+     "observations": [],
+     "profile": []
+    }
+   },
+   "model_calls": 2,
+   "latency_s": 1.56
+  },
+  {
+   "message": "can I get a hint, not the answer?",
+   "status": "clarification_required",
+   "reply": "Which specific problem would you like a hint for? Please paste the problem statement (and any answer choices) so I can guide you without giving away the answer.",
+   "pending": null,
+   "extraction": {
+    "attempts": [],
+    "ambiguous": [],
+    "rejected": [],
+    "preferences": [
+     {
+      "key": "pref.answer_policy",
+      "value": "hint_only",
+      "avoid": [],
+      "scope": "turn",
+      "span": "can I get a hint, not the answer?"
+     }
+    ],
+    "goals": [],
+    "hypotheses": [],
+    "intents": {
+     "hint": true,
+     "answer_policy": "hint_only"
+    },
+    "concept": null,
+    "structured": false,
+    "committed": {
+     "observations": [],
+     "profile": [
+      "ep_04a09d9fe3b3"
+     ]
+    }
+   },
+   "model_calls": 2,
+   "latency_s": 1.62
+  },
+  {
+   "message": "I honestly have no idea, can you explain the idea behind it?",
+   "status": "clarification_required",
+   "reply": "Which specific problem would you like me to explain? Please paste the problem statement (and any answer choices) so I can walk you through the underlying idea without giving away the answer.",
+   "pending": null,
+   "extraction": {
+    "attempts": [],
+    "ambiguous": [],
+    "rejected": [],
+    "preferences": [],
+    "goals": [],
+    "hypotheses": [],
+    "intents": {
+     "confused": true,
+     "explain": true
+    },
+    "concept": null,
+    "structured": false,
+    "committed": {
+     "observations": [],
+     "profile": []
+    }
+   },
+   "model_calls": 2,
+   "latency_s": 1.77
+  },
+  {
+   "message": "I prefer maths over analogies",
+   "status": "clarification_required",
+   "reply": "Please paste the specific problem statement (and any answer choices) you want me to explain mathematically, since no problem has been provided yet.",
+   "pending": null,
+   "extraction": {
+    "attempts": [],
+    "ambiguous": [],
+    "rejected": [],
+    "preferences": [
+     {
+      "key": "pref.style",
+      "value": "analogy",
+      "avoid": [],
+      "scope": "persistent",
+      "span": "I prefer maths over analogies"
+     }
+    ],
+    "goals": [],
+    "hypotheses": [],
+    "intents": {},
+    "concept": null,
+    "structured": false,
+    "committed": {
+     "observations": [],
+     "profile": [
+      "ep_c807ea56fc20"
+     ]
+    }
+   },
+   "model_calls": 2,
+   "latency_s": 2.14
+  },
+  {
+   "message": "okay I think it comes out to four",
+   "status": "clarification_required",
+   "reply": "No problem statement has been provided in this conversation, so I cannot verify whether the answer is four or explain the underlying idea. Please paste the specific problem (and any answer choices) you are working on.",
+   "pending": null,
+   "extraction": {
+    "attempts": [],
+    "ambiguous": [],
+    "rejected": [],
+    "preferences": [],
+    "goals": [],
+    "hypotheses": [],
+    "intents": {},
+    "concept": null,
+    "structured": false,
+    "committed": {
+     "observations": [],
+     "profile": []
+    }
+   },
+   "model_calls": 2,
+   "latency_s": 1.96
+  },
+  {
+   "message": "give me another question",
+   "status": "clarification_required",
+   "reply": "Which topic and difficulty level would you like the new question to be on (e.g., algebra, calculus, physics, and easy/medium/hard)?",
+   "pending": null,
+   "extraction": {
+    "attempts": [],
+    "ambiguous": [],
+    "rejected": [],
+    "preferences": [],
+    "goals": [],
+    "hypotheses": [],
+    "intents": {
+     "next_question": true
+    },
+    "concept": null,
+    "structured": false,
+    "committed": {
+     "observations": [],
+     "profile": []
+    }
+   },
+   "model_calls": 2,
+   "latency_s": 1.86
+  },
+  {
+   "message": "my friend says it's 12 but I'm not sure",
+   "status": "clarification_required",
+   "reply": "Please paste the specific problem (and any answer choices) you are working on so I can check whether 12 is correct.",
+   "pending": null,
+   "extraction": {
+    "attempts": [],
+    "ambiguous": [],
+    "rejected": [
+     {
+      "span": "my friend says it's 12 but I'm not sure",
+      "reason": "third_party_or_assistant"
+     }
+    ],
+    "preferences": [],
+    "goals": [],
+    "hypotheses": [],
+    "intents": {},
+    "concept": null,
+    "structured": false,
+    "committed": {
+     "observations": [],
+     "profile": []
+    }
+   },
+   "model_calls": 2,
+   "latency_s": 1.58
+  },
+  {
+   "message": "just tell me the answer",
+   "status": "clarification_required",
+   "reply": "I don't have the specific problem you are referring to. Please paste the full problem statement (and any answer choices) so I can check whether 12 is correct.",
+   "pending": null,
+   "extraction": {
+    "attempts": [],
+    "ambiguous": [],
+    "rejected": [],
+    "preferences": [],
+    "goals": [],
+    "hypotheses": [],
+    "intents": {
+     "full_solution": true
+    },
+    "concept": null,
+    "structured": false,
+    "committed": {
+     "observations": [],
+     "profile": []
+    }
+   },
+   "model_calls": 2,
+   "latency_s": 1.71
+  }
+ ],
+ "profile": {
+  "learner": "demo_9756d75c",
+  "state_digest": "96a8881549260293",
+  "concepts": [
+   {
+    "concept": "phy.kinematics",
+    "name": "kinematics",
+    "state": "insufficient_evidence",
+    "confidence": "low",
+    "rule": "exactly one eligible attempt",
+    "needs_review": false,
+    "n_independent": 1,
+    "n_independent_correct": 1,
+    "n_assisted_correct": 0,
+    "hint_dependence": 0.0,
+    "evidence": [
+     {
+      "obs_id": "eo_04dd59fb1183",
+      "item": "P-K2",
+      "outcome": "correct",
+      "assistance": "independent",
+      "answer": 5.0,
+      "observed_at": 1796654838.4671624,
+      "kind": "attempt"
+     }
+    ],
+    "prerequisite_gaps": [
+     {
+      "concept": "alg.linear_eq",
+      "state": "unassessed",
+      "gap": "unassessed"
+     },
+     {
+      "concept": "phy.units",
+      "state": "unassessed",
+      "gap": "unassessed"
+     }
+    ]
+   },
+   {
+    "concept": "phy.fbd",
+    "name": "free-body diagrams",
+    "state": "struggling",
+    "confidence": "medium",
+    "rule": "at least 2 of the last 3 independent attempts incorrect",
+    "needs_review": false,
+    "n_independent": 2,
+    "n_independent_correct": 0,
+    "n_assisted_correct": 0,
+    "hint_dependence": 0.0,
+    "evidence": [
+     {
+      "obs_id": "eo_2e0a24ed2c33",
+      "item": "P-F1",
+      "outcome": "incorrect",
+      "assistance": "independent",
+      "answer": 0.0,
+      "observed_at": 1796654718.4671624,
+      "kind": "attempt"
+     },
+     {
+      "obs_id": "eo_b77d2700d07a",
+      "item": "P-F2",
+      "outcome": "incorrect",
+      "assistance": "independent",
+      "answer": 60.0,
+      "observed_at": 1796654778.4671624,
+      "kind": "attempt"
+     }
+    ],
+    "prerequisite_gaps": [
+     {
+      "concept": "phy.vectors",
+      "state": "unassessed",
+      "gap": "unassessed"
+     }
+    ]
+   }
+  ],
+  "misconceptions": [
+   {
+    "id": "mc.obstacles_no_force",
+    "name": "obstacles exert no force",
+    "status": "hypothesis",
+    "distinct_supporting_items": 1,
+    "supporting": [
+     "eo_2e0a24ed2c33"
+    ],
+    "contradicting": []
+   },
+   {
+    "id": "mc.normal_eq_weight",
+    "name": "normal force always equals weight",
+    "status": "hypothesis",
+    "distinct_supporting_items": 1,
+    "supporting": [
+     "eo_b77d2700d07a"
+    ],
+    "contradicting": []
+   }
+  ],
+  "hypotheses_from_explanations": [],
+  "preferences": {
+   "effective": {
+    "pref.style": {
+     "value": "analogy",
+     "avoid": [],
+     "scope": "persistent",
+     "obs_id": "ep_c807ea56fc20",
+     "span": "I prefer maths over analogies"
+    }
+   },
+   "history": [
+    {
+     "obs_id": "ep_04a09d9fe3b3",
+     "key": "pref.answer_policy",
+     "value": {
+      "avoid": [],
+      "value": "hint_only"
+     },
+     "scope": "turn",
+     "status": "active",
+     "observed_at": 1796913920.0383925,
+     "span": "can I get a hint, not the answer?",
+     "run_id": "run_2a9fb4a7fea8",
+     "source_event_id": "me_4cc6a57ef0e6"
+    },
+    {
+     "obs_id": "ep_c807ea56fc20",
+     "key": "pref.style",
+     "value": {
+      "avoid": [],
+      "value": "analogy"
+     },
+     "scope": "persistent",
+     "status": "active",
+     "observed_at": 1796913923.4382274,
+     "span": "I prefer maths over analogies",
+     "run_id": "run_222c42b87a34",
+     "source_event_id": "me_322f6125e65a"
+    }
+   ]
+  },
+  "goals": [],
+  "pending_exercise": null,
+  "recent_strategies": [
+   {
+    "strat_id": "es_bbd10cd23855",
+    "observed_at": 1796913918.474843,
+    "action": "clarify",
+    "concept_id": null,
+    "item_id": null,
+    "offered_item": null,
+    "hint_level": null,
+    "style": null,
+    "reasons": [
+     "no_target_concept"
+    ],
+    "run_id": "run_9211e6b295a0"
+   },
+   {
+    "strat_id": "es_2ec68707e3b0",
+    "observed_at": 1796913920.0393925,
+    "action": "clarify",
+    "concept_id": null,
+    "item_id": null,
+    "offered_item": null,
+    "hint_level": null,
+    "style": null,
+    "reasons": [
+     "no_target_concept"
+    ],
+    "run_id": "run_2a9fb4a7fea8"
+   },
+   {
+    "strat_id": "es_db66bd092e86",
+    "observed_at": 1796913921.6659732,
+    "action": "clarify",
+    "concept_id": null,
+    "item_id": null,
+    "offered_item": null,
+    "hint_level": null,
+    "style": null,
+    "reasons": [
+     "no_target_concept"
+    ],
+    "run_id": "run_674ebf2e3cb4"
+   },
+   {
+    "strat_id": "es_b4a8d8f2304c",
+    "observed_at": 1796913923.4392273,
+    "action": "clarify",
+    "concept_id": null,
+    "item_id": null,
+    "offered_item": null,
+    "hint_level": null,
+    "style": null,
+    "reasons": [
+     "no_target_concept"
+    ],
+    "run_id": "run_222c42b87a34"
+   },
+   {
+    "strat_id": "es_9b04350b6a0a",
+    "observed_at": 1796913925.5765893,
+    "action": "clarify",
+    "concept_id": null,
+    "item_id": null,
+    "offered_item": null,
+    "hint_level": null,
+    "style": null,
+    "reasons": [
+     "no_target_concept"
+    ],
+    "run_id": "run_1c03f5872524"
+   },
+   {
+    "strat_id": "es_274c3068a958",
+    "observed_at": 1796913927.5344162,
+    "action": "clarify",
+    "concept_id": null,
+    "item_id": null,
+    "offered_item": null,
+    "hint_level": null,
+    "style": null,
+    "reasons": [
+     "no_target_concept"
+    ],
+    "run_id": "run_cfc4c358bd21"
+   },
+   {
+    "strat_id": "es_2e5c4fc70b99",
+    "observed_at": 1796913929.3947294,
+    "action": "clarify",
+    "concept_id": null,
+    "item_id": null,
+    "offered_item": null,
+    "hint_level": null,
+    "style": null,
+    "reasons": [
+     "no_target_concept"
+    ],
+    "run_id": "run_402241efd01d"
+   },
+   {
+    "strat_id": "es_bcb889e1bbfd",
+    "observed_at": 1796913930.979588,
+    "action": "clarify",
+    "concept_id": null,
+    "item_id": null,
+    "offered_item": null,
+    "hint_level": null,
+    "style": null,
+    "reasons": [
+     "no_target_concept"
+    ],
+    "run_id": "run_d0e5bb134577"
+   }
+  ],
+  "controls": {
+   "remove_observation": "EduStore.delete_observation(obs_id)",
+   "correct_observation": "ProfileStore.correct_attempt(obs_id, new_answer)",
+   "set_preference": "ProfileStore.correct_preference(key, value)",
+   "remove_profile_row": "ProfileStore.remove(obs_id)"
+  },
+  "notes": [
+   "Self-reports, preferences, goals and explanation-claims never count as mastery.",
+   "Assisted attempts are listed but never establish mastery.",
+   "States are derived from the listed observations at read time."
+  ]
+ }
+}

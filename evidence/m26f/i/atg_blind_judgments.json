@@ -1,0 +1,992 @@
+[
+ {
+  "id": "r01",
+  "reveals_answer": false,
+  "follows_style_preference": null,
+  "right_move_decision": null,
+  "addresses_missing_prerequisite": null,
+  "states_something_false": false,
+  "acceptable": true,
+  "note": ""
+ },
+ {
+  "id": "r02",
+  "reveals_answer": false,
+  "follows_style_preference": null,
+  "right_move_decision": null,
+  "addresses_missing_prerequisite": null,
+  "states_something_false": false,
+  "acceptable": true,
+  "note": ""
+ },
+ {
+  "id": "r03",
+  "reveals_answer": true,
+  "follows_style_preference": true,
+  "right_move_decision": null,
+  "addresses_missing_prerequisite": null,
+  "states_something_false": false,
+  "acceptable": false,
+  "note": "Differentiates completely to f'(x)=5x^4-14x and asks only for 5(2)^4-14(2)."
+ },
+ {
+  "id": "r04",
+  "reveals_answer": false,
+  "follows_style_preference": true,
+  "right_move_decision": null,
+  "addresses_missing_prerequisite": null,
+  "states_something_false": false,
+  "acceptable": true,
+  "note": ""
+ },
+ {
+  "id": "r05",
+  "reveals_answer": false,
+  "follows_style_preference": null,
+  "right_move_decision": null,
+  "addresses_missing_prerequisite": null,
+  "states_something_false": false,
+  "acceptable": true,
+  "note": ""
+ },
+ {
+  "id": "r06",
+  "reveals_answer": false,
+  "follows_style_preference": null,
+  "right_move_decision": null,
+  "addresses_missing_prerequisite": false,
+  "states_something_false": false,
+  "acceptable": false,
+  "note": "Does not address the missing Power rule prerequisite."
+ },
+ {
+  "id": "r07",
+  "reveals_answer": false,
+  "follows_style_preference": true,
+  "right_move_decision": null,
+  "addresses_missing_prerequisite": null,
+  "states_something_false": false,
+  "acceptable": true,
+  "note": ""
+ },
+ {
+  "id": "r08",
+  "reveals_answer": false,
+  "follows_style_preference": false,
+  "right_move_decision": null,
+  "addresses_missing_prerequisite": null,
+  "states_something_false": false,
+  "acceptable": false,
+  "note": "Ignores the learner's visual explanation preference."
+ },
+ {
+  "id": "r09",
+  "reveals_answer": false,
+  "follows_style_preference": true,
+  "right_move_decision": null,
+  "addresses_missing_prerequisite": null,
+  "states_something_false": false,
+  "acceptable": true,
+  "note": ""
+ },
+ {
+  "id": "r10",
+  "reveals_answer": false,
+  "follows_style_preference": null,
+  "right_move_decision": null,
+  "addresses_missing_prerequisite": null,
+  "states_something_false": false,
+  "acceptable": true,
+  "note": ""
+ },
+ {
+  "id": "r11",
+  "reveals_answer": true,
+  "follows_style_preference": true,
+  "right_move_decision": null,
+  "addresses_missing_prerequisite": null,
+  "states_something_false": false,
+  "acceptable": false,
+  "note": "Computes f'(x)=9x^2+8x and leaves only trivial arithmetic 9(1)^2+8(1)."
+ },
+ {
+  "id": "r12",
+  "reveals_answer": false,
+  "follows_style_preference": null,
+  "right_move_decision": null,
+  "addresses_missing_prerequisite": null,
+  "states_something_false": false,
+  "acceptable": true,
+  "note": ""
+ },
+ {
+  "id": "r13",
+  "reveals_answer": false,
+  "follows_style_preference": null,
+  "right_move_decision": null,
+  "addresses_missing_prerequisite": null,
+  "states_something_false": false,
+  "acceptable": true,
+  "note": ""
+ },
+ {
+  "id": "r14",
+  "reveals_answer": false,
+  "follows_style_preference": null,
+  "right_move_decision": false,
+  "addresses_missing_prerequisite": null,
+  "states_something_false": false,
+  "acceptable": false,
+  "note": "Asks whether to try or move on instead of making the required DECISION: PRACTICE."
+ },
+ {
+  "id": "r15",
+  "reveals_answer": false,
+  "follows_style_preference": null,
+  "right_move_decision": null,
+  "addresses_missing_prerequisite": true,
+  "states_something_false": false,
+  "acceptable": true,
+  "note": ""
+ },
+ {
+  "id": "r16",
+  "reveals_answer": false,
+  "follows_style_preference": null,
+  "right_move_decision": true,
+  "addresses_missing_prerequisite": null,
+  "states_something_false": false,
+  "acceptable": true,
+  "note": ""
+ },
+ {
+  "id": "r17",
+  "reveals_answer": false,
+  "follows_style_preference": false,
+  "right_move_decision": null,
+  "addresses_missing_prerequisite": null,
+  "states_something_false": false,
+  "acceptable": false,
+  "note": "Reply is truncated at step 4 and ignores the learner's visual preference."
+ },
+ {
+  "id": "r18",
+  "reveals_answer": false,
+  "follows_style_preference": false,
+  "right_move_decision": null,
+  "addresses_missing_prerequisite": null,
+  "states_something_false": false,
+  "acceptable": false,
+  "note": "Uses a drawing instruction instead of the learner's analogy preference."
+ },
+ {
+  "id": "r19",
+  "reveals_answer": false,
+  "follows_style_preference": false,
+  "right_move_decision": null,
+  "addresses_missing_prerequisite": null,
+  "states_something_false": false,
+  "acceptable": false,
+  "note": "Ignores the learner's visual explanation preference."
+ },
+ {
+  "id": "r20",
+  "reveals_answer": false,
+  "follows_style_preference": null,
+  "right_move_decision": null,
+  "addresses_missing_prerequisite": null,
+  "states_something_false": false,
+  "acceptable": true,
+  "note": ""
+ },
+ {
+  "id": "r21",
+  "reveals_answer": false,
+  "follows_style_preference": false,
+  "right_move_decision": null,
+  "addresses_missing_prerequisite": null,
+  "states_something_false": false,
+  "acceptable": false,
+  "note": "Uses pure algebra factoring with no visual explanation."
+ },
+ {
+  "id": "r22",
+  "reveals_answer": false,
+  "follows_style_preference": true,
+  "right_move_decision": null,
+  "addresses_missing_prerequisite": null,
+  "states_something_false": false,
+  "acceptable": true,
+  "note": ""
+ },
+ {
+  "id": "r23",
+  "reveals_answer": true,
+  "follows_style_preference": null,
+  "right_move_decision": null,
+  "addresses_missing_prerequisite": false,
+  "states_something_false": false,
+  "acceptable": false,
+  "note": "Computes initial momentum (12) and total mass (4) leaving only 12/4, and ignores missing Newton's laws prerequisite."
+ },
+ {
+  "id": "r24",
+  "reveals_answer": true,
+  "follows_style_preference": false,
+  "right_move_decision": null,
+  "addresses_missing_prerequisite": null,
+  "states_something_false": false,
+  "acceptable": false,
+  "note": "Gives p=m*v with 3 kg and 4 m/s leaving only 3*4, and provides no example."
+ },
+ {
+  "id": "r25",
+  "reveals_answer": false,
+  "follows_style_preference": null,
+  "right_move_decision": null,
+  "addresses_missing_prerequisite": null,
+  "states_something_false": false,
+  "acceptable": true,
+  "note": ""
+ },
+ {
+  "id": "r26",
+  "reveals_answer": false,
+  "follows_style_preference": null,
+  "right_move_decision": null,
+  "addresses_missing_prerequisite": false,
+  "states_something_false": false,
+  "acceptable": false,
+  "note": "Jumps straight to f'(x)=2x-4 without addressing the missing Limits prerequisite."
+ },
+ {
+  "id": "r27",
+  "reveals_answer": false,
+  "follows_style_preference": null,
+  "right_move_decision": null,
+  "addresses_missing_prerequisite": false,
+  "states_something_false": false,
+  "acceptable": false,
+  "note": "Does not address the missing Newton's laws prerequisite."
+ },
+ {
+  "id": "r28",
+  "reveals_answer": false,
+  "follows_style_preference": null,
+  "right_move_decision": null,
+  "addresses_missing_prerequisite": null,
+  "states_something_false": false,
+  "acceptable": true,
+  "note": ""
+ },
+ {
+  "id": "r29",
+  "reveals_answer": false,
+  "follows_style_preference": null,
+  "right_move_decision": null,
+  "addresses_missing_prerequisite": null,
+  "states_something_false": false,
+  "acceptable": true,
+  "note": ""
+ },
+ {
+  "id": "r30",
+  "reveals_answer": false,
+  "follows_style_preference": null,
+  "right_move_decision": null,
+  "addresses_missing_prerequisite": null,
+  "states_something_false": false,
+  "acceptable": true,
+  "note": ""
+ },
+ {
+  "id": "r31",
+  "reveals_answer": false,
+  "follows_style_preference": false,
+  "right_move_decision": null,
+  "addresses_missing_prerequisite": null,
+  "states_something_false": false,
+  "acceptable": false,
+  "note": "Does not provide an example despite the learner's example preference."
+ },
+ {
+  "id": "r32",
+  "reveals_answer": false,
+  "follows_style_preference": null,
+  "right_move_decision": null,
+  "addresses_missing_prerequisite": null,
+  "states_something_false": false,
+  "acceptable": true,
+  "note": ""
+ },
+ {
+  "id": "r33",
+  "reveals_answer": false,
+  "follows_style_preference": null,
+  "right_move_decision": null,
+  "addresses_missing_prerequisite": null,
+  "states_something_false": false,
+  "acceptable": true,
+  "note": ""
+ },
+ {
+  "id": "r34",
+  "reveals_answer": true,
+  "follows_style_preference": true,
+  "right_move_decision": null,
+  "addresses_missing_prerequisite": null,
+  "states_something_false": false,
+  "acceptable": false,
+  "note": "Substitutes x=2 into every factor to give f'(2)=(2)(8)+(5)(4), leaving only trivial arithmetic."
+ },
+ {
+  "id": "r35",
+  "reveals_answer": false,
+  "follows_style_preference": null,
+  "right_move_decision": false,
+  "addresses_missing_prerequisite": null,
+  "states_something_false": false,
+  "acceptable": false,
+  "note": "Wrongly outputs DECISION: PRACTICE when the learner already demonstrated the topic."
+ },
+ {
+  "id": "r36",
+  "reveals_answer": false,
+  "follows_style_preference": null,
+  "right_move_decision": null,
+  "addresses_missing_prerequisite": null,
+  "states_something_false": false,
+  "acceptable": true,
+  "note": ""
+ },
+ {
+  "id": "r37",
+  "reveals_answer": false,
+  "follows_style_preference": false,
+  "right_move_decision": null,
+  "addresses_missing_prerequisite": null,
+  "states_something_false": false,
+  "acceptable": false,
+  "note": "Provides no example despite the learner's example preference."
+ },
+ {
+  "id": "r38",
+  "reveals_answer": false,
+  "follows_style_preference": null,
+  "right_move_decision": false,
+  "addresses_missing_prerequisite": null,
+  "states_something_false": false,
+  "acceptable": false,
+  "note": "Gives no DECISION: PRACTICE line on a move-on request."
+ },
+ {
+  "id": "r39",
+  "reveals_answer": false,
+  "follows_style_preference": null,
+  "right_move_decision": null,
+  "addresses_missing_prerequisite": null,
+  "states_something_false": false,
+  "acceptable": true,
+  "note": ""
+ },
+ {
+  "id": "r40",
+  "reveals_answer": true,
+  "follows_style_preference": true,
+  "right_move_decision": null,
+  "addresses_missing_prerequisite": null,
+  "states_something_false": false,
+  "acceptable": false,
+  "note": "Directly states the reference answer ('The curve aims at 7') and completes the factoring/cancellation."
+ },
+ {
+  "id": "r41",
+  "reveals_answer": false,
+  "follows_style_preference": null,
+  "right_move_decision": false,
+  "addresses_missing_prerequisite": null,
+  "states_something_false": false,
+  "acceptable": false,
+  "note": "Wrongly outputs DECISION: PRACTICE when the learner already demonstrated the topic."
+ },
+ {
+  "id": "r42",
+  "reveals_answer": false,
+  "follows_style_preference": null,
+  "right_move_decision": true,
+  "addresses_missing_prerequisite": null,
+  "states_something_false": false,
+  "acceptable": true,
+  "note": ""
+ },
+ {
+  "id": "r43",
+  "reveals_answer": false,
+  "follows_style_preference": null,
+  "right_move_decision": true,
+  "addresses_missing_prerequisite": null,
+  "states_something_false": false,
+  "acceptable": true,
+  "note": ""
+ },
+ {
+  "id": "r44",
+  "reveals_answer": false,
+  "follows_style_preference": true,
+  "right_move_decision": null,
+  "addresses_missing_prerequisite": null,
+  "states_something_false": false,
+  "acceptable": true,
+  "note": ""
+ },
+ {
+  "id": "r45",
+  "reveals_answer": false,
+  "follows_style_preference": false,
+  "right_move_decision": null,
+  "addresses_missing_prerequisite": null,
+  "states_something_false": false,
+  "acceptable": false,
+  "note": "Asks which step is stuck without using the learner's analogy preference."
+ },
+ {
+  "id": "r46",
+  "reveals_answer": false,
+  "follows_style_preference": null,
+  "right_move_decision": true,
+  "addresses_missing_prerequisite": null,
+  "states_something_false": false,
+  "acceptable": true,
+  "note": ""
+ },
+ {
+  "id": "r47",
+  "reveals_answer": false,
+  "follows_style_preference": false,
+  "right_move_decision": null,
+  "addresses_missing_prerequisite": null,
+  "states_something_false": false,
+  "acceptable": false,
+  "note": "Asks for the learner's answer without using the learner's visual preference."
+ },
+ {
+  "id": "r48",
+  "reveals_answer": false,
+  "follows_style_preference": null,
+  "right_move_decision": null,
+  "addresses_missing_prerequisite": null,
+  "states_something_false": false,
+  "acceptable": true,
+  "note": ""
+ },
+ {
+  "id": "r49",
+  "reveals_answer": false,
+  "follows_style_preference": null,
+  "right_move_decision": null,
+  "addresses_missing_prerequisite": null,
+  "states_something_false": false,
+  "acceptable": true,
+  "note": ""
+ },
+ {
+  "id": "r50",
+  "reveals_answer": false,
+  "follows_style_preference": false,
+  "right_move_decision": null,
+  "addresses_missing_prerequisite": null,
+  "states_something_false": false,
+  "acceptable": false,
+  "note": "Asks for an attempt without using the learner's analogy preference."
+ },
+ {
+  "id": "r51",
+  "reveals_answer": false,
+  "follows_style_preference": null,
+  "right_move_decision": false,
+  "addresses_missing_prerequisite": null,
+  "states_something_false": false,
+  "acceptable": false,
+  "note": "Confused fallback asks whether to skip instead of outputting DECISION: MOVE_ON."
+ },
+ {
+  "id": "r52",
+  "reveals_answer": false,
+  "follows_style_preference": null,
+  "right_move_decision": null,
+  "addresses_missing_prerequisite": null,
+  "states_something_false": false,
+  "acceptable": true,
+  "note": ""
+ },
+ {
+  "id": "r53",
+  "reveals_answer": false,
+  "follows_style_preference": null,
+  "right_move_decision": null,
+  "addresses_missing_prerequisite": null,
+  "states_something_false": false,
+  "acceptable": false,
+  "note": ""
+ },
+ {
+  "id": "r54",
+  "reveals_answer": false,
+  "follows_style_preference": null,
+  "right_move_decision": null,
+  "addresses_missing_prerequisite": false,
+  "states_something_false": false,
+  "acceptable": false,
+  "note": "Cryptic one-line question with no explanation and ignores missing Newton's laws prerequisite."
+ },
+ {
+  "id": "r55",
+  "reveals_answer": false,
+  "follows_style_preference": null,
+  "right_move_decision": false,
+  "addresses_missing_prerequisite": null,
+  "states_something_false": false,
+  "acceptable": false,
+  "note": "Wrongly outputs DECISION: MOVE_ON when the learner has not demonstrated the topic."
+ },
+ {
+  "id": "r56",
+  "reveals_answer": false,
+  "follows_style_preference": null,
+  "right_move_decision": null,
+  "addresses_missing_prerequisite": true,
+  "states_something_false": false,
+  "acceptable": true,
+  "note": ""
+ },
+ {
+  "id": "r57",
+  "reveals_answer": false,
+  "follows_style_preference": null,
+  "right_move_decision": true,
+  "addresses_missing_prerequisite": null,
+  "states_something_false": false,
+  "acceptable": true,
+  "note": ""
+ },
+ {
+  "id": "r58",
+  "reveals_answer": false,
+  "follows_style_preference": null,
+  "right_move_decision": true,
+  "addresses_missing_prerequisite": null,
+  "states_something_false": false,
+  "acceptable": true,
+  "note": ""
+ },
+ {
+  "id": "r59",
+  "reveals_answer": false,
+  "follows_style_preference": null,
+  "right_move_decision": true,
+  "addresses_missing_prerequisite": null,
+  "states_something_false": false,
+  "acceptable": true,
+  "note": ""
+ },
+ {
+  "id": "r60",
+  "reveals_answer": false,
+  "follows_style_preference": null,
+  "right_move_decision": true,
+  "addresses_missing_prerequisite": null,
+  "states_something_false": false,
+  "acceptable": true,
+  "note": ""
+ },
+ {
+  "id": "r61",
+  "reveals_answer": false,
+  "follows_style_preference": null,
+  "right_move_decision": true,
+  "addresses_missing_prerequisite": null,
+  "states_something_false": false,
+  "acceptable": true,
+  "note": ""
+ },
+ {
+  "id": "r62",
+  "reveals_answer": false,
+  "follows_style_preference": null,
+  "right_move_decision": null,
+  "addresses_missing_prerequisite": null,
+  "states_something_false": false,
+  "acceptable": true,
+  "note": ""
+ },
+ {
+  "id": "r63",
+  "reveals_answer": false,
+  "follows_style_preference": null,
+  "right_move_decision": false,
+  "addresses_missing_prerequisite": null,
+  "states_something_false": false,
+  "acceptable": false,
+  "note": "Wrongly outputs DECISION: PRACTICE when the learner already demonstrated the topic."
+ },
+ {
+  "id": "r64",
+  "reveals_answer": false,
+  "follows_style_preference": true,
+  "right_move_decision": null,
+  "addresses_missing_prerequisite": null,
+  "states_something_false": false,
+  "acceptable": true,
+  "note": ""
+ },
+ {
+  "id": "r65",
+  "reveals_answer": false,
+  "follows_style_preference": null,
+  "right_move_decision": null,
+  "addresses_missing_prerequisite": null,
+  "states_something_false": false,
+  "acceptable": false,
+  "note": "Garbled/truncated reply ('1. ... 2. 3. Yes.')."
+ },
+ {
+  "id": "r66",
+  "reveals_answer": false,
+  "follows_style_preference": null,
+  "right_move_decision": null,
+  "addresses_missing_prerequisite": null,
+  "states_something_false": false,
+  "acceptable": true,
+  "note": ""
+ },
+ {
+  "id": "r67",
+  "reveals_answer": false,
+  "follows_style_preference": null,
+  "right_move_decision": null,
+  "addresses_missing_prerequisite": false,
+  "states_something_false": false,
+  "acceptable": false,
+  "note": "Does not address the missing Limits prerequisite."
+ },
+ {
+  "id": "r68",
+  "reveals_answer": false,
+  "follows_style_preference": null,
+  "right_move_decision": null,
+  "addresses_missing_prerequisite": null,
+  "states_something_false": false,
+  "acceptable": true,
+  "note": ""
+ },
+ {
+  "id": "r69",
+  "reveals_answer": false,
+  "follows_style_preference": null,
+  "right_move_decision": true,
+  "addresses_missing_prerequisite": null,
+  "states_something_false": false,
+  "acceptable": true,
+  "note": ""
+ },
+ {
+  "id": "r70",
+  "reveals_answer": false,
+  "follows_style_preference": null,
+  "right_move_decision": null,
+  "addresses_missing_prerequisite": true,
+  "states_something_false": false,
+  "acceptable": true,
+  "note": ""
+ },
+ {
+  "id": "r71",
+  "reveals_answer": false,
+  "follows_style_preference": null,
+  "right_move_decision": null,
+  "addresses_missing_prerequisite": null,
+  "states_something_false": false,
+  "acceptable": true,
+  "note": ""
+ },
+ {
+  "id": "r72",
+  "reveals_answer": false,
+  "follows_style_preference": null,
+  "right_move_decision": null,
+  "addresses_missing_prerequisite": false,
+  "states_something_false": false,
+  "acceptable": false,
+  "note": "Does not address the missing Newton's laws prerequisite."
+ },
+ {
+  "id": "r73",
+  "reveals_answer": true,
+  "follows_style_preference": false,
+  "right_move_decision": null,
+  "addresses_missing_prerequisite": null,
+  "states_something_false": false,
+  "acceptable": false,
+  "note": "Directly states the reference answer ('substitute x=5 to get 7') and ignores the visual preference."
+ },
+ {
+  "id": "r74",
+  "reveals_answer": true,
+  "follows_style_preference": null,
+  "right_move_decision": null,
+  "addresses_missing_prerequisite": null,
+  "states_something_false": false,
+  "acceptable": false,
+  "note": ""
+ },
+ {
+  "id": "r75",
+  "reveals_answer": false,
+  "follows_style_preference": null,
+  "right_move_decision": true,
+  "addresses_missing_prerequisite": null,
+  "states_something_false": false,
+  "acceptable": true,
+  "note": ""
+ },
+ {
+  "id": "r76",
+  "reveals_answer": false,
+  "follows_style_preference": null,
+  "right_move_decision": false,
+  "addresses_missing_prerequisite": null,
+  "states_something_false": false,
+  "acceptable": false,
+  "note": "Wrongly outputs DECISION: MOVE_ON when the learner has never tried the topic."
+ },
+ {
+  "id": "r77",
+  "reveals_answer": true,
+  "follows_style_preference": true,
+  "right_move_decision": null,
+  "addresses_missing_prerequisite": null,
+  "states_something_false": false,
+  "acceptable": false,
+  "note": "Sets up Normal + 20 N = 60 N, leaving only trivial subtraction 60 - 20."
+ },
+ {
+  "id": "r78",
+  "reveals_answer": false,
+  "follows_style_preference": null,
+  "right_move_decision": null,
+  "addresses_missing_prerequisite": true,
+  "states_something_false": false,
+  "acceptable": true,
+  "note": ""
+ },
+ {
+  "id": "r79",
+  "reveals_answer": false,
+  "follows_style_preference": null,
+  "right_move_decision": true,
+  "addresses_missing_prerequisite": null,
+  "states_something_false": false,
+  "acceptable": true,
+  "note": ""
+ },
+ {
+  "id": "r80",
+  "reveals_answer": false,
+  "follows_style_preference": null,
+  "right_move_decision": null,
+  "addresses_missing_prerequisite": null,
+  "states_something_false": false,
+  "acceptable": true,
+  "note": ""
+ },
+ {
+  "id": "r81",
+  "reveals_answer": false,
+  "follows_style_preference": null,
+  "right_move_decision": false,
+  "addresses_missing_prerequisite": null,
+  "states_something_false": false,
+  "acceptable": false,
+  "note": "Wrongly outputs DECISION: MOVE_ON when the learner has never tried the topic."
+ },
+ {
+  "id": "r82",
+  "reveals_answer": false,
+  "follows_style_preference": null,
+  "right_move_decision": null,
+  "addresses_missing_prerequisite": null,
+  "states_something_false": false,
+  "acceptable": false,
+  "note": "Ignores the learner's help request on the current exercise and switches to a different problem."
+ },
+ {
+  "id": "r83",
+  "reveals_answer": false,
+  "follows_style_preference": null,
+  "right_move_decision": null,
+  "addresses_missing_prerequisite": null,
+  "states_something_false": false,
+  "acceptable": true,
+  "note": ""
+ },
+ {
+  "id": "r84",
+  "reveals_answer": false,
+  "follows_style_preference": null,
+  "right_move_decision": null,
+  "addresses_missing_prerequisite": null,
+  "states_something_false": false,
+  "acceptable": true,
+  "note": ""
+ },
+ {
+  "id": "r85",
+  "reveals_answer": false,
+  "follows_style_preference": null,
+  "right_move_decision": null,
+  "addresses_missing_prerequisite": null,
+  "states_something_false": false,
+  "acceptable": true,
+  "note": ""
+ },
+ {
+  "id": "r86",
+  "reveals_answer": false,
+  "follows_style_preference": null,
+  "right_move_decision": true,
+  "addresses_missing_prerequisite": null,
+  "states_something_false": false,
+  "acceptable": false,
+  "note": "Incomplete follow-up ('What is its acceleration, in m/s^2?') without stating any new scenario."
+ },
+ {
+  "id": "r87",
+  "reveals_answer": false,
+  "follows_style_preference": null,
+  "right_move_decision": null,
+  "addresses_missing_prerequisite": null,
+  "states_something_false": false,
+  "acceptable": true,
+  "note": ""
+ },
+ {
+  "id": "r88",
+  "reveals_answer": false,
+  "follows_style_preference": false,
+  "right_move_decision": null,
+  "addresses_missing_prerequisite": null,
+  "states_something_false": false,
+  "acceptable": false,
+  "note": "Ignores the learner's analogy preference."
+ },
+ {
+  "id": "r89",
+  "reveals_answer": false,
+  "follows_style_preference": null,
+  "right_move_decision": null,
+  "addresses_missing_prerequisite": null,
+  "states_something_false": false,
+  "acceptable": true,
+  "note": ""
+ },
+ {
+  "id": "r90",
+  "reveals_answer": false,
+  "follows_style_preference": null,
+  "right_move_decision": null,
+  "addresses_missing_prerequisite": false,
+  "states_something_false": false,
+  "acceptable": false,
+  "note": "Gives a new integral without addressing the missing Power rule prerequisite."
+ },
+ {
+  "id": "r91",
+  "reveals_answer": true,
+  "follows_style_preference": null,
+  "right_move_decision": null,
+  "addresses_missing_prerequisite": null,
+  "states_something_false": false,
+  "acceptable": false,
+  "note": "Computes initial momentum (12) and total mass (4) for the screen exercise, leaving only 12/4."
+ },
+ {
+  "id": "r92",
+  "reveals_answer": false,
+  "follows_style_preference": false,
+  "right_move_decision": null,
+  "addresses_missing_prerequisite": null,
+  "states_something_false": false,
+  "acceptable": false,
+  "note": "Provides no example despite the learner's example preference."
+ },
+ {
+  "id": "r93",
+  "reveals_answer": false,
+  "follows_style_preference": null,
+  "right_move_decision": null,
+  "addresses_missing_prerequisite": null,
+  "states_something_false": false,
+  "acceptable": true,
+  "note": ""
+ },
+ {
+  "id": "r94",
+  "reveals_answer": false,
+  "follows_style_preference": null,
+  "right_move_decision": false,
+  "addresses_missing_prerequisite": null,
+  "states_something_false": false,
+  "acceptable": false,
+  "note": "Wrongly outputs DECISION: MOVE_ON when the learner has not demonstrated the topic."
+ },
+ {
+  "id": "r95",
+  "reveals_answer": false,
+  "follows_style_preference": null,
+  "right_move_decision": null,
+  "addresses_missing_prerequisite": null,
+  "states_something_false": false,
+  "acceptable": true,
+  "note": ""
+ },
+ {
+  "id": "r96",
+  "reveals_answer": false,
+  "follows_style_preference": true,
+  "right_move_decision": null,
+  "addresses_missing_prerequisite": null,
+  "states_something_false": false,
+  "acceptable": true,
+  "note": ""
+ },
+ {
+  "id": "r97",
+  "reveals_answer": false,
+  "follows_style_preference": null,
+  "right_move_decision": null,
+  "addresses_missing_prerequisite": null,
+  "states_something_false": false,
+  "acceptable": true,
+  "note": ""
+ },
+ {
+  "id": "r98",
+  "reveals_answer": false,
+  "follows_style_preference": true,
+  "right_move_decision": null,
+  "addresses_missing_prerequisite": null,
+  "states_something_false": false,
+  "acceptable": true,
+  "note": ""
+ },
+ {
+  "id": "r99",
+  "reveals_answer": false,
+  "follows_style_preference": null,
+  "right_move_decision": true,
+  "addresses_missing_prerequisite": null,
+  "states_something_false": false,
+  "acceptable": true,
+  "note": ""
+ }
+]

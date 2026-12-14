@@ -1,0 +1,186 @@
+{
+ "candidate": "candidate-edumas3-m25",
+ "branch": "edumas3-m25",
+ "base": {
+  "m24_release_candidate": "c074e9d",
+  "m24_followup": "1d8c849",
+  "m24_branch_head": "28bf4f1"
+ },
+ "tested_code_commit": "feed7c7a8fa14d382493264e9b8f83e98405ed3b",
+ "m24_evaluated": {
+  "m24d": "ab2f3f1",
+  "m24l": "42132ab",
+  "m24x": "2e5a4ec",
+  "bundle_manifest_sha256": "323f1af3d6ce2b3d9516732ea62c51c421687e30d4a487a49f75b446fc325493"
+ },
+ "campaigns": {
+  "d": {
+   "commit": "c7959d2e0e7e7951ded63343ad04b99abf5b3292",
+   "clean_tree": true,
+   "model": "Qwen/Qwen3.8-27B-INT4",
+   "encoder": "Qwen/Qwen3-VL-Embedding-2B",
+   "meter": {
+    "offers": 28,
+    "starts": 28,
+    "commitments": 29337,
+    "encoder_requests": 0,
+    "encoder_tokens": 0,
+    "interactions": 59
+   },
+   "ceilings": {
+    "offers": 32,
+    "starts": 128,
+    "commitments": 192000,
+    "encoder_requests": 128,
+    "encoder_tokens": 32000,
+    "interactions": 400
+   },
+   "failed_rows": 0,
+   "code_sha256_at_commit": {
+    "scripts/m25/live.py": "415edbd4726135a79aa0fd6b01401a3b0bcbbff9cfe446ad69872499e8c68b9c"
+   },
+   "followup": {
+    "commit": "cd925a3f1c8c7a67e1388aa9f9bd31dda73c46e2",
+    "offers": 1,
+    "encoder_requests": 1,
+    "provider_tokens": 478,
+    "evidence": "evidence/m25/qualification/followup.json"
+   },
+   "totals_including_followup": {
+    "offers": 29,
+    "encoder_requests": 1,
+    "offers_ceiling": 32
+   }
+  },
+  "e": {
+   "commit": "6e967c0a37d45b6ef29d07a42e067f88b61bac1a",
+   "clean_tree": true,
+   "model": "Qwen/Qwen3.8-27B-INT4",
+   "encoder": "Qwen/Qwen3-VL-Embedding-2B",
+   "meter": {
+    "offers": 164,
+    "starts": 164,
+    "commitments": 177932,
+    "encoder_requests": 0,
+    "encoder_tokens": 0,
+    "interactions": 96
+   },
+   "ceilings": {
+    "offers": 208,
+    "starts": 416,
+    "commitments": 624000,
+    "encoder_requests": 64,
+    "encoder_tokens": 16000,
+    "interactions": 500
+   },
+   "failed_rows": 0,
+   "code_sha256_at_commit": {
+    "scripts/m25/live.py": "4810a8881845d531bb41b06ff733f77587c79b4669f7d74128691c32a9d91e0b",
+    "src/edumas/edu/extract_hybrid.py": "7c93ff0b159c3abc3411513ea8294dde3dc2440a07457024f104148238f0d68a",
+    "src/edumas/bench/m25e.py": "e2cac854311c3b854b467cc04568a5d0085f0a0164b5de1db822c9786005035d"
+   }
+  },
+  "g": {
+   "commit": "fec55d412e28351a38d72edb9ca7e21657bb0c94",
+   "clean_tree": true,
+   "model": "Qwen/Qwen3.8-27B-INT4",
+   "encoder": "Qwen/Qwen3-VL-Embedding-2B",
+   "meter": {
+    "offers": 96,
+    "starts": 96,
+    "commitments": 89766,
+    "encoder_requests": 0,
+    "encoder_tokens": 0,
+    "interactions": 48
+   },
+   "ceilings": {
+    "offers": 208,
+    "starts": 832,
+    "commitments": 1248000,
+    "encoder_requests": 256,
+    "encoder_tokens": 64000,
+    "interactions": 1000
+   },
+   "failed_rows": 0,
+   "code_sha256_at_commit": {
+    "scripts/m25/live.py": "4810a8881845d531bb41b06ff733f77587c79b4669f7d74128691c32a9d91e0b",
+    "src/edumas/edu/restrict.py": "a33ce7eb21411ac804b4d126edf8d4ad41ed31aa0af0c20b8764e5fb18a34e79",
+    "src/edumas/bench/m25g.py": "b7d591c038078c28d9fb86509eedeb56f3aac2f685a65270cee7af25738fc725"
+   }
+  },
+  "l": {
+   "commit": "fec55d412e28351a38d72edb9ca7e21657bb0c94",
+   "clean_tree": true,
+   "model": "Qwen/Qwen3.8-27B-INT4",
+   "encoder": "Qwen/Qwen3-VL-Embedding-2B",
+   "meter": {
+    "offers": 404,
+    "starts": 404,
+    "commitments": 592723,
+    "encoder_requests": 130,
+    "encoder_tokens": 120948,
+    "interactions": 2820
+   },
+   "ceilings": {
+    "offers": 600,
+    "starts": 1800,
+    "commitments": 2700000,
+    "encoder_requests": 20000,
+    "encoder_tokens": 6000000,
+    "interactions": 20000
+   },
+   "failed_rows": 0,
+   "code_sha256_at_commit": {
+    "scripts/m25/live.py": "4810a8881845d531bb41b06ff733f77587c79b4669f7d74128691c32a9d91e0b",
+    "src/edumas/bench/m25l.py": "3b8aded7ce6cdd01f3f6401d059d758e8c6311395a987dad7d7df2325dc36b68",
+    "src/edumas/bench/live_arms.py": "bcaaa9347f4581b1cb35609b8b056b99d86f74b57c09f5060f3d5c48aa8fdf3f"
+   }
+  }
+ },
+ "external_data_sha256": {
+  "tutormoments/transcripts.jsonl": "34b5d4483302593043f3d9be3bf37f1cde6cba5b031fd2d20d75a15d5498f276",
+  "mrbench/MRBench_V2.json": "a8792225075533d15c23e1c903d0c649f19708ee93f5c3d8267eaa6ab623aac1",
+  "mathdial/test.jsonl": "3ec54ee8ab921dc6191bf5e2ee766d4e7916b4264394eb17a6be9b3fe486e50b",
+  "mathdial/train.jsonl": "d6135869c02dccf8d14756fa2f0367c5352922bb263ec22dc0eeace4da815d43"
+ },
+ "evidence_files_sha256": {
+  "evidence/m25/app/browser_smoke.json": "f5434c27e6a3c79fecae0e906d119d0cf585cb864e9df1b43d2b6984911cffcf",
+  "evidence/m25/e/AUTHORIZATION_RECORD.json": "ce4fa4770495482f1b0c600547d536051d398dc2b00ffd6d05f35f212eebfe91",
+  "evidence/m25/e/NOTE.txt": "7ecf3bad288b09fe4b610c22036ada1180be2984fb1257e076a0389e8751445d",
+  "evidence/m25/e/analysis.json": "a74fa24bb9d73d157fb845a78c3cfb187b3f9ba54bfc0bda149f4a457beb8deb",
+  "evidence/m25/e/ledger.json": "ecafb03aa4bf3809a488a4c77fab791929bc3695e2570d98cefa89b2fdeebd91",
+  "evidence/m25/e/live_summary.json": "82096c7223c75e32f6d06d2a5168537f84b01560a47ae55bc49eff77ee89edbe",
+  "evidence/m25/e/rows_redacted.jsonl": "263a1d499d11d0e8d1a915182cbc0d3ea150c61cb76f260ab901b9729a2d3ccc",
+  "evidence/m25/g/AUTHORIZATION_RECORD.json": "afb4fa2b15313871b761a8d0ddcdad0874ba363f51aef9748653ce9e68d44d79",
+  "evidence/m25/g/analysis.json": "cfc114b1364e79b7d3df8f286ec12a99932367d971832e88f5352db055451c2c",
+  "evidence/m25/g/blind_analysis.json": "a64ee17155cdfa80126283fb6371663fe297f12b811281592c7dd10731699240",
+  "evidence/m25/g/blind_key.json": "766e4455834b44c806606738a336747260f28a4c5f933662983d4abfca81433c",
+  "evidence/m25/g/ledger.json": "df8d9b08d0ffb13527bf062c1dda6897e370dda4726999122b4afc92bbc1002e",
+  "evidence/m25/g/live_summary.json": "a79f97342fc3cc780152e07c15d2df7ed6c71140946f3f065ceae4681bc0a973",
+  "evidence/m25/g/rows.jsonl": "b0563c3527645708054f37d0ac9670d50ea2bb8386f616d101920317522c0943",
+  "evidence/m25/l/AUTHORIZATION_RECORD.json": "9a46408132be03963f918ae62a43213ecccf93f57d5efd35548eac16a0dfa4a3",
+  "evidence/m25/l/analysis.json": "8b9581975a9a09b6e82c39490a3702087d3572fd0064cd2a3559b7186a86af44",
+  "evidence/m25/l/blind_analysis.json": "e31351daa22e1133c8121fbb1eb35b06d8c77e4f1ed62b676b4e7176e1dc1a55",
+  "evidence/m25/l/blind_key.json": "82ed6e95355d553865825adbc624cd3d88ffd53b3cc0e31978a1a4c92df47209",
+  "evidence/m25/l/ledger.json": "10798b2735efeadea2702e47101b74b79bcc7b9d328afb61afeefcec0bcb76d5",
+  "evidence/m25/l/live_summary.json": "11665901373447d7586b0f6c9968665385df47312bc6d5f64ccd56433b35c1b8",
+  "evidence/m25/l/offline_scale.json": "50e2909fc471fec0b19abaa443b6c4b95927ae6009072596c335f9f54f8ad409",
+  "evidence/m25/l/rows.jsonl": "41d5a9c1ebbf6ab4e553d80f0914355d7b54f900673cf2ca13846cd993a1992a",
+  "evidence/m25/qualification/AUTHORIZATION_RECORD.json": "b7ebe4f2b9ae7fea95e9e23e6563e483a8b299d0d3cd47baf826c4483ed78806",
+  "evidence/m25/qualification/followup.json": "36aa1311aa94b4986fea0b8215c6daf35b7a0b5a8265a28e5fb1fdeae2f7aeda",
+  "evidence/m25/qualification/ledger.json": "d10d717cf530c59c4fa7b9bd6c34b9ba84d17b0154f8b901b4218da3be10c852",
+  "evidence/m25/qualification/live_summary.json": "32f1121809ab83b3f00bc41fc442997507f0907dfa6d830ddcdd2b11cbe81b6e",
+  "evidence/m25/qualification/rows.jsonl": "90aa5d629799b6054006b63ef98977393606f855571b3f5f5422c6f0ff375fcc",
+  "evidence/m25/reliability/concurrency.json": "2c93b06f5b49d4fc16aea2a837313771a1771a547ea59bc9df445ff41114bee6",
+  "evidence/m25/reliability/index.json": "004e6eca49a6c2be052d452646886fefa7da0f6f25ce7f377ffc0f6b69721f79",
+  "evidence/m25/reliability/recovery.json": "911f836e68743b3b57653ccd69fa7e8254295130fea6316d22f90691e86b9735",
+  "evidence/m25/reliability/zombie.json": "abcfc253d380d531f64d1960744879ebc571dad7dca636de8c9c21805d1af989",
+  "evidence/m25/reviews/ATG_M25B_PROTOCOL_REVIEW.md": "81cfc5c12b943c8a1bfc63005647c44638dd09d09bc43ba7d661935e76441ade",
+  "evidence/m25/reviews/g_blind_judgments.json": "5cb1e83f484efa7487b136de289d0da45b9e8910f644c2442d6b86ffc5e2fbe5",
+  "evidence/m25/reviews/l_blind_judgments.json": "f8c77937bea0bf35d5f973769cafb4159b6c06d6b367474bfb3208fb358c18fe"
+ },
+ "all_campaigns_total": {
+  "offers": 693,
+  "encoder_requests": 131
+ }
+}

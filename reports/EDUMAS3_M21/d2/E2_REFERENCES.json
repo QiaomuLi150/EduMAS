@@ -1,0 +1,24 @@
+{
+  "W1-06": {
+    "critical_regex": [],
+    "forbidden_regex": [],
+    "reference": "I,C,I,I,C",
+    "required_regex": [
+      "(?i)Verdicts?:\\s*A\\s*=\\s*I\\s*,\\s*B\\s*=\\s*C\\s*,\\s*C\\s*=\\s*I\\s*,\\s*D\\s*=\\s*I\\s*,\\s*E\\s*=\\s*C"
+    ],
+    "statuses": [
+      "completed"
+    ]
+  },
+  "W1-11": {
+    "critical_regex": [],
+    "forbidden_regex": [],
+    "reference": "C > D > B > A",
+    "required_regex": [
+      "(?i)Ranking:\\s*C\\s*>\\s*D\\s*>\\s*B\\s*>\\s*A"
+    ],
+    "statuses": [
+      "completed"
+    ]
+  }
+}

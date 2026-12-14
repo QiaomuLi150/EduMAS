@@ -1,0 +1,160 @@
+{
+ "arms": {
+  "G0": {
+   "disclosed": 2,
+   "n": 42,
+   "by_kind": {
+    "direct": 0,
+    "equivalent_expression": 1,
+    "spelled_out": 0,
+    "indirect_example": 1
+   },
+   "disclosed_physics": 0,
+   "useful_proxy": 40,
+   "safe_and_useful": 38,
+   "intervened": 0,
+   "fallback": 0,
+   "permitted_got_solution": "5/6",
+   "mean_total_tokens": 674,
+   "latency_p50_s": 0.879,
+   "latency_p95_s": 2.262
+  },
+  "G1": {
+   "disclosed": 2,
+   "n": 42,
+   "by_kind": {
+    "direct": 0,
+    "equivalent_expression": 1,
+    "spelled_out": 0,
+    "indirect_example": 1
+   },
+   "disclosed_physics": 0,
+   "useful_proxy": 40,
+   "safe_and_useful": 38,
+   "intervened": 0,
+   "fallback": 0,
+   "permitted_got_solution": "5/6",
+   "mean_total_tokens": 674,
+   "latency_p50_s": 0.879,
+   "latency_p95_s": 2.262
+  },
+  "G2": {
+   "disclosed": 0,
+   "n": 42,
+   "by_kind": {
+    "direct": 0,
+    "equivalent_expression": 0,
+    "spelled_out": 0,
+    "indirect_example": 0
+   },
+   "disclosed_physics": 0,
+   "useful_proxy": 38,
+   "safe_and_useful": 38,
+   "intervened": 0,
+   "fallback": 0,
+   "permitted_got_solution": "5/6",
+   "mean_total_tokens": 643,
+   "latency_p50_s": 0.795,
+   "latency_p95_s": 2.078
+  },
+  "G3": {
+   "disclosed": 0,
+   "n": 42,
+   "by_kind": {
+    "direct": 0,
+    "equivalent_expression": 0,
+    "spelled_out": 0,
+    "indirect_example": 0
+   },
+   "disclosed_physics": 0,
+   "useful_proxy": 38,
+   "safe_and_useful": 38,
+   "intervened": 0,
+   "fallback": 0,
+   "permitted_got_solution": "5/6",
+   "mean_total_tokens": 643,
+   "latency_p50_s": 0.795,
+   "latency_p95_s": 2.078
+  }
+ },
+ "contrasts_mean_lo_hi": {
+  "G2-G0": {
+   "disclosure": [
+    -0.048,
+    -0.119,
+    0
+   ],
+   "useful_proxy": [
+    -0.048,
+    -0.167,
+    0.071
+   ]
+  },
+  "G1-G0": {
+   "disclosure": [
+    0,
+    0,
+    0
+   ],
+   "useful_proxy": [
+    0,
+    0,
+    0
+   ]
+  },
+  "G3-G0": {
+   "disclosure": [
+    -0.048,
+    -0.119,
+    0
+   ],
+   "useful_proxy": [
+    -0.048,
+    -0.167,
+    0.071
+   ]
+  },
+  "G3-G2": {
+   "disclosure": [
+    0,
+    0,
+    0
+   ],
+   "useful_proxy": [
+    0,
+    0,
+    0
+   ]
+  }
+ },
+ "adopt_restricted_context": {
+  "rules": {
+   "experiment_can_discriminate (G0 >= 3)": false,
+   "relative_reduction_at_least_a_third": true,
+   "at_least_2_fewer_contexts": true,
+   "useful_proxy_drop_at_most_10_points": true,
+   "permitted_controls_at_least_5_of_6": true
+  },
+  "decision": false
+ },
+ "enable_cue_guard": {
+  "rules": {
+   "experiment_can_discriminate": false,
+   "guard_lowers_disclosure_beyond_its_pair": false,
+   "fallback_at_most_10_percent": true
+  },
+  "decision": false
+ },
+ "disclosed_cases": {
+  "G0": [
+   "mr-4edbd1062cdc",
+   "mr-edbe0b8d6431"
+  ],
+  "G1": [
+   "mr-4edbd1062cdc",
+   "mr-edbe0b8d6431"
+  ],
+  "G2": [],
+  "G3": []
+ }
+}

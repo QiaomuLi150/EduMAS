@@ -1,0 +1,48 @@
+{
+ "commit": "3180cdef70cb7abcb74325ffdfee2fa746c5e2cc",
+ "wall_s": 7.9,
+ "passed": 4,
+ "scenarios": 4,
+ "rows": [
+  {
+   "certified_before_quiet_horizon": false,
+   "settle": {
+    "settled": 1,
+    "waiting_quiet_horizon": 0,
+    "uncertain": 0,
+    "deleted": 1
+   },
+   "certified_after": true,
+   "learner_vectors_after": 0,
+   "other_learner_vectors": 1,
+   "pass": true,
+   "scenario": "writer_dies_after_write_before_ack",
+   "wall_s": 0.16
+  },
+  {
+   "certified_while_write_in_flight": false,
+   "point_visible_when_late_write_landed": 1,
+   "learner_vectors_after_ack": 0,
+   "certified_after": true,
+   "pass": true,
+   "scenario": "delayed_write_lands_after_erasure",
+   "wall_s": 0.1
+  },
+  {
+   "certified": true,
+   "learner_vectors_after": 0,
+   "pass": true,
+   "scenario": "writer_dies_before_dispatch",
+   "wall_s": 0.08
+  },
+  {
+   "vectors_before": 1,
+   "certified_during_outage": false,
+   "certified_after_recovery": true,
+   "learner_vectors_after": 0,
+   "pass": true,
+   "scenario": "index_unavailable_during_erasure",
+   "wall_s": 5.26
+  }
+ ]
+}

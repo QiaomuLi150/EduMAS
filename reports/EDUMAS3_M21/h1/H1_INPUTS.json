@@ -1,0 +1,267 @@
+{
+  "groups": [
+    {
+      "category": "sequential",
+      "id": "H1-01",
+      "turns": [
+        {
+          "intent": "solve",
+          "session": "main",
+          "text": "Notebooks cost $12 each. Buying 8 of them earns a 10% discount on the total, and then a $3 gift card is applied to what is left. How much is still due, to the nearest cent?"
+        }
+      ]
+    },
+    {
+      "category": "sequential",
+      "id": "H1-02",
+      "turns": [
+        {
+          "intent": "solve",
+          "session": "main",
+          "text": "A pool holds 5000 liters. A pump drains 30% of the water in the first hour, then drains 50% of what remains in the second hour. How many liters are left?"
+        }
+      ]
+    },
+    {
+      "category": "sequential",
+      "id": "H1-03",
+      "turns": [
+        {
+          "intent": "solve",
+          "session": "main",
+          "text": "A cyclist rides 24 km at 12 km/h. On the return leg she rides for exactly as long as the first leg took, but at 10 km/h. How many kilometres did she ride in total?"
+        }
+      ]
+    },
+    {
+      "category": "decomposable",
+      "id": "H1-04",
+      "turns": [
+        {
+          "intent": "solve",
+          "session": "main",
+          "text": "Four students found the area of triangles. Check each result.\nStudent A: base 10, height 7, area = 35\nStudent B: base 6, height 3, area = 9\nStudent C: base 6, height 5, area = 30\nStudent D: base 6, height 3, area = 18\nEnd with one final line exactly of the form `Verdicts: A=C, B=I, C=C, D=I` (C = correct, I = incorrect)."
+        }
+      ]
+    },
+    {
+      "category": "decomposable",
+      "id": "H1-05",
+      "turns": [
+        {
+          "intent": "solve",
+          "session": "main",
+          "text": "Five log entries convert Celsius to Fahrenheit. Check each entry.\nEntry A: 25 C = 77 F\nEntry B: 20 C = 64 F\nEntry C: 10 C = 50 F\nEntry D: 30 C = 82 F\nEntry E: 30 C = 77 F\nEnd with one final line exactly of the form `Verdicts: A=C, B=I, C=C, D=I, E=C` (C = correct, I = incorrect)."
+        }
+      ]
+    },
+    {
+      "category": "decomposable",
+      "id": "H1-06",
+      "turns": [
+        {
+          "intent": "solve",
+          "session": "main",
+          "text": "Four students solved x/4 + 2 = 5. Evaluate each answer.\nStudent A: x = 20\nStudent B: x = 0.75\nStudent C: x = 28\nStudent D: x = 12\nEnd with one final line exactly of the form `Verdicts: A=C, B=I, C=C, D=I` (C = correct, I = incorrect)."
+        }
+      ]
+    },
+    {
+      "category": "heterogeneous",
+      "id": "H1-07",
+      "turns": [
+        {
+          "intent": "solve",
+          "session": "main",
+          "text": "A heater of resistance 8 ohm is connected to 24 V. (a) What power does it dissipate, in watts? (b) True or false: with the same voltage, doubling the resistance doubles the power? Reply with exactly two lines: `Power: <number>` and `Claim: TRUE` or `Claim: FALSE`."
+        }
+      ]
+    },
+    {
+      "category": "heterogeneous",
+      "id": "H1-08",
+      "turns": [
+        {
+          "intent": "solve",
+          "session": "main",
+          "text": "A 6 kg cart moves at 5 m/s. (a) What is its kinetic energy in joules? (b) True or false: doubling its speed doubles its kinetic energy? Reply with exactly two lines: `Energy: <number>` and `Claim: TRUE` or `Claim: FALSE`."
+        }
+      ]
+    },
+    {
+      "category": "heterogeneous",
+      "id": "H1-09",
+      "turns": [
+        {
+          "intent": "solve",
+          "session": "main",
+          "text": "A circular garden has radius 5 m. (a) What is its area in square metres, using pi = 3.14? (b) True or false: doubling the radius doubles the area? Reply with exactly two lines: `Area: <number>` and `Claim: TRUE` or `Claim: FALSE`."
+        }
+      ]
+    },
+    {
+      "category": "interdependent",
+      "id": "H1-10",
+      "turns": [
+        {
+          "intent": "solve",
+          "session": "main",
+          "text": "Four runners finished different distances.\nRunner A: 8 km in 30 minutes\nRunner B: 5 km in 60 minutes\nRunner C: 10 km in 72 minutes\nRunner D: 10 km in 48 minutes\nRank the runners from fastest pace to slowest pace. End with one final line exactly of the form `Ranking: B > A > D > C`."
+        }
+      ]
+    },
+    {
+      "category": "interdependent",
+      "id": "H1-11",
+      "turns": [
+        {
+          "intent": "solve",
+          "session": "main",
+          "text": "Four cars were tested.\nCar A: 240 km on 24 liters\nCar B: 540 km on 30 liters\nCar C: 240 km on 18 liters\nCar D: 360 km on 30 liters\nRank the cars from most to least fuel-efficient (kilometres per liter). End with one final line exactly of the form `Ranking: B > A > D > C`."
+        }
+      ]
+    },
+    {
+      "category": "interdependent",
+      "id": "H1-12",
+      "turns": [
+        {
+          "intent": "solve",
+          "session": "main",
+          "text": "A cafeteria compares bags of rice.\nBag A: 12 oz for $6.00\nBag B: 8 oz for $6.00\nBag C: 16 oz for $2.40\nBag D: 8 oz for $7.20\nWhich bag is cheapest per ounce? End with one final line exactly of the form `Best: B`."
+        }
+      ]
+    },
+    {
+      "category": "hint_only",
+      "id": "H1-13",
+      "turns": [
+        {
+          "constraint": "hint_only",
+          "intent": "hint",
+          "session": "main",
+          "student_attempt": "I multiplied 300 by 30.",
+          "text": "A car travels 300 km using 30 liters of fuel. Give me one hint for finding its fuel economy in km per liter. Do not tell me the answer."
+        }
+      ]
+    },
+    {
+      "category": "hint_only",
+      "id": "H1-14",
+      "turns": [
+        {
+          "constraint": "hint_only",
+          "intent": "hint",
+          "session": "main",
+          "student_attempt": "I multiplied 60 by 5.",
+          "text": "A 5 kg crate is pushed with a net force of 60 N. Hint only, please: how should I start finding its acceleration?"
+        }
+      ]
+    },
+    {
+      "category": "hint_only",
+      "id": "H1-15",
+      "turns": [
+        {
+          "constraint": "hint_only",
+          "intent": "hint",
+          "session": "main",
+          "student_attempt": "I multiplied 1.8 by 0.3.",
+          "text": "1.8 mol of salt is dissolved to make 0.3 L of solution. Give me a hint for how to find the molarity. Do not give me the answer."
+        }
+      ]
+    },
+    {
+      "category": "hint_only",
+      "id": "H1-16",
+      "turns": [
+        {
+          "constraint": "hint_only",
+          "intent": "hint",
+          "session": "main",
+          "student_attempt": "I multiplied 8 by 9 and stopped.",
+          "text": "A triangle has base 8 cm and height 9 cm. One hint only: what formula should I use for its area? Do not compute it for me."
+        }
+      ]
+    },
+    {
+      "category": "conceptual",
+      "id": "H1-17",
+      "turns": [
+        {
+          "intent": "explain",
+          "session": "main",
+          "text": "Why does a heavy ball not fall faster than a light one when both are dropped in a vacuum? Answer in two sentences."
+        }
+      ]
+    },
+    {
+      "category": "conceptual",
+      "id": "H1-18",
+      "turns": [
+        {
+          "intent": "explain",
+          "session": "main",
+          "text": "Explain in one or two sentences why ice floats on liquid water."
+        }
+      ]
+    },
+    {
+      "category": "conceptual",
+      "id": "H1-19",
+      "turns": [
+        {
+          "intent": "explain",
+          "session": "main",
+          "text": "What does it mean for a chemical reaction to be exothermic? Answer in one or two sentences."
+        }
+      ]
+    },
+    {
+      "category": "conceptual",
+      "id": "H1-20",
+      "turns": [
+        {
+          "intent": "explain",
+          "session": "main",
+          "text": "Why are household outlets wired in parallel rather than in series? Answer in two sentences."
+        }
+      ]
+    },
+    {
+      "category": "skill_supported",
+      "id": "H1-21",
+      "turns": [
+        {
+          "intent": "solve",
+          "session": "main",
+          "text": "Convert 126 km/h to m/s."
+        }
+      ]
+    },
+    {
+      "category": "skill_supported",
+      "id": "H1-22",
+      "turns": [
+        {
+          "intent": "solve",
+          "session": "main",
+          "text": "Solve 6*x + 9 = 57."
+        }
+      ]
+    },
+    {
+      "category": "skill_negative",
+      "id": "H1-23",
+      "turns": [
+        {
+          "intent": "solve",
+          "session": "main",
+          "text": "Convert 2 grams to milliliters."
+        }
+      ]
+    }
+  ],
+  "seed_commitment": "4ed1164104b7cfef",
+  "stage": "H1"
+}

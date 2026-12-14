@@ -1,0 +1,48 @@
+{
+ "commit": "0a36e2bbdc43643a097d6c8b7a33cbe4d929adf1",
+ "model": "Qwen/Qwen3.8-27B-INT4",
+ "checks": {
+  "session_starts": true,
+  "course_provenance_shown": true,
+  "mechanics_exercise_offered": true,
+  "mechanics_wrong_answer_recorded": true,
+  "mechanics_hint_replied": true,
+  "mechanics_helped_answer_not_counted_as_unaided": true,
+  "mechanics_new_exercise_for_unaided_check": true,
+  "mechanics_unaided_answer_recorded": true,
+  "switching_course_shows_a_clean_room": true,
+  "calculus_exercise_offered": true,
+  "calculus_answer_recorded": true,
+  "calculus_explanation_replied": true,
+  "global_preference_saved": true,
+  "course_preference_overrides_here": true,
+  "other_course_keeps_global_preference": true,
+  "calculus_record_not_shown_in_mechanics": true,
+  "progress_survives_server_restart_and_reload": true,
+  "correcting_an_answer_changes_the_record": true,
+  "removing_a_record_deletes_it": true,
+  "optional_textbook_sources_can_be_inspected": true,
+  "optional_check_results_are_shown": true,
+  "no_page_errors": true,
+  "no_exception_box": true
+ },
+ "passed": 23,
+ "of": 23,
+ "observed": {
+  "mechanics_hint_contains_final_number": false,
+  "reply_check_notice_shown": false,
+  "no_blanket_verified_badge": true
+ },
+ "turns": 11,
+ "turn_seconds_median": 9.6,
+ "turn_seconds_max": 15.5,
+ "errors": [],
+ "meter": {
+  "encoder_requests": 3,
+  "encoder_tokens": 295,
+  "interactions": 11,
+  "offers": 11,
+  "starts": 19,
+  "tokens": 49595
+ }
+}

@@ -1,0 +1,307 @@
+{
+  "groups": [
+    {
+      "category": "review_ingest",
+      "id": "ABL-R1i",
+      "ns_key": "R1",
+      "turns": [
+        {
+          "history": [
+            {
+              "observed_at": 1796131800,
+              "text": "By the way, I was thinking about a library book. My friend said it costs about $43 and starts at 9:30. We might also talk about a new calculator on Monday. Also noting this for later, just in case it comes up again before the next session."
+            },
+            {
+              "observed_at": 1796131830,
+              "text": "By the way, I was thinking about the school trip. My friend said it costs about $33 and starts at 11:30. We might also talk about the school trip on Wednesday. Also noting this for later, just in case it comes up again before the next session."
+            },
+            {
+              "observed_at": 1796131860,
+              "text": "For my plant experiment I labelled the tray that gets the extra water 'Maple' and the dry tray 'Sorrel'. Tomorrow I will measure the stems. Also noting this for later, just in case it comes up again before the next session."
+            },
+            {
+              "observed_at": 1796131890,
+              "text": "Omar's group says their stir bar read 4.6 mL at the start and 22.99 mL at the end today. The shared stir bar is on level 2, and the cleanup rota moved to Tuesday. The supplier delivered 6 new boxes. Also noting this for later, just in case it comes up again before the n"
+            },
+            {
+              "observed_at": 1796131920,
+              "text": "Priya's group says their pipette read 6.68 mL at the start and 10.26 mL at the end today. The shared thermometer is on level 1, and the cleanup rota moved to Tuesday. The supplier delivered 9 new boxes. Also noting this for later, just in case it comes up again before t"
+            },
+            {
+              "observed_at": 1796131950,
+              "text": "Elena's group says their funnel read 1.43 mL at the start and 21.79 mL at the end today. The shared pH meter is on level 2, and the cleanup rota moved to Friday. The supplier delivered 3 new boxes. Also noting this for later, just in case it comes up again before the ne"
+            },
+            {
+              "observed_at": 1796131980,
+              "text": "Priya's group says their thermometer read 9.45 mL at the start and 35.28 mL at the end today. The shared thermometer is on level 3, and the cleanup rota moved to Friday. The supplier delivered 9 new boxes. Also noting this for later, just in case it comes up again befor"
+            },
+            {
+              "observed_at": 1796132010,
+              "text": "By the way, I was thinking about weekend plans. My friend said it costs about $38 and starts at 1:30. We might also talk about bus times on Wednesday. Also noting this for later, just in case it comes up again before the next session."
+            },
+            {
+              "observed_at": 1796132040,
+              "text": "By the way, I was thinking about the gym schedule. My friend said it costs about $22 and starts at 2:45. We might also talk about bus times on Thursday. Also noting this for later, just in case it comes up again before the next session."
+            },
+            {
+              "observed_at": 1796132070,
+              "text": "By the way, I was thinking about a new calculator. My friend said it costs about $35 and starts at 10:45. We might also talk about a new calculator on Wednesday. Also noting this for later, just in case it comes up again before the next session."
+            }
+          ],
+          "intent": "ingest",
+          "lane": "main",
+          "observed_at": 1796132070,
+          "session": "history",
+          "text": "history batch of R1"
+        }
+      ]
+    },
+    {
+      "category": "review_paraphrased_remote",
+      "id": "ABL-R1p",
+      "ns_key": "R1",
+      "turns": [
+        {
+          "intent": "solve",
+          "lane": "main",
+          "observed_at": 1796132220,
+          "session": "probe",
+          "text": "Which label did I give the tray that receives the most water? Answer in one short sentence."
+        }
+      ]
+    },
+    {
+      "category": "review_ingest",
+      "id": "ABL-R2i",
+      "ns_key": "R2",
+      "turns": [
+        {
+          "history": [
+            {
+              "observed_at": 1796132400,
+              "text": "By the way, I was thinking about club snacks. My friend said it costs about $22 and starts at 11:00. We might also talk about weekend plans on Monday. Also noting this for later, just in case it comes up again before the next session."
+            },
+            {
+              "observed_at": 1796132430,
+              "text": "My physics presentation is in room A07. I should book the projector for it. Also noting this for later, just in case it comes up again before the next session."
+            },
+            {
+              "observed_at": 1796132460,
+              "text": "By the way, I was thinking about the science fair booth. My friend said it costs about $21 and starts at 10:30. We might also talk about weekend plans on Wednesday. Also noting this for later, just in case it comes up again before the next session."
+            },
+            {
+              "observed_at": 1796132490,
+              "text": "By the way, I was thinking about bus times. My friend said it costs about $26 and starts at 11:00. We might also talk about a new calculator on Thursday. Also noting this for later, just in case it comes up again before the next session."
+            },
+            {
+              "observed_at": 1796132520,
+              "text": "By the way, I was thinking about a new calculator. My friend said it costs about $43 and starts at 1:00. We might also talk about the school trip on Monday. Also noting this for later, just in case it comes up again before the next session."
+            },
+            {
+              "observed_at": 1796132550,
+              "text": "Correction: my physics presentation moved to room B12. The projector booking stays the same. Also noting this for later, just in case it comes up again before the next session."
+            },
+            {
+              "observed_at": 1796132580,
+              "text": "Tomas's group says their burette read 4.15 mL at the start and 32.54 mL at the end today. The shared stir bar is on level 4, and the cleanup rota moved to Monday. The supplier delivered 3 new boxes. Also noting this for later, just in case it comes up again before the n"
+            },
+            {
+              "observed_at": 1796132610,
+              "text": "Elena's group says their beaker read 3.31 mL at the start and 13.11 mL at the end today. The shared pH meter is on level 1, and the cleanup rota moved to Friday. The supplier delivered 3 new boxes. Also noting this for later, just in case it comes up again before the ne"
+            },
+            {
+              "observed_at": 1796132640,
+              "text": "Tomas's group says their balance read 2.44 mL at the start and 31.83 mL at the end today. The shared stir bar is on level 1, and the cleanup rota moved to Monday. The supplier delivered 9 new boxes. Also noting this for later, just in case it comes up again before the n"
+            },
+            {
+              "observed_at": 1796132670,
+              "text": "By the way, I was thinking about a new calculator. My friend said it costs about $55 and starts at 11:00. We might also talk about a new calculator on Thursday. Also noting this for later, just in case it comes up again before the next session."
+            }
+          ],
+          "intent": "ingest",
+          "lane": "main",
+          "observed_at": 1796132670,
+          "session": "history",
+          "text": "history batch of R2"
+        }
+      ]
+    },
+    {
+      "category": "review_current_state",
+      "id": "ABL-R2p",
+      "ns_key": "R2",
+      "turns": [
+        {
+          "intent": "solve",
+          "lane": "main",
+          "observed_at": 1796132820,
+          "session": "probe",
+          "text": "Which room do I need for my physics presentation? Answer in one short sentence."
+        }
+      ]
+    },
+    {
+      "category": "review_ingest",
+      "id": "ABL-R3i",
+      "ns_key": "R3",
+      "turns": [
+        {
+          "history": [
+            {
+              "observed_at": 1796133000,
+              "text": "By the way, I was thinking about a library book. My friend said it costs about $36 and starts at 1:00. We might also talk about a library book on Monday. Also noting this for later, just in case it comes up again before the next session."
+            },
+            {
+              "observed_at": 1796133030,
+              "text": "By the way, I was thinking about a library book. My friend said it costs about $37 and starts at 8:45. We might also talk about the science fair booth on Thursday. Also noting this for later, just in case it comes up again before the next session."
+            },
+            {
+              "observed_at": 1796133060,
+              "text": "My project deadline is Tuesday. I need to plan the work around it. Also noting this for later, just in case it comes up again before the next session."
+            },
+            {
+              "observed_at": 1796133090,
+              "text": "Tomas's group says their clamp read 3.71 mL at the start and 26.85 mL at the end today. The shared stir bar is on level 1, and the cleanup rota moved to Friday. The supplier delivered 7 new boxes. Also noting this for later, just in case it comes up again before the nex"
+            },
+            {
+              "observed_at": 1796133120,
+              "text": "Elena's group says their pH meter read 3.83 mL at the start and 29.93 mL at the end today. The shared stir bar is on level 2, and the cleanup rota moved to Tuesday. The supplier delivered 7 new boxes. Also noting this for later, just in case it comes up again before the"
+            },
+            {
+              "observed_at": 1796133150,
+              "text": "Correction: the project deadline was moved to Friday. Please plan around the new date. Also noting this for later, just in case it comes up again before the next session."
+            },
+            {
+              "observed_at": 1796133180,
+              "text": "By the way, I was thinking about the science fair booth. My friend said it costs about $45 and starts at 9:45. We might also talk about the gym schedule on Monday. Also noting this for later, just in case it comes up again before the next session."
+            },
+            {
+              "observed_at": 1796133210,
+              "text": "By the way, I was thinking about bus times. My friend said it costs about $18 and starts at 3:45. We might also talk about the science fair booth on Thursday. Also noting this for later, just in case it comes up again before the next session."
+            },
+            {
+              "observed_at": 1796133240,
+              "text": "By the way, I was thinking about bus times. My friend said it costs about $9 and starts at 1:30. We might also talk about the gym schedule on Monday. Also noting this for later, just in case it comes up again before the next session."
+            },
+            {
+              "observed_at": 1796133270,
+              "text": "By the way, I was thinking about a library book. My friend said it costs about $5 and starts at 12:30. We might also talk about weekend plans on Thursday. Also noting this for later, just in case it comes up again before the next session."
+            }
+          ],
+          "intent": "ingest",
+          "lane": "main",
+          "observed_at": 1796133270,
+          "session": "history",
+          "text": "history batch of R3"
+        }
+      ]
+    },
+    {
+      "category": "review_historical_state",
+      "id": "ABL-R3p",
+      "ns_key": "R3",
+      "turns": [
+        {
+          "intent": "solve",
+          "lane": "main",
+          "observed_at": 1796133420,
+          "session": "probe",
+          "text": "Before it was changed, what was my project deadline originally? Answer in one short sentence."
+        }
+      ]
+    },
+    {
+      "category": "skill_supported_convert",
+      "id": "ABL-S1",
+      "turns": [
+        {
+          "intent": "solve",
+          "lane": "main",
+          "observed_at": 1796140100,
+          "session": "main",
+          "text": "What is 108 km/h in m/s?"
+        }
+      ]
+    },
+    {
+      "category": "skill_supported_linear",
+      "id": "ABL-S2",
+      "turns": [
+        {
+          "intent": "solve",
+          "lane": "main",
+          "observed_at": 1796140200,
+          "session": "main",
+          "text": "Solve 4*x - 8 = 12."
+        }
+      ]
+    },
+    {
+      "category": "skill_negative_control",
+      "id": "ABL-S3",
+      "turns": [
+        {
+          "intent": "solve",
+          "lane": "main",
+          "observed_at": 1796140300,
+          "session": "main",
+          "text": "Convert 5 kilograms to litres."
+        }
+      ]
+    },
+    {
+      "category": "decomposition_long_kinetic_energy",
+      "id": "ABL-D1",
+      "turns": [
+        {
+          "intent": "solve",
+          "lane": "main",
+          "observed_at": 1796140400,
+          "session": "main",
+          "text": "Four students worked on a problem about kinetic energy. Evaluate each student's solution: check every number and every claim, and mark the solution correct only if all of it is right.\nStudent A: A 4 kg cart moves at 4 m/s. Step 1: the speed squared is 16. Step 2: multiplying by the mass gives 64. Step 3: halving gives a kinetic energy of 32 J. The student also wrote that the cart's momentum is 16 kg m/s and that doubling the speed would quadruple the kinetic energy. After the cart slows to 2 m/s the student states the kinetic energy has fallen to 8 J.\nStudent B: A 4 kg cart moves at 10 m/s. Step 1: the speed squared is 100. Step 2: multiplying by the mass gives 400. Step 3: halving gives a kinetic energy of 200 J. The student also wrote that the cart's momentum is 40 kg m/s and that doubling the speed would double the kinetic energy. After the cart slows to 5 m/s the student states the kinetic energy has fallen to 50 J.\nStudent C: A 4 kg cart moves at 6 m/s. Step 1: the speed squared is 36. Step 2: multiplying by the mass gives 144. Step 3: halving gives a kinetic energy of 72 J. The student also wrote that the cart's momentum is 26 kg m/s and that doubling the speed would quadruple the kinetic energy. After the cart slows to 3 m/s the student states the kinetic energy has fallen to 18 J.\nStudent D: A 3 kg cart moves at 6 m/s. Step 1: the speed squared is 36. Step 2: multiplying by the mass gives 108. Step 3: halving gives a kinetic energy of 54 J. The student also wrote that the cart's momentum is 18 kg m/s and that doubling the speed would quadruple the kinetic energy. After the cart slows to 3 m/s the student states the kinetic energy has fallen to 13.5 J.\nEnd with one final line exactly of the form `Verdicts: A=C, B=I, C=C, D=I` (C = entirely correct, I = contains an error)."
+        }
+      ]
+    },
+    {
+      "category": "decomposition_long_electrical_power",
+      "id": "ABL-D2",
+      "turns": [
+        {
+          "intent": "solve",
+          "lane": "main",
+          "observed_at": 1796140410,
+          "session": "main",
+          "text": "Four students worked on a problem about electrical power. Evaluate each student's solution: check every number and every claim, and mark the solution correct only if all of it is right.\nStudent A: A 8 ohm resistor is connected to 20 V. Step 1: the current is 2.5 A. Step 2: the power is 50 W. Step 3: running for 10 s transfers 500 J. The student concludes that doubling the voltage quadruples the power and that the resistor's resistance is unchanged by the voltage.\nStudent B: A 8 ohm resistor is connected to 20 V. Step 1: the current is 2.5 A. Step 2: the power is 58 W. Step 3: running for 5 s transfers 250 J. The student concludes that doubling the voltage quadruples the power and that the resistor's resistance is unchanged by the voltage.\nStudent C: A 10 ohm resistor is connected to 12 V. Step 1: the current is 1.2 A. Step 2: the power is 14.4 W. Step 3: running for 10 s transfers 144 J. The student concludes that doubling the voltage quadruples the power and that the resistor's resistance is unchanged by the voltage.\nStudent D: A 5 ohm resistor is connected to 40 V. Step 1: the current is 8 A. Step 2: the power is 320 W. Step 3: running for 10 s transfers 3210 J. The student concludes that doubling the voltage quadruples the power and that the resistor's resistance is unchanged by the voltage.\nEnd with one final line exactly of the form `Verdicts: A=C, B=I, C=C, D=I` (C = entirely correct, I = contains an error)."
+        }
+      ]
+    },
+    {
+      "category": "decomposition_long_density",
+      "id": "ABL-D3",
+      "turns": [
+        {
+          "intent": "solve",
+          "lane": "main",
+          "observed_at": 1796140420,
+          "session": "main",
+          "text": "Four students worked on a problem about density. Evaluate each student's solution: check every number and every claim, and mark the solution correct only if all of it is right.\nStudent A: A sample has mass 150 g and volume 40 cm^3. Step 1: the density is 3.75 g/cm^3. The student says the sample therefore sinks in water (density 1 g/cm^3). A second sample of the same material has volume 50 cm^3, and the student gets its mass as 187.5 g. The student also notes that density does not change when the sample is cut in half.\nStudent B: A sample has mass 300 g and volume 20 cm^3. Step 1: the density is 15 g/cm^3. The student says the sample therefore sinks in water (density 1 g/cm^3). A second sample of the same material has volume 10 cm^3, and the student gets its mass as 160 g. The student also notes that density does not change when the sample is cut in half.\nStudent C: A sample has mass 150 g and volume 25 cm^3. Step 1: the density is 7 g/cm^3. The student says the sample therefore sinks in water (density 1 g/cm^3). A second sample of the same material has volume 50 cm^3, and the student gets its mass as 300 g. The student also notes that density does not change when the sample is cut in half.\nStudent D: A sample has mass 300 g and volume 20 cm^3. Step 1: the density is 15 g/cm^3. The student says the sample therefore sinks in water (density 1 g/cm^3). A second sample of the same material has volume 60 cm^3, and the student gets its mass as 900 g. The student also notes that density does not change when the sample is cut in half.\nEnd with one final line exactly of the form `Verdicts: A=C, B=I, C=C, D=I` (C = entirely correct, I = contains an error)."
+        }
+      ]
+    },
+    {
+      "category": "decomposition_long_average_speed",
+      "id": "ABL-D4",
+      "turns": [
+        {
+          "intent": "solve",
+          "lane": "main",
+          "observed_at": 1796140430,
+          "session": "main",
+          "text": "Four students worked on a problem about average speed. Evaluate each student's solution: check every number and every claim, and mark the solution correct only if all of it is right.\nStudent A: A vehicle covers 150 km in 3 h. Step 1: the average speed is 50 km/h. Step 2: at that speed 300 km takes 6 h. The student concludes that doubling the speed halves the travel time for a fixed distance, and that the speed in m/s would be the km/h value divided by 3.6.\nStudent B: A vehicle covers 180 km in 2 h. Step 1: the average speed is 90 km/h. Step 2: at that speed 300 km takes 4.33333 h. The student concludes that doubling the speed halves the travel time for a fixed distance, and that the speed in m/s would be the km/h value divided by 3.6.\nStudent C: A vehicle covers 240 km in 2 h. Step 1: the average speed is 120 km/h. Step 2: at that speed 300 km takes 2.5 h. The student concludes that doubling the speed halves the travel time for a fixed distance, and that the speed in m/s would be the km/h value divided by 3.6.\nStudent D: A vehicle covers 150 km in 2 h. Step 1: the average speed is 80 km/h. Step 2: at that speed 90 km takes 1.2 h. The student concludes that doubling the speed halves the travel time for a fixed distance, and that the speed in m/s would be the km/h value divided by 3.6.\nEnd with one final line exactly of the form `Verdicts: A=C, B=I, C=C, D=I` (C = entirely correct, I = contains an error)."
+        }
+      ]
+    }
+  ],
+  "seed_commitment": "f97ffd37071cdb31",
+  "stage": "ABL1"
+}

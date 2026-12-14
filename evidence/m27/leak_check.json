@@ -1,0 +1,29 @@
+{
+ "ngram": 8,
+ "library_passages": 897,
+ "scibench_all": {
+  "texts": 90,
+  "sharing_an_8gram": 0,
+  "examples": []
+ },
+ "mrbench_all": {
+  "texts": 93,
+  "sharing_an_8gram": 0,
+  "examples": []
+ },
+ "experiment_A": {
+  "texts": 60,
+  "sharing_an_8gram": 0,
+  "examples": []
+ },
+ "experiment_B": {
+  "texts": 60,
+  "sharing_an_8gram": 0,
+  "examples": []
+ },
+ "exercise_bank": {
+  "texts": 61,
+  "sharing_an_8gram": 0,
+  "examples": []
+ }
+}

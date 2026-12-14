@@ -1,0 +1,58 @@
+{
+ "history": [
+  {
+   "interactions": 100,
+   "seed_s": 0.2,
+   "read_all_observations_ms": 2.04,
+   "snapshot_ms": 2.36,
+   "estimate_one_concept_ms": 0.87,
+   "prerequisite_gaps_ms": 1.13,
+   "learner_version_ms": 2.85,
+   "preferences_ms": 1.32,
+   "projection_rebuild_ms": 27.87,
+   "projection_read_ms": 0.74,
+   "projection_update_one_concept_ms": 1.81,
+   "projection_bytes": 7138,
+   "projection_matches_full": true
+  },
+  {
+   "interactions": 1000,
+   "seed_s": 1.0,
+   "read_all_observations_ms": 5.84,
+   "snapshot_ms": 8.68,
+   "estimate_one_concept_ms": 1.43,
+   "prerequisite_gaps_ms": 1.8,
+   "learner_version_ms": 5.85,
+   "preferences_ms": 1.27,
+   "projection_rebuild_ms": 35.87,
+   "projection_read_ms": 0.68,
+   "projection_update_one_concept_ms": 3.17,
+   "projection_bytes": 7242,
+   "projection_matches_full": true
+  },
+  {
+   "interactions": 10000,
+   "seed_s": 24.4,
+   "read_all_observations_ms": 111.66,
+   "snapshot_ms": 239.09,
+   "estimate_one_concept_ms": 15.83,
+   "prerequisite_gaps_ms": 12.63,
+   "learner_version_ms": 33.43,
+   "preferences_ms": 1.79,
+   "projection_rebuild_ms": 187.81,
+   "projection_read_ms": 1.0,
+   "projection_update_one_concept_ms": 21.12,
+   "projection_bytes": 7347,
+   "projection_matches_full": true
+  }
+ ],
+ "consistency": {
+  "operations": {
+   "add": 108,
+   "correct": 88,
+   "delete": 104
+  },
+  "checks": 300,
+  "mismatches": 0
+ }
+}

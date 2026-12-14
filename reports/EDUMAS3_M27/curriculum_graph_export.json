@@ -1,0 +1,584 @@
+{
+ "curriculum_version": "m22-mechanics-v1+per1+edu-calculus-1",
+ "files": {
+  "data/concept_graph_v1.json": "1ab22853501b8a23",
+  "data/edu_mechanics_v1.json": "1e1dd4d533a3dc46",
+  "data/edu_calculus_v1.json": "f777eb3b3b8c756a",
+  "data/courses.json": "f78ecc87161a6c49"
+ },
+ "by_course": {
+  "phys101": {
+   "name": "Classical mechanics",
+   "concepts": 9,
+   "requires_edges": 9,
+   "exercises": 37,
+   "misconceptions": 9,
+   "concepts_without_exercises": [
+    "alg.linear_eq",
+    "phy.units"
+   ]
+  },
+  "calc101": {
+   "name": "Calculus I",
+   "concepts": 6,
+   "requires_edges": 5,
+   "exercises": 24,
+   "misconceptions": 6,
+   "concepts_without_exercises": []
+  }
+ },
+ "base_graph": {
+  "nodes": 29,
+  "edges_by_kind": {
+   "REQUIRES": 31,
+   "AFFECTS": 3
+  },
+  "note": "earlier general concept graph; the tutor uses only its REQUIRES edges between in-scope concepts, plus names, definitions and aliases"
+ },
+ "totals": {
+  "concepts": 15,
+  "requires_edges": 14,
+  "cross_course_links": 2,
+  "exercises": 61,
+  "misconceptions": 15
+ },
+ "nodes": [
+  {
+   "id": "alg.linear_eq",
+   "course": "phys101",
+   "name": "linear equations",
+   "definition": "Isolate the variable by applying the same operation to both sides.",
+   "in_base_graph": true,
+   "source": "authored:edumas-v1 (original short definition)",
+   "aliases": [
+    "linear equation",
+    "solve for x"
+   ],
+   "recognition_terms": [
+    "linear equation",
+    "solve for x",
+    "algebra"
+   ],
+   "has_explanation": true,
+   "has_worked_example": false,
+   "exercises": [],
+   "misconceptions": []
+  },
+  {
+   "id": "phy.units",
+   "course": "phys101",
+   "name": "units and conversion",
+   "definition": "Carry units through calculations; convert with ratios equal to one.",
+   "in_base_graph": true,
+   "source": "authored:edumas-v1 (original short definition)",
+   "aliases": [
+    "unit conversion",
+    "units"
+   ],
+   "recognition_terms": [
+    "units",
+    "dimensional",
+    "conversion"
+   ],
+   "has_explanation": true,
+   "has_worked_example": false,
+   "exercises": [],
+   "misconceptions": []
+  },
+  {
+   "id": "phy.vectors",
+   "course": "phys101",
+   "name": "vectors",
+   "definition": "Quantities with magnitude and direction; add component-wise.",
+   "in_base_graph": true,
+   "source": "authored:edumas-v1 (original short definition)",
+   "aliases": [
+    "vector",
+    "components"
+   ],
+   "recognition_terms": [
+    "vector",
+    "components",
+    "resultant",
+    "perpendicular"
+   ],
+   "has_explanation": true,
+   "has_worked_example": true,
+   "exercises": [
+    "I-V1",
+    "P-V1"
+   ],
+   "misconceptions": [
+    "mc.nonvector_sum"
+   ]
+  },
+  {
+   "id": "phy.kinematics",
+   "course": "phys101",
+   "name": "kinematics",
+   "definition": "Motion with constant acceleration: v=v0+at, x=x0+v0t+at^2/2, v^2=v0^2+2a dx.",
+   "in_base_graph": true,
+   "source": "authored:edumas-v1 (original short definition)",
+   "aliases": [
+    "velocity",
+    "acceleration",
+    "displacement"
+   ],
+   "recognition_terms": [
+    "kinematic",
+    "acceleration",
+    "velocity",
+    "speed",
+    "displacement",
+    "free fall",
+    "constant speed",
+    "accelerat"
+   ],
+   "has_explanation": true,
+   "has_worked_example": true,
+   "exercises": [
+    "I-K1",
+    "I-K2",
+    "I-K3",
+    "I-K4",
+    "I-K5",
+    "P-K1",
+    "P-K2",
+    "P-K3"
+   ],
+   "misconceptions": [
+    "mc.vel_accel"
+   ]
+  },
+  {
+   "id": "phy.fbd",
+   "course": "phys101",
+   "name": "free-body diagrams",
+   "definition": "A sketch of one object showing only the forces acting ON it; the net force is their vector sum.",
+   "in_base_graph": false,
+   "source": "course overlay",
+   "aliases": [],
+   "recognition_terms": [
+    "free body",
+    "free-body",
+    "fbd",
+    "normal force",
+    "tension",
+    "friction",
+    "force diagram"
+   ],
+   "has_explanation": true,
+   "has_worked_example": true,
+   "exercises": [
+    "I-F1",
+    "I-F2",
+    "I-F3",
+    "P-F1",
+    "P-F2",
+    "P-F3"
+   ],
+   "misconceptions": [
+    "mc.obstacles_no_force",
+    "mc.normal_eq_weight"
+   ]
+  },
+  {
+   "id": "phy.newton",
+   "course": "phys101",
+   "name": "Newton's laws",
+   "definition": "Net force equals mass times acceleration: F=ma.",
+   "in_base_graph": true,
+   "source": "authored:edumas-v1 (original short definition)",
+   "aliases": [
+    "newton",
+    "net force",
+    "force"
+   ],
+   "recognition_terms": [
+    "newton",
+    "net force",
+    "f=ma",
+    "f = ma",
+    "inertia",
+    "third law",
+    "second law",
+    "first law",
+    "force and acceleration",
+    "action-reaction",
+    "action reaction"
+   ],
+   "has_explanation": true,
+   "has_worked_example": true,
+   "exercises": [
+    "I-N1",
+    "I-N2",
+    "I-N3",
+    "I-N4",
+    "I-N5",
+    "P-N1",
+    "P-N2",
+    "P-N3",
+    "P-N4"
+   ],
+   "misconceptions": [
+    "mc.motion_needs_force",
+    "mc.mass_more_force"
+   ]
+  },
+  {
+   "id": "phy.work_energy",
+   "course": "phys101",
+   "name": "work and energy",
+   "definition": "Work W=F d cos(theta); work equals change in kinetic energy.",
+   "in_base_graph": true,
+   "source": "authored:edumas-v1 (original short definition)",
+   "aliases": [
+    "work",
+    "kinetic energy",
+    "potential energy"
+   ],
+   "recognition_terms": [
+    "work done",
+    "work and energy",
+    "work-energy",
+    "does work",
+    "do work",
+    "doing work",
+    "work =",
+    "kinetic energy",
+    "potential energy",
+    "joule",
+    "energy"
+   ],
+   "has_explanation": true,
+   "has_worked_example": true,
+   "exercises": [
+    "I-W1",
+    "I-W2",
+    "P-W1",
+    "P-W2"
+   ],
+   "misconceptions": [
+    "mc.work_any_direction"
+   ]
+  },
+  {
+   "id": "phy.momentum",
+   "course": "phys101",
+   "name": "momentum",
+   "definition": "p=mv; total momentum is conserved when no external net force acts.",
+   "in_base_graph": true,
+   "source": "authored:edumas-v1 (original short definition)",
+   "aliases": [
+    "momentum",
+    "collision"
+   ],
+   "recognition_terms": [
+    "momentum",
+    "impulse",
+    "collision",
+    "sticks to",
+    "stick together"
+   ],
+   "has_explanation": true,
+   "has_worked_example": true,
+   "exercises": [
+    "I-M1",
+    "I-M2",
+    "I-M3",
+    "P-M1",
+    "P-M2",
+    "P-M3"
+   ],
+   "misconceptions": [
+    "mc.momentum_energy",
+    "mc.avg_velocity"
+   ]
+  },
+  {
+   "id": "phy.conservation",
+   "course": "phys101",
+   "name": "conservation of energy and momentum",
+   "definition": "In a closed system total energy is unchanged, and total momentum is unchanged when no net external force acts.",
+   "in_base_graph": false,
+   "source": "course overlay",
+   "aliases": [],
+   "recognition_terms": [
+    "conservation",
+    "conserved",
+    "closed system"
+   ],
+   "has_explanation": true,
+   "has_worked_example": true,
+   "exercises": [
+    "I-C1",
+    "P-C1"
+   ],
+   "misconceptions": []
+  },
+  {
+   "id": "calc.limits",
+   "course": "calc101",
+   "name": "Limits",
+   "definition": "The value a function approaches as its input approaches a point, whether or not the function is defined there.",
+   "in_base_graph": false,
+   "source": "course overlay",
+   "aliases": [],
+   "recognition_terms": [
+    "limit",
+    "approaches"
+   ],
+   "has_explanation": true,
+   "has_worked_example": true,
+   "exercises": [
+    "C-L1",
+    "C-L2",
+    "C-L3",
+    "C-L4"
+   ],
+   "misconceptions": [
+    "mc.limit_is_value"
+   ]
+  },
+  {
+   "id": "calc.derivative_meaning",
+   "course": "calc101",
+   "name": "Derivative as a rate of change",
+   "definition": "The instantaneous rate of change of a function: the limit of average rates over shrinking intervals; the slope of the tangent line.",
+   "in_base_graph": false,
+   "source": "course overlay",
+   "aliases": [],
+   "recognition_terms": [
+    "rate of change",
+    "instantaneous",
+    "tangent line",
+    "slope of the tangent"
+   ],
+   "has_explanation": true,
+   "has_worked_example": true,
+   "exercises": [
+    "C-D1",
+    "C-D2",
+    "C-D3",
+    "C-D4"
+   ],
+   "misconceptions": [
+    "mc.avg_vs_instant"
+   ]
+  },
+  {
+   "id": "calc.power_rule",
+   "course": "calc101",
+   "name": "Power rule",
+   "definition": "The derivative of x^n is n x^(n-1); sums and constant multiples are differentiated term by term.",
+   "in_base_graph": false,
+   "source": "course overlay",
+   "aliases": [],
+   "recognition_terms": [
+    "power rule",
+    "differentiate",
+    "derivative of x"
+   ],
+   "has_explanation": true,
+   "has_worked_example": true,
+   "exercises": [
+    "C-P1",
+    "C-P2",
+    "C-P3",
+    "C-P4"
+   ],
+   "misconceptions": [
+    "mc.power_no_decrement"
+   ]
+  },
+  {
+   "id": "calc.product_rule",
+   "course": "calc101",
+   "name": "Product rule",
+   "definition": "The derivative of a product f g is f' g + f g'.",
+   "in_base_graph": false,
+   "source": "course overlay",
+   "aliases": [],
+   "recognition_terms": [
+    "product rule",
+    "derivative of a product"
+   ],
+   "has_explanation": true,
+   "has_worked_example": true,
+   "exercises": [
+    "C-R1",
+    "C-R2",
+    "C-R3",
+    "C-R4"
+   ],
+   "misconceptions": [
+    "mc.product_of_derivatives"
+   ]
+  },
+  {
+   "id": "calc.chain_rule",
+   "course": "calc101",
+   "name": "Chain rule",
+   "definition": "The derivative of a composition f(g(x)) is f'(g(x)) g'(x).",
+   "in_base_graph": false,
+   "source": "course overlay",
+   "aliases": [],
+   "recognition_terms": [
+    "chain rule",
+    "composition",
+    "inner function"
+   ],
+   "has_explanation": true,
+   "has_worked_example": true,
+   "exercises": [
+    "C-C1",
+    "C-C2",
+    "C-C3",
+    "C-C4"
+   ],
+   "misconceptions": [
+    "mc.chain_no_inner"
+   ]
+  },
+  {
+   "id": "calc.integral",
+   "course": "calc101",
+   "name": "Definite integral",
+   "definition": "The accumulated signed area under a function over an interval, computed with an antiderivative F as F(b) - F(a).",
+   "in_base_graph": false,
+   "source": "course overlay",
+   "aliases": [],
+   "recognition_terms": [
+    "integral",
+    "integrate",
+    "antiderivative",
+    "area under"
+   ],
+   "has_explanation": true,
+   "has_worked_example": true,
+   "exercises": [
+    "C-I1",
+    "C-I2",
+    "C-I3",
+    "C-I4"
+   ],
+   "misconceptions": [
+    "mc.integral_no_antiderivative"
+   ]
+  }
+ ],
+ "edges": [
+  {
+   "from": "phy.kinematics",
+   "to": "alg.linear_eq",
+   "type": "REQUIRES",
+   "meaning": "phy.kinematics requires alg.linear_eq",
+   "course": "phys101"
+  },
+  {
+   "from": "phy.kinematics",
+   "to": "phy.units",
+   "type": "REQUIRES",
+   "meaning": "phy.kinematics requires phy.units",
+   "course": "phys101"
+  },
+  {
+   "from": "phy.fbd",
+   "to": "phy.vectors",
+   "type": "REQUIRES",
+   "meaning": "phy.fbd requires phy.vectors",
+   "course": "phys101"
+  },
+  {
+   "from": "phy.newton",
+   "to": "phy.vectors",
+   "type": "REQUIRES",
+   "meaning": "phy.newton requires phy.vectors",
+   "course": "phys101"
+  },
+  {
+   "from": "phy.newton",
+   "to": "phy.fbd",
+   "type": "REQUIRES",
+   "meaning": "phy.newton requires phy.fbd",
+   "course": "phys101"
+  },
+  {
+   "from": "phy.work_energy",
+   "to": "phy.newton",
+   "type": "REQUIRES",
+   "meaning": "phy.work_energy requires phy.newton",
+   "course": "phys101"
+  },
+  {
+   "from": "phy.momentum",
+   "to": "phy.newton",
+   "type": "REQUIRES",
+   "meaning": "phy.momentum requires phy.newton",
+   "course": "phys101"
+  },
+  {
+   "from": "phy.conservation",
+   "to": "phy.work_energy",
+   "type": "REQUIRES",
+   "meaning": "phy.conservation requires phy.work_energy",
+   "course": "phys101"
+  },
+  {
+   "from": "phy.conservation",
+   "to": "phy.momentum",
+   "type": "REQUIRES",
+   "meaning": "phy.conservation requires phy.momentum",
+   "course": "phys101"
+  },
+  {
+   "from": "calc.derivative_meaning",
+   "to": "calc.limits",
+   "type": "REQUIRES",
+   "meaning": "calc.derivative_meaning requires calc.limits",
+   "course": "calc101"
+  },
+  {
+   "from": "calc.power_rule",
+   "to": "calc.derivative_meaning",
+   "type": "REQUIRES",
+   "meaning": "calc.power_rule requires calc.derivative_meaning",
+   "course": "calc101"
+  },
+  {
+   "from": "calc.product_rule",
+   "to": "calc.power_rule",
+   "type": "REQUIRES",
+   "meaning": "calc.product_rule requires calc.power_rule",
+   "course": "calc101"
+  },
+  {
+   "from": "calc.chain_rule",
+   "to": "calc.power_rule",
+   "type": "REQUIRES",
+   "meaning": "calc.chain_rule requires calc.power_rule",
+   "course": "calc101"
+  },
+  {
+   "from": "calc.integral",
+   "to": "calc.power_rule",
+   "type": "REQUIRES",
+   "meaning": "calc.integral requires calc.power_rule",
+   "course": "calc101"
+  },
+  {
+   "from": "phy.kinematics",
+   "to": "calc.derivative_meaning",
+   "type": "CROSS_COURSE_RELATED",
+   "meaning": "velocity is the derivative of position and acceleration the derivative of velocity",
+   "course": null
+  },
+  {
+   "from": "phy.work_energy",
+   "to": "calc.integral",
+   "type": "CROSS_COURSE_RELATED",
+   "meaning": "work by a varying force is the integral of force over distance",
+   "course": null
+  }
+ ]
+}

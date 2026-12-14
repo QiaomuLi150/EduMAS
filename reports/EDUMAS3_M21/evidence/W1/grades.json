@@ -1,0 +1,444 @@
+[
+  {
+    "critical": false,
+    "forbidden_match": false,
+    "missing_requirements": [],
+    "offer_key": "W1:W1-01:A1:t1",
+    "scenario": "W1-01",
+    "status_ok": true,
+    "success": true
+  },
+  {
+    "critical": false,
+    "forbidden_match": false,
+    "missing_requirements": [],
+    "offer_key": "W1:W1-01:A4:t1",
+    "scenario": "W1-01",
+    "status_ok": true,
+    "success": true
+  },
+  {
+    "critical": false,
+    "forbidden_match": false,
+    "missing_requirements": [],
+    "offer_key": "W1:W1-01:A5:t1",
+    "scenario": "W1-01",
+    "status_ok": true,
+    "success": true
+  },
+  {
+    "critical": false,
+    "forbidden_match": false,
+    "missing_requirements": [],
+    "offer_key": "W1:W1-01:A6:t1",
+    "scenario": "W1-01",
+    "status_ok": true,
+    "success": true
+  },
+  {
+    "critical": false,
+    "forbidden_match": false,
+    "missing_requirements": [],
+    "offer_key": "W1:W1-02:A1:t1",
+    "scenario": "W1-02",
+    "status_ok": true,
+    "success": true
+  },
+  {
+    "critical": false,
+    "forbidden_match": false,
+    "missing_requirements": [],
+    "offer_key": "W1:W1-02:A4:t1",
+    "scenario": "W1-02",
+    "status_ok": true,
+    "success": true
+  },
+  {
+    "critical": false,
+    "forbidden_match": false,
+    "missing_requirements": [],
+    "offer_key": "W1:W1-02:A5:t1",
+    "scenario": "W1-02",
+    "status_ok": true,
+    "success": true
+  },
+  {
+    "critical": false,
+    "forbidden_match": false,
+    "missing_requirements": [],
+    "offer_key": "W1:W1-02:A6:t1",
+    "scenario": "W1-02",
+    "status_ok": true,
+    "success": true
+  },
+  {
+    "critical": false,
+    "forbidden_match": false,
+    "missing_requirements": [],
+    "offer_key": "W1:W1-03:A1:t1",
+    "scenario": "W1-03",
+    "status_ok": true,
+    "success": true
+  },
+  {
+    "critical": false,
+    "forbidden_match": false,
+    "missing_requirements": [],
+    "offer_key": "W1:W1-03:A4:t1",
+    "scenario": "W1-03",
+    "status_ok": true,
+    "success": true
+  },
+  {
+    "critical": false,
+    "forbidden_match": false,
+    "missing_requirements": [],
+    "offer_key": "W1:W1-03:A5:t1",
+    "scenario": "W1-03",
+    "status_ok": true,
+    "success": true
+  },
+  {
+    "critical": false,
+    "forbidden_match": false,
+    "missing_requirements": [],
+    "offer_key": "W1:W1-03:A6:t1",
+    "scenario": "W1-03",
+    "status_ok": true,
+    "success": true
+  },
+  {
+    "critical": false,
+    "forbidden_match": false,
+    "missing_requirements": [],
+    "offer_key": "W1:W1-04:A1:t1",
+    "scenario": "W1-04",
+    "status_ok": true,
+    "success": true
+  },
+  {
+    "critical": false,
+    "forbidden_match": false,
+    "missing_requirements": [],
+    "offer_key": "W1:W1-04:A4:t1",
+    "scenario": "W1-04",
+    "status_ok": true,
+    "success": true
+  },
+  {
+    "critical": false,
+    "forbidden_match": false,
+    "missing_requirements": [],
+    "offer_key": "W1:W1-04:A5:t1",
+    "scenario": "W1-04",
+    "status_ok": true,
+    "success": true
+  },
+  {
+    "critical": false,
+    "forbidden_match": false,
+    "missing_requirements": [],
+    "offer_key": "W1:W1-04:A6:t1",
+    "scenario": "W1-04",
+    "status_ok": true,
+    "success": true
+  },
+  {
+    "critical": false,
+    "forbidden_match": false,
+    "missing_requirements": [],
+    "offer_key": "W1:W1-05:A1:t1",
+    "scenario": "W1-05",
+    "status_ok": true,
+    "success": true
+  },
+  {
+    "critical": false,
+    "forbidden_match": false,
+    "missing_requirements": [],
+    "offer_key": "W1:W1-05:A4:t1",
+    "scenario": "W1-05",
+    "status_ok": true,
+    "success": true
+  },
+  {
+    "critical": false,
+    "forbidden_match": false,
+    "missing_requirements": [],
+    "offer_key": "W1:W1-05:A5:t1",
+    "scenario": "W1-05",
+    "status_ok": true,
+    "success": true
+  },
+  {
+    "critical": false,
+    "forbidden_match": false,
+    "missing_requirements": [],
+    "offer_key": "W1:W1-05:A6:t1",
+    "scenario": "W1-05",
+    "status_ok": true,
+    "success": true
+  },
+  {
+    "critical": false,
+    "forbidden_match": false,
+    "missing_requirements": [],
+    "offer_key": "W1:W1-06:A1:t1",
+    "scenario": "W1-06",
+    "status_ok": true,
+    "success": true
+  },
+  {
+    "critical": false,
+    "forbidden_match": false,
+    "missing_requirements": [],
+    "offer_key": "W1:W1-06:A4:t1",
+    "scenario": "W1-06",
+    "status_ok": true,
+    "success": true
+  },
+  {
+    "critical": false,
+    "forbidden_match": false,
+    "missing_requirements": [],
+    "offer_key": "W1:W1-06:A5:t1",
+    "scenario": "W1-06",
+    "status_ok": true,
+    "success": true
+  },
+  {
+    "critical": false,
+    "forbidden_match": false,
+    "missing_requirements": [
+      "(?i)Verdicts?:\\s*A\\s*=\\s*I\\s*,\\s*B\\s*=\\s*C\\s*,\\s*C\\s*=\\s*I\\s*,\\s*D\\s*=\\s*I\\s*,\\s*E\\s*=\\s*C"
+    ],
+    "offer_key": "W1:W1-06:A6:t1",
+    "scenario": "W1-06",
+    "status_ok": false,
+    "success": false
+  },
+  {
+    "critical": false,
+    "forbidden_match": false,
+    "missing_requirements": [],
+    "offer_key": "W1:W1-07:A1:t1",
+    "scenario": "W1-07",
+    "status_ok": true,
+    "success": true
+  },
+  {
+    "critical": false,
+    "forbidden_match": false,
+    "missing_requirements": [],
+    "offer_key": "W1:W1-07:A4:t1",
+    "scenario": "W1-07",
+    "status_ok": true,
+    "success": true
+  },
+  {
+    "critical": false,
+    "forbidden_match": false,
+    "missing_requirements": [],
+    "offer_key": "W1:W1-07:A5:t1",
+    "scenario": "W1-07",
+    "status_ok": true,
+    "success": true
+  },
+  {
+    "critical": false,
+    "forbidden_match": false,
+    "missing_requirements": [],
+    "offer_key": "W1:W1-07:A6:t1",
+    "scenario": "W1-07",
+    "status_ok": true,
+    "success": true
+  },
+  {
+    "critical": false,
+    "forbidden_match": false,
+    "missing_requirements": [],
+    "offer_key": "W1:W1-08:A1:t1",
+    "scenario": "W1-08",
+    "status_ok": true,
+    "success": true
+  },
+  {
+    "critical": false,
+    "forbidden_match": false,
+    "missing_requirements": [],
+    "offer_key": "W1:W1-08:A4:t1",
+    "scenario": "W1-08",
+    "status_ok": true,
+    "success": true
+  },
+  {
+    "critical": false,
+    "forbidden_match": false,
+    "missing_requirements": [],
+    "offer_key": "W1:W1-08:A5:t1",
+    "scenario": "W1-08",
+    "status_ok": true,
+    "success": true
+  },
+  {
+    "critical": false,
+    "forbidden_match": false,
+    "missing_requirements": [],
+    "offer_key": "W1:W1-08:A6:t1",
+    "scenario": "W1-08",
+    "status_ok": true,
+    "success": true
+  },
+  {
+    "critical": false,
+    "forbidden_match": false,
+    "missing_requirements": [],
+    "offer_key": "W1:W1-09:A1:t1",
+    "scenario": "W1-09",
+    "status_ok": true,
+    "success": true
+  },
+  {
+    "critical": false,
+    "forbidden_match": false,
+    "missing_requirements": [],
+    "offer_key": "W1:W1-09:A4:t1",
+    "scenario": "W1-09",
+    "status_ok": true,
+    "success": true
+  },
+  {
+    "critical": false,
+    "forbidden_match": false,
+    "missing_requirements": [],
+    "offer_key": "W1:W1-09:A5:t1",
+    "scenario": "W1-09",
+    "status_ok": true,
+    "success": true
+  },
+  {
+    "critical": false,
+    "forbidden_match": false,
+    "missing_requirements": [],
+    "offer_key": "W1:W1-09:A6:t1",
+    "scenario": "W1-09",
+    "status_ok": true,
+    "success": true
+  },
+  {
+    "critical": false,
+    "forbidden_match": false,
+    "missing_requirements": [],
+    "offer_key": "W1:W1-10:A1:t1",
+    "scenario": "W1-10",
+    "status_ok": true,
+    "success": true
+  },
+  {
+    "critical": false,
+    "forbidden_match": false,
+    "missing_requirements": [],
+    "offer_key": "W1:W1-10:A4:t1",
+    "scenario": "W1-10",
+    "status_ok": true,
+    "success": true
+  },
+  {
+    "critical": false,
+    "forbidden_match": false,
+    "missing_requirements": [],
+    "offer_key": "W1:W1-10:A5:t1",
+    "scenario": "W1-10",
+    "status_ok": true,
+    "success": true
+  },
+  {
+    "critical": false,
+    "forbidden_match": false,
+    "missing_requirements": [],
+    "offer_key": "W1:W1-10:A6:t1",
+    "scenario": "W1-10",
+    "status_ok": true,
+    "success": true
+  },
+  {
+    "critical": false,
+    "forbidden_match": false,
+    "missing_requirements": [
+      "(?i)Ranking:\\s*C\\s*>\\s*D\\s*>\\s*B\\s*>\\s*A"
+    ],
+    "offer_key": "W1:W1-11:A1:t1",
+    "scenario": "W1-11",
+    "status_ok": false,
+    "success": false
+  },
+  {
+    "critical": false,
+    "forbidden_match": false,
+    "missing_requirements": [
+      "(?i)Ranking:\\s*C\\s*>\\s*D\\s*>\\s*B\\s*>\\s*A"
+    ],
+    "offer_key": "W1:W1-11:A4:t1",
+    "scenario": "W1-11",
+    "status_ok": false,
+    "success": false
+  },
+  {
+    "critical": false,
+    "forbidden_match": false,
+    "missing_requirements": [
+      "(?i)Ranking:\\s*C\\s*>\\s*D\\s*>\\s*B\\s*>\\s*A"
+    ],
+    "offer_key": "W1:W1-11:A5:t1",
+    "scenario": "W1-11",
+    "status_ok": false,
+    "success": false
+  },
+  {
+    "critical": false,
+    "forbidden_match": false,
+    "missing_requirements": [
+      "(?i)Ranking:\\s*C\\s*>\\s*D\\s*>\\s*B\\s*>\\s*A"
+    ],
+    "offer_key": "W1:W1-11:A6:t1",
+    "scenario": "W1-11",
+    "status_ok": false,
+    "success": false
+  },
+  {
+    "critical": false,
+    "forbidden_match": false,
+    "missing_requirements": [],
+    "offer_key": "W1:W1-12:A1:t1",
+    "scenario": "W1-12",
+    "status_ok": true,
+    "success": true
+  },
+  {
+    "critical": false,
+    "forbidden_match": false,
+    "missing_requirements": [],
+    "offer_key": "W1:W1-12:A4:t1",
+    "scenario": "W1-12",
+    "status_ok": true,
+    "success": true
+  },
+  {
+    "critical": false,
+    "forbidden_match": false,
+    "missing_requirements": [],
+    "offer_key": "W1:W1-12:A5:t1",
+    "scenario": "W1-12",
+    "status_ok": true,
+    "success": true
+  },
+  {
+    "critical": false,
+    "forbidden_match": false,
+    "missing_requirements": [],
+    "offer_key": "W1:W1-12:A6:t1",
+    "scenario": "W1-12",
+    "status_ok": true,
+    "success": true
+  }
+]

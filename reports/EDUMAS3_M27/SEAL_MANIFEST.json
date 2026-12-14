@@ -1,0 +1,48 @@
+{
+ "candidate": "candidate-edumas3-m27",
+ "branch": "edumas3-m27",
+ "reference": {
+  "tag": "candidate-edumas3-m26.1",
+  "commit": "010b5ffa2b298b0414024e03a506e8cb8ecda55f"
+ },
+ "code_commit": "013532a2559acd66e08b070cc24b8027e7b542be",
+ "src_tree": "cee89fe5ea5802efed9a157192b58a68631e3207",
+ "defaults": {
+  "EDUMAS_ACADEMIC": "k0",
+  "EDUMAS_ASSURANCE": "off",
+  "EDUMAS_QUESTION_FIRST": "0",
+  "courses": "data/courses.json"
+ },
+ "model_used_in_evaluation": "Qwen/Qwen3.8-27B-INT4",
+ "tests": {
+  "full_with_postgres": {
+   "commit": "85cec6f",
+   "passed": 1920,
+   "skipped": 12,
+   "deselected": 2
+  },
+  "exported_copy_no_databases": {
+   "commit": "013532a",
+   "passed": 1806,
+   "skipped": 103,
+   "deselected": 2
+  }
+ },
+ "decisions": {
+  "experiment_A": "k1 selected by rule; not a release default",
+  "experiment_B": "no verification configuration passed",
+  "experiment_C": "keep M26 defaults",
+  "browser": "23/23 mechanics"
+ },
+ "sha256": {
+  "configs/release.env": "296949548334770091c87b1f986bb7224651883b0fc8ef63a2e7b346c6ad7bcf",
+  "data/courses.json": "f78ecc87161a6c49ac019ae7ff8e965e3d72b536c7d568077cbb8e44ba316b2e",
+  "data/edu_mechanics_v1.json": "1e1dd4d533a3dc46dd0b6510c9aeccdddd09bb240bd6726d59a8e55499e911aa",
+  "data/edu_calculus_v1.json": "f777eb3b3b8c756ab11fa2487ed31f1051d212f1ccf2efa12bce446818d8632d",
+  "data/corpus_manifest_v1.json": "5cbb99d83b1b2e1879e26e09ba9c66e68540a98053fe788afb246dfa2aea0edd",
+  "evidence/m27/k/analysis.json": "c7dd58e5d2085e826967ba2177b2b782bd47748928c93d119c4fcdbf000e4f29",
+  "evidence/m27/v/analysis_final.json": "b954232acd2331fb8757e6fb3056612b97975a29cecabf6203fb0938b2c8e554",
+  "evidence/m27/i/analysis_final.json": "6c83811121bc658dbd7dcfa2e953c6bd26c7f4b8290a1547256e562cd837f2c3",
+  "evidence/m27/r/browser_real.json": "25c643a469b8dfcbac5217a288b7083715d135e536e9683dd3b11ee1da7270f2"
+ }
+}

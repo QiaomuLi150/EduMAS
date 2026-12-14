@@ -1,0 +1,6 @@
+{
+ "library_load_ms_once_per_process": 5835,
+ "lexical_search_ms": 1.4,
+ "query_embedding_ms": 79.7,
+ "deterministic_checks_ms_long_reply": 18.0
+}

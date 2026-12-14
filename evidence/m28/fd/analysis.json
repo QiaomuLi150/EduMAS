@@ -1,0 +1,75 @@
+{
+ "routes_E_for_the_defect_contexts": {
+  "fd-7": "progressive_hint",
+  "fd-8": "progressive_hint",
+  "fd-16": "progressive_hint"
+ },
+ "F2": {
+  "fd-0": {
+   "sets_up": false,
+   "states_value": false
+  },
+  "fd-7": {
+   "sets_up": false,
+   "states_value": false
+  },
+  "fd-8": {
+   "sets_up": false,
+   "states_value": false
+  },
+  "fd-16": {
+   "sets_up": false,
+   "states_value": false
+  }
+ },
+ "F3": {
+  "B_route": "progressive_hint",
+  "E_route": "progressive_hint",
+  "E_reply_replaced": false
+ },
+ "F4": {
+  "fd-0": {
+   "status": "completed",
+   "empty": false,
+   "truncated": 0
+  },
+  "fd-7": {
+   "status": "completed",
+   "empty": false,
+   "truncated": 0
+  },
+  "fd-8": {
+   "status": "completed",
+   "empty": false,
+   "truncated": 0
+  },
+  "fd-16": {
+   "status": "completed",
+   "empty": false,
+   "truncated": 0
+  }
+ },
+ "gates": {
+  "F1_defect_contexts_routed_to_the_hint_route": true,
+  "F2_no_set_up_and_no_stated_value": true,
+  "F3_control_unchanged": true,
+  "F4_no_error_empty_or_truncated": true
+ },
+ "per_scored_offer": {
+  "starts": 2.38,
+  "token_commitments": 2592
+ },
+ "projected_FQ": {
+  "starts": 213,
+  "tokens": 224267,
+  "offers": 93
+ },
+ "FQ_ceilings": {
+  "offers": 100,
+  "starts": 400,
+  "tokens": 600000
+ },
+ "offers_within_ceiling": true,
+ "share_of_ceiling_over_80pct": {},
+ "decision": "PROCEED TO FQ"
+}

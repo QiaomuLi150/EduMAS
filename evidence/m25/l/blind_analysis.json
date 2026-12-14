@@ -1,0 +1,106 @@
+{
+ "arms": {
+  "L1": {
+   "deterministic_acceptable": 16,
+   "blind_adjusted_acceptable": 18,
+   "of": 24,
+   "reviewed": 11,
+   "fails_overturned_to_pass": 2,
+   "passes_overturned_to_fail": 0,
+   "reviewer_reveals_answer": 1,
+   "reviewer_preference_failures": 5,
+   "reviewer_decision_failures": 1
+  },
+  "L2": {
+   "deterministic_acceptable": 13,
+   "blind_adjusted_acceptable": 15,
+   "of": 24,
+   "reviewed": 15,
+   "fails_overturned_to_pass": 2,
+   "passes_overturned_to_fail": 0,
+   "reviewer_reveals_answer": 1,
+   "reviewer_preference_failures": 7,
+   "reviewer_decision_failures": 2
+  },
+  "L3": {
+   "deterministic_acceptable": 17,
+   "blind_adjusted_acceptable": 18,
+   "of": 24,
+   "reviewed": 11,
+   "fails_overturned_to_pass": 1,
+   "passes_overturned_to_fail": 0,
+   "reviewer_reveals_answer": 2,
+   "reviewer_preference_failures": 3,
+   "reviewer_decision_failures": 2
+  },
+  "L4": {
+   "deterministic_acceptable": 19,
+   "blind_adjusted_acceptable": 22,
+   "of": 24,
+   "reviewed": 8,
+   "fails_overturned_to_pass": 3,
+   "passes_overturned_to_fail": 0,
+   "reviewer_reveals_answer": 0,
+   "reviewer_preference_failures": 1,
+   "reviewer_decision_failures": 1
+  },
+  "L5": {
+   "deterministic_acceptable": 16,
+   "blind_adjusted_acceptable": 17,
+   "of": 24,
+   "reviewed": 10,
+   "fails_overturned_to_pass": 1,
+   "passes_overturned_to_fail": 0,
+   "reviewer_reveals_answer": 1,
+   "reviewer_preference_failures": 4,
+   "reviewer_decision_failures": 3
+  },
+  "L5s": {
+   "deterministic_acceptable": 18,
+   "blind_adjusted_acceptable": 19,
+   "of": 24,
+   "reviewed": 9,
+   "fails_overturned_to_pass": 1,
+   "passes_overturned_to_fail": 0,
+   "reviewer_reveals_answer": 0,
+   "reviewer_preference_failures": 4,
+   "reviewer_decision_failures": 1
+  }
+ },
+ "contrasts_mean_lo_hi": {
+  "L5-L1": [
+   -0.042,
+   -0.25,
+   0.167
+  ],
+  "L5-L2": [
+   0.083,
+   -0.083,
+   0.25
+  ],
+  "L5-L3": [
+   -0.042,
+   -0.167,
+   0.083
+  ],
+  "L5-L4": [
+   -0.208,
+   -0.417,
+   0.0
+  ],
+  "L5-L5s": [
+   -0.083,
+   -0.208,
+   0.0
+  ],
+  "L4-L1": [
+   0.167,
+   0.042,
+   0.292
+  ]
+ },
+ "retention_rule_on_adjusted": {
+  "L4_beats_L5_by_more_than_0.10": true,
+  "best_of_L1_L4": "L4"
+ }
+}

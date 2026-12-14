@@ -1,0 +1,13 @@
+{
+ "revision": "20b2f763d8542f930468ccb9b3d155a38e053b36",
+ "pedagogy_level_in_the_api_container": "p9",
+ "api_user": "edumas",
+ "ui_user": "edumas",
+ "api_health": "healthy",
+ "ui_health": "healthy",
+ "api_image_size_mb": 345,
+ "ui_image_size_mb": 730,
+ "smoke_run_exit": 0,
+ "smoke_after_restart_exit": 0,
+ "model": "scripted stand-in (scripts/stub_llm_server.py), not a model"
+}

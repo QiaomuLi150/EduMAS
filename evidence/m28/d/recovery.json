@@ -1,0 +1,78 @@
+{
+ "commit": "16523eb9d8ce4e6844f50be07a92337d4338ff48",
+ "rehearsal": false,
+ "rows": [
+  {
+   "case": "kill",
+   "workflow": "succeeded",
+   "replies": 1,
+   "reply": "Thanks for sharing 1048. To help me see where the path went, can you walk me through your steps? For example, if you had f(x)=x^2, you'd bring the 2 down and lower the power to get 2x. Did you do something similar with x^3, and then plug in 4? What did you get at each step?",
+   "answers_recorded": 1,
+   "delivered": 1,
+   "replans": 0,
+   "epochs": 2,
+   "model_calls": 3,
+   "first_worker_exit": -9,
+   "first_worker_result": null,
+   "second_worker_result": {
+    "status": "completed",
+    "detail": ""
+   },
+   "passed": true
+  },
+  {
+   "case": "change",
+   "workflow": "succeeded",
+   "replies": 1,
+   "reply": "Think of it like unpacking a gift: you open one layer at a time, not the whole box at once. For a function, that means handling each term separately when you find the derivative. So, if you were to break your function into its individual pieces, what would the first step be for just one of those pieces?",
+   "answers_recorded": 0,
+   "delivered": 1,
+   "replans": 1,
+   "epochs": 1,
+   "model_calls": 2,
+   "worker_result": {
+    "status": "completed",
+    "detail": ""
+   },
+   "passed": true
+  },
+  {
+   "case": "delete",
+   "workflow": "failed",
+   "replies": 0,
+   "reply": "",
+   "answers_recorded": 0,
+   "delivered": 0,
+   "replans": 0,
+   "epochs": 1,
+   "model_calls": 1,
+   "worker_result": {
+    "status": "failed",
+    "detail": ""
+   },
+   "passed": true
+  },
+  {
+   "case": "zombie",
+   "workflow": "succeeded",
+   "replies": 1,
+   "reply": "Thanks for sharing 1048. To help me see where the path went, can you walk me through your steps? For example, if you had f(x)=x^2, you'd bring the 2 down and lower the power to get 2x. Did you do something similar with x^3, and then plug in 4? What did you get at each step?",
+   "answers_recorded": 1,
+   "delivered": 1,
+   "replans": 0,
+   "epochs": 2,
+   "model_calls": 3,
+   "first_worker_exit": 1,
+   "first_worker_result": null,
+   "second_worker_result": {
+    "status": "completed",
+    "detail": ""
+   },
+   "passed": true
+  }
+ ],
+ "passed": true,
+ "campaign_offers": 4,
+ "campaign_generation_starts": 9,
+ "campaign_token_commitments": 18503
+}

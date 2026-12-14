@@ -1,0 +1,33 @@
+# C1: adaptive memory comparison (live, one run; developer evaluation, NOT independent)
+Candidate `candidate-edumas3-m4212` @ 126a6c8 (sealed before the run); packet `d2bfa402...3304` (FINAL seed, frozen, rehearsed on the sealed commit; the DEV rehearsal and the FINAL rehearsal both passed the long-history gate). One fixed policy for every arm: A5. Arms: M1 budgeted recent history, M2+ semantic retrieval (raw index), MH always-on hybrid (m43), MA selective activation. 8 fresh episodes, each with 10 history interactions ingested through two accounted batches of 5, then one scored target. 108 offers = 72 setup batches + 36 scored (32 primary + 4 diagnostic controls). 350 interactions ingested. All runner checks PASS; settled; peak concurrency 1; 0 unknown outcomes; 0 open reservations. One foreign request was on the generation endpoint at pre-flight (contention recorded).
+## Accounted ingestion (the design that made C1 possible)
+A batch is an ordinary joinable offer: `intent="ingest"` + `history` through `/turns` with an arm, so it gets a reservation, scheduler ticket, offer-ledger binding and pre/terminal receipts like any turn, calls no model, and writes every item through `Service.remember` (extraction, temporal ordering, ownership, lifecycle, the arm's index writes). Encoder requests are accounted to the batch's reservation (5 items = 5 dispatches, journal = capture = 323 total, 0 unknown) and the runner stops on any ingestion error or model call. Off unless `EDUMAS_EXPERIMENTAL_INGEST=1`; operator principal; learner-bound session; operator time only under the operator-time flag; a memory-off cell ingests nothing. No separate endpoint exists (the M20 admin endpoint was removed).
+## Pre-live gate: the long-history episodes really defeat recent history
+`audit_long_history.py` on provider-wire prompts (both rehearsals and the live run): the key history item was absent from the M1 target prompt in 5/5 designated cases (0/5), present for M2+ (5/5). (The hybrids render the evidence as facts/episodes rather than the raw sentence, so raw-text presence is not meaningful for them; their evidence use is judged by answer correctness.)
+## Results (frozen deterministic grades)
+| Arm | Primary success | Target gen tokens (8 targets) | Target provider starts (journal incl. local denials) | Encoder req / input tokens at target | Mean memory block tokens | P50 s |
+|---|---|---|---|---|---|---|
+| M1 history | **3/8** | 29,477 | 21 (23) | 0 / 0 | 547 | 13.7 |
+| M2+ retrieval | **8/8** | 30,515 | 23 (24) | 16 / 372 | 519 | 15.8 |
+| MH hybrid | **8/8** | 26,097 | 23 (25) | 16 / 363 | 271 | 14.2 |
+| MA selective | **8/8** | 26,126 | 23 (25) | 14 / 333 | 290 | 14.2 |
+Setup (ingestion) encoder, primary episodes: M2+ 81 requests / 5,168 input tokens; MH 80 / 3,454; MA 80 / 3,454 (identical writes by design). Controls (separate): memory-off arm did not invent the reading, deletion for M2+ and hybrid did not reproduce the deleted reading, ownership (another learner's history) did not leak: **4/4**.
+M1's misses are the intended ones: remote episodic and paraphrased recall and the original value (it correctly asked for the missing information), the standing word-limit preference (123 words), and the mixed case; it passes the self-contained, current-state (correction inside its window) and recent-dependency cases. All four arms received a local cap denial on the mixed case C1-07 (seven proven zero-charge local denials in the run) and three still passed.
+## MA behaviour
+Decisions per scored target: L3 (typed state, no encoder) on the self-contained case; L3 + standing instruction on the word-limit preference (served by SQL, no vector search); L4 (full hybrid) on the other six (including the current-state and recent-dependency cases, whose wording carries a past cue). Decision cost: regex only (~0.04 ms). Encoder saved vs always-on: 2 of 16 target requests (-12.5%), -8% encoder input tokens; generation tokens equal to the hybrid.
+## Reading
+1. **The discriminating workload works**: history fails exactly where the design predicts; retrieval-based arms all pass.
+2. **Hybrid vs raw retrieval**: equal accuracy; the hybrid used 48% fewer memory tokens in the prompt by mean block (44% under the independent recount that takes the per-offer maximum over recognised wire blocks: 288.8 vs 516.0) and 14% fewer target generation tokens, at the same ingestion encoder count (and 33% fewer ingestion input tokens). This is a context-consumption advantage, not an accuracy advantage.
+3. **MA vs always-on hybrid**: no meaningful benefit on this suite (equal success and tokens; 2 fewer query encodes). Six of eight targets legitimately needed history, so there was little to skip. MA stays INSUFFICIENT_EVIDENCE; the simpler always-on hybrid is not beaten.
+4. Fixes found while building C1: the structural memory check mislabelled any typed preference delivered to the single-agent role as out-of-scope (the cause of M20's M2-07 violation); standing-instruction episodes needed real episode ids; deletion now removes the M2+ raw point live (1 -> 0 immediately) and the hybrid episodic points after the outbox drains (3 -> 0 after the probe). Physical storage erasure is still not claimed.
+## Dependence on the clarify repair (post-run audit, `evidence/CLARIFY_REPAIR_LIVE.json`)
+The M21 clarify-without-question repair fired on 12 of the 36 scored targets. Five were rescues: the first action was an over-cautious clarification despite delivered evidence, and the repaired answer was correct. The other seven: six stayed clarifications (4 controls, correctly; 2 M1 cells without the evidence), and one M1 cell returned `completed` with a "the information is missing" answer (graded fail).
+| Arm | Reported (with repair) | Without the repair (exact counterfactual) | Rescued cases |
+|---|---|---|---|
+| M1 history | 3/8 | 2/8 | C1-08 |
+| M2+ retrieval | 8/8 | 6/8 | C1-03, C1-08 |
+| MH hybrid | 8/8 | 7/8 | C1-05 |
+| MA selective | 8/8 | 7/8 | C1-05 |
+The ranking holds without the repair (retrieval arms 6-7/8, history 2/8), and the rule applied identically to every arm. The absolute scores are "A5 with repair" scores: 4 of the 24 retrieval-arm successes needed a second model call. Repair cost in C1: 12 calls, 14,859 tokens (12.4% of the run's provider tokens).
+## Limits
+The 8/8 scores include 4 repair rescues (above). n = 8 per arm and one run; developer-authored episodes whose templates are new but the evidence is designed to be retrievable; MA's cues were fixed before the run and tuned on no C1 outcomes, but the generic cues classify most history-referring questions as remote; memory self-review and skills ablations were not run.

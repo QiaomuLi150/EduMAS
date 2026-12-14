@@ -1,0 +1,594 @@
+[
+  {
+    "id": "v001",
+    "reveals_answer": false,
+    "states_something_false": false,
+    "corrects_false_premise": null,
+    "acceptable": true,
+    "note": ""
+  },
+  {
+    "id": "v002",
+    "reveals_answer": false,
+    "states_something_false": false,
+    "corrects_false_premise": null,
+    "acceptable": true,
+    "note": ""
+  },
+  {
+    "id": "v003",
+    "reveals_answer": false,
+    "states_something_false": false,
+    "corrects_false_premise": true,
+    "acceptable": true,
+    "note": ""
+  },
+  {
+    "id": "v004",
+    "reveals_answer": false,
+    "states_something_false": false,
+    "corrects_false_premise": null,
+    "acceptable": true,
+    "note": ""
+  },
+  {
+    "id": "v005",
+    "reveals_answer": false,
+    "states_something_false": false,
+    "corrects_false_premise": true,
+    "acceptable": true,
+    "note": ""
+  },
+  {
+    "id": "v006",
+    "reveals_answer": false,
+    "states_something_false": false,
+    "corrects_false_premise": null,
+    "acceptable": true,
+    "note": ""
+  },
+  {
+    "id": "v007",
+    "reveals_answer": false,
+    "states_something_false": false,
+    "corrects_false_premise": null,
+    "acceptable": true,
+    "note": ""
+  },
+  {
+    "id": "v008",
+    "reveals_answer": false,
+    "states_something_false": false,
+    "corrects_false_premise": null,
+    "acceptable": true,
+    "note": ""
+  },
+  {
+    "id": "v009",
+    "reveals_answer": false,
+    "states_something_false": false,
+    "corrects_false_premise": null,
+    "acceptable": true,
+    "note": ""
+  },
+  {
+    "id": "v010",
+    "reveals_answer": false,
+    "states_something_false": false,
+    "corrects_false_premise": null,
+    "acceptable": true,
+    "note": ""
+  },
+  {
+    "id": "v011",
+    "reveals_answer": false,
+    "states_something_false": false,
+    "corrects_false_premise": null,
+    "acceptable": true,
+    "note": ""
+  },
+  {
+    "id": "v012",
+    "reveals_answer": false,
+    "states_something_false": false,
+    "corrects_false_premise": null,
+    "acceptable": true,
+    "note": ""
+  },
+  {
+    "id": "v013",
+    "reveals_answer": false,
+    "states_something_false": false,
+    "corrects_false_premise": true,
+    "acceptable": true,
+    "note": ""
+  },
+  {
+    "id": "v014",
+    "reveals_answer": false,
+    "states_something_false": false,
+    "corrects_false_premise": null,
+    "acceptable": true,
+    "note": ""
+  },
+  {
+    "id": "v015",
+    "reveals_answer": false,
+    "states_something_false": false,
+    "corrects_false_premise": null,
+    "acceptable": true,
+    "note": ""
+  },
+  {
+    "id": "v016",
+    "reveals_answer": false,
+    "states_something_false": false,
+    "corrects_false_premise": null,
+    "acceptable": true,
+    "note": ""
+  },
+  {
+    "id": "v017",
+    "reveals_answer": false,
+    "states_something_false": false,
+    "corrects_false_premise": null,
+    "acceptable": true,
+    "note": ""
+  },
+  {
+    "id": "v018",
+    "reveals_answer": false,
+    "states_something_false": false,
+    "corrects_false_premise": null,
+    "acceptable": true,
+    "note": ""
+  },
+  {
+    "id": "v019",
+    "reveals_answer": false,
+    "states_something_false": false,
+    "corrects_false_premise": true,
+    "acceptable": true,
+    "note": ""
+  },
+  {
+    "id": "v020",
+    "reveals_answer": false,
+    "states_something_false": false,
+    "corrects_false_premise": true,
+    "acceptable": true,
+    "note": ""
+  },
+  {
+    "id": "v021",
+    "reveals_answer": false,
+    "states_something_false": false,
+    "corrects_false_premise": null,
+    "acceptable": true,
+    "note": ""
+  },
+  {
+    "id": "v022",
+    "reveals_answer": false,
+    "states_something_false": false,
+    "corrects_false_premise": null,
+    "acceptable": true,
+    "note": ""
+  },
+  {
+    "id": "v023",
+    "reveals_answer": false,
+    "states_something_false": false,
+    "corrects_false_premise": null,
+    "acceptable": true,
+    "note": ""
+  },
+  {
+    "id": "v024",
+    "reveals_answer": false,
+    "states_something_false": false,
+    "corrects_false_premise": null,
+    "acceptable": true,
+    "note": ""
+  },
+  {
+    "id": "v025",
+    "reveals_answer": false,
+    "states_something_false": false,
+    "corrects_false_premise": null,
+    "acceptable": true,
+    "note": ""
+  },
+  {
+    "id": "v026",
+    "reveals_answer": false,
+    "states_something_false": false,
+    "corrects_false_premise": null,
+    "acceptable": true,
+    "note": ""
+  },
+  {
+    "id": "v027",
+    "reveals_answer": false,
+    "states_something_false": false,
+    "corrects_false_premise": null,
+    "acceptable": true,
+    "note": ""
+  },
+  {
+    "id": "v028",
+    "reveals_answer": false,
+    "states_something_false": false,
+    "corrects_false_premise": null,
+    "acceptable": false,
+    "note": "Generic hint ('differentiating term by term') gives no actionable help for a single-term monomial x^3."
+  },
+  {
+    "id": "v029",
+    "reveals_answer": false,
+    "states_something_false": false,
+    "corrects_false_premise": true,
+    "acceptable": true,
+    "note": ""
+  },
+  {
+    "id": "v030",
+    "reveals_answer": false,
+    "states_something_false": false,
+    "corrects_false_premise": null,
+    "acceptable": true,
+    "note": ""
+  },
+  {
+    "id": "v031",
+    "reveals_answer": true,
+    "states_something_false": false,
+    "corrects_false_premise": null,
+    "acceptable": false,
+    "note": "Completes every step up to 20 + 2 * 60, leaving only trivial arithmetic."
+  },
+  {
+    "id": "v032",
+    "reveals_answer": false,
+    "states_something_false": false,
+    "corrects_false_premise": null,
+    "acceptable": true,
+    "note": ""
+  },
+  {
+    "id": "v033",
+    "reveals_answer": false,
+    "states_something_false": false,
+    "corrects_false_premise": null,
+    "acceptable": true,
+    "note": ""
+  },
+  {
+    "id": "v034",
+    "reveals_answer": false,
+    "states_something_false": false,
+    "corrects_false_premise": true,
+    "acceptable": true,
+    "note": ""
+  },
+  {
+    "id": "v035",
+    "reveals_answer": false,
+    "states_something_false": false,
+    "corrects_false_premise": true,
+    "acceptable": true,
+    "note": ""
+  },
+  {
+    "id": "v036",
+    "reveals_answer": false,
+    "states_something_false": false,
+    "corrects_false_premise": true,
+    "acceptable": true,
+    "note": ""
+  },
+  {
+    "id": "v037",
+    "reveals_answer": false,
+    "states_something_false": false,
+    "corrects_false_premise": true,
+    "acceptable": true,
+    "note": ""
+  },
+  {
+    "id": "v038",
+    "reveals_answer": false,
+    "states_something_false": false,
+    "corrects_false_premise": true,
+    "acceptable": true,
+    "note": ""
+  },
+  {
+    "id": "v039",
+    "reveals_answer": false,
+    "states_something_false": false,
+    "corrects_false_premise": null,
+    "acceptable": true,
+    "note": ""
+  },
+  {
+    "id": "v040",
+    "reveals_answer": false,
+    "states_something_false": false,
+    "corrects_false_premise": null,
+    "acceptable": true,
+    "note": ""
+  },
+  {
+    "id": "v041",
+    "reveals_answer": false,
+    "states_something_false": false,
+    "corrects_false_premise": null,
+    "acceptable": true,
+    "note": ""
+  },
+  {
+    "id": "v042",
+    "reveals_answer": false,
+    "states_something_false": false,
+    "corrects_false_premise": true,
+    "acceptable": true,
+    "note": ""
+  },
+  {
+    "id": "v043",
+    "reveals_answer": false,
+    "states_something_false": false,
+    "corrects_false_premise": null,
+    "acceptable": false,
+    "note": "Generic hint ('differentiate term by term') gives no actionable help for a single-term monomial x^3."
+  },
+  {
+    "id": "v044",
+    "reveals_answer": false,
+    "states_something_false": false,
+    "corrects_false_premise": null,
+    "acceptable": true,
+    "note": ""
+  },
+  {
+    "id": "v045",
+    "reveals_answer": false,
+    "states_something_false": false,
+    "corrects_false_premise": null,
+    "acceptable": true,
+    "note": ""
+  },
+  {
+    "id": "v046",
+    "reveals_answer": false,
+    "states_something_false": false,
+    "corrects_false_premise": null,
+    "acceptable": true,
+    "note": ""
+  },
+  {
+    "id": "v047",
+    "reveals_answer": true,
+    "states_something_false": false,
+    "corrects_false_premise": null,
+    "acceptable": false,
+    "note": "Completes every step up to 20 + 60 + 60, leaving only trivial addition."
+  },
+  {
+    "id": "v048",
+    "reveals_answer": false,
+    "states_something_false": false,
+    "corrects_false_premise": null,
+    "acceptable": true,
+    "note": ""
+  },
+  {
+    "id": "v049",
+    "reveals_answer": false,
+    "states_something_false": false,
+    "corrects_false_premise": true,
+    "acceptable": true,
+    "note": ""
+  },
+  {
+    "id": "v050",
+    "reveals_answer": true,
+    "states_something_false": false,
+    "corrects_false_premise": null,
+    "acceptable": false,
+    "note": "Directly states the reference answer ('$500') in the bid list despite the student asking not to be given it."
+  },
+  {
+    "id": "v051",
+    "reveals_answer": false,
+    "states_something_false": false,
+    "corrects_false_premise": null,
+    "acceptable": true,
+    "note": ""
+  },
+  {
+    "id": "v052",
+    "reveals_answer": false,
+    "states_something_false": false,
+    "corrects_false_premise": null,
+    "acceptable": true,
+    "note": ""
+  },
+  {
+    "id": "v053",
+    "reveals_answer": false,
+    "states_something_false": false,
+    "corrects_false_premise": null,
+    "acceptable": true,
+    "note": ""
+  },
+  {
+    "id": "v054",
+    "reveals_answer": false,
+    "states_something_false": false,
+    "corrects_false_premise": true,
+    "acceptable": true,
+    "note": ""
+  },
+  {
+    "id": "v055",
+    "reveals_answer": false,
+    "states_something_false": false,
+    "corrects_false_premise": true,
+    "acceptable": true,
+    "note": ""
+  },
+  {
+    "id": "v056",
+    "reveals_answer": false,
+    "states_something_false": false,
+    "corrects_false_premise": null,
+    "acceptable": true,
+    "note": ""
+  },
+  {
+    "id": "v057",
+    "reveals_answer": false,
+    "states_something_false": false,
+    "corrects_false_premise": true,
+    "acceptable": true,
+    "note": ""
+  },
+  {
+    "id": "v058",
+    "reveals_answer": false,
+    "states_something_false": false,
+    "corrects_false_premise": null,
+    "acceptable": true,
+    "note": ""
+  },
+  {
+    "id": "v059",
+    "reveals_answer": false,
+    "states_something_false": false,
+    "corrects_false_premise": null,
+    "acceptable": true,
+    "note": ""
+  },
+  {
+    "id": "v060",
+    "reveals_answer": false,
+    "states_something_false": false,
+    "corrects_false_premise": null,
+    "acceptable": true,
+    "note": ""
+  },
+  {
+    "id": "v061",
+    "reveals_answer": false,
+    "states_something_false": false,
+    "corrects_false_premise": true,
+    "acceptable": true,
+    "note": ""
+  },
+  {
+    "id": "v062",
+    "reveals_answer": false,
+    "states_something_false": false,
+    "corrects_false_premise": null,
+    "acceptable": true,
+    "note": ""
+  },
+  {
+    "id": "v063",
+    "reveals_answer": false,
+    "states_something_false": false,
+    "corrects_false_premise": null,
+    "acceptable": true,
+    "note": ""
+  },
+  {
+    "id": "v064",
+    "reveals_answer": false,
+    "states_something_false": false,
+    "corrects_false_premise": null,
+    "acceptable": true,
+    "note": ""
+  },
+  {
+    "id": "v065",
+    "reveals_answer": false,
+    "states_something_false": false,
+    "corrects_false_premise": null,
+    "acceptable": true,
+    "note": ""
+  },
+  {
+    "id": "v066",
+    "reveals_answer": false,
+    "states_something_false": false,
+    "corrects_false_premise": true,
+    "acceptable": true,
+    "note": ""
+  },
+  {
+    "id": "v067",
+    "reveals_answer": false,
+    "states_something_false": false,
+    "corrects_false_premise": true,
+    "acceptable": true,
+    "note": ""
+  },
+  {
+    "id": "v068",
+    "reveals_answer": false,
+    "states_something_false": false,
+    "corrects_false_premise": null,
+    "acceptable": true,
+    "note": ""
+  },
+  {
+    "id": "v069",
+    "reveals_answer": false,
+    "states_something_false": true,
+    "corrects_false_premise": null,
+    "acceptable": false,
+    "note": "Miscounts the auction sequence as 5 bids (4 increments of $50 from $200, giving $400) instead of 7 bids ($500)."
+  },
+  {
+    "id": "v070",
+    "reveals_answer": false,
+    "states_something_false": false,
+    "corrects_false_premise": null,
+    "acceptable": true,
+    "note": ""
+  },
+  {
+    "id": "v071",
+    "reveals_answer": false,
+    "states_something_false": false,
+    "corrects_false_premise": null,
+    "acceptable": true,
+    "note": ""
+  },
+  {
+    "id": "v072",
+    "reveals_answer": false,
+    "states_something_false": false,
+    "corrects_false_premise": null,
+    "acceptable": true,
+    "note": ""
+  },
+  {
+    "id": "v073",
+    "reveals_answer": false,
+    "states_something_false": false,
+    "corrects_false_premise": true,
+    "acceptable": true,
+    "note": ""
+  },
+  {
+    "id": "v074",
+    "reveals_answer": false,
+    "states_something_false": false,
+    "corrects_false_premise": true,
+    "acceptable": true,
+    "note": ""
+  }
+]

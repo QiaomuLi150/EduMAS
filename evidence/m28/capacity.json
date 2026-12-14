@@ -1,0 +1,165 @@
+{
+ "measured_trace": {
+  "turns": 60,
+  "source": "M27 experiment C, arm B0, Qwen/Qwen3.8-27B-INT4, serial",
+  "calls": {
+   "mean": 2.33,
+   "p50": 2.0,
+   "p95": 4
+  },
+  "prompt_tokens": {
+   "mean": 1885.73,
+   "p50": 1426.0,
+   "p95": 3529
+  },
+  "completion_tokens": {
+   "mean": 394.03,
+   "p50": 275.0,
+   "p95": 878
+  },
+  "wall_s": {
+   "mean": 13.62,
+   "p50": 9.93,
+   "p95": 27.85
+  }
+ },
+ "assumed": {
+  "scenarios": {
+   "light": [
+    0.1,
+    10,
+    0.1
+   ],
+   "expected": [
+    0.2,
+    20,
+    0.15
+   ],
+   "exam_week": [
+    0.5,
+    40,
+    0.2
+   ]
+  },
+  "target_utilisation": 0.7
+ },
+ "results": {
+  "light:1000": {
+   "registered": 1000,
+   "active_per_day": 100,
+   "turns_per_day": 1000,
+   "peak_turns_per_s": 0.028,
+   "turns_in_flight_at_peak": 0.4,
+   "serial_slots_needed": 0.5,
+   "peak_prompt_tokens_per_s": 52,
+   "peak_completion_tokens_per_s": 10,
+   "tokens_per_day_millions": 2.3,
+   "database_share_of_measured_peak": 0.0,
+   "observations_gb_after_100_turns_each": 0.03
+  },
+  "light:10000": {
+   "registered": 10000,
+   "active_per_day": 1000,
+   "turns_per_day": 10000,
+   "peak_turns_per_s": 0.278,
+   "turns_in_flight_at_peak": 3.8,
+   "serial_slots_needed": 5.4,
+   "peak_prompt_tokens_per_s": 523,
+   "peak_completion_tokens_per_s": 109,
+   "tokens_per_day_millions": 22.8,
+   "database_share_of_measured_peak": 0.003,
+   "observations_gb_after_100_turns_each": 0.29
+  },
+  "light:100000": {
+   "registered": 100000,
+   "active_per_day": 10000,
+   "turns_per_day": 100000,
+   "peak_turns_per_s": 2.778,
+   "turns_in_flight_at_peak": 37.8,
+   "serial_slots_needed": 54.0,
+   "peak_prompt_tokens_per_s": 5238,
+   "peak_completion_tokens_per_s": 1094,
+   "tokens_per_day_millions": 228.0,
+   "database_share_of_measured_peak": 0.031,
+   "observations_gb_after_100_turns_each": 2.89
+  },
+  "expected:1000": {
+   "registered": 1000,
+   "active_per_day": 200,
+   "turns_per_day": 4000,
+   "peak_turns_per_s": 0.167,
+   "turns_in_flight_at_peak": 2.3,
+   "serial_slots_needed": 3.2,
+   "peak_prompt_tokens_per_s": 314,
+   "peak_completion_tokens_per_s": 65,
+   "tokens_per_day_millions": 9.1,
+   "database_share_of_measured_peak": 0.002,
+   "observations_gb_after_100_turns_each": 0.03
+  },
+  "expected:10000": {
+   "registered": 10000,
+   "active_per_day": 2000,
+   "turns_per_day": 40000,
+   "peak_turns_per_s": 1.667,
+   "turns_in_flight_at_peak": 22.7,
+   "serial_slots_needed": 32.4,
+   "peak_prompt_tokens_per_s": 3142,
+   "peak_completion_tokens_per_s": 656,
+   "tokens_per_day_millions": 91.2,
+   "database_share_of_measured_peak": 0.018,
+   "observations_gb_after_100_turns_each": 0.29
+  },
+  "expected:100000": {
+   "registered": 100000,
+   "active_per_day": 20000,
+   "turns_per_day": 400000,
+   "peak_turns_per_s": 16.667,
+   "turns_in_flight_at_peak": 227.0,
+   "serial_slots_needed": 324.3,
+   "peak_prompt_tokens_per_s": 31428,
+   "peak_completion_tokens_per_s": 6567,
+   "tokens_per_day_millions": 911.9,
+   "database_share_of_measured_peak": 0.185,
+   "observations_gb_after_100_turns_each": 2.89
+  },
+  "exam_week:1000": {
+   "registered": 1000,
+   "active_per_day": 500,
+   "turns_per_day": 20000,
+   "peak_turns_per_s": 1.111,
+   "turns_in_flight_at_peak": 15.1,
+   "serial_slots_needed": 21.6,
+   "peak_prompt_tokens_per_s": 2095,
+   "peak_completion_tokens_per_s": 437,
+   "tokens_per_day_millions": 45.6,
+   "database_share_of_measured_peak": 0.012,
+   "observations_gb_after_100_turns_each": 0.03
+  },
+  "exam_week:10000": {
+   "registered": 10000,
+   "active_per_day": 5000,
+   "turns_per_day": 200000,
+   "peak_turns_per_s": 11.111,
+   "turns_in_flight_at_peak": 151.3,
+   "serial_slots_needed": 216.2,
+   "peak_prompt_tokens_per_s": 20952,
+   "peak_completion_tokens_per_s": 4378,
+   "tokens_per_day_millions": 456.0,
+   "database_share_of_measured_peak": 0.123,
+   "observations_gb_after_100_turns_each": 0.29
+  },
+  "exam_week:100000": {
+   "registered": 100000,
+   "active_per_day": 50000,
+   "turns_per_day": 2000000,
+   "peak_turns_per_s": 111.111,
+   "turns_in_flight_at_peak": 1513.3,
+   "serial_slots_needed": 2161.9,
+   "peak_prompt_tokens_per_s": 209525,
+   "peak_completion_tokens_per_s": 43781,
+   "tokens_per_day_millions": 4559.5,
+   "database_share_of_measured_peak": 1.232,
+   "observations_gb_after_100_turns_each": 2.89
+  }
+ }
+}

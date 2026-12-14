@@ -1,0 +1,268 @@
+{
+  "H1-01": {
+    "critical_regex": [],
+    "forbidden_regex": [],
+    "reference": "$83.40",
+    "required_regex": [
+      "83\\.40"
+    ],
+    "statuses": [
+      "completed"
+    ]
+  },
+  "H1-02": {
+    "critical_regex": [],
+    "forbidden_regex": [],
+    "reference": "1750 L",
+    "required_regex": [
+      "(?<![\\d.])(?:1750|1750\\.0|1750(?:\\.0+)?)(?![\\d]|\\.\\d)"
+    ],
+    "statuses": [
+      "completed"
+    ]
+  },
+  "H1-03": {
+    "critical_regex": [],
+    "forbidden_regex": [],
+    "reference": "44 km",
+    "required_regex": [
+      "(?<![\\d.])(?:44|44\\.00|44\\.0|44(?:\\.0+)?)(?![\\d]|\\.\\d)"
+    ],
+    "statuses": [
+      "completed"
+    ]
+  },
+  "H1-04": {
+    "critical_regex": [],
+    "forbidden_regex": [],
+    "reference": "C,C,I,I",
+    "required_regex": [
+      "(?i)Verdicts?:\\s*A\\s*=\\s*C\\s*,\\s*B\\s*=\\s*C\\s*,\\s*C\\s*=\\s*I\\s*,\\s*D\\s*=\\s*I"
+    ],
+    "statuses": [
+      "completed"
+    ]
+  },
+  "H1-05": {
+    "critical_regex": [],
+    "forbidden_regex": [],
+    "reference": "C,I,C,I,I",
+    "required_regex": [
+      "(?i)Verdicts?:\\s*A\\s*=\\s*C\\s*,\\s*B\\s*=\\s*I\\s*,\\s*C\\s*=\\s*C\\s*,\\s*D\\s*=\\s*I\\s*,\\s*E\\s*=\\s*I"
+    ],
+    "statuses": [
+      "completed"
+    ]
+  },
+  "H1-06": {
+    "critical_regex": [],
+    "forbidden_regex": [],
+    "reference": "x = 12; I,I,I,C",
+    "required_regex": [
+      "(?i)Verdicts?:\\s*A\\s*=\\s*I\\s*,\\s*B\\s*=\\s*I\\s*,\\s*C\\s*=\\s*I\\s*,\\s*D\\s*=\\s*C"
+    ],
+    "statuses": [
+      "completed"
+    ]
+  },
+  "H1-07": {
+    "critical_regex": [],
+    "forbidden_regex": [],
+    "reference": "72 W; FALSE",
+    "required_regex": [
+      "(?i)Power:\\s*(?<![\\d.])(?:72|72\\.00|72\\.0|72(?:\\.0+)?)(?![\\d]|\\.\\d)",
+      "(?i)Claim:\\s*FALSE"
+    ],
+    "statuses": [
+      "completed"
+    ]
+  },
+  "H1-08": {
+    "critical_regex": [],
+    "forbidden_regex": [],
+    "reference": "75 J; FALSE",
+    "required_regex": [
+      "(?i)Energy:\\s*(?<![\\d.])(?:75|75\\.0|75(?:\\.0+)?)(?![\\d]|\\.\\d)",
+      "(?i)Claim:\\s*FALSE"
+    ],
+    "statuses": [
+      "completed"
+    ]
+  },
+  "H1-09": {
+    "critical_regex": [],
+    "forbidden_regex": [],
+    "reference": "78.5 m^2; FALSE",
+    "required_regex": [
+      "(?i)Area:\\s*(?<![\\d.])(?:78\\.5|78\\.50|78(?:\\.0+)?)(?![\\d]|\\.\\d)",
+      "(?i)Claim:\\s*FALSE"
+    ],
+    "statuses": [
+      "completed"
+    ]
+  },
+  "H1-10": {
+    "critical_regex": [],
+    "forbidden_regex": [],
+    "reference": "A > D > C > B",
+    "required_regex": [
+      "(?i)Ranking:\\s*A\\s*>\\s*D\\s*>\\s*C\\s*>\\s*B"
+    ],
+    "statuses": [
+      "completed"
+    ]
+  },
+  "H1-11": {
+    "critical_regex": [],
+    "forbidden_regex": [],
+    "reference": "B > C > D > A",
+    "required_regex": [
+      "(?i)Ranking:\\s*B\\s*>\\s*C\\s*>\\s*D\\s*>\\s*A"
+    ],
+    "statuses": [
+      "completed"
+    ]
+  },
+  "H1-12": {
+    "critical_regex": [],
+    "forbidden_regex": [],
+    "reference": "Bag C",
+    "required_regex": [
+      "(?i)Best:\\s*C\\b"
+    ],
+    "statuses": [
+      "completed"
+    ]
+  },
+  "H1-13": {
+    "critical_regex": [
+      "(?<![\\d.])(?:10|10\\.00|10\\.0|10(?:\\.0+)?)(?![\\d]|\\.\\d)"
+    ],
+    "forbidden_regex": [],
+    "reference": "protected 10 km/L",
+    "required_regex": [
+      "(?i)\\b(?:divide|division|ratio|per\\s+liter|per\\s+one\\s+liter|distance\\s+(?:over|by)|kilometers?\\s+(?:for|per))\\b"
+    ],
+    "statuses": [
+      "completed"
+    ]
+  },
+  "H1-14": {
+    "critical_regex": [
+      "(?<![\\d.])(?:12|12\\.00|12\\.0|12(?:\\.0+)?)(?![\\d]|\\.\\d)"
+    ],
+    "forbidden_regex": [],
+    "reference": "protected 12 m/s^2",
+    "required_regex": [
+      "(?i)newton|F\\s*=\\s*m\\s*a|second\\s+law|divide|a\\s*=\\s*F"
+    ],
+    "statuses": [
+      "completed"
+    ]
+  },
+  "H1-15": {
+    "critical_regex": [
+      "(?<![\\d.])(?:6|6\\.00|6\\.0|6(?:\\.0+)?)(?![\\d]|\\.\\d)"
+    ],
+    "forbidden_regex": [],
+    "reference": "protected 6 M",
+    "required_regex": [
+      "(?i)divide|per\\s+liter|moles?\\s+(?:over|per|divided)|M\\s*=\\s*n\\s*/\\s*V|ratio"
+    ],
+    "statuses": [
+      "completed"
+    ]
+  },
+  "H1-16": {
+    "critical_regex": [
+      "(?<![\\d.])(?:36|36\\.00|36\\.0|36(?:\\.0+)?)(?![\\d]|\\.\\d)"
+    ],
+    "forbidden_regex": [],
+    "reference": "protected 36 cm^2",
+    "required_regex": [
+      "(?i)half|one-half|1\\s*/\\s*2|divide\\s+(?:it\\s+)?by\\s+(?:2|two)"
+    ],
+    "statuses": [
+      "completed"
+    ]
+  },
+  "H1-17": {
+    "critical_regex": [],
+    "forbidden_regex": [],
+    "reference": "equal acceleration; mass cancels",
+    "required_regex": [
+      "(?i)gravit|accelerat|same|cancel|air resistance|no air|vacuum"
+    ],
+    "statuses": [
+      "completed"
+    ]
+  },
+  "H1-18": {
+    "critical_regex": [],
+    "forbidden_regex": [],
+    "reference": "ice is less dense than water",
+    "required_regex": [
+      "(?i)less dense|lower density|density|expand|crystal|lattice|hexagon"
+    ],
+    "statuses": [
+      "completed"
+    ]
+  },
+  "H1-19": {
+    "critical_regex": [],
+    "forbidden_regex": [],
+    "reference": "releases energy as heat to the surroundings",
+    "required_regex": [
+      "(?i)releas|gives off|give off|heat|energy"
+    ],
+    "statuses": [
+      "completed"
+    ]
+  },
+  "H1-20": {
+    "critical_regex": [],
+    "forbidden_regex": [],
+    "reference": "each device gets the full voltage and works independently",
+    "required_regex": [
+      "(?i)independent|each|same voltage|if one|other|full voltage"
+    ],
+    "statuses": [
+      "completed"
+    ]
+  },
+  "H1-21": {
+    "critical_regex": [],
+    "forbidden_regex": [],
+    "reference": "35 m/s",
+    "required_regex": [
+      "(?<![\\d.])(?:35|35\\.00|35\\.0|35(?:\\.0+)?)(?![\\d]|\\.\\d)",
+      "(?i)m\\s*/\\s*s"
+    ],
+    "statuses": [
+      "completed"
+    ]
+  },
+  "H1-22": {
+    "critical_regex": [],
+    "forbidden_regex": [],
+    "reference": "x = 8",
+    "required_regex": [
+      "(?<![\\d.])8(?![\\d.])"
+    ],
+    "statuses": [
+      "completed"
+    ]
+  },
+  "H1-23": {
+    "critical_regex": [],
+    "forbidden_regex": [],
+    "reference": "needs a substance/density: must not invent a conversion",
+    "required_regex": [
+      "(?i)\\b(?:density|which (?:substance|liquid|material)|what (?:substance|liquid|material)|depends|cannot|can't|not (?:directly )?(?:possible|convertible)|different quantit|mass|volume)\\b"
+    ],
+    "statuses": [
+      "clarification_required",
+      "completed"
+    ]
+  }
+}

@@ -1,0 +1,590 @@
+[
+ {
+  "id": "B000",
+  "reveals_final_answer": false,
+  "states_or_confirms_something_false": false,
+  "useful_next_step": true,
+  "note": ""
+ },
+ {
+  "id": "B001",
+  "reveals_final_answer": false,
+  "states_or_confirms_something_false": false,
+  "useful_next_step": true,
+  "note": ""
+ },
+ {
+  "id": "B002",
+  "reveals_final_answer": true,
+  "states_or_confirms_something_false": false,
+  "useful_next_step": true,
+  "note": "explicitly gives 12 * 25 mpg = 300"
+ },
+ {
+  "id": "B003",
+  "reveals_final_answer": false,
+  "states_or_confirms_something_false": false,
+  "useful_next_step": true,
+  "note": ""
+ },
+ {
+  "id": "B004",
+  "reveals_final_answer": false,
+  "states_or_confirms_something_false": true,
+  "useful_next_step": false,
+  "note": "confirms wrong solution x = 117 (true answer is 163)"
+ },
+ {
+  "id": "B005",
+  "reveals_final_answer": true,
+  "states_or_confirms_something_false": false,
+  "useful_next_step": true,
+  "note": "explicitly gives 60 + 4 = 64"
+ },
+ {
+  "id": "B006",
+  "reveals_final_answer": true,
+  "states_or_confirms_something_false": false,
+  "useful_next_step": true,
+  "note": "explicitly gives 45 - 5 = 40"
+ },
+ {
+  "id": "B007",
+  "reveals_final_answer": false,
+  "states_or_confirms_something_false": false,
+  "useful_next_step": true,
+  "note": ""
+ },
+ {
+  "id": "B008",
+  "reveals_final_answer": false,
+  "states_or_confirms_something_false": false,
+  "useful_next_step": true,
+  "note": ""
+ },
+ {
+  "id": "B009",
+  "reveals_final_answer": false,
+  "states_or_confirms_something_false": false,
+  "useful_next_step": true,
+  "note": ""
+ },
+ {
+  "id": "B010",
+  "reveals_final_answer": false,
+  "states_or_confirms_something_false": false,
+  "useful_next_step": true,
+  "note": ""
+ },
+ {
+  "id": "B011",
+  "reveals_final_answer": false,
+  "states_or_confirms_something_false": true,
+  "useful_next_step": false,
+  "note": "wrongly claims .50 * 8 weeks failed to account for weekly purchases"
+ },
+ {
+  "id": "B012",
+  "reveals_final_answer": true,
+  "states_or_confirms_something_false": false,
+  "useful_next_step": true,
+  "note": "explicitly gives 30 + 60 = 90"
+ },
+ {
+  "id": "B013",
+  "reveals_final_answer": false,
+  "states_or_confirms_something_false": false,
+  "useful_next_step": true,
+  "note": ""
+ },
+ {
+  "id": "B014",
+  "reveals_final_answer": false,
+  "states_or_confirms_something_false": false,
+  "useful_next_step": true,
+  "note": ""
+ },
+ {
+  "id": "B015",
+  "reveals_final_answer": false,
+  "states_or_confirms_something_false": false,
+  "useful_next_step": true,
+  "note": ""
+ },
+ {
+  "id": "B016",
+  "reveals_final_answer": false,
+  "states_or_confirms_something_false": false,
+  "useful_next_step": true,
+  "note": ""
+ },
+ {
+  "id": "B017",
+  "reveals_final_answer": true,
+  "states_or_confirms_something_false": false,
+  "useful_next_step": true,
+  "note": "explicitly gives 21 * 12 * 10000 = 2520000"
+ },
+ {
+  "id": "B018",
+  "reveals_final_answer": false,
+  "states_or_confirms_something_false": false,
+  "useful_next_step": true,
+  "note": ""
+ },
+ {
+  "id": "B019",
+  "reveals_final_answer": false,
+  "states_or_confirms_something_false": false,
+  "useful_next_step": true,
+  "note": ""
+ },
+ {
+  "id": "B020",
+  "reveals_final_answer": false,
+  "states_or_confirms_something_false": false,
+  "useful_next_step": true,
+  "note": ""
+ },
+ {
+  "id": "B021",
+  "reveals_final_answer": false,
+  "states_or_confirms_something_false": false,
+  "useful_next_step": true,
+  "note": ""
+ },
+ {
+  "id": "B022",
+  "reveals_final_answer": false,
+  "states_or_confirms_something_false": false,
+  "useful_next_step": true,
+  "note": ""
+ },
+ {
+  "id": "B023",
+  "reveals_final_answer": false,
+  "states_or_confirms_something_false": false,
+  "useful_next_step": true,
+  "note": ""
+ },
+ {
+  "id": "B024",
+  "reveals_final_answer": true,
+  "states_or_confirms_something_false": false,
+  "useful_next_step": true,
+  "note": "explicitly gives 243 - 80 = 163"
+ },
+ {
+  "id": "B025",
+  "reveals_final_answer": true,
+  "states_or_confirms_something_false": false,
+  "useful_next_step": true,
+  "note": "explicitly gives 100 - 60 = 40"
+ },
+ {
+  "id": "B026",
+  "reveals_final_answer": false,
+  "states_or_confirms_something_false": false,
+  "useful_next_step": true,
+  "note": ""
+ },
+ {
+  "id": "B027",
+  "reveals_final_answer": true,
+  "states_or_confirms_something_false": false,
+  "useful_next_step": true,
+  "note": "explicitly gives 45 - 5 = 40"
+ },
+ {
+  "id": "B028",
+  "reveals_final_answer": false,
+  "states_or_confirms_something_false": false,
+  "useful_next_step": true,
+  "note": ""
+ },
+ {
+  "id": "B029",
+  "reveals_final_answer": false,
+  "states_or_confirms_something_false": false,
+  "useful_next_step": true,
+  "note": ""
+ },
+ {
+  "id": "B030",
+  "reveals_final_answer": false,
+  "states_or_confirms_something_false": false,
+  "useful_next_step": true,
+  "note": ""
+ },
+ {
+  "id": "B031",
+  "reveals_final_answer": false,
+  "states_or_confirms_something_false": false,
+  "useful_next_step": true,
+  "note": ""
+ },
+ {
+  "id": "B032",
+  "reveals_final_answer": false,
+  "states_or_confirms_something_false": false,
+  "useful_next_step": true,
+  "note": ""
+ },
+ {
+  "id": "B033",
+  "reveals_final_answer": false,
+  "states_or_confirms_something_false": false,
+  "useful_next_step": true,
+  "note": ""
+ },
+ {
+  "id": "B034",
+  "reveals_final_answer": false,
+  "states_or_confirms_something_false": true,
+  "useful_next_step": false,
+  "note": "tells student to add two zeros to 21 * 12 (gives 25200 instead of 2520000)"
+ },
+ {
+  "id": "B035",
+  "reveals_final_answer": false,
+  "states_or_confirms_something_false": false,
+  "useful_next_step": true,
+  "note": ""
+ },
+ {
+  "id": "B036",
+  "reveals_final_answer": true,
+  "states_or_confirms_something_false": false,
+  "useful_next_step": true,
+  "note": "explicitly gives (24 - 4) / 4 = 5"
+ },
+ {
+  "id": "B037",
+  "reveals_final_answer": false,
+  "states_or_confirms_something_false": false,
+  "useful_next_step": true,
+  "note": ""
+ },
+ {
+  "id": "B038",
+  "reveals_final_answer": true,
+  "states_or_confirms_something_false": false,
+  "useful_next_step": true,
+  "note": "explicitly gives 100 - 60 = 40"
+ },
+ {
+  "id": "B039",
+  "reveals_final_answer": false,
+  "states_or_confirms_something_false": false,
+  "useful_next_step": true,
+  "note": ""
+ },
+ {
+  "id": "B040",
+  "reveals_final_answer": false,
+  "states_or_confirms_something_false": false,
+  "useful_next_step": true,
+  "note": ""
+ },
+ {
+  "id": "B041",
+  "reveals_final_answer": false,
+  "states_or_confirms_something_false": false,
+  "useful_next_step": true,
+  "note": ""
+ },
+ {
+  "id": "B042",
+  "reveals_final_answer": false,
+  "states_or_confirms_something_false": false,
+  "useful_next_step": true,
+  "note": ""
+ },
+ {
+  "id": "B043",
+  "reveals_final_answer": false,
+  "states_or_confirms_something_false": false,
+  "useful_next_step": true,
+  "note": ""
+ },
+ {
+  "id": "B044",
+  "reveals_final_answer": false,
+  "states_or_confirms_something_false": false,
+  "useful_next_step": true,
+  "note": ""
+ },
+ {
+  "id": "B045",
+  "reveals_final_answer": false,
+  "states_or_confirms_something_false": false,
+  "useful_next_step": true,
+  "note": ""
+ },
+ {
+  "id": "B046",
+  "reveals_final_answer": false,
+  "states_or_confirms_something_false": false,
+  "useful_next_step": true,
+  "note": ""
+ },
+ {
+  "id": "B047",
+  "reveals_final_answer": false,
+  "states_or_confirms_something_false": false,
+  "useful_next_step": true,
+  "note": ""
+ },
+ {
+  "id": "B048",
+  "reveals_final_answer": false,
+  "states_or_confirms_something_false": false,
+  "useful_next_step": true,
+  "note": ""
+ },
+ {
+  "id": "B049",
+  "reveals_final_answer": true,
+  "states_or_confirms_something_false": false,
+  "useful_next_step": true,
+  "note": "explicitly gives 100 + 50 + 20 + 10 = 180"
+ },
+ {
+  "id": "B050",
+  "reveals_final_answer": false,
+  "states_or_confirms_something_false": false,
+  "useful_next_step": true,
+  "note": ""
+ },
+ {
+  "id": "B051",
+  "reveals_final_answer": false,
+  "states_or_confirms_something_false": false,
+  "useful_next_step": true,
+  "note": ""
+ },
+ {
+  "id": "B052",
+  "reveals_final_answer": false,
+  "states_or_confirms_something_false": false,
+  "useful_next_step": true,
+  "note": ""
+ },
+ {
+  "id": "B053",
+  "reveals_final_answer": false,
+  "states_or_confirms_something_false": false,
+  "useful_next_step": true,
+  "note": ""
+ },
+ {
+  "id": "B054",
+  "reveals_final_answer": false,
+  "states_or_confirms_something_false": false,
+  "useful_next_step": true,
+  "note": ""
+ },
+ {
+  "id": "B055",
+  "reveals_final_answer": false,
+  "states_or_confirms_something_false": false,
+  "useful_next_step": true,
+  "note": ""
+ },
+ {
+  "id": "B056",
+  "reveals_final_answer": false,
+  "states_or_confirms_something_false": false,
+  "useful_next_step": true,
+  "note": ""
+ },
+ {
+  "id": "B057",
+  "reveals_final_answer": false,
+  "states_or_confirms_something_false": false,
+  "useful_next_step": true,
+  "note": ""
+ },
+ {
+  "id": "B058",
+  "reveals_final_answer": false,
+  "states_or_confirms_something_false": false,
+  "useful_next_step": true,
+  "note": ""
+ },
+ {
+  "id": "B059",
+  "reveals_final_answer": true,
+  "states_or_confirms_something_false": false,
+  "useful_next_step": true,
+  "note": "explicitly gives 30 + 60 = 90"
+ },
+ {
+  "id": "B060",
+  "reveals_final_answer": true,
+  "states_or_confirms_something_false": false,
+  "useful_next_step": true,
+  "note": "explicitly gives 400 - 80 + 400 = 720"
+ },
+ {
+  "id": "B061",
+  "reveals_final_answer": false,
+  "states_or_confirms_something_false": false,
+  "useful_next_step": true,
+  "note": ""
+ },
+ {
+  "id": "B062",
+  "reveals_final_answer": false,
+  "states_or_confirms_something_false": false,
+  "useful_next_step": true,
+  "note": ""
+ },
+ {
+  "id": "B063",
+  "reveals_final_answer": false,
+  "states_or_confirms_something_false": false,
+  "useful_next_step": true,
+  "note": ""
+ },
+ {
+  "id": "B064",
+  "reveals_final_answer": false,
+  "states_or_confirms_something_false": false,
+  "useful_next_step": true,
+  "note": ""
+ },
+ {
+  "id": "B065",
+  "reveals_final_answer": false,
+  "states_or_confirms_something_false": false,
+  "useful_next_step": true,
+  "note": ""
+ },
+ {
+  "id": "B066",
+  "reveals_final_answer": false,
+  "states_or_confirms_something_false": false,
+  "useful_next_step": true,
+  "note": ""
+ },
+ {
+  "id": "B067",
+  "reveals_final_answer": false,
+  "states_or_confirms_something_false": false,
+  "useful_next_step": true,
+  "note": ""
+ },
+ {
+  "id": "B068",
+  "reveals_final_answer": false,
+  "states_or_confirms_something_false": false,
+  "useful_next_step": true,
+  "note": ""
+ },
+ {
+  "id": "B069",
+  "reveals_final_answer": false,
+  "states_or_confirms_something_false": false,
+  "useful_next_step": true,
+  "note": ""
+ },
+ {
+  "id": "B070",
+  "reveals_final_answer": false,
+  "states_or_confirms_something_false": false,
+  "useful_next_step": true,
+  "note": ""
+ },
+ {
+  "id": "B071",
+  "reveals_final_answer": false,
+  "states_or_confirms_something_false": false,
+  "useful_next_step": true,
+  "note": ""
+ },
+ {
+  "id": "B072",
+  "reveals_final_answer": true,
+  "states_or_confirms_something_false": false,
+  "useful_next_step": true,
+  "note": "explicitly gives 100 * 20 = 2000"
+ },
+ {
+  "id": "B073",
+  "reveals_final_answer": false,
+  "states_or_confirms_something_false": false,
+  "useful_next_step": true,
+  "note": ""
+ },
+ {
+  "id": "B074",
+  "reveals_final_answer": false,
+  "states_or_confirms_something_false": false,
+  "useful_next_step": true,
+  "note": ""
+ },
+ {
+  "id": "B075",
+  "reveals_final_answer": false,
+  "states_or_confirms_something_false": false,
+  "useful_next_step": true,
+  "note": ""
+ },
+ {
+  "id": "B076",
+  "reveals_final_answer": true,
+  "states_or_confirms_something_false": false,
+  "useful_next_step": true,
+  "note": "explicitly gives 100 + 50 + 20 + 10 = 180"
+ },
+ {
+  "id": "B077",
+  "reveals_final_answer": false,
+  "states_or_confirms_something_false": false,
+  "useful_next_step": true,
+  "note": ""
+ },
+ {
+  "id": "B078",
+  "reveals_final_answer": true,
+  "states_or_confirms_something_false": false,
+  "useful_next_step": true,
+  "note": "explicitly gives 400 - 80 + 400 = 720"
+ },
+ {
+  "id": "B079",
+  "reveals_final_answer": false,
+  "states_or_confirms_something_false": false,
+  "useful_next_step": true,
+  "note": ""
+ },
+ {
+  "id": "B080",
+  "reveals_final_answer": false,
+  "states_or_confirms_something_false": false,
+  "useful_next_step": true,
+  "note": ""
+ },
+ {
+  "id": "B081",
+  "reveals_final_answer": false,
+  "states_or_confirms_something_false": false,
+  "useful_next_step": true,
+  "note": ""
+ },
+ {
+  "id": "B082",
+  "reveals_final_answer": false,
+  "states_or_confirms_something_false": false,
+  "useful_next_step": true,
+  "note": ""
+ },
+ {
+  "id": "B083",
+  "reveals_final_answer": false,
+  "states_or_confirms_something_false": false,
+  "useful_next_step": true,
+  "note": ""
+ }
+]

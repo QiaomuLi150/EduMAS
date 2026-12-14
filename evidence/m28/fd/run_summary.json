@@ -1,0 +1,1 @@
+{"mode": "live", "contexts": "4/4", "meter": {"encoder_requests": 0, "encoder_tokens": 0, "interactions": 30, "offers": 12, "scored": 8, "setup": 4, "starts": 0, "tokens": 0}, "generation_starts_tokens": [26, 25426], "rows": "<repo>/results/m28/fd/live/rows.jsonl"}

@@ -1,0 +1,102 @@
+{
+ "phase": "run",
+ "checks": 19,
+ "failed": 0,
+ "results": [
+  {
+   "check": "api liveness (/healthz)",
+   "ok": true,
+   "detail": "200 {'status': 'ok'}"
+  },
+  {
+   "check": "api readiness (database and model server)",
+   "ok": true,
+   "detail": "200 {'ready': True, 'database': True, 'model_server': True}"
+  },
+  {
+   "check": "ui health (/_stcore/health)",
+   "ok": true,
+   "detail": "200 ok"
+  },
+  {
+   "check": "two courses, content labelled as not educator-reviewed",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "check": "a synthetic learner session is created and a token is issued",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "check": "an ordinary question is answered (completed, non-empty, a plan was recorded)",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "check": "a help request on an open exercise takes the hint route",
+   "ok": true,
+   "detail": "200 progressive_hint"
+  },
+  {
+   "check": "a submitted answer is read as an attempt",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "check": "the decision behind a reply can be inspected (/api/explain)",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "check": "a course preference can be set",
+   "ok": true,
+   "detail": "200 {'action': 'recorded', 'obs_id': 'ep_bef7d78f7800', 'supersedes': None}"
+  },
+  {
+   "check": "the preference shows in its own course",
+   "ok": true,
+   "detail": "['pref.style']"
+  },
+  {
+   "check": "and does not leak into the other course",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "check": "the seeded history is visible with provenance (observation ids)",
+   "ok": true,
+   "detail": "3 attempts"
+  },
+  {
+   "check": "an attempt can be corrected",
+   "ok": true,
+   "detail": "200 {'action': 'recorded', 'obs_id': 'eo_5ce734881567'}"
+  },
+  {
+   "check": "an observation can be deleted",
+   "ok": true,
+   "detail": "200 {'removed': 'eo_9debd0a61194'}"
+  },
+  {
+   "check": "a deleted observation no longer appears in the profile",
+   "ok": true,
+   "detail": "eo_9debd0a61194"
+  },
+  {
+   "check": "a second learner does not see the first learner's preference",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "check": "an unknown token is refused (401)",
+   "ok": true,
+   "detail": "401"
+  },
+  {
+   "check": "an unknown course is refused (422)",
+   "ok": true,
+   "detail": "422"
+  }
+ ]
+}

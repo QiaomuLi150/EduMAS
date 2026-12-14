@@ -1,0 +1,82 @@
+{
+ "d5e1f02e507d": {
+  "offer_key": "ABL1:ABL-R2p:rv_off:t1",
+  "arm": "rv_off"
+ },
+ "c010c7e9e8f9": {
+  "offer_key": "ABL1:ABL-D2:a5:t1",
+  "arm": "a5"
+ },
+ "47d527c972d5": {
+  "offer_key": "ABL1:ABL-S2:a4_skill:t1",
+  "arm": "a4_skill"
+ },
+ "500dcdde43e8": {
+  "offer_key": "ABL1:ABL-D3:a5:t1",
+  "arm": "a5"
+ },
+ "0c3ab0a5affd": {
+  "offer_key": "ABL1:ABL-R2p:rv_on:t1",
+  "arm": "rv_on"
+ },
+ "3952deb18f3a": {
+  "offer_key": "ABL1:ABL-D2:a6:t1",
+  "arm": "a6"
+ },
+ "01173d8f5a14": {
+  "offer_key": "ABL1:ABL-D4:a6:t1",
+  "arm": "a6"
+ },
+ "0c71b73df0b3": {
+  "offer_key": "ABL1:ABL-S3:a4_noskill:t1",
+  "arm": "a4_noskill"
+ },
+ "fb662f67f758": {
+  "offer_key": "ABL1:ABL-D1:a5:t1",
+  "arm": "a5"
+ },
+ "ca7f5671b791": {
+  "offer_key": "ABL1:ABL-S2:a4_noskill:t1",
+  "arm": "a4_noskill"
+ },
+ "dd1d4866db8f": {
+  "offer_key": "ABL1:ABL-S1:a4_noskill:t1",
+  "arm": "a4_noskill"
+ },
+ "8733c1f77b08": {
+  "offer_key": "ABL1:ABL-S3:a4_skill:t1",
+  "arm": "a4_skill"
+ },
+ "9e026718f5e5": {
+  "offer_key": "ABL1:ABL-R1p:rv_off:t1",
+  "arm": "rv_off"
+ },
+ "f8679c1702b3": {
+  "offer_key": "ABL1:ABL-R3p:rv_on:t1",
+  "arm": "rv_on"
+ },
+ "6b2764db772c": {
+  "offer_key": "ABL1:ABL-R1p:rv_on:t1",
+  "arm": "rv_on"
+ },
+ "d1e8324072c7": {
+  "offer_key": "ABL1:ABL-D4:a5:t1",
+  "arm": "a5"
+ },
+ "02e2a4e87c95": {
+  "offer_key": "ABL1:ABL-D1:a6:t1",
+  "arm": "a6"
+ },
+ "59e6e8ce64dd": {
+  "offer_key": "ABL1:ABL-R3p:rv_off:t1",
+  "arm": "rv_off"
+ },
+ "351931f56aef": {
+  "offer_key": "ABL1:ABL-D3:a6:t1",
+  "arm": "a6"
+ },
+ "8a36960f5a09": {
+  "offer_key": "ABL1:ABL-S1:a4_skill:t1",
+  "arm": "a4_skill"
+ }
+}

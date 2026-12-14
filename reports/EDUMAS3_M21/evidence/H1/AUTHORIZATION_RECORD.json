@@ -1,0 +1,21 @@
+{
+ "approved_at": "2026-12-08T02:00:56Z",
+ "approved_by": "owner instruction 'yes, authorize the held-out confirmation and over-caution experiment' (2026-12-08). The owner gave no numeric ceilings: the operator (Claude) sized this envelope at M21 scale (structural per-offer ceilings of 8 starts / 12,000 token commitments) and recorded it here before any dispatch; no per-hash owner signature exists. The owner may stop the run at any time.",
+ "candidate_commit": "83221872f69514a9c4e57580d301805e0ff488bb",
+ "ceilings": {
+  "encoder_input_tokens": 0,
+  "encoder_requests": 0,
+  "generation_starts": 552,
+  "generation_tokens": 828000,
+  "grading_calls": 0,
+  "groups": 23,
+  "joint_in_flight": 1,
+  "offered_turns": 69,
+  "offers": 69,
+  "per_workflow_generation_starts": 8,
+  "per_workflow_generation_tokens": 12000
+ },
+ "packet_sha256": "5a82b4dbb39d2a3f4f842cdab225cf6eb87a19a032212662f40188f3f49c8806",
+ "status": "AUTHORIZED_BY_OWNER_INSTRUCTION_OPERATOR_SIZED_ENVELOPE_SINGLE_RUN",
+ "valid_for_single_run": true
+}

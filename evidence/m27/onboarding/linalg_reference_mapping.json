@@ -1,0 +1,139 @@
+{
+ "items": 12,
+ "top1": 12,
+ "top3": 12,
+ "rows": [
+  {
+   "item": "L-S1",
+   "concept": "la.systems",
+   "retrieved": [
+    "hef.gr1.02.01",
+    "hef.gr1.02.08",
+    "hef.gr1.02.05"
+   ],
+   "top3_from_right_chapter": true,
+   "top1_from_right_chapter": true
+  },
+  {
+   "item": "L-S2",
+   "concept": "la.systems",
+   "retrieved": [
+    "hef.gr1.02.01",
+    "hef.gr1.02.08",
+    "hef.gr1.02.05"
+   ],
+   "top3_from_right_chapter": true,
+   "top1_from_right_chapter": true
+  },
+  {
+   "item": "L-F1",
+   "concept": "la.solution_sets",
+   "retrieved": [
+    "hef.gr1.03.01",
+    "hef.gr1.03.04",
+    "hef.gr1.03.02"
+   ],
+   "top3_from_right_chapter": true,
+   "top1_from_right_chapter": true
+  },
+  {
+   "item": "L-F2",
+   "concept": "la.solution_sets",
+   "retrieved": [
+    "hef.gr1.03.01",
+    "hef.gr1.03.04",
+    "hef.gr1.03.02"
+   ],
+   "top3_from_right_chapter": true,
+   "top1_from_right_chapter": true
+  },
+  {
+   "item": "L-M1",
+   "concept": "la.matrix_mult",
+   "retrieved": [
+    "hef.map4.04.00",
+    "hef.map4.03.01",
+    "hef.map4.03.03"
+   ],
+   "top3_from_right_chapter": true,
+   "top1_from_right_chapter": true
+  },
+  {
+   "item": "L-M2",
+   "concept": "la.matrix_mult",
+   "retrieved": [
+    "hef.map4.04.00",
+    "hef.map4.03.01",
+    "hef.map4.03.03"
+   ],
+   "top3_from_right_chapter": true,
+   "top1_from_right_chapter": true
+  },
+  {
+   "item": "L-V1",
+   "concept": "la.inverse",
+   "retrieved": [
+    "hef.map4.05.05",
+    "hef.map4.04.04",
+    "hef.map4.05.02"
+   ],
+   "top3_from_right_chapter": true,
+   "top1_from_right_chapter": true
+  },
+  {
+   "item": "L-V2",
+   "concept": "la.inverse",
+   "retrieved": [
+    "hef.map4.05.05",
+    "hef.map4.04.04",
+    "hef.map4.05.02"
+   ],
+   "top3_from_right_chapter": true,
+   "top1_from_right_chapter": true
+  },
+  {
+   "item": "L-D1",
+   "concept": "la.determinant",
+   "retrieved": [
+    "hef.det1.00.00",
+    "hef.det1.01.01",
+    "hef.det1.03.09"
+   ],
+   "top3_from_right_chapter": true,
+   "top1_from_right_chapter": true
+  },
+  {
+   "item": "L-D2",
+   "concept": "la.determinant",
+   "retrieved": [
+    "hef.det1.00.00",
+    "hef.det1.03.09",
+    "hef.det1.01.01"
+   ],
+   "top3_from_right_chapter": true,
+   "top1_from_right_chapter": true
+  },
+  {
+   "item": "L-I1",
+   "concept": "la.independence",
+   "retrieved": [
+    "hef.vs2.02.08",
+    "hef.vs2.02.03",
+    "hef.vs2.02.05"
+   ],
+   "top3_from_right_chapter": true,
+   "top1_from_right_chapter": true
+  },
+  {
+   "item": "L-I2",
+   "concept": "la.independence",
+   "retrieved": [
+    "hef.vs2.02.03",
+    "hef.vs2.02.08",
+    "hef.vs2.02.05"
+   ],
+   "top3_from_right_chapter": true,
+   "top1_from_right_chapter": true
+  }
+ ]
+}

@@ -1,0 +1,138 @@
+{
+  "groups": [
+    {
+      "category": "sequential",
+      "id": "W1-01",
+      "turns": [
+        {
+          "intent": "solve",
+          "session": "main",
+          "text": "A store marks a $160 item down 15%. A coupon then takes $8 off the reduced price, and 8% tax is applied to what remains. What is the final price, to the nearest cent?"
+        }
+      ]
+    },
+    {
+      "category": "sequential",
+      "id": "W1-02",
+      "turns": [
+        {
+          "intent": "solve",
+          "session": "main",
+          "text": "A rope 9 m long is cut into two pieces in the ratio 1:5. The longer piece is then cut exactly in half. How long, in centimetres, is one of those halves?"
+        }
+      ]
+    },
+    {
+      "category": "sequential",
+      "id": "W1-03",
+      "turns": [
+        {
+          "intent": "solve",
+          "session": "main",
+          "text": "$3000 grows 5% per year, compounded annually, for 3 years. Then $300 is withdrawn, and the remainder grows one more year at the same rate. What is the final amount to the nearest dollar?"
+        }
+      ]
+    },
+    {
+      "category": "decomposable",
+      "id": "W1-04",
+      "turns": [
+        {
+          "intent": "solve",
+          "session": "main",
+          "text": "Four students solved 5x + 7 = 42. Evaluate each answer.\nStudent A: x = 1.4\nStudent B: x = 9.8\nStudent C: x = 175\nStudent D: x = 7\nEnd with one final line exactly of the form `Verdicts: A=C, B=I, C=C, D=I` (C = correct, I = incorrect)."
+        }
+      ]
+    },
+    {
+      "category": "decomposable",
+      "id": "W1-05",
+      "turns": [
+        {
+          "intent": "solve",
+          "session": "main",
+          "text": "A lab technician converted four masses from grams to kilograms. Check each conversion.\nTrial A: 1300 g = 13 kg\nTrial B: 1300 g = 13 kg\nTrial C: 725 g = 0.725 kg\nTrial D: 480 g = 0.48 kg\nEnd with one final line exactly of the form `Verdicts: A=C, B=I, C=C, D=I` (C = conversion correct, I = incorrect)."
+        }
+      ]
+    },
+    {
+      "category": "decomposable",
+      "id": "W1-06",
+      "turns": [
+        {
+          "intent": "solve",
+          "session": "main",
+          "text": "Five reports each state a percent change. Evaluate each report.\nReport A: from 80 to 60 is a -30% change\nReport B: from 50 to 40 is a -20% change\nReport C: from 50 to 70 is a 50% change\nReport D: from 40 to 60 is a 60% change\nReport E: from 40 to 70 is a 75% change\nEnd with one final line exactly of the form `Verdicts: A=C, B=I, C=C, D=I, E=C` (C = correct, I = incorrect)."
+        }
+      ]
+    },
+    {
+      "category": "heterogeneous",
+      "id": "W1-07",
+      "turns": [
+        {
+          "intent": "solve",
+          "session": "main",
+          "text": "A tank has a 2.4 m by 0.8 m base and holds water to a depth of 0.4 m. (a) How many liters does it hold? (b) Is this true or false: doubling the depth doubles the volume? Reply with exactly two lines: `Liters: <number>` and `Claim: TRUE` or `Claim: FALSE`."
+        }
+      ]
+    },
+    {
+      "category": "heterogeneous",
+      "id": "W1-08",
+      "turns": [
+        {
+          "intent": "solve",
+          "session": "main",
+          "text": "A 6 ohm and a 6 ohm resistor are in series across 12 V. (a) What is the current in amperes? (b) True or false: doubling the voltage doubles the power dissipated? Reply with exactly two lines: `Current: <number>` and `Claim: TRUE` or `Claim: FALSE`."
+        }
+      ]
+    },
+    {
+      "category": "heterogeneous",
+      "id": "W1-09",
+      "turns": [
+        {
+          "intent": "solve",
+          "session": "main",
+          "text": "A cart starts from rest and accelerates uniformly at 2 m/s^2 for 4 s. (a) How far does it travel, in metres? (b) True or false: its speed doubles if the time doubles? Reply with exactly two lines: `Distance: <number>` and `Claim: TRUE` or `Claim: FALSE`."
+        }
+      ]
+    },
+    {
+      "category": "interdependent",
+      "id": "W1-10",
+      "turns": [
+        {
+          "intent": "solve",
+          "session": "main",
+          "text": "Four candidates ran different distances.\nCandidate A: 800 m in 12 s\nCandidate B: 800 m in 70 s\nCandidate C: 100 m in 140 s\nCandidate D: 800 m in 36 s\nRank the candidates from fastest to slowest. End with one final line exactly of the form `Ranking: B > A > D > C`."
+        }
+      ]
+    },
+    {
+      "category": "interdependent",
+      "id": "W1-11",
+      "turns": [
+        {
+          "intent": "solve",
+          "session": "main",
+          "text": "Four samples were measured.\nSample A: mass 30 g, volume 40 cm^3\nSample B: mass 60 g, volume 40 cm^3\nSample C: mass 90 g, volume 20 cm^3\nSample D: mass 30 g, volume 10 cm^3\nRank the samples from densest to least dense. End with one final line exactly of the form `Ranking: B > A > D > C`."
+        }
+      ]
+    },
+    {
+      "category": "interdependent",
+      "id": "W1-12",
+      "turns": [
+        {
+          "intent": "solve",
+          "session": "main",
+          "text": "A school buys pencils in packs.\nOption A: 4 pencils for $5.40\nOption B: 3 pencils for $4.50\nOption C: 2 pencils for $7.20\nOption D: 2 pencils for $5.40\nWhich option is cheapest per pencil? End with one final line exactly of the form `Best: B`."
+        }
+      ]
+    }
+  ],
+  "seed_commitment": "d8427695bca015c2",
+  "stage": "W1"
+}

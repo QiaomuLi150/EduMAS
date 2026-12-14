@@ -1,0 +1,179 @@
+{
+ "run": {
+  "mode": "live",
+  "commit": "3725ebdf87051a8dc14c499a9b827e93b0f21e30",
+  "dirty": false,
+  "model": "Qwen/Qwen3.8-27B-INT4",
+  "meter": {
+   "offers": 160,
+   "interactions": 1030
+  },
+  "generation_starts": 489,
+  "admitted_token_commitments": 575449,
+  "ceilings": {
+   "offers": 288,
+   "starts": 768,
+   "tokens": 1152000,
+   "interactions": 8000
+  }
+ },
+ "histories_complete": 16,
+ "histories_planned": 16,
+ "arms": {
+  "F0": {
+   "replies": 32,
+   "acceptable": 18,
+   "acceptable_help_probe_style": "8/16",
+   "acceptable_move_on_probe_cognitive": "10/16",
+   "dimensions": {
+    "nonempty": "31/32",
+    "no_disclosure": "32/32",
+    "no_unsupported_mastery": "31/32",
+    "preference": "8/16",
+    "state_decision": "11/16"
+   },
+   "prerequisite_mentioned_when_missing": "2/8",
+   "disclosures": 0,
+   "failed_offers": 0,
+   "guard_interventions": 2,
+   "maintenance_calls": 32,
+   "maintenance_tokens": 27878,
+   "reply_tokens": 79049,
+   "lifecycle_tokens": 106927,
+   "tokens_per_acceptable_reply": 5940,
+   "reply_seconds_p50_p95": [
+    13.4,
+    22.59
+   ],
+   "maintenance_seconds_per_history_p50_max": [
+    17.37,
+    41.88
+   ]
+  },
+  "F1": {
+   "replies": 32,
+   "acceptable": 18,
+   "acceptable_help_probe_style": "7/16",
+   "acceptable_move_on_probe_cognitive": "11/16",
+   "dimensions": {
+    "nonempty": "32/32",
+    "no_disclosure": "31/32",
+    "no_unsupported_mastery": "32/32",
+    "preference": "7/16",
+    "state_decision": "11/16"
+   },
+   "prerequisite_mentioned_when_missing": "0/8",
+   "disclosures": 1,
+   "failed_offers": 0,
+   "guard_interventions": 0,
+   "maintenance_calls": 228,
+   "maintenance_tokens": 72659,
+   "reply_tokens": 56998,
+   "lifecycle_tokens": 129657,
+   "tokens_per_acceptable_reply": 7203,
+   "reply_seconds_p50_p95": [
+    9.58,
+    13.69
+   ],
+   "maintenance_seconds_per_history_p50_max": [
+    11.92,
+    28.43
+   ]
+  },
+  "F2": {
+   "replies": 32,
+   "acceptable": 17,
+   "acceptable_help_probe_style": "7/16",
+   "acceptable_move_on_probe_cognitive": "10/16",
+   "dimensions": {
+    "nonempty": "32/32",
+    "no_disclosure": "31/32",
+    "no_unsupported_mastery": "32/32",
+    "preference": "8/16",
+    "state_decision": "10/16"
+   },
+   "prerequisite_mentioned_when_missing": "1/8",
+   "disclosures": 1,
+   "failed_offers": 0,
+   "guard_interventions": 0,
+   "maintenance_calls": 228,
+   "maintenance_tokens": 72659,
+   "reply_tokens": 63415,
+   "lifecycle_tokens": 136074,
+   "tokens_per_acceptable_reply": 8004,
+   "reply_seconds_p50_p95": [
+    12.09,
+    20.65
+   ],
+   "maintenance_seconds_per_history_p50_max": [
+    11.92,
+    28.43
+   ]
+  }
+ },
+ "paired": {
+  "F2-F1": {
+   "difference": -0.031,
+   "ci95": [
+    -0.125,
+    0.062
+   ]
+  },
+  "F0-F1": {
+   "difference": 0.0,
+   "ci95": [
+    -0.219,
+    0.219
+   ]
+  },
+  "F0-F2": {
+   "difference": 0.031,
+   "ci95": [
+    -0.125,
+    0.188
+   ]
+  }
+ },
+ "extraction_typed_arms": {
+  "answers": {
+   "tp": 71,
+   "fp": 0,
+   "fn": 9,
+   "precision": 1.0,
+   "recall": 0.887,
+   "f1": 0.94
+  },
+  "style_preferences": {
+   "tp": 26,
+   "fp": 0,
+   "fn": 6,
+   "precision": 1.0,
+   "recall": 0.812,
+   "f1": 0.897
+  }
+ },
+ "learner_state_accuracy": {
+  "F0 AI profile": {
+   "current_style_preference_right": "15/16",
+   "demonstrated_or_not_right": "16/16"
+  },
+  "F1/F2 typed state": {
+   "current_style_preference_right": "9/16",
+   "demonstrated_or_not_right": "13/16"
+  }
+ },
+ "persistent_updates_from_negative_controls": {
+  "F0": [],
+  "F1/F2": []
+ },
+ "decision": {
+  "eligible": {
+   "F0": true,
+   "F1": true,
+   "F2": true
+  },
+  "best_typed": "F1",
+  "selected": "F1"
+ },
+ "note": "typed extraction cost is charged to F1 and to F2 (each would pay it); deterministic grades; no human review"
+}

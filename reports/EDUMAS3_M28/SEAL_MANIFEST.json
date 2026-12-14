@@ -1,0 +1,62 @@
+{
+ "candidate": "candidate-edumas3-m28",
+ "branch": "edumas3-m28",
+ "reference": {
+  "tag": "candidate-edumas3-m27",
+  "commit": "4e9cd13b214e6c98b05e55c2e927f1d0edd3ac21"
+ },
+ "code_commit": "64b44f2473b4135013263bd5f12b872fef338216",
+ "src_tree": "138472e613041839c0ad4fa2f261ec8bd2ac0f46",
+ "defaults": {
+  "EDUMAS_PEDAGOGY": "p3",
+  "EDUMAS_ACADEMIC": "k0",
+  "EDUMAS_ASSURANCE": "off",
+  "EDUMAS_QUESTION_FIRST": "follows EDUMAS_PEDAGOGY",
+  "courses": "data/courses.json"
+ },
+ "model_used_in_evaluation": "Qwen/Qwen3.8-27B-INT4",
+ "tests": {
+  "full_with_postgres": {
+   "commit": "f065a39",
+   "src_tree_equals_code_commit": true,
+   "passed": 1995,
+   "skipped": 12,
+   "deselected": 2
+  },
+  "exported_copy_no_databases": {
+   "commit": "64b44f2",
+   "passed": 1877,
+   "skipped": 106,
+   "deselected": 2
+  }
+ },
+ "heldout_messages_sha256": "1a9c910993b94ad3f03114c34e793012b19691ff1085b598e7e28d3e42894e84",
+ "decisions": {
+  "selection_P": "P3 selected by the preregistered rule",
+  "confirmation_I": "all eight gates passed; E (p3) is the default",
+  "browser_R": "22/22 mechanics",
+  "recovery_D": "4/4 real-model cases at the default",
+  "open_weaknesses": "chat, wrong-answer feedback and style following, causes in FINAL_EDUCATIONAL_EVALUATION.md; not fixed"
+ },
+ "sha256": {
+  "configs/release.env": "8acb2e86fc7f58553a0f99f8e8d362dbfb0b8a082ced536a92a795d8616d8c9f",
+  "data/courses.json": "f78ecc87161a6c49ac019ae7ff8e965e3d72b536c7d568077cbb8e44ba316b2e",
+  "data/edu_mechanics_v1.json": "1e1dd4d533a3dc46dd0b6510c9aeccdddd09bb240bd6726d59a8e55499e911aa",
+  "data/edu_calculus_v1.json": "f777eb3b3b8c756ab11fa2487ed31f1051d212f1ccf2efa12bce446818d8632d",
+  "src/edumas/edu/instruct.py": "30ce5bbbe59c5c3d7172b483db19636feb9e2fd7c5f1f6ea10bc298405e28737",
+  "src/edumas/bench/m28i.py": "23e2a418292bae160548ba9eb97f91cfe87baaca6e2073592b51b647e9586b3e",
+  "src/edumas/bench/m28p.py": "7034d9359bfb1aad367ba4d5c2651b8e058e01c3a5667392f55889adaea770d2",
+  "evidence/m28/p/analysis.json": "7926cbbdfafca35adbf130b3a8491e62098a6265866840a569e350f1c6ef6463",
+  "evidence/m28/p/judgments_redacted.json": "c79e7a9f483e3f082b7eccda2f694e2397f8d347e8b41ff3ccfc67fc559670f7",
+  "evidence/m28/i/analysis.json": "5e0f9f9736b79a7c5e6f699818dececd337b16d67410fa4ee9aa62e79fcfed59",
+  "evidence/m28/i/judgments.json": "d9ba942cb595f3cc25f6fbcb4b75f64e9fa78572fb2506de12abd766438f5d50",
+  "evidence/m28/i/blind_key.json": "283012f4dc6ddd9c5fa31c59b0a430b764a00a9c9053927c4b6961655db59887",
+  "evidence/m28/i/rows_redacted.jsonl": "34340e063581bb759a791e10ebb5138a842e8fbf575cb89c7f338b7762ff4015",
+  "evidence/m28/r/browser_real.json": "bc705cf064ca764a19662aa57b16a22f0f986c64da594d0154a33315121d2c4a",
+  "evidence/m28/r/transcript.json": "60fa114d3d6eef9e6640c173a93ca7da4b65918688965db3f39dbf98cf73ec31",
+  "evidence/m28/d/recovery.json": "3393645ce3d534bbbd6d5e48fa52612491708d60cfe0165b305e53300b18d034",
+  "reports/EDUMAS3_M28/PROTOCOL_M28P.md": "84d3352341d6f0514641479f731fa2b13f706f3d5e3d8d12a23ad16e9fcc191f",
+  "reports/EDUMAS3_M28/PROTOCOL_M28I.md": "ca4995a810b7294c5b3bcdc263fe23921e082a7f41320f1ec36e10f2fbc81fb2",
+  "reports/EDUMAS3_M28/OWNER_AUTHORIZATION.md": "231bf759649928ec20b7bc494dba1f598809195e3f3c1ea4ac0e3176740bd342"
+ }
+}

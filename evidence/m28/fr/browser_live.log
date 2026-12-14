@@ -1,0 +1,98 @@
+FR browser live at 4eaa48308dbce3bca4b863a1e47cdf1eb20d9ee5 start 2026-12-13T17:49:44Z
+ok   session_starts
+ok   course_provenance_shown
+ok   calculus_selected
+     [13.1s] 'give me a question' -> "Got it, here is your next question.\n\nIf f(x) = x^3, what is f'(4)?\n\nTake your time and work it out o"
+ok   calculus_exercise_offered
+     [15.2s] 'I got 192' -> "192 is not quite right, but it's a good start. How did you get that number? Specifically, what did y"
+ok   calculus_wrong_answer_recorded
+     [15.9s] "I'm lost, where do I even start on this one?" -> 'To start, remember the power rule: bring the exponent down in front and lower the power by one. What'
+ok   calculus_help_request_gets_a_hint
+     [9.9s] 'I got 48' -> "Nice work getting 48 — that's correct for f(x) = x^3.\n\nNow try this one on your own, no hints: If f("
+ok   helped_answer_not_counted_as_unaided
+ok   a_different_exercise_for_the_unaided_check
+     [9.7s] 'I got 17' -> '17 is correct — nice work differentiating each term and plugging in x = 1.\n\nNow try this one on your'
+ok   unaided_answer_recorded
+     [11.8s] 'Can you explain why the chain rule works?' -> 'The chain rule works because a composite function like f(g(x)) changes in two linked steps: the inne'
+ok   calculus_explanation_replied
+ok   global_preference_saved
+ok   course_preference_overrides_here
+ok   other_course_is_a_clean_room
+ok   other_course_keeps_global_preference
+ok   calculus_record_not_shown_in_mechanics
+     [8.4s] 'give me a question' -> 'Got it, here is your next challenge. Think of the table as a sturdy friend holding up the block so i'
+ok   mechanics_exercise_offered
+     [10.4s] 'can you give me a nudge on this one?' -> "Imagine the block is a person standing still. To figure out what's pushing on them, you'd look at ev"
+ok   mechanics_help_request_answered
+     [8.5s] 'I got 0 N' -> "0 N isn't quite right, but it's a great starting point to think through. Imagine you're standing on "
+FAIL mechanics_wrong_answer_recorded
+     [21.5s] 'Why does a heavier object not fall faster in a vacuum?' -> 'Great question! In a vacuum, there is no air to push back, so the only force is gravity. Gravity pul'
+ok   mechanics_explanation_replied
+     [20.9s] 'from now on please keep your answers short' -> 'Think of a book on a table: the table pushes up just enough to stop the book from sinking in. That p'
+ok   depth_preference_saved
+ok   progress_survives_server_restart_and_reload
+ok   correcting_an_answer_changes_the_record
+ok   removing_a_record_deletes_it
+ok   no_page_errors
+ok   no_exception_box
+{
+ "commit": "4eaa48308dbce3bca4b863a1e47cdf1eb20d9ee5",
+ "model": "Qwen/Qwen3.8-27B-INT4",
+ "checks": {
+  "session_starts": true,
+  "course_provenance_shown": true,
+  "calculus_selected": true,
+  "calculus_exercise_offered": true,
+  "calculus_wrong_answer_recorded": true,
+  "calculus_help_request_gets_a_hint": true,
+  "helped_answer_not_counted_as_unaided": true,
+  "a_different_exercise_for_the_unaided_check": true,
+  "unaided_answer_recorded": true,
+  "calculus_explanation_replied": true,
+  "global_preference_saved": true,
+  "course_preference_overrides_here": true,
+  "other_course_is_a_clean_room": true,
+  "other_course_keeps_global_preference": true,
+  "calculus_record_not_shown_in_mechanics": true,
+  "mechanics_exercise_offered": true,
+  "mechanics_help_request_answered": true,
+  "mechanics_wrong_answer_recorded": false,
+  "mechanics_explanation_replied": true,
+  "depth_preference_saved": true,
+  "progress_survives_server_restart_and_reload": true,
+  "correcting_an_answer_changes_the_record": true,
+  "removing_a_record_deletes_it": true,
+  "no_page_errors": true,
+  "no_exception_box": true
+ },
+ "passed": 24,
+ "of": 25,
+ "observed": {
+  "calculus_wrong_answer_reply_says_not_right": true,
+  "hint_contains_final_number": false,
+  "mechanics_wrong_answer_reply_says_not_right": false,
+  "mechanics_hint_contains_final_number": null
+ },
+ "turns": 11,
+ "turn_seconds_median": 11.8,
+ "turn_seconds_max": 21.5,
+ "errors": [],
+ "meter": {
+  "encoder_requests": 0,
+  "encoder_tokens": 0,
+  "interactions": 11,
+  "offers": 15,
+  "starts": 24,
+  "tokens": 50461
+ }
+}
+output: <repo>/evidence/m28/fr/browser
+2026-12-13 17:49:53.608 Uvicorn server started on 127.0.0.1:40351
+
+  You can now view your Streamlit app in your browser.
+
+  URL: http://127.0.0.1:40351
+
+  Stopping...
+
+EXIT 1 end 2026-12-13T17:53:45Z

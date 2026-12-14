@@ -1,0 +1,55 @@
+{
+ "course_name": "Linear algebra (experimental module)",
+ "aliases": ["linear algebra"],
+ "source": "J. Hefferon, Linear Algebra, commit 18ef721b76c6",
+ "source_license": "CC BY-SA 2.5 or GFDL",
+ "concepts": [
+  {"id": "la.systems", "name": "Linear systems and Gauss's method", "definition": "A system of linear equations is solved by row operations that keep the solution set unchanged until each unknown can be read off.", "terms": ["linear system", "system of equations", "gauss", "elimination", "row operation"], "from_candidates": ["gr1_gauss_s_method"]},
+  {"id": "la.solution_sets", "name": "Solution sets and free variables", "definition": "When elimination leaves some variables undetermined, they are free and the solutions are described in terms of them.", "terms": ["free variable", "solution set", "infinitely many solutions", "parametr"], "from_candidates": ["gr1_describing_the_solution_set"]},
+  {"id": "la.matrix_mult", "name": "Matrix multiplication", "definition": "The entry in row i and column j of a product is the dot product of row i of the first matrix with column j of the second.", "terms": ["matrix multiplication", "multiply matrices", "matrix product", "multiply these matrices"], "from_candidates": ["map4_matrix_multiplication", "map4_mechanics_of_matrix_multiplication"]},
+  {"id": "la.inverse", "name": "Matrix inverses", "definition": "The inverse of a square matrix is the matrix whose product with it is the identity; it exists only when the matrix is nonsingular.", "terms": ["inverse matrix", "matrix inverse", "invert", "invertible"], "from_candidates": ["map4_inverses"]},
+  {"id": "la.determinant", "name": "Determinants", "definition": "A number computed from a square matrix that is zero exactly when the matrix is singular.", "terms": ["determinant", "cofactor", "singular"], "from_candidates": ["det1_def_inition", "det1_properties_of_determinants"]},
+  {"id": "la.independence", "name": "Linear independence", "definition": "Vectors are linearly independent when none of them is a linear combination of the others.", "terms": ["linearly independent", "linear independence", "linearly dependent", "rank"], "from_candidates": ["vs2_linear_independence_definition_and_examples"]}
+ ],
+ "edges": [
+  ["la.solution_sets", "REQUIRES", "la.systems"],
+  ["la.inverse", "REQUIRES", "la.matrix_mult"],
+  ["la.inverse", "REQUIRES", "la.systems"],
+  ["la.determinant", "REQUIRES", "la.systems"],
+  ["la.independence", "REQUIRES", "la.solution_sets"]
+ ],
+ "explanations": {
+  "la.systems": "Swapping two equations, scaling one by a nonzero number, or adding a multiple of one to another never changes the solutions. Use these to remove unknowns one at a time.",
+  "la.solution_sets": "After elimination, count the equations that still carry information. Each unknown without its own leading position is free and can take any value.",
+  "la.matrix_mult": "Go across a row of the first matrix and down a column of the second, multiply matching entries and add. The order of the two matrices matters.",
+  "la.inverse": "For a two by two matrix, swap the diagonal entries, change the sign of the other two, and divide by the determinant. If the determinant is zero there is no inverse.",
+  "la.determinant": "For a two by two matrix it is the product of the main diagonal minus the product of the other diagonal. Larger ones can be expanded along a row.",
+  "la.independence": "Put the vectors in a matrix and eliminate. The number of leading positions is the rank; the vectors are independent only if every one of them gets one."
+ },
+ "worked_examples": {
+  "la.systems": "For x + y = 3 and x - y = 1, adding the equations gives 2x = 4, so x = 2 and then y = 1.",
+  "la.solution_sets": "In x + y + z = 4 with y - z = 0, the variable z is free: y = z and x = 4 - 2z.",
+  "la.matrix_mult": "With first row (2, 0) and second matrix first column (3, 5), the product entry is 2*3 + 0*5 = 6.",
+  "la.inverse": "For the matrix with rows (1, 1) and (1, 2), the determinant is 1, so the inverse has rows (2, -1) and (-1, 1).",
+  "la.determinant": "For rows (5, 2) and (3, 4) the determinant is 5*4 - 2*3 = 14.",
+  "la.independence": "The vectors (1, 0) and (3, 0) are dependent because the second is three times the first."
+ },
+ "misconceptions": [
+  {"id": "mc.la_entrywise", "concept": "la.matrix_mult", "name": "matrix product taken entry by entry", "source": "authored", "description": "Multiplies matching entries instead of rows by columns."},
+  {"id": "mc.la_det_sign", "concept": "la.determinant", "name": "determinant with the diagonals added", "source": "authored", "description": "Adds the two diagonal products instead of subtracting them."}
+ ],
+ "items": [
+  {"id": "L-S1", "concept": "la.systems", "prompt": "Solve the system x + y = 5 and 2x - y = 4. What is x?", "unit": "", "answer": 3, "tol": 0.01, "check": "(Matrix([[1,1],[2,-1]]).inv()*Matrix([[5],[4]]))[0]", "distractors": [], "hints": ["Look for a way to remove one unknown.", "The y terms have opposite signs.", "Add the two equations and solve for the unknown that is left."]},
+  {"id": "L-S2", "concept": "la.systems", "prompt": "Solve the system 2x + 3y = 13 and x - y = -1. What is y?", "unit": "", "answer": 3, "tol": 0.01, "check": "(Matrix([[2,3],[1,-1]]).inv()*Matrix([[13],[-1]]))[1]", "distractors": [], "hints": ["Use one equation to remove x from the other.", "The second equation gives x in terms of y.", "Substitute that expression into the first equation."]},
+  {"id": "L-F1", "concept": "la.solution_sets", "prompt": "The system x + y + z = 1 and y + z = 0 has how many free variables?", "unit": "", "answer": 1, "tol": 0.01, "check": "3 - Matrix([[1,1,1],[0,1,1]]).rank()", "distractors": [], "hints": ["Count the unknowns and the independent equations.", "Each independent equation pins down a leading variable.", "Subtract the number of leading variables from the number of unknowns."]},
+  {"id": "L-F2", "concept": "la.solution_sets", "prompt": "The system x + 2y + z = 0 and 2x + 4y + 2z = 0 has how many free variables?", "unit": "", "answer": 2, "tol": 0.01, "check": "3 - Matrix([[1,2,1],[2,4,2]]).rank()", "distractors": [], "hints": ["Compare the two equations.", "One equation is a multiple of the other.", "Count how many independent equations remain, then compare with the unknowns."]},
+  {"id": "L-M1", "concept": "la.matrix_mult", "prompt": "A has rows (1, 2) and (3, 4). B has rows (5, 6) and (7, 8). What is the entry in row 1, column 2 of AB?", "unit": "", "answer": 22, "tol": 0.01, "check": "(Matrix([[1,2],[3,4]])*Matrix([[5,6],[7,8]]))[1]", "distractors": [{"value": 12, "misconception": "mc.la_entrywise"}], "hints": ["Which row and which column are involved?", "Use row 1 of A and column 2 of B.", "Multiply the matching entries of that row and column, then add."]},
+  {"id": "L-M2", "concept": "la.matrix_mult", "prompt": "A has rows (1, 2) and (3, 4). B has rows (5, 6) and (7, 8). What is the entry in row 2, column 1 of AB?", "unit": "", "answer": 43, "tol": 0.01, "check": "(Matrix([[1,2],[3,4]])*Matrix([[5,6],[7,8]]))[2]", "distractors": [{"value": 21, "misconception": "mc.la_entrywise"}], "hints": ["Which row and which column are involved?", "Use row 2 of A and column 1 of B.", "Multiply the matching entries of that row and column, then add."]},
+  {"id": "L-V1", "concept": "la.inverse", "prompt": "A has rows (2, 1) and (5, 3). What is the top-left entry of the inverse of A?", "unit": "", "answer": 3, "tol": 0.01, "check": "Matrix([[2,1],[5,3]]).inv()[0]", "distractors": [], "hints": ["Start with the determinant.", "For two by two, the diagonal entries swap places.", "Divide the swapped entry by the determinant."]},
+  {"id": "L-V2", "concept": "la.inverse", "prompt": "A has rows (4, 7) and (2, 6). What is the top-left entry of the inverse of A?", "unit": "", "answer": 0.6, "tol": 0.01, "check": "Matrix([[4,7],[2,6]]).inv()[0]", "distractors": [], "hints": ["Start with the determinant.", "For two by two, the diagonal entries swap places.", "Divide the swapped entry by the determinant."]},
+  {"id": "L-D1", "concept": "la.determinant", "prompt": "What is the determinant of the matrix with rows (3, 1) and (4, 2)?", "unit": "", "answer": 2, "tol": 0.01, "check": "Matrix([[3,1],[4,2]]).det()", "distractors": [{"value": 10, "misconception": "mc.la_det_sign"}], "hints": ["Two diagonals are involved.", "Multiply along each diagonal.", "Subtract the second diagonal product from the first."]},
+  {"id": "L-D2", "concept": "la.determinant", "prompt": "What is the determinant of the matrix with rows (1, 2, 0), (0, 3, 1) and (2, 0, 1)?", "unit": "", "answer": 7, "tol": 0.01, "check": "Matrix([[1,2,0],[0,3,1],[2,0,1]]).det()", "distractors": [], "hints": ["Expand along a row that contains a zero.", "Each entry multiplies a two by two determinant.", "Watch the alternating signs when you add the pieces."]},
+  {"id": "L-I1", "concept": "la.independence", "prompt": "What is the rank of the matrix whose columns are (1, 0, 1), (0, 1, 1) and (1, 1, 2)?", "unit": "", "answer": 2, "tol": 0.01, "check": "Matrix([[1,0,1],[0,1,1],[1,1,2]]).rank()", "distractors": [{"value": 3, "error_type": "assumed independent"}], "hints": ["Is any column built from the others?", "Compare the third column with the first two.", "Count only the columns that add something new."]},
+  {"id": "L-I2", "concept": "la.independence", "prompt": "What is the rank of the matrix whose columns are (1, 2) and (2, 4)?", "unit": "", "answer": 1, "tol": 0.01, "check": "Matrix([[1,2],[2,4]]).rank()", "distractors": [{"value": 2, "error_type": "assumed independent"}], "hints": ["Compare the two columns.", "One column is a multiple of the other.", "Count only the columns that add something new."]}
+ ]
+}

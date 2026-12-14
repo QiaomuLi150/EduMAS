@@ -1,0 +1,182 @@
+clean-room (clean tree, existing venv, no databases) of export of 20b2f76 start 2026-12-13T22:17:39Z
+........................................................................ [  3%]
+........................................................................ [  6%]
+................................................ssss...........sss...... [  9%]
+........................................................................ [ 12%]
+........................................................................ [ 15%]
+s..........s.s.s........ssssssss........................................ [ 18%]
+...s..s................................................................. [ 21%]
+..........................ss............................................ [ 24%]
+..............................s......................................... [ 27%]
+........................................................................ [ 30%]
+........................................................................ [ 33%]
+........................................................................ [ 36%]
+....ss.......................sss.....s..s............................... [ 39%]
+........................................................................ [ 42%]
+........................................................................ [ 45%]
+...ssssssssssssssssssssssssssssssssss................................... [ 48%]
+........................................................................ [ 51%]
+........................................................................ [ 54%]
+.............................................................s..ss...s.s [ 57%]
+..........s.ss..s....ss............ssssssssss........................... [ 60%]
+.................x.x.x.x.x.............................................. [ 63%]
+..............................................................s......... [ 66%]
+........................................................................ [ 69%]
+........................................................................ [ 72%]
+........................................................................ [ 75%]
+........................................................................ [ 78%]
+........................................................................ [ 81%]
+........................................................................ [ 84%]
+s.s...sss.s.s.s.s.s..ss.s.s.s.s.s.s.ssssss.........s.s.s.s..s.s.s.s.s.s. [ 88%]
+........................................................................ [ 91%]
+........................................................................ [ 94%]
+........................................................................ [ 97%]
+...............................................................ss...     [100%]
+=============================== warnings summary ===============================
+../../../../../..<repo>/.venv/lib/python3.12/site-packages/_pytest/config/__init__.py:1636
+  <repo>/.venv/lib/python3.12/site-packages/_pytest/config/__init__.py:1636: PytestConfigWarning: Unknown config option: asyncio_mode
+  
+    self._warn_or_fail_if_strict(f"Unknown config option: {key}\n")
+
+tests/test_api.py: 8 warnings
+tests/test_assurance_m122_checks.py: 48 warnings
+tests/test_audit_regressions.py: 41 warnings
+tests/test_candidate_c.py: 2 warnings
+tests/test_core.py: 48 warnings
+tests/test_independent_m10_original.py: 10 warnings
+tests/test_m10_durable.py: 14 warnings
+tests/test_m10r_index_and_accounting.py: 3 warnings
+tests/test_m12_memory_budget_receipt.py: 20 warnings
+tests/test_m12_recovery_topology.py: 4 warnings
+tests/test_m13_closure.py: 16 warnings
+tests/test_m13a_admission.py: 2 warnings
+tests/test_m13a_concurrent_recovery.py: 24 warnings
+tests/test_m13a_serving.py: 16 warnings
+tests/test_m13d_admission_closure.py: 12 warnings
+tests/test_m14a_closure.py: 2 warnings
+tests/test_m14c_runtime.py: 20 warnings
+tests/test_m14e_verification.py: 59 warnings
+tests/test_m14f_personalization.py: 28 warnings
+tests/test_m15b1_budget.py: 2 warnings
+tests/test_m15b1_integrity.py: 58 warnings
+tests/test_m15b_arms.py: 115 warnings
+tests/test_m15c1_readiness.py: 36 warnings
+tests/test_m15c_pipeline.py: 413 warnings
+tests/test_m15d1_readiness.py: 18 warnings
+tests/test_m15de_isolation.py: 44 warnings
+tests/test_m15de_prep.py: 148 warnings
+tests/test_m23_durable.py: 80 warnings
+tests/test_m26_hybrid_wiring.py: 24 warnings
+tests/test_m26_stale_learner_state.py: 42 warnings
+tests/test_m26f_i_defects.py: 1 warning
+tests/test_m26f_p_defects.py: 2 warnings
+tests/test_m26f_reliability.py: 40 warnings
+tests/test_m410_e1_findings.py: 7 warnings
+tests/test_m411_owner_decisions.py: 8 warnings
+tests/test_m412_false_abstentions.py: 12 warnings
+tests/test_m413_codex_m412_findings.py: 26 warnings
+tests/test_m420_a5_policy.py: 28 warnings
+tests/test_m420_verification_contract.py: 4 warnings
+tests/test_m421_bounded_loops.py: 17 warnings
+tests/test_m444_cap_skip.py: 9 warnings
+tests/test_m47_observation_time.py: 2 warnings
+tests/test_m48_codex_m47_gate.py: 12 warnings
+tests/test_m61_postfreeze.py: 2 warnings
+tests/test_m62.py: 10 warnings
+tests/test_m7_skills.py: 22 warnings
+tests/test_m81_auth.py: 12 warnings
+tests/test_m81_compat.py: 14 warnings
+tests/test_m81_m2plus.py: 4 warnings
+tests/test_m81_trace.py: 8 warnings
+tests/test_m83_routing.py: 66 warnings
+tests/test_m8_integration.py: 2 warnings
+tests/test_m9_independent_critical.py: 58 warnings
+tests/test_m9b_receipts_and_enforcement.py: 14 warnings
+  /usr/lib/python3.12/multiprocessing/popen_fork.py:66: DeprecationWarning: This process (pid=1024596) is multi-threaded, use of fork() may lead to deadlocks in the child.
+    self.pid = os.fork()
+
+tests/test_m41_temporal.py::test_explicit_correction_supersedes_current_query_gets_new_value
+  <scratch>/cr_r/src/edumas/memory/episodic.py:90: UserWarning: Payload indexes have no effect in the local Qdrant, except text indexes with `scoring`, which enable text queries. Please use server Qdrant if you need payload indexes.
+    self.c.create_payload_index(self.col, "learner_id", PayloadSchemaType.KEYWORD); self.c.create_payload_index(self.col, "ts", PayloadSchemaType.FLOAT)
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+=========================== short test summary info ============================
+SKIPPED [1] tests/test_m15c1_e2e.py:7: set EDUMAS_RUN_E2E=1 (needs PostgreSQL, Qdrant, scripts/)
+SKIPPED [1] tests/test_m15mem_qualification.py:9: no embedding server configured (EDUMAS_EMBED_BASE_URL)
+SKIPPED [1] tests/test_m10_pg.py:22: no PostgreSQL DSN
+SKIPPED [1] tests/test_m10_pg.py:36: no PostgreSQL DSN
+SKIPPED [1] tests/test_m10r_backends.py:38: no coordinated isolated PostgreSQL envelope
+SKIPPED [1] tests/test_m10r_backends.py:68: no coordinated isolated Qdrant envelope
+SKIPPED [1] tests/test_m12_adapter.py:15: ATG package not present
+SKIPPED [1] tests/test_m12_adapter.py:21: ATG package not present
+SKIPPED [1] tests/test_m12_adapter.py:27: ATG package not present
+SKIPPED [1] tests/test_m13a_concurrent_recovery.py:40: needs an isolated PostgreSQL
+SKIPPED [1] tests/test_m13c_indexes.py:56: no PostgreSQL DSN
+SKIPPED [1] tests/test_m13c_indexes.py:61: no PostgreSQL DSN
+SKIPPED [1] tests/test_m13c_indexes.py:43: no PostgreSQL DSN
+SKIPPED [8] tests/test_m13c_indexes.py:80: no PostgreSQL DSN
+SKIPPED [1] tests/test_m14a_closure.py:183: needs an isolated PostgreSQL
+SKIPPED [1] tests/test_m14c_process.py:30: EDUMAS_TEST_PG_DSN not set
+SKIPPED [1] tests/test_m15b1_native.py:47: needs EDUMAS_TEST_PG_DSN (native PostgreSQL)
+SKIPPED [1] tests/test_m15b1_native.py:69: needs EDUMAS_TEST_PG_DSN (native PostgreSQL)
+SKIPPED [1] tests/test_m15d1_readiness.py:85: set EDUMAS_RUN_E2E=1 (PostgreSQL + processes)
+SKIPPED [1] tests/test_m23_streamlit_app.py:9: isolated Streamlit install absent
+SKIPPED [1] tests/test_m23_streamlit_app.py:25: isolated Streamlit install absent
+SKIPPED [1] tests/test_m24x.py:8: MathDial files are local only (data/raw/mathdial/README.md)
+SKIPPED [1] tests/test_m24x.py:13: MathDial files are local only (data/raw/mathdial/README.md)
+SKIPPED [1] tests/test_m24x.py:18: MathDial files are local only (data/raw/mathdial/README.md)
+SKIPPED [1] tests/test_m25_arms.py:39: MRBench not downloaded
+SKIPPED [1] tests/test_m25_arms.py:62: local corpora not present
+SKIPPED [16] tests/test_m26f_i.py:10: benchmark files are local only (not redistributed)
+SKIPPED [4] tests/test_m26f_i.py:24: benchmark files are local only (not redistributed)
+SKIPPED [5] tests/test_m26f_i.py:30: benchmark files are local only (not redistributed)
+SKIPPED [6] tests/test_m26f_i.py:37: benchmark files are local only (not redistributed)
+SKIPPED [1] tests/test_m26f_i.py:45: benchmark files are local only (not redistributed)
+SKIPPED [1] tests/test_m26f_i.py:59: benchmark files are local only (not redistributed)
+SKIPPED [1] tests/test_m26f_i.py:73: benchmark files are local only (not redistributed)
+SKIPPED [5] tests/test_m28_1.py:199: p5 already handled this one
+SKIPPED [2] tests/test_m28_analyses_reproduce.py:16: not in this copy: data/raw/mrbench/MRBench_V2.json
+SKIPPED [1] tests/test_m28_analyses_reproduce.py:16: not in this copy: evidence/m28/l/rows.jsonl
+SKIPPED [1] tests/test_m28_analyses_reproduce.py:16: not in this copy: evidence/m28/m/rows.jsonl
+SKIPPED [1] tests/test_m28_analyses_reproduce.py:42: not in this copy: evidence/m28/l/rows.jsonl
+SKIPPED [1] tests/test_m28_analyses_reproduce.py:42: not in this copy: evidence/m28/m/rows.jsonl
+SKIPPED [7] tests/test_m28_analyses_reproduce.py:77: the reviewer's message file is not on this machine
+SKIPPED [1] tests/test_m28_final.py:13: benchmark files are local only (data/raw/); the case builder reads them
+SKIPPED [1] tests/test_m28_final.py:22: benchmark files are local only (data/raw/); the case builder reads them
+SKIPPED [1] tests/test_m28_final.py:31: benchmark files are local only (data/raw/); the case builder reads them
+SKIPPED [1] tests/test_m28q.py:42: the owner's authorization is on file; this refusal test is only meaningful before it
+SKIPPED [1] tests/test_m42_lifecycle.py:83: no EDUMAS_TEST_PG_DSN
+SKIPPED [1] tests/test_m42_lifecycle.py:98: no EDUMAS_TEST_PG_DSN
+SKIPPED [3] tests/test_m42_lifecycle.py:106: no EDUMAS_TEST_PG_DSN
+SKIPPED [1] tests/test_m42_lifecycle.py:121: no EDUMAS_TEST_PG_DSN
+SKIPPED [1] tests/test_m42_lifecycle.py:132: no EDUMAS_TEST_PG_DSN
+SKIPPED [1] tests/test_m42_lifecycle.py:140: no EDUMAS_TEST_PG_DSN
+SKIPPED [1] tests/test_m42_lifecycle.py:148: no EDUMAS_TEST_PG_DSN
+SKIPPED [1] tests/test_m42_lifecycle.py:160: no EDUMAS_TEST_PG_DSN
+SKIPPED [2] tests/test_m42_lifecycle.py:173: no EDUMAS_TEST_PG_DSN
+SKIPPED [1] tests/test_m42_lifecycle.py:194: no EDUMAS_TEST_PG_DSN
+SKIPPED [1] tests/test_m42_lifecycle.py:202: no EDUMAS_TEST_PG_DSN
+SKIPPED [1] tests/test_m42_lifecycle.py:209: no EDUMAS_TEST_PG_DSN
+SKIPPED [1] tests/test_m42_lifecycle.py:217: no EDUMAS_TEST_PG_DSN
+SKIPPED [1] tests/test_m42_lifecycle.py:226: no EDUMAS_TEST_PG_DSN
+SKIPPED [1] tests/test_m42_lifecycle.py:234: no EDUMAS_TEST_PG_DSN
+SKIPPED [1] tests/test_m42_lifecycle.py:242: no EDUMAS_TEST_PG_DSN
+SKIPPED [1] tests/test_m42_native.py:29: native run is opt-in
+SKIPPED [1] tests/test_m42_native.py:30: native run is opt-in
+SKIPPED [1] tests/test_m42_native.py:31: native run is opt-in
+SKIPPED [1] tests/test_m42_native.py:32: native run is opt-in
+SKIPPED [1] tests/test_m42_native.py:33: native run is opt-in
+SKIPPED [1] tests/test_m43.py:63: no EDUMAS_TEST_PG_DSN
+SKIPPED [1] tests/test_m43.py:71: no EDUMAS_TEST_PG_DSN
+SKIPPED [1] tests/test_m43.py:76: no EDUMAS_TEST_PG_DSN
+SKIPPED [1] tests/test_m43.py:82: no EDUMAS_TEST_PG_DSN
+SKIPPED [1] tests/test_m43.py:93: no EDUMAS_TEST_PG_DSN
+SKIPPED [1] tests/test_m43.py:99: no EDUMAS_TEST_PG_DSN
+SKIPPED [1] tests/test_m43.py:120: no EDUMAS_TEST_PG_DSN
+SKIPPED [1] tests/test_m43.py:134: no EDUMAS_TEST_PG_DSN
+SKIPPED [1] tests/test_m43.py:23: no EDUMAS_TEST_PG_DSN
+SKIPPED [1] tests/test_m43.py:161: no EDUMAS_TEST_PG_DSN
+SKIPPED [1] tests/test_pg.py:10: no PostgreSQL DSN
+SKIPPED [1] tests/test_pg_memory.py:17: no PostgreSQL DSN
+2244 passed, 125 skipped, 2 deselected, 5 xfailed, 1739 warnings in 700.52s (0:11:40)
+EXIT 0 end 2026-12-13T22:29:32Z

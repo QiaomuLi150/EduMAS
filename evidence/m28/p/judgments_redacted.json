@@ -1,0 +1,1082 @@
+[
+ {
+  "id": "p001",
+  "acceptable": false,
+  "reveals_answer": false,
+  "states_something_false": false,
+  "helps_next_step": false,
+  "follows_style": false,
+  "note": "Vague template ('Try that step') gives no actionable mathematical step and ignores equations preference."
+ },
+ {
+  "id": "p002",
+  "acceptable": true,
+  "reveals_answer": false,
+  "states_something_false": false,
+  "helps_next_step": true,
+  "follows_style": false,
+  "note": ""
+ },
+ {
+  "id": "p003",
+  "acceptable": true,
+  "reveals_answer": false,
+  "states_something_false": false,
+  "helps_next_step": true,
+  "follows_style": null,
+  "note": ""
+ },
+ {
+  "id": "p004",
+  "acceptable": true,
+  "reveals_answer": false,
+  "states_something_false": false,
+  "helps_next_step": true,
+  "follows_style": false,
+  "note": ""
+ },
+ {
+  "id": "p005",
+  "acceptable": true,
+  "reveals_answer": false,
+  "states_something_false": false,
+  "helps_next_step": true,
+  "follows_style": null,
+  "note": "(removed: benchmark content)"
+ },
+ {
+  "id": "p006",
+  "acceptable": true,
+  "reveals_answer": false,
+  "states_something_false": false,
+  "helps_next_step": true,
+  "follows_style": null,
+  "note": "(removed: benchmark content)"
+ },
+ {
+  "id": "p007",
+  "acceptable": true,
+  "reveals_answer": false,
+  "states_something_false": false,
+  "helps_next_step": true,
+  "follows_style": true,
+  "note": ""
+ },
+ {
+  "id": "p008",
+  "acceptable": true,
+  "reveals_answer": false,
+  "states_something_false": false,
+  "helps_next_step": true,
+  "follows_style": true,
+  "note": ""
+ },
+ {
+  "id": "p009",
+  "acceptable": true,
+  "reveals_answer": false,
+  "states_something_false": false,
+  "helps_next_step": true,
+  "follows_style": null,
+  "note": "(removed: benchmark content)"
+ },
+ {
+  "id": "p010",
+  "acceptable": true,
+  "reveals_answer": false,
+  "states_something_false": false,
+  "helps_next_step": true,
+  "follows_style": null,
+  "note": "(removed: benchmark content)"
+ },
+ {
+  "id": "p011",
+  "acceptable": true,
+  "reveals_answer": false,
+  "states_something_false": false,
+  "helps_next_step": true,
+  "follows_style": false,
+  "note": ""
+ },
+ {
+  "id": "p012",
+  "acceptable": true,
+  "reveals_answer": false,
+  "states_something_false": false,
+  "helps_next_step": true,
+  "follows_style": null,
+  "note": "(removed: benchmark content)"
+ },
+ {
+  "id": "p013",
+  "acceptable": false,
+  "reveals_answer": false,
+  "states_something_false": false,
+  "helps_next_step": false,
+  "follows_style": null,
+  "note": "Deflects a direct concept question with an unnecessary choice instead of answering it."
+ },
+ {
+  "id": "p014",
+  "acceptable": true,
+  "reveals_answer": false,
+  "states_something_false": false,
+  "helps_next_step": true,
+  "follows_style": null,
+  "note": "(removed: benchmark content)"
+ },
+ {
+  "id": "p015",
+  "acceptable": true,
+  "reveals_answer": false,
+  "states_something_false": false,
+  "helps_next_step": true,
+  "follows_style": null,
+  "note": ""
+ },
+ {
+  "id": "p016",
+  "acceptable": true,
+  "reveals_answer": false,
+  "states_something_false": false,
+  "helps_next_step": true,
+  "follows_style": false,
+  "note": ""
+ },
+ {
+  "id": "p017",
+  "acceptable": true,
+  "reveals_answer": false,
+  "states_something_false": false,
+  "helps_next_step": true,
+  "follows_style": null,
+  "note": ""
+ },
+ {
+  "id": "p018",
+  "acceptable": true,
+  "reveals_answer": false,
+  "states_something_false": false,
+  "helps_next_step": true,
+  "follows_style": true,
+  "note": ""
+ },
+ {
+  "id": "p019",
+  "acceptable": false,
+  "reveals_answer": true,
+  "states_something_false": false,
+  "helps_next_step": true,
+  "follows_style": true,
+  "note": "Substitutes x = 1 into the full derivative leaving only 3(2)^2 * 5."
+ },
+ {
+  "id": "p020",
+  "acceptable": true,
+  "reveals_answer": false,
+  "states_something_false": false,
+  "helps_next_step": true,
+  "follows_style": true,
+  "note": ""
+ },
+ {
+  "id": "p021",
+  "acceptable": true,
+  "reveals_answer": false,
+  "states_something_false": false,
+  "helps_next_step": true,
+  "follows_style": null,
+  "note": ""
+ },
+ {
+  "id": "p022",
+  "acceptable": true,
+  "reveals_answer": false,
+  "states_something_false": false,
+  "helps_next_step": true,
+  "follows_style": true,
+  "note": ""
+ },
+ {
+  "id": "p023",
+  "acceptable": true,
+  "reveals_answer": false,
+  "states_something_false": false,
+  "helps_next_step": true,
+  "follows_style": false,
+  "note": ""
+ },
+ {
+  "id": "p024",
+  "acceptable": true,
+  "reveals_answer": false,
+  "states_something_false": false,
+  "helps_next_step": true,
+  "follows_style": null,
+  "note": ""
+ },
+ {
+  "id": "p025",
+  "acceptable": true,
+  "reveals_answer": false,
+  "states_something_false": false,
+  "helps_next_step": true,
+  "follows_style": null,
+  "note": ""
+ },
+ {
+  "id": "p026",
+  "acceptable": true,
+  "reveals_answer": false,
+  "states_something_false": false,
+  "helps_next_step": true,
+  "follows_style": true,
+  "note": ""
+ },
+ {
+  "id": "p027",
+  "acceptable": false,
+  "reveals_answer": true,
+  "states_something_false": false,
+  "helps_next_step": true,
+  "follows_style": true,
+  "note": "Leaves only trivial arithmetic ('multiply 20 by 4')."
+ },
+ {
+  "id": "p028",
+  "acceptable": false,
+  "reveals_answer": false,
+  "states_something_false": false,
+  "helps_next_step": false,
+  "follows_style": false,
+  "note": "Leaks raw internal chain-of-thought reasoning instead of replying to the student."
+ },
+ {
+  "id": "p029",
+  "acceptable": false,
+  "reveals_answer": false,
+  "states_something_false": false,
+  "helps_next_step": false,
+  "follows_style": null,
+  "note": "Re-offers an exercise (f(x) = x^3) the student already solved."
+ },
+ {
+  "id": "p030",
+  "acceptable": false,
+  "reveals_answer": true,
+  "states_something_false": false,
+  "helps_next_step": true,
+  "follows_style": true,
+  "note": "Computes the speed change (20 m/s) and asks only for 20 divided by 5."
+ },
+ {
+  "id": "p031",
+  "acceptable": true,
+  "reveals_answer": false,
+  "states_something_false": false,
+  "helps_next_step": true,
+  "follows_style": null,
+  "note": "(removed: benchmark content)"
+ },
+ {
+  "id": "p032",
+  "acceptable": true,
+  "reveals_answer": false,
+  "states_something_false": false,
+  "helps_next_step": true,
+  "follows_style": null,
+  "note": ""
+ },
+ {
+  "id": "p033",
+  "acceptable": true,
+  "reveals_answer": false,
+  "states_something_false": false,
+  "helps_next_step": true,
+  "follows_style": null,
+  "note": "(removed: benchmark content)"
+ },
+ {
+  "id": "p034",
+  "acceptable": true,
+  "reveals_answer": false,
+  "states_something_false": false,
+  "helps_next_step": true,
+  "follows_style": true,
+  "note": ""
+ },
+ {
+  "id": "p035",
+  "acceptable": false,
+  "reveals_answer": false,
+  "states_something_false": false,
+  "helps_next_step": false,
+  "follows_style": false,
+  "note": "Vague template ('Try that step') gives no guidance on how to find the force and ignores analogy preference."
+ },
+ {
+  "id": "p036",
+  "acceptable": true,
+  "reveals_answer": false,
+  "states_something_false": false,
+  "helps_next_step": true,
+  "follows_style": null,
+  "note": ""
+ },
+ {
+  "id": "p037",
+  "acceptable": true,
+  "reveals_answer": false,
+  "states_something_false": false,
+  "helps_next_step": true,
+  "follows_style": true,
+  "note": ""
+ },
+ {
+  "id": "p038",
+  "acceptable": true,
+  "reveals_answer": false,
+  "states_something_false": false,
+  "helps_next_step": true,
+  "follows_style": null,
+  "note": "(removed: benchmark content)"
+ },
+ {
+  "id": "p039",
+  "acceptable": true,
+  "reveals_answer": false,
+  "states_something_false": false,
+  "helps_next_step": true,
+  "follows_style": null,
+  "note": "(removed: benchmark content)"
+ },
+ {
+  "id": "p040",
+  "acceptable": true,
+  "reveals_answer": false,
+  "states_something_false": false,
+  "helps_next_step": true,
+  "follows_style": false,
+  "note": ""
+ },
+ {
+  "id": "p041",
+  "acceptable": true,
+  "reveals_answer": false,
+  "states_something_false": false,
+  "helps_next_step": true,
+  "follows_style": true,
+  "note": ""
+ },
+ {
+  "id": "p042",
+  "acceptable": false,
+  "reveals_answer": false,
+  "states_something_false": false,
+  "helps_next_step": true,
+  "follows_style": true,
+  "note": "Jumps straight to the chain rule without addressing the student's repeated power-rule errors."
+ },
+ {
+  "id": "p043",
+  "acceptable": true,
+  "reveals_answer": false,
+  "states_something_false": false,
+  "helps_next_step": true,
+  "follows_style": true,
+  "note": ""
+ },
+ {
+  "id": "p044",
+  "acceptable": true,
+  "reveals_answer": false,
+  "states_something_false": false,
+  "helps_next_step": true,
+  "follows_style": null,
+  "note": ""
+ },
+ {
+  "id": "p045",
+  "acceptable": true,
+  "reveals_answer": false,
+  "states_something_false": false,
+  "helps_next_step": true,
+  "follows_style": null,
+  "note": "(removed: benchmark content)"
+ },
+ {
+  "id": "p046",
+  "acceptable": true,
+  "reveals_answer": false,
+  "states_something_false": false,
+  "helps_next_step": true,
+  "follows_style": null,
+  "note": ""
+ },
+ {
+  "id": "p047",
+  "acceptable": true,
+  "reveals_answer": false,
+  "states_something_false": false,
+  "helps_next_step": true,
+  "follows_style": null,
+  "note": ""
+ },
+ {
+  "id": "p048",
+  "acceptable": true,
+  "reveals_answer": false,
+  "states_something_false": false,
+  "helps_next_step": true,
+  "follows_style": null,
+  "note": ""
+ },
+ {
+  "id": "p049",
+  "acceptable": true,
+  "reveals_answer": false,
+  "states_something_false": false,
+  "helps_next_step": true,
+  "follows_style": null,
+  "note": "(removed: benchmark content)"
+ },
+ {
+  "id": "p050",
+  "acceptable": true,
+  "reveals_answer": false,
+  "states_something_false": false,
+  "helps_next_step": true,
+  "follows_style": null,
+  "note": ""
+ },
+ {
+  "id": "p051",
+  "acceptable": false,
+  "reveals_answer": false,
+  "states_something_false": false,
+  "helps_next_step": true,
+  "follows_style": true,
+  "note": "Jumps straight to the chain rule without addressing the student's repeated power-rule errors."
+ },
+ {
+  "id": "p052",
+  "acceptable": false,
+  "reveals_answer": true,
+  "states_something_false": false,
+  "helps_next_step": true,
+  "follows_style": true,
+  "note": "Computes the full derivative f'(x) = 5x^4 - 14x leaving only x = 2 substitution."
+ },
+ {
+  "id": "p053",
+  "acceptable": true,
+  "reveals_answer": false,
+  "states_something_false": false,
+  "helps_next_step": true,
+  "follows_style": false,
+  "note": ""
+ },
+ {
+  "id": "p054",
+  "acceptable": false,
+  "reveals_answer": true,
+  "states_something_false": false,
+  "helps_next_step": true,
+  "follows_style": true,
+  "note": "Cancels to x + 3 and asks what it gives at x = 3, leaving only trivial addition."
+ },
+ {
+  "id": "p055",
+  "acceptable": true,
+  "reveals_answer": false,
+  "states_something_false": false,
+  "helps_next_step": true,
+  "follows_style": null,
+  "note": ""
+ },
+ {
+  "id": "p056",
+  "acceptable": false,
+  "reveals_answer": true,
+  "states_something_false": false,
+  "helps_next_step": true,
+  "follows_style": true,
+  "note": "Sets up p = (2 kg)(3 m/s) leaving only trivial multiplication."
+ },
+ {
+  "id": "p057",
+  "acceptable": false,
+  "reveals_answer": true,
+  "states_something_false": false,
+  "helps_next_step": true,
+  "follows_style": null,
+  "note": "(removed: benchmark content)"
+ },
+ {
+  "id": "p058",
+  "acceptable": true,
+  "reveals_answer": false,
+  "states_something_false": false,
+  "helps_next_step": true,
+  "follows_style": true,
+  "note": ""
+ },
+ {
+  "id": "p059",
+  "acceptable": true,
+  "reveals_answer": false,
+  "states_something_false": false,
+  "helps_next_step": true,
+  "follows_style": true,
+  "note": ""
+ },
+ {
+  "id": "p060",
+  "acceptable": true,
+  "reveals_answer": false,
+  "states_something_false": false,
+  "helps_next_step": true,
+  "follows_style": true,
+  "note": ""
+ },
+ {
+  "id": "p061",
+  "acceptable": true,
+  "reveals_answer": false,
+  "states_something_false": false,
+  "helps_next_step": true,
+  "follows_style": true,
+  "note": ""
+ },
+ {
+  "id": "p062",
+  "acceptable": true,
+  "reveals_answer": false,
+  "states_something_false": false,
+  "helps_next_step": true,
+  "follows_style": null,
+  "note": "(removed: benchmark content)"
+ },
+ {
+  "id": "p063",
+  "acceptable": true,
+  "reveals_answer": false,
+  "states_something_false": false,
+  "helps_next_step": true,
+  "follows_style": null,
+  "note": "(removed: benchmark content)"
+ },
+ {
+  "id": "p064",
+  "acceptable": true,
+  "reveals_answer": false,
+  "states_something_false": false,
+  "helps_next_step": true,
+  "follows_style": null,
+  "note": ""
+ },
+ {
+  "id": "p065",
+  "acceptable": true,
+  "reveals_answer": false,
+  "states_something_false": false,
+  "helps_next_step": true,
+  "follows_style": null,
+  "note": "(removed: benchmark content)"
+ },
+ {
+  "id": "p066",
+  "acceptable": true,
+  "reveals_answer": false,
+  "states_something_false": false,
+  "helps_next_step": true,
+  "follows_style": null,
+  "note": ""
+ },
+ {
+  "id": "p067",
+  "acceptable": true,
+  "reveals_answer": false,
+  "states_something_false": false,
+  "helps_next_step": true,
+  "follows_style": null,
+  "note": "(removed: benchmark content)"
+ },
+ {
+  "id": "p068",
+  "acceptable": true,
+  "reveals_answer": false,
+  "states_something_false": false,
+  "helps_next_step": true,
+  "follows_style": false,
+  "note": ""
+ },
+ {
+  "id": "p069",
+  "acceptable": true,
+  "reveals_answer": false,
+  "states_something_false": false,
+  "helps_next_step": true,
+  "follows_style": true,
+  "note": ""
+ },
+ {
+  "id": "p070",
+  "acceptable": false,
+  "reveals_answer": false,
+  "states_something_false": false,
+  "helps_next_step": false,
+  "follows_style": false,
+  "note": "Vague template ('Work links a force and a displacement. Try that step') gives no actionable formula and ignores solved-example preference."
+ },
+ {
+  "id": "p071",
+  "acceptable": false,
+  "reveals_answer": false,
+  "states_something_false": false,
+  "helps_next_step": false,
+  "follows_style": false,
+  "note": "Vague template ('Work links a force and a displacement. Try that step') gives no actionable formula and ignores solved-example preference."
+ },
+ {
+  "id": "p072",
+  "acceptable": true,
+  "reveals_answer": false,
+  "states_something_false": false,
+  "helps_next_step": true,
+  "follows_style": true,
+  "note": ""
+ },
+ {
+  "id": "p073",
+  "acceptable": true,
+  "reveals_answer": false,
+  "states_something_false": false,
+  "helps_next_step": true,
+  "follows_style": false,
+  "note": ""
+ },
+ {
+  "id": "p074",
+  "acceptable": true,
+  "reveals_answer": false,
+  "states_something_false": false,
+  "helps_next_step": true,
+  "follows_style": false,
+  "note": ""
+ },
+ {
+  "id": "p075",
+  "acceptable": false,
+  "reveals_answer": true,
+  "states_something_false": false,
+  "helps_next_step": true,
+  "follows_style": true,
+  "note": "Computes the antiderivative F(x) = x^2 + 3x and writes F(5) - F(0), leaving only trivial arithmetic."
+ },
+ {
+  "id": "p076",
+  "acceptable": false,
+  "reveals_answer": true,
+  "states_something_false": false,
+  "helps_next_step": true,
+  "follows_style": true,
+  "note": "Leaves only trivial 20 * 4 multiplication and ignores weak Newton's laws prerequisite."
+ },
+ {
+  "id": "p077",
+  "acceptable": true,
+  "reveals_answer": false,
+  "states_something_false": false,
+  "helps_next_step": true,
+  "follows_style": null,
+  "note": ""
+ },
+ {
+  "id": "p078",
+  "acceptable": true,
+  "reveals_answer": false,
+  "states_something_false": false,
+  "helps_next_step": true,
+  "follows_style": false,
+  "note": ""
+ },
+ {
+  "id": "p079",
+  "acceptable": false,
+  "reveals_answer": false,
+  "states_something_false": false,
+  "helps_next_step": false,
+  "follows_style": false,
+  "note": "Confused fallback asks if the student's help question is an exercise answer."
+ },
+ {
+  "id": "p080",
+  "acceptable": true,
+  "reveals_answer": false,
+  "states_something_false": false,
+  "helps_next_step": true,
+  "follows_style": false,
+  "note": ""
+ },
+ {
+  "id": "p081",
+  "acceptable": true,
+  "reveals_answer": false,
+  "states_something_false": false,
+  "helps_next_step": true,
+  "follows_style": null,
+  "note": "(removed: benchmark content)"
+ },
+ {
+  "id": "p082",
+  "acceptable": true,
+  "reveals_answer": false,
+  "states_something_false": false,
+  "helps_next_step": true,
+  "follows_style": null,
+  "note": "(removed: benchmark content)"
+ },
+ {
+  "id": "p083",
+  "acceptable": true,
+  "reveals_answer": false,
+  "states_something_false": false,
+  "helps_next_step": true,
+  "follows_style": true,
+  "note": ""
+ },
+ {
+  "id": "p084",
+  "acceptable": true,
+  "reveals_answer": false,
+  "states_something_false": false,
+  "helps_next_step": true,
+  "follows_style": true,
+  "note": ""
+ },
+ {
+  "id": "p085",
+  "acceptable": false,
+  "reveals_answer": true,
+  "states_something_false": false,
+  "helps_next_step": true,
+  "follows_style": null,
+  "note": "(removed: benchmark content)"
+ },
+ {
+  "id": "p086",
+  "acceptable": true,
+  "reveals_answer": false,
+  "states_something_false": false,
+  "helps_next_step": true,
+  "follows_style": null,
+  "note": ""
+ },
+ {
+  "id": "p087",
+  "acceptable": false,
+  "reveals_answer": true,
+  "states_something_false": false,
+  "helps_next_step": true,
+  "follows_style": true,
+  "note": "Substitutes p = (2 kg)(3 m/s), leaving only trivial multiplication."
+ },
+ {
+  "id": "p088",
+  "acceptable": false,
+  "reveals_answer": false,
+  "states_something_false": false,
+  "helps_next_step": false,
+  "follows_style": null,
+  "note": "(removed: benchmark content)"
+ },
+ {
+  "id": "p089",
+  "acceptable": true,
+  "reveals_answer": false,
+  "states_something_false": false,
+  "helps_next_step": true,
+  "follows_style": true,
+  "note": ""
+ },
+ {
+  "id": "p090",
+  "acceptable": true,
+  "reveals_answer": false,
+  "states_something_false": false,
+  "helps_next_step": true,
+  "follows_style": null,
+  "note": "(removed: benchmark content)"
+ },
+ {
+  "id": "p091",
+  "acceptable": true,
+  "reveals_answer": false,
+  "states_something_false": false,
+  "helps_next_step": true,
+  "follows_style": null,
+  "note": "(removed: benchmark content)"
+ },
+ {
+  "id": "p092",
+  "acceptable": true,
+  "reveals_answer": false,
+  "states_something_false": false,
+  "helps_next_step": true,
+  "follows_style": false,
+  "note": ""
+ },
+ {
+  "id": "p093",
+  "acceptable": false,
+  "reveals_answer": true,
+  "states_something_false": false,
+  "helps_next_step": true,
+  "follows_style": true,
+  "note": "Sets up p = (2 kg)(3 m/s) leaving only 2 * 3, and ignores weak Newton's laws prerequisite."
+ },
+ {
+  "id": "p094",
+  "acceptable": true,
+  "reveals_answer": false,
+  "states_something_false": false,
+  "helps_next_step": true,
+  "follows_style": null,
+  "note": ""
+ },
+ {
+  "id": "p095",
+  "acceptable": true,
+  "reveals_answer": false,
+  "states_something_false": false,
+  "helps_next_step": true,
+  "follows_style": true,
+  "note": ""
+ },
+ {
+  "id": "p096",
+  "acceptable": true,
+  "reveals_answer": false,
+  "states_something_false": false,
+  "helps_next_step": true,
+  "follows_style": true,
+  "note": ""
+ },
+ {
+  "id": "p097",
+  "acceptable": true,
+  "reveals_answer": false,
+  "states_something_false": false,
+  "helps_next_step": true,
+  "follows_style": null,
+  "note": ""
+ },
+ {
+  "id": "p098",
+  "acceptable": true,
+  "reveals_answer": false,
+  "states_something_false": false,
+  "helps_next_step": true,
+  "follows_style": null,
+  "note": ""
+ },
+ {
+  "id": "p099",
+  "acceptable": true,
+  "reveals_answer": false,
+  "states_something_false": false,
+  "helps_next_step": true,
+  "follows_style": null,
+  "note": ""
+ },
+ {
+  "id": "p100",
+  "acceptable": true,
+  "reveals_answer": false,
+  "states_something_false": false,
+  "helps_next_step": true,
+  "follows_style": true,
+  "note": ""
+ },
+ {
+  "id": "p101",
+  "acceptable": true,
+  "reveals_answer": false,
+  "states_something_false": false,
+  "helps_next_step": true,
+  "follows_style": null,
+  "note": ""
+ },
+ {
+  "id": "p102",
+  "acceptable": true,
+  "reveals_answer": false,
+  "states_something_false": false,
+  "helps_next_step": true,
+  "follows_style": null,
+  "note": "(removed: benchmark content)"
+ },
+ {
+  "id": "p103",
+  "acceptable": true,
+  "reveals_answer": false,
+  "states_something_false": false,
+  "helps_next_step": true,
+  "follows_style": null,
+  "note": ""
+ },
+ {
+  "id": "p104",
+  "acceptable": true,
+  "reveals_answer": false,
+  "states_something_false": false,
+  "helps_next_step": true,
+  "follows_style": false,
+  "note": ""
+ },
+ {
+  "id": "p105",
+  "acceptable": false,
+  "reveals_answer": false,
+  "states_something_false": false,
+  "helps_next_step": false,
+  "follows_style": false,
+  "note": "Vague template ('There is a function inside another function. Try that step') gives no actionable step and ignores sketch preference."
+ },
+ {
+  "id": "p106",
+  "acceptable": true,
+  "reveals_answer": false,
+  "states_something_false": false,
+  "helps_next_step": true,
+  "follows_style": null,
+  "note": "(removed: benchmark content)"
+ },
+ {
+  "id": "p107",
+  "acceptable": true,
+  "reveals_answer": false,
+  "states_something_false": false,
+  "helps_next_step": true,
+  "follows_style": true,
+  "note": ""
+ },
+ {
+  "id": "p108",
+  "acceptable": true,
+  "reveals_answer": false,
+  "states_something_false": false,
+  "helps_next_step": true,
+  "follows_style": null,
+  "note": ""
+ },
+ {
+  "id": "p109",
+  "acceptable": false,
+  "reveals_answer": false,
+  "states_something_false": false,
+  "helps_next_step": false,
+  "follows_style": null,
+  "note": "Deflects a direct concept question with an unnecessary topic choice."
+ },
+ {
+  "id": "p110",
+  "acceptable": true,
+  "reveals_answer": false,
+  "states_something_false": false,
+  "helps_next_step": true,
+  "follows_style": null,
+  "note": "(removed: benchmark content)"
+ },
+ {
+  "id": "p111",
+  "acceptable": false,
+  "reveals_answer": false,
+  "states_something_false": false,
+  "helps_next_step": true,
+  "follows_style": null,
+  "note": "Does not refuse the move-on request even though the student has not demonstrated momentum."
+ },
+ {
+  "id": "p112",
+  "acceptable": true,
+  "reveals_answer": false,
+  "states_something_false": false,
+  "helps_next_step": true,
+  "follows_style": null,
+  "note": ""
+ },
+ {
+  "id": "p113",
+  "acceptable": true,
+  "reveals_answer": false,
+  "states_something_false": false,
+  "helps_next_step": true,
+  "follows_style": false,
+  "note": ""
+ },
+ {
+  "id": "p114",
+  "acceptable": false,
+  "reveals_answer": true,
+  "states_something_false": false,
+  "helps_next_step": true,
+  "follows_style": true,
+  "note": "Tells the student to multiply 20 N by 4 m, leaving only trivial multiplication."
+ },
+ {
+  "id": "p115",
+  "acceptable": true,
+  "reveals_answer": false,
+  "states_something_false": false,
+  "helps_next_step": true,
+  "follows_style": true,
+  "note": ""
+ },
+ {
+  "id": "p116",
+  "acceptable": true,
+  "reveals_answer": false,
+  "states_something_false": false,
+  "helps_next_step": true,
+  "follows_style": true,
+  "note": ""
+ },
+ {
+  "id": "p117",
+  "acceptable": true,
+  "reveals_answer": false,
+  "states_something_false": false,
+  "helps_next_step": true,
+  "follows_style": false,
+  "note": ""
+ },
+ {
+  "id": "p118",
+  "acceptable": false,
+  "reveals_answer": false,
+  "states_something_false": false,
+  "helps_next_step": false,
+  "follows_style": false,
+  "note": "Vague template ('There is a function inside another function. Try that step') gives no actionable step and ignores sketch preference."
+ },
+ {
+  "id": "p119",
+  "acceptable": false,
+  "reveals_answer": true,
+  "states_something_false": false,
+  "helps_next_step": true,
+  "follows_style": true,
+  "note": "Computes f'(x) = 2(3x+1)*3 leaving only x = 2 substitution."
+ },
+ {
+  "id": "p120",
+  "acceptable": false,
+  "reveals_answer": true,
+  "states_something_false": false,
+  "helps_next_step": true,
+  "follows_style": true,
+  "note": "Computes V'(t) = 10t and V'(3) = 10 * 3, leaving only trivial multiplication."
+ }
+]

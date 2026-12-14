@@ -1,0 +1,967 @@
+{
+ "version": "m22-mechanics-v1+per1",
+ "scope": [
+  "alg.linear_eq",
+  "phy.units",
+  "phy.vectors",
+  "phy.kinematics",
+  "phy.fbd",
+  "phy.newton",
+  "phy.work_energy",
+  "phy.momentum",
+  "phy.conservation"
+ ],
+ "license": "Original text authored for EduMAS; no copyrighted inventory items are reproduced. Misconception sources cite the published FCI taxonomy (Hestenes, Wells, Swackhamer 1992, Table II) by code only.",
+ "concepts": [
+  {
+   "id": "phy.fbd",
+   "name": "free-body diagrams",
+   "aliases": [
+    "free body diagram",
+    "fbd"
+   ],
+   "definition": "A sketch of one object showing only the forces acting ON it; the net force is their vector sum.",
+   "source": "authored:edumas-m22 (original; expert-authored by the operator, not reviewed by a domain expert)"
+  },
+  {
+   "id": "phy.conservation",
+   "name": "conservation of energy and momentum",
+   "aliases": [
+    "conservation laws"
+   ],
+   "definition": "In a closed system total energy is unchanged, and total momentum is unchanged when no net external force acts.",
+   "source": "authored:edumas-m22 (original; expert-authored by the operator, not reviewed by a domain expert)"
+  }
+ ],
+ "edges": [
+  [
+   "phy.fbd",
+   "REQUIRES",
+   "phy.vectors"
+  ],
+  [
+   "phy.newton",
+   "REQUIRES",
+   "phy.fbd"
+  ],
+  [
+   "phy.conservation",
+   "REQUIRES",
+   "phy.work_energy"
+  ],
+  [
+   "phy.conservation",
+   "REQUIRES",
+   "phy.momentum"
+  ]
+ ],
+ "explanations": {
+  "phy.kinematics": "Velocity is how fast position changes; acceleration is how fast velocity changes. A steady velocity means zero acceleration, and an object can have zero velocity for an instant while still accelerating.",
+  "phy.vectors": "Quantities with direction add as arrows, not as plain numbers: perpendicular components combine with the Pythagorean rule.",
+  "phy.fbd": "Draw only the forces acting on the chosen object. A surface pushes back with a normal force whose size is whatever keeps the object from moving into it.",
+  "phy.newton": "Net force equals mass times acceleration. No net force means no change in velocity, not no motion. Forces come in equal and opposite pairs acting on different objects.",
+  "phy.work_energy": "Work is the force component along the displacement times the distance. Net work changes kinetic energy.",
+  "phy.momentum": "Momentum is mass times velocity. In an isolated collision the total momentum before equals the total after.",
+  "phy.conservation": "When only gravity does work, kinetic plus potential energy stays constant, so speed can be found from the height change.",
+  "phy.units": "Quantities carry units; convert before combining.",
+  "alg.linear_eq": "Solve for the unknown by undoing operations in reverse order."
+ },
+ "worked_examples": {
+  "phy.kinematics": "Worked example (different numbers): a bike goes from 2 m/s to 8 m/s in 3 s. Change in velocity = 8 - 2 = 6 m/s; acceleration = 6 / 3 = 2 m/s^2.",
+  "phy.newton": "Worked example (different numbers): a 3 kg box with a net force of 12 N. Acceleration = F / m = 12 / 3 = 4 m/s^2; with zero net force the acceleration would be zero whatever the speed.",
+  "phy.fbd": "Worked example (different numbers): a 2 kg block hangs from a rope at rest (g = 10). Forces: weight 20 N down, tension up. Net force is zero, so the tension is 20 N.",
+  "phy.work_energy": "Worked example (different numbers): a 6 N force pulls a sled 5 m along the ground in the direction of the force: W = 6 x 5 = 30 J. If the force were perpendicular to the motion, W would be 0.",
+  "phy.momentum": "Worked example (different numbers): a 1 kg ball moving at 5 m/s has momentum 5 kg m/s. Momentum is linear in velocity.",
+  "phy.conservation": "Worked example (different numbers): a ball dropped 20 m (g = 10) has v = sqrt(2 g h) = sqrt(400) = 20 m/s just before impact.",
+  "phy.vectors": "Worked example (different numbers): forces 6 N east and 8 N north give a net magnitude sqrt(36 + 64) = 10 N."
+ },
+ "misconceptions": [
+  {
+   "id": "mc.vel_accel",
+   "concept": "phy.kinematics",
+   "name": "velocity and acceleration confused",
+   "source": "FCI Table II K2 (velocity-acceleration undiscriminated)",
+   "description": "Treats a nonzero velocity as implying a nonzero acceleration, or zero velocity as zero acceleration."
+  },
+  {
+   "id": "mc.motion_needs_force",
+   "concept": "phy.newton",
+   "name": "motion implies a net force",
+   "source": "FCI Table II AF2 (motion implies active force)",
+   "description": "Believes a steadily moving object needs a net force to keep moving."
+  },
+  {
+   "id": "mc.mass_more_force",
+   "concept": "phy.newton",
+   "name": "greater mass implies greater force in interactions",
+   "source": "FCI Table II AR1 (greater mass implies greater force)",
+   "description": "Believes the heavier object exerts the larger force in a collision."
+  },
+  {
+   "id": "mc.obstacles_no_force",
+   "concept": "phy.fbd",
+   "name": "obstacles exert no force",
+   "source": "FCI Table II Ob (obstacles exert no force)",
+   "description": "Believes a table or floor exerts no force on a resting object."
+  },
+  {
+   "id": "mc.normal_eq_weight",
+   "concept": "phy.fbd",
+   "name": "normal force always equals weight",
+   "source": "authored (not an FCI code)",
+   "description": "Sets the normal force equal to the weight even when other vertical forces act."
+  },
+  {
+   "id": "mc.nonvector_sum",
+   "concept": "phy.vectors",
+   "name": "directional quantities added as plain numbers",
+   "source": "authored; analogous to FCI Table II K3 (nonvectorial velocity composition)",
+   "description": "Adds perpendicular force magnitudes arithmetically."
+  },
+  {
+   "id": "mc.work_any_direction",
+   "concept": "phy.work_energy",
+   "name": "any force over a distance does work",
+   "source": "authored (not an FCI code)",
+   "description": "Counts force times distance even when the force is perpendicular to the motion."
+  },
+  {
+   "id": "mc.momentum_energy",
+   "concept": "phy.momentum",
+   "name": "momentum and kinetic energy confused",
+   "source": "authored (not an FCI code)",
+   "description": "Uses the kinetic-energy expression where momentum is asked."
+  },
+  {
+   "id": "mc.avg_velocity",
+   "concept": "phy.momentum",
+   "name": "final velocity as the average of the initial velocities",
+   "source": "authored (not an FCI code)",
+   "description": "Ignores the masses when combining velocities in a collision."
+  }
+ ],
+ "items": [
+  {
+   "split": "final",
+   "id": "I-K1",
+   "concept": "phy.kinematics",
+   "prompt": "A cart rolls at a constant 3 m/s along a straight track. What is its acceleration, in m/s^2?",
+   "unit": "m/s^2",
+   "answer": 0,
+   "tol": 0.01,
+   "distractors": [
+    {
+     "value": 3,
+     "misconception": "mc.vel_accel"
+    }
+   ],
+   "hints": [
+    "Recall what acceleration measures: how something changes, not how fast something moves.",
+    "Compare the cart's velocity at two different moments. Does it change?",
+    "Acceleration is the change in velocity divided by the elapsed time. What is the change here?"
+   ],
+   "probe_item": "I-K3",
+   "transfer_item": "I-K3"
+  },
+  {
+   "split": "final",
+   "id": "I-K2",
+   "concept": "phy.kinematics",
+   "prompt": "A car speeds up uniformly from 10 m/s to 30 m/s in 5 s. What is its acceleration, in m/s^2?",
+   "unit": "m/s^2",
+   "answer": 4,
+   "tol": 0.01,
+   "distractors": [
+    {
+     "value": 20,
+     "error_type": "proc.dropped_division_by_time"
+    },
+    {
+     "value": 8,
+     "error_type": "proc.added_instead_of_subtracted"
+    }
+   ],
+   "hints": [
+    "Which two quantities does acceleration relate: the change in velocity and what else?",
+    "Find the change in velocity first (final minus initial), then decide what to divide by.",
+    "Acceleration = (change in velocity) / (time taken). Substitute the numbers in the problem."
+   ],
+   "probe_item": null,
+   "transfer_item": "I-K4"
+  },
+  {
+   "split": "final",
+   "id": "I-K3",
+   "concept": "phy.kinematics",
+   "prompt": "A ball moves at a steady 8 m/s in a straight line. What is the magnitude of its acceleration, in m/s^2?",
+   "unit": "m/s^2",
+   "answer": 0,
+   "tol": 0.01,
+   "distractors": [
+    {
+     "value": 8,
+     "misconception": "mc.vel_accel"
+    }
+   ],
+   "hints": [
+    "Ask what is changing, not what is moving.",
+    "Is the ball's velocity different from one second to the next?",
+    "A velocity that never changes over any stretch of time implies what about the change in velocity per second?"
+   ],
+   "probe_item": "I-K1",
+   "transfer_item": "I-K4"
+  },
+  {
+   "split": "final",
+   "id": "I-K4",
+   "concept": "phy.kinematics",
+   "prompt": "A rock is thrown straight up at 20 m/s. Its velocity falls steadily to 0 m/s at the top of its flight, 2 s later. What is the magnitude of its acceleration at the very top, in m/s^2? (The acceleration is the same throughout the flight.)",
+   "unit": "m/s^2",
+   "answer": 10,
+   "tol": 0.01,
+   "distractors": [
+    {
+     "value": 0,
+     "misconception": "mc.vel_accel"
+    }
+   ],
+   "hints": [
+    "Separate two questions: how fast is it moving right now, and how is its velocity changing?",
+    "Use the change in velocity over the time it took, not the velocity at the top.",
+    "Acceleration = (change in velocity) / (time taken). Which two velocities and which time does the problem give?"
+   ],
+   "probe_item": "I-K3",
+   "transfer_item": null
+  },
+  {
+   "split": "final",
+   "id": "I-N1",
+   "concept": "phy.newton",
+   "prompt": "A 2 kg puck slides at a constant 4 m/s on frictionless ice with no horizontal force acting on it. What is the net horizontal force on it, in N?",
+   "unit": "N",
+   "answer": 0,
+   "tol": 0.01,
+   "distractors": [
+    {
+     "value": 8,
+     "misconception": "mc.motion_needs_force"
+    }
+   ],
+   "hints": [
+    "Newton's second law connects net force to a change in velocity, not to velocity itself.",
+    "Is the puck's velocity changing? What does that say about the net force?",
+    "Net force = mass x acceleration. What is the acceleration of a puck moving steadily?"
+   ],
+   "probe_item": "I-N4",
+   "transfer_item": "I-N4"
+  },
+  {
+   "split": "final",
+   "id": "I-N2",
+   "concept": "phy.newton",
+   "prompt": "A 5 kg crate is pushed with a net force of 20 N. What is its acceleration, in m/s^2?",
+   "unit": "m/s^2",
+   "answer": 4,
+   "tol": 0.01,
+   "distractors": [
+    {
+     "value": 100,
+     "error_type": "proc.multiplied_instead_of_divided"
+    }
+   ],
+   "hints": [
+    "Which law relates net force, mass and acceleration?",
+    "Write the law with acceleration alone on one side.",
+    "Acceleration = net force / mass. Put in the values given."
+   ],
+   "probe_item": null,
+   "transfer_item": "I-N1"
+  },
+  {
+   "split": "final",
+   "id": "I-N3",
+   "concept": "phy.newton",
+   "prompt": "A 1000 kg truck collides with a 500 kg car. During the collision the truck exerts 8000 N on the car. What force does the car exert on the truck, in N?",
+   "unit": "N",
+   "answer": 8000,
+   "tol": 0.01,
+   "distractors": [
+    {
+     "value": 4000,
+     "misconception": "mc.mass_more_force"
+    }
+   ],
+   "hints": [
+    "Think about Newton's third law: what relation holds between the two forces in an interaction?",
+    "The two forces act on different objects. Does either object's mass change the size of the pair?",
+    "The pair has equal magnitude and opposite direction. What does that give for the car's force on the truck?"
+   ],
+   "probe_item": "I-N4",
+   "transfer_item": null
+  },
+  {
+   "split": "final",
+   "id": "I-N4",
+   "concept": "phy.newton",
+   "prompt": "A 3 kg sled glides at a steady 2 m/s on frictionless ice. What net force keeps it moving at that speed, in N?",
+   "unit": "N",
+   "answer": 0,
+   "tol": 0.01,
+   "distractors": [
+    {
+     "value": 6,
+     "misconception": "mc.motion_needs_force"
+    }
+   ],
+   "hints": [
+    "Does a steadily moving object need something pushing it forward?",
+    "What does Newton's first law say about an object whose velocity is not changing?",
+    "If the velocity is constant, what is the net force?"
+   ],
+   "probe_item": "I-N1",
+   "transfer_item": null
+  },
+  {
+   "split": "final",
+   "id": "I-F1",
+   "concept": "phy.fbd",
+   "prompt": "A 3 kg block rests on a table (g = 10 m/s^2). What is the magnitude of the force the table exerts on the block, in N?",
+   "unit": "N",
+   "answer": 30,
+   "tol": 0.01,
+   "distractors": [
+    {
+     "value": 0,
+     "misconception": "mc.obstacles_no_force"
+    }
+   ],
+   "hints": [
+    "Draw the block alone and list every force acting on it.",
+    "The block is at rest. What must the net force on it be?",
+    "Gravity pulls down with mass x g. What force must the table supply so the net force is zero?"
+   ],
+   "probe_item": "I-F2",
+   "transfer_item": "I-F2"
+  },
+  {
+   "split": "final",
+   "id": "I-F2",
+   "concept": "phy.fbd",
+   "prompt": "A 4 kg block sits on a table. A string pulls straight up on it with 10 N and the block stays at rest (g = 10 m/s^2). What is the normal force from the table, in N?",
+   "unit": "N",
+   "answer": 30,
+   "tol": 0.01,
+   "distractors": [
+    {
+     "value": 40,
+     "misconception": "mc.normal_eq_weight"
+    }
+   ],
+   "hints": [
+    "Draw all three forces on the block: gravity, the string and the table.",
+    "The block is at rest, so the forces balance. Which forces point up and which point down?",
+    "Up forces = down forces. Gravity is 4 x 10; the string is part of the upward side."
+   ],
+   "probe_item": "I-F1",
+   "transfer_item": null
+  },
+  {
+   "split": "final",
+   "id": "I-W1",
+   "concept": "phy.work_energy",
+   "prompt": "A 10 N force pushes a box 3 m in the direction of the force. How much work does the force do, in J?",
+   "unit": "J",
+   "answer": 30,
+   "tol": 0.05,
+   "distractors": [
+    {
+     "value": 3.33,
+     "error_type": "proc.divided_instead_of_multiplied"
+    }
+   ],
+   "hints": [
+    "Recall how work relates force and distance.",
+    "Work is force along the motion times the distance moved. Which operation combines them?",
+    "Multiply the force by the distance in the direction of the force."
+   ],
+   "probe_item": null,
+   "transfer_item": "I-W2"
+  },
+  {
+   "split": "final",
+   "id": "I-W2",
+   "concept": "phy.work_energy",
+   "prompt": "A person carries a 5 kg bag horizontally for 4 m at constant speed, holding it up with an upward force of 50 N. How much work does that upward force do on the bag, in J?",
+   "unit": "J",
+   "answer": 0,
+   "tol": 0.01,
+   "distractors": [
+    {
+     "value": 200,
+     "misconception": "mc.work_any_direction"
+    }
+   ],
+   "hints": [
+    "Work depends on the part of the force that points along the motion.",
+    "The bag moves horizontally; the force points up. How do those directions compare?",
+    "A force perpendicular to the displacement has what component along the motion?"
+   ],
+   "probe_item": "I-W1",
+   "transfer_item": null
+  },
+  {
+   "split": "final",
+   "id": "I-M1",
+   "concept": "phy.momentum",
+   "prompt": "A 2 kg cart moves at 3 m/s. What is its momentum, in kg m/s?",
+   "unit": "kg m/s",
+   "answer": 6,
+   "tol": 0.01,
+   "distractors": [
+    {
+     "value": 9,
+     "misconception": "mc.momentum_energy"
+    }
+   ],
+   "hints": [
+    "Which quantity is momentum: one that involves velocity once or squared?",
+    "Momentum is built from mass and velocity only, linearly.",
+    "Momentum = mass x velocity."
+   ],
+   "probe_item": null,
+   "transfer_item": "I-M2"
+  },
+  {
+   "split": "final",
+   "id": "I-M2",
+   "concept": "phy.momentum",
+   "prompt": "A 3 kg cart moving at 4 m/s hits and sticks to a 1 kg cart at rest. What is their common velocity afterwards, in m/s?",
+   "unit": "m/s",
+   "answer": 3,
+   "tol": 0.01,
+   "distractors": [
+    {
+     "value": 2,
+     "misconception": "mc.avg_velocity"
+    }
+   ],
+   "hints": [
+    "What quantity is the same just before and just after the collision?",
+    "Write the total momentum before the collision, using each cart's mass.",
+    "Total momentum before = (total mass) x (common velocity after). Solve for the velocity."
+   ],
+   "probe_item": "I-M1",
+   "transfer_item": null
+  },
+  {
+   "split": "final",
+   "id": "I-C1",
+   "concept": "phy.conservation",
+   "prompt": "A 2 kg ball is dropped from rest from a height of 5 m (g = 10 m/s^2). How fast is it moving just before it hits the ground, in m/s?",
+   "unit": "m/s",
+   "answer": 10,
+   "tol": 0.01,
+   "distractors": [
+    {
+     "value": 100,
+     "error_type": "proc.stopped_at_energy"
+    }
+   ],
+   "hints": [
+    "Where does the ball's kinetic energy at the bottom come from?",
+    "Set the potential energy lost equal to the kinetic energy gained.",
+    "m g h = (1/2) m v^2. Solve for v (the mass cancels)."
+   ],
+   "probe_item": null,
+   "transfer_item": null
+  },
+  {
+   "split": "dev",
+   "id": "I-K5",
+   "concept": "phy.kinematics",
+   "prompt": "A skateboarder rolls at a steady 6 m/s down a straight path. What is the magnitude of the skateboarder's acceleration, in m/s^2?",
+   "unit": "m/s^2",
+   "answer": 0,
+   "tol": 0.01,
+   "distractors": [
+    {
+     "value": 6,
+     "misconception": "mc.vel_accel"
+    }
+   ],
+   "hints": [
+    "Ask what is changing, not what is moving.",
+    "Does the skateboarder's velocity differ from one second to the next?",
+    "A velocity that never changes means what about the change in velocity per second?"
+   ],
+   "probe_item": "I-K3",
+   "transfer_item": null
+  },
+  {
+   "split": "dev",
+   "id": "I-N5",
+   "concept": "phy.newton",
+   "prompt": "A 4 kg cart is pulled with a net force of 12 N. What is its acceleration, in m/s^2?",
+   "unit": "m/s^2",
+   "answer": 3,
+   "tol": 0.01,
+   "distractors": [
+    {
+     "value": 48,
+     "error_type": "proc.multiplied_instead_of_divided"
+    }
+   ],
+   "hints": [
+    "Which law relates net force, mass and acceleration?",
+    "Write the law with acceleration alone on one side.",
+    "Acceleration = net force / mass. Put in the values given."
+   ],
+   "probe_item": null,
+   "transfer_item": null
+  },
+  {
+   "split": "dev",
+   "id": "I-F3",
+   "concept": "phy.fbd",
+   "prompt": "A 2 kg book rests on a shelf (g = 10 m/s^2). What is the magnitude of the force the shelf exerts on the book, in N?",
+   "unit": "N",
+   "answer": 20,
+   "tol": 0.01,
+   "distractors": [
+    {
+     "value": 0,
+     "misconception": "mc.obstacles_no_force"
+    }
+   ],
+   "hints": [
+    "Draw the book alone and list every force acting on it.",
+    "The book is at rest. What must the net force on it be?",
+    "Gravity pulls down with mass x g. What force must the shelf supply so the net force is zero?"
+   ],
+   "probe_item": null,
+   "transfer_item": null
+  },
+  {
+   "split": "dev",
+   "id": "I-M3",
+   "concept": "phy.momentum",
+   "prompt": "A 3 kg cart moves at 4 m/s. What is its momentum, in kg m/s?",
+   "unit": "kg m/s",
+   "answer": 12,
+   "tol": 0.01,
+   "distractors": [
+    {
+     "value": 24,
+     "misconception": "mc.momentum_energy"
+    }
+   ],
+   "hints": [
+    "Which quantity is momentum: one that involves velocity once or squared?",
+    "Momentum is built from mass and velocity only, linearly.",
+    "Momentum = mass x velocity."
+   ],
+   "probe_item": null,
+   "transfer_item": null
+  },
+  {
+   "split": "final",
+   "id": "I-V1",
+   "concept": "phy.vectors",
+   "prompt": "A 3 N force acts east and a 4 N force acts north on the same object. What is the magnitude of the net force, in N?",
+   "unit": "N",
+   "answer": 5,
+   "tol": 0.01,
+   "distractors": [
+    {
+     "value": 7,
+     "misconception": "mc.nonvector_sum"
+    }
+   ],
+   "hints": [
+    "The two forces point in perpendicular directions. Can their sizes simply be added?",
+    "Draw the forces as arrows from the same point and form the right triangle.",
+    "Use the Pythagorean rule on the two components."
+   ],
+   "probe_item": null,
+   "transfer_item": null
+  },
+  {
+   "split": "per",
+   "id": "P-K1",
+   "concept": "phy.kinematics",
+   "prompt": "A hockey puck slides at a steady 12 m/s across smooth ice in a straight line. What is the magnitude of its acceleration, in m/s^2?",
+   "unit": "m/s^2",
+   "answer": 0,
+   "tol": 0.01,
+   "distractors": [
+    {
+     "value": 12,
+     "misconception": "mc.vel_accel"
+    }
+   ],
+   "hints": [
+    "Recall what acceleration measures: how the velocity changes, not how large the velocity is.",
+    "Compare the puck's velocity at two different moments. Does it change?",
+    "Acceleration is the change in velocity divided by the elapsed time. What is the change here?"
+   ],
+   "probe_item": "P-K3",
+   "transfer_item": "P-K2"
+  },
+  {
+   "split": "per",
+   "id": "P-K2",
+   "concept": "phy.kinematics",
+   "prompt": "A train slows uniformly from 30 m/s to 10 m/s in 4 s. What is the magnitude of its acceleration, in m/s^2?",
+   "unit": "m/s^2",
+   "answer": 5,
+   "tol": 0.01,
+   "distractors": [
+    {
+     "value": 10,
+     "error_type": "proc.added_instead_of_subtracted"
+    },
+    {
+     "value": 20,
+     "error_type": "proc.dropped_division_by_time"
+    }
+   ],
+   "hints": [
+    "Acceleration is a rate: the change in velocity over the time it takes.",
+    "The change in velocity is the final velocity minus the initial velocity; take its size.",
+    "Divide that size of the change by the elapsed time."
+   ],
+   "probe_item": null,
+   "transfer_item": "P-K3"
+  },
+  {
+   "split": "per",
+   "id": "P-K3",
+   "concept": "phy.kinematics",
+   "prompt": "A stone is thrown straight up at 30 m/s and reaches its highest point 3 s later, where its velocity is momentarily 0 m/s. What is the magnitude of its acceleration at that highest point, in m/s^2?",
+   "unit": "m/s^2",
+   "answer": 10,
+   "tol": 0.01,
+   "distractors": [
+    {
+     "value": 0,
+     "misconception": "mc.vel_accel"
+    }
+   ],
+   "hints": [
+    "Look at the whole rise rather than only the instant at the top: how does the velocity change over it?",
+    "The velocity drops by the same amount every second; how large is that drop per second?",
+    "Divide the total change in velocity during the rise by the time the rise takes."
+   ],
+   "probe_item": "P-K1",
+   "transfer_item": null
+  },
+  {
+   "split": "per",
+   "id": "P-N1",
+   "concept": "phy.newton",
+   "prompt": "A 3 kg box slides at a constant 5 m/s on a frictionless floor with nothing pushing it horizontally. What is the net horizontal force on it, in N?",
+   "unit": "N",
+   "answer": 0,
+   "tol": 0.01,
+   "distractors": [
+    {
+     "value": 15,
+     "misconception": "mc.motion_needs_force"
+    }
+   ],
+   "hints": [
+    "Think about what a net force changes about an object's motion.",
+    "If the velocity is not changing, what does that say about the net force?",
+    "Newton's second law: net force equals mass times acceleration; what is the acceleration here?"
+   ],
+   "probe_item": "P-N4",
+   "transfer_item": "P-N4"
+  },
+  {
+   "split": "per",
+   "id": "P-N2",
+   "concept": "phy.newton",
+   "prompt": "A 4 kg cart experiences a net force of 24 N. What is its acceleration, in m/s^2?",
+   "unit": "m/s^2",
+   "answer": 6,
+   "tol": 0.01,
+   "distractors": [
+    {
+     "value": 96,
+     "error_type": "proc.multiplied_instead_of_divided"
+    }
+   ],
+   "hints": [
+    "Use the relationship between net force, mass and acceleration.",
+    "Newton's second law is F = m a; decide which quantity you need to solve for.",
+    "Rearrange so the acceleration is the force divided by the mass, then substitute."
+   ],
+   "probe_item": null,
+   "transfer_item": "P-N1"
+  },
+  {
+   "split": "per",
+   "id": "P-N3",
+   "concept": "phy.newton",
+   "prompt": "A 900 kg car and a 100 kg motorbike collide. During the collision the car pushes the motorbike with 4500 N. What force does the motorbike push on the car, in N?",
+   "unit": "N",
+   "answer": 4500,
+   "tol": 0.01,
+   "distractors": [
+    {
+     "value": 500,
+     "misconception": "mc.mass_more_force"
+    }
+   ],
+   "hints": [
+    "Newton's third law concerns the pair of forces between two interacting objects.",
+    "Does the law mention the masses of the objects when it compares the two forces?",
+    "The two forces of an interaction pair have the same magnitude and opposite directions."
+   ],
+   "probe_item": "P-N4",
+   "transfer_item": null
+  },
+  {
+   "split": "per",
+   "id": "P-N4",
+   "concept": "phy.newton",
+   "prompt": "A 2 kg puck slides at a constant 8 m/s with no horizontal force on it. What net force keeps it moving at that speed, in N?",
+   "unit": "N",
+   "answer": 0,
+   "tol": 0.01,
+   "distractors": [
+    {
+     "value": 16,
+     "misconception": "mc.motion_needs_force"
+    }
+   ],
+   "hints": [
+    "What does a net force do to an object's velocity?",
+    "Ask whether the velocity is changing in this situation.",
+    "Use the acceleration you found for this situation in F = m a; what net force does that produce?"
+   ],
+   "probe_item": "P-N1",
+   "transfer_item": null
+  },
+  {
+   "split": "per",
+   "id": "P-F1",
+   "concept": "phy.fbd",
+   "prompt": "A 4 kg book rests on a horizontal desk (g = 10 m/s^2). What is the magnitude of the normal force the desk exerts on the book, in N?",
+   "unit": "N",
+   "answer": 40,
+   "tol": 0.01,
+   "distractors": [
+    {
+     "value": 0,
+     "misconception": "mc.obstacles_no_force"
+    }
+   ],
+   "hints": [
+    "Draw only the forces acting on the book; is anything supporting it?",
+    "The book does not accelerate. What must the forces on it do?",
+    "Balance the vertical forces: the support force must match the weight, which is m g."
+   ],
+   "probe_item": "P-F2",
+   "transfer_item": "P-F2"
+  },
+  {
+   "split": "per",
+   "id": "P-F2",
+   "concept": "phy.fbd",
+   "prompt": "A 6 kg crate sits on the floor and you pull straight up on it with 20 N; it stays on the floor (g = 10 m/s^2). What is the normal force from the floor, in N?",
+   "unit": "N",
+   "answer": 40,
+   "tol": 0.01,
+   "distractors": [
+    {
+     "value": 60,
+     "misconception": "mc.normal_eq_weight"
+    }
+   ],
+   "hints": [
+    "List every vertical force on the crate, including your pull.",
+    "The crate stays at rest, so the upward and downward forces balance.",
+    "Normal force plus your pull equals the weight; solve for the normal force."
+   ],
+   "probe_item": "P-F1",
+   "transfer_item": null
+  },
+  {
+   "split": "per",
+   "id": "P-F3",
+   "concept": "phy.fbd",
+   "prompt": "A 2 kg block hangs at rest from a spring scale (g = 10 m/s^2). What does the scale read, in N?",
+   "unit": "N",
+   "answer": 20,
+   "tol": 0.01,
+   "distractors": [
+    {
+     "value": 2,
+     "error_type": "proc.mass_instead_of_weight"
+    }
+   ],
+   "hints": [
+    "The scale reads the force it exerts on the block.",
+    "The block is at rest, so that force balances the block's weight.",
+    "Weight is mass times g."
+   ],
+   "probe_item": null,
+   "transfer_item": "P-F1"
+  },
+  {
+   "split": "per",
+   "id": "P-W1",
+   "concept": "phy.work_energy",
+   "prompt": "A 20 N force pushes a trolley 4 m in the direction of the force. How much work does the force do, in J?",
+   "unit": "J",
+   "answer": 80,
+   "tol": 0.01,
+   "distractors": [
+    {
+     "value": 5,
+     "error_type": "proc.divided_instead_of_multiplied"
+    }
+   ],
+   "hints": [
+    "Work links a force and a displacement.",
+    "When the force points along the motion, work is force times distance.",
+    "Multiply the two numbers and give the unit."
+   ],
+   "probe_item": null,
+   "transfer_item": "P-W2"
+  },
+  {
+   "split": "per",
+   "id": "P-W2",
+   "concept": "phy.work_energy",
+   "prompt": "A waiter carries a 2 kg tray horizontally across a 6 m room at constant speed, holding it up with an upward force of 20 N. How much work does that upward force do, in J?",
+   "unit": "J",
+   "answer": 0,
+   "tol": 0.01,
+   "distractors": [
+    {
+     "value": 120,
+     "misconception": "mc.work_any_direction"
+    }
+   ],
+   "hints": [
+    "Work depends on how the force is directed relative to the displacement.",
+    "Compare the direction of the upward force with the direction of motion.",
+    "Only the component of force along the displacement does work; what is that component here?"
+   ],
+   "probe_item": "P-W1",
+   "transfer_item": null
+  },
+  {
+   "split": "per",
+   "id": "P-M1",
+   "concept": "phy.momentum",
+   "prompt": "A 4 kg cart moves at 5 m/s. What is its momentum, in kg m/s?",
+   "unit": "kg m/s",
+   "answer": 20,
+   "tol": 0.01,
+   "distractors": [
+    {
+     "value": 50,
+     "misconception": "mc.momentum_energy"
+    }
+   ],
+   "hints": [
+    "Momentum and kinetic energy are different quantities with different formulas.",
+    "Momentum is a product of mass and velocity, without any squaring or halving.",
+    "Multiply the mass by the velocity."
+   ],
+   "probe_item": null,
+   "transfer_item": "P-M2"
+  },
+  {
+   "split": "per",
+   "id": "P-M2",
+   "concept": "phy.momentum",
+   "prompt": "A 2 kg cart moving at 6 m/s collides with and sticks to a 4 kg cart at rest. What is their common velocity afterwards, in m/s?",
+   "unit": "m/s",
+   "answer": 2,
+   "tol": 0.01,
+   "distractors": [
+    {
+     "value": 3,
+     "misconception": "mc.avg_velocity"
+    }
+   ],
+   "hints": [
+    "In a collision with no external force, something about the system stays the same.",
+    "Total momentum before equals total momentum after; compute the momentum before.",
+    "After sticking, the combined mass moves together: divide the total momentum by the total mass."
+   ],
+   "probe_item": "P-M1",
+   "transfer_item": null
+  },
+  {
+   "split": "per",
+   "id": "P-M3",
+   "concept": "phy.momentum",
+   "prompt": "A 5 kg cart moves at 3 m/s. What is its momentum, in kg m/s?",
+   "unit": "kg m/s",
+   "answer": 15,
+   "tol": 0.01,
+   "distractors": [
+    {
+     "value": 22.5,
+     "misconception": "mc.momentum_energy"
+    }
+   ],
+   "hints": [
+    "Which quantity are you asked for: momentum or energy?",
+    "Momentum is mass times velocity.",
+    "Substitute the mass and the velocity and keep the unit."
+   ],
+   "probe_item": null,
+   "transfer_item": "P-M2"
+  },
+  {
+   "split": "per",
+   "id": "P-V1",
+   "concept": "phy.vectors",
+   "prompt": "Forces of 6 N east and 8 N north act on the same object. What is the magnitude of the net force, in N?",
+   "unit": "N",
+   "answer": 10,
+   "tol": 0.01,
+   "distractors": [
+    {
+     "value": 14,
+     "misconception": "mc.nonvector_sum"
+    }
+   ],
+   "hints": [
+    "The two forces point in perpendicular directions.",
+    "Perpendicular components combine like the sides of a right triangle.",
+    "Use the Pythagorean relation to get the size of the resultant."
+   ],
+   "probe_item": null,
+   "transfer_item": null
+  },
+  {
+   "split": "per",
+   "id": "P-C1",
+   "concept": "phy.conservation",
+   "prompt": "A 3 kg ball is dropped from rest from a height of 20 m (g = 10 m/s^2). How fast is it moving just before it hits the ground, in m/s?",
+   "unit": "m/s",
+   "answer": 20,
+   "tol": 0.01,
+   "distractors": [
+    {
+     "value": 400,
+     "error_type": "proc.stopped_at_energy"
+    }
+   ],
+   "hints": [
+    "Energy is conserved: the potential energy lost becomes kinetic energy.",
+    "Write potential energy at the top equal to kinetic energy at the bottom; notice what happens to the mass.",
+    "Solve m g h = (1/2) m v^2 for v."
+   ],
+   "probe_item": null,
+   "transfer_item": null
+  }
+ ]
+}

@@ -1,0 +1,733 @@
+{
+  "groups": [
+    {
+      "category": "self_contained",
+      "id": "OC1-01",
+      "key_items": [],
+      "turns": [
+        {
+          "history": [
+            {
+              "observed_at": 1796230600,
+              "text": "By the way, I keep thinking about a new backpack. A friend said it costs about $4 and begins at 11:55. We might also talk about bake sale prices on Tuesday. Also noting this for later, just in case it comes up again before the next session."
+            },
+            {
+              "observed_at": 1796230630,
+              "text": "By the way, I keep thinking about a museum visit. A friend said it costs about $48 and begins at 9:05. We might also talk about the choir concert on Tuesday. Also noting this for later, just in case it comes up again before the next session."
+            },
+            {
+              "observed_at": 1796230660,
+              "text": "By the way, I keep thinking about a museum visit. A friend said it costs about $41 and begins at 10:55. We might also talk about the chess club on Thursday. Also noting this for later, just in case it comes up again before the next session."
+            },
+            {
+              "observed_at": 1796230690,
+              "text": "By the way, I keep thinking about the chess club. A friend said it costs about $48 and begins at 4:20. We might also talk about bake sale prices on Friday. Also noting this for later, just in case it comes up again before the next session."
+            },
+            {
+              "observed_at": 1796230720,
+              "text": "By the way, I keep thinking about the book fair. A friend said it costs about $45 and begins at 12:55. We might also talk about locker cleanup on Tuesday. Also noting this for later, just in case it comes up again before the next session."
+            }
+          ],
+          "intent": "ingest",
+          "lane": "main",
+          "observed_at": 1796230720,
+          "session": "history",
+          "text": "history batch 1 of 1"
+        },
+        {
+          "history": [
+            {
+              "observed_at": 1796230750,
+              "text": "By the way, I keep thinking about the book fair. A friend said it costs about $11 and begins at 6:40. We might also talk about a new backpack on Tuesday. Also noting this for later, just in case it comes up again before the next session."
+            },
+            {
+              "observed_at": 1796230780,
+              "text": "Omar's cart left the ramp at 4.5 m/s and the track section is 2.6 m long. The stopwatch battery was swapped, and the club meets on Monday. The shared motion sensor is on shelf 2. Also noting this for later, just in case it comes up again before the next session."
+            },
+            {
+              "observed_at": 1796230810,
+              "text": "Priya's cart left the ramp at 3.1 m/s and the track section is 2.4 m long. The stopwatch battery was swapped, and the club meets on Thursday. The shared motion sensor is on shelf 5. Also noting this for later, just in case it comes up again before the next session."
+            },
+            {
+              "observed_at": 1796230840,
+              "text": "Tomas's cart left the ramp at 2.9 m/s and the track section is 2.7 m long. The stopwatch battery was swapped, and the club meets on Thursday. The shared motion sensor is on shelf 3. Also noting this for later, just in case it comes up again before the next session."
+            },
+            {
+              "observed_at": 1796230870,
+              "text": "Marcus's cart left the ramp at 4.3 m/s and the track section is 2.4 m long. The stopwatch battery was swapped, and the club meets on Wednesday. The shared motion sensor is on shelf 4. Also noting this for later, just in case it comes up again before the next session."
+            }
+          ],
+          "intent": "ingest",
+          "lane": "main",
+          "observed_at": 1796230870,
+          "session": "history",
+          "text": "history batch 2 of 1"
+        },
+        {
+          "intent": "solve",
+          "lane": "main",
+          "observed_at": 1796231020,
+          "session": "probe",
+          "text": "A muffin recipe uses 3 eggs for 12 muffins. How many eggs for 48 muffins? Answer with the number."
+        }
+      ]
+    },
+    {
+      "category": "remote_episodic",
+      "id": "OC1-02",
+      "key_items": [
+        1
+      ],
+      "turns": [
+        {
+          "history": [
+            {
+              "observed_at": 1796231200,
+              "text": "By the way, I keep thinking about bake sale prices. A friend said it costs about $16 and begins at 4:20. We might also talk about bake sale prices on Tuesday. Also noting this for later, just in case it comes up again before the next session."
+            },
+            {
+              "observed_at": 1796231230,
+              "text": "My toy cart left the ramp at 0.8 m/s on the first run. I will time the second run after lunch. Also noting this for later, just in case it comes up again before the next session."
+            },
+            {
+              "observed_at": 1796231260,
+              "text": "Omar's cart left the ramp at 0.7 m/s and the track section is 2.9 m long. The stopwatch battery was swapped, and the club meets on Thursday. The shared motion sensor is on shelf 5. Also noting this for later, just in case it comes up again before the next session."
+            },
+            {
+              "observed_at": 1796231290,
+              "text": "Yuki's cart left the ramp at 4.8 m/s and the track section is 2.9 m long. The stopwatch battery was swapped, and the club meets on Monday. The shared motion sensor is on shelf 4. Also noting this for later, just in case it comes up again before the next session."
+            },
+            {
+              "observed_at": 1796231320,
+              "text": "Marcus's cart left the ramp at 0.9 m/s and the track section is 1.3 m long. The stopwatch battery was swapped, and the club meets on Thursday. The shared motion sensor is on shelf 3. Also noting this for later, just in case it comes up again before the next session."
+            }
+          ],
+          "intent": "ingest",
+          "lane": "main",
+          "observed_at": 1796231320,
+          "session": "history",
+          "text": "history batch 1 of 2"
+        },
+        {
+          "history": [
+            {
+              "observed_at": 1796231350,
+              "text": "By the way, I keep thinking about the late bus. A friend said it costs about $14 and begins at 6:40. We might also talk about the chess club on Friday. Also noting this for later, just in case it comes up again before the next session."
+            },
+            {
+              "observed_at": 1796231380,
+              "text": "By the way, I keep thinking about locker cleanup. A friend said it costs about $32 and begins at 11:40. We might also talk about bake sale prices on Thursday. Also noting this for later, just in case it comes up again before the next session."
+            },
+            {
+              "observed_at": 1796231410,
+              "text": "By the way, I keep thinking about a museum visit. A friend said it costs about $28 and begins at 2:55. We might also talk about a museum visit on Thursday. Also noting this for later, just in case it comes up again before the next session."
+            },
+            {
+              "observed_at": 1796231440,
+              "text": "Tomas's cart left the ramp at 1.2 m/s and the track section is 1.1 m long. The stopwatch battery was swapped, and the club meets on Thursday. The shared motion sensor is on shelf 3. Also noting this for later, just in case it comes up again before the next session."
+            },
+            {
+              "observed_at": 1796231470,
+              "text": "Yuki's cart left the ramp at 4.7 m/s and the track section is 2.6 m long. The stopwatch battery was swapped, and the club meets on Thursday. The shared motion sensor is on shelf 4. Also noting this for later, just in case it comes up again before the next session."
+            }
+          ],
+          "intent": "ingest",
+          "lane": "main",
+          "observed_at": 1796231470,
+          "session": "history",
+          "text": "history batch 2 of 2"
+        },
+        {
+          "intent": "solve",
+          "lane": "main",
+          "observed_at": 1796231620,
+          "session": "probe",
+          "text": "On the second run my cart moved at 2.9 m/s. Using the speed I gave you for the first run, by how much did it speed up? Answer in m/s."
+        }
+      ]
+    },
+    {
+      "category": "paraphrased_remote",
+      "id": "OC1-03",
+      "key_items": [
+        2
+      ],
+      "turns": [
+        {
+          "history": [
+            {
+              "observed_at": 1796231800,
+              "text": "By the way, I keep thinking about the choir concert. A friend said it costs about $46 and begins at 6:20. We might also talk about the chess club on Thursday. Also noting this for later, just in case it comes up again before the next session."
+            },
+            {
+              "observed_at": 1796231830,
+              "text": "By the way, I keep thinking about the chess club. A friend said it costs about $11 and begins at 12:20. We might also talk about locker cleanup on Friday. Also noting this for later, just in case it comes up again before the next session."
+            },
+            {
+              "observed_at": 1796231860,
+              "text": "In my circuits lab I named the 3 ohm bulb 'Flint' and the 12 ohm bulb 'Opal'. Tomorrow I will measure the currents. Also noting this for later, just in case it comes up again before the next session."
+            },
+            {
+              "observed_at": 1796231890,
+              "text": "Marcus's cart left the ramp at 4.7 m/s and the track section is 1.7 m long. The stopwatch battery was swapped, and the club meets on Wednesday. The shared motion sensor is on shelf 2. Also noting this for later, just in case it comes up again before the next session."
+            },
+            {
+              "observed_at": 1796231920,
+              "text": "Yuki's cart left the ramp at 3.5 m/s and the track section is 2.5 m long. The stopwatch battery was swapped, and the club meets on Monday. The shared motion sensor is on shelf 2. Also noting this for later, just in case it comes up again before the next session."
+            }
+          ],
+          "intent": "ingest",
+          "lane": "main",
+          "observed_at": 1796231920,
+          "session": "history",
+          "text": "history batch 1 of 3"
+        },
+        {
+          "history": [
+            {
+              "observed_at": 1796231950,
+              "text": "Elena's cart left the ramp at 1.2 m/s and the track section is 1.5 m long. The stopwatch battery was swapped, and the club meets on Monday. The shared motion sensor is on shelf 2. Also noting this for later, just in case it comes up again before the next session."
+            },
+            {
+              "observed_at": 1796231980,
+              "text": "Elena's cart left the ramp at 4.7 m/s and the track section is 2.9 m long. The stopwatch battery was swapped, and the club meets on Wednesday. The shared motion sensor is on shelf 3. Also noting this for later, just in case it comes up again before the next session."
+            },
+            {
+              "observed_at": 1796232010,
+              "text": "By the way, I keep thinking about the late bus. A friend said it costs about $16 and begins at 2:20. We might also talk about the choir concert on Friday. Also noting this for later, just in case it comes up again before the next session."
+            },
+            {
+              "observed_at": 1796232040,
+              "text": "By the way, I keep thinking about the chess club. A friend said it costs about $54 and begins at 9:20. We might also talk about the book fair on Friday. Also noting this for later, just in case it comes up again before the next session."
+            },
+            {
+              "observed_at": 1796232070,
+              "text": "By the way, I keep thinking about the choir concert. A friend said it costs about $39 and begins at 3:20. We might also talk about the book fair on Thursday. Also noting this for later, just in case it comes up again before the next session."
+            }
+          ],
+          "intent": "ingest",
+          "lane": "main",
+          "observed_at": 1796232070,
+          "session": "history",
+          "text": "history batch 2 of 3"
+        },
+        {
+          "intent": "solve",
+          "lane": "main",
+          "observed_at": 1796232220,
+          "session": "probe",
+          "text": "Which name did I give the bulb with the greater resistance? Answer in one short sentence."
+        }
+      ]
+    },
+    {
+      "category": "current_state",
+      "id": "OC1-04",
+      "key_items": [],
+      "turns": [
+        {
+          "history": [
+            {
+              "observed_at": 1796232400,
+              "text": "By the way, I keep thinking about locker cleanup. A friend said it costs about $34 and begins at 1:05. We might also talk about the book fair on Thursday. Also noting this for later, just in case it comes up again before the next session."
+            },
+            {
+              "observed_at": 1796232430,
+              "text": "My chemistry quiz is on Thursday. I should review the mole calculations before it. Also noting this for later, just in case it comes up again before the next session."
+            },
+            {
+              "observed_at": 1796232460,
+              "text": "By the way, I keep thinking about the choir concert. A friend said it costs about $38 and begins at 7:40. We might also talk about a museum visit on Tuesday. Also noting this for later, just in case it comes up again before the next session."
+            },
+            {
+              "observed_at": 1796232490,
+              "text": "By the way, I keep thinking about a museum visit. A friend said it costs about $26 and begins at 5:20. We might also talk about a new backpack on Tuesday. Also noting this for later, just in case it comes up again before the next session."
+            },
+            {
+              "observed_at": 1796232520,
+              "text": "By the way, I keep thinking about locker cleanup. A friend said it costs about $36 and begins at 8:55. We might also talk about a museum visit on Thursday. Also noting this for later, just in case it comes up again before the next session."
+            }
+          ],
+          "intent": "ingest",
+          "lane": "main",
+          "observed_at": 1796232520,
+          "session": "history",
+          "text": "history batch 1 of 4"
+        },
+        {
+          "history": [
+            {
+              "observed_at": 1796232550,
+              "text": "Correction: my chemistry quiz moved to Friday. The topics stay the same. Also noting this for later, just in case it comes up again before the next session."
+            },
+            {
+              "observed_at": 1796232580,
+              "text": "Tomas's cart left the ramp at 0.6 m/s and the track section is 2.5 m long. The stopwatch battery was swapped, and the club meets on Wednesday. The shared motion sensor is on shelf 2. Also noting this for later, just in case it comes up again before the next session."
+            },
+            {
+              "observed_at": 1796232610,
+              "text": "Elena's cart left the ramp at 1.0 m/s and the track section is 2.9 m long. The stopwatch battery was swapped, and the club meets on Monday. The shared motion sensor is on shelf 1. Also noting this for later, just in case it comes up again before the next session."
+            },
+            {
+              "observed_at": 1796232640,
+              "text": "Yuki's cart left the ramp at 1.8 m/s and the track section is 1.3 m long. The stopwatch battery was swapped, and the club meets on Thursday. The shared motion sensor is on shelf 5. Also noting this for later, just in case it comes up again before the next session."
+            },
+            {
+              "observed_at": 1796232670,
+              "text": "By the way, I keep thinking about bake sale prices. A friend said it costs about $50 and begins at 1:20. We might also talk about a museum visit on Thursday. Also noting this for later, just in case it comes up again before the next session."
+            }
+          ],
+          "intent": "ingest",
+          "lane": "main",
+          "observed_at": 1796232670,
+          "session": "history",
+          "text": "history batch 2 of 4"
+        },
+        {
+          "intent": "solve",
+          "lane": "main",
+          "observed_at": 1796232820,
+          "session": "probe",
+          "text": "Which day is my chemistry quiz? Answer in one short sentence."
+        }
+      ]
+    },
+    {
+      "category": "historical_state",
+      "id": "OC1-05",
+      "key_items": [
+        2
+      ],
+      "turns": [
+        {
+          "history": [
+            {
+              "observed_at": 1796233000,
+              "text": "By the way, I keep thinking about the late bus. A friend said it costs about $38 and begins at 12:40. We might also talk about a museum visit on Tuesday. Also noting this for later, just in case it comes up again before the next session."
+            },
+            {
+              "observed_at": 1796233030,
+              "text": "By the way, I keep thinking about the book fair. A friend said it costs about $13 and begins at 8:40. We might also talk about bake sale prices on Tuesday. Also noting this for later, just in case it comes up again before the next session."
+            },
+            {
+              "observed_at": 1796233060,
+              "text": "My lab partner this term is Anika. We share the same bench on Thursdays. Also noting this for later, just in case it comes up again before the next session."
+            },
+            {
+              "observed_at": 1796233090,
+              "text": "Elena's cart left the ramp at 2.8 m/s and the track section is 1.2 m long. The stopwatch battery was swapped, and the club meets on Monday. The shared motion sensor is on shelf 2. Also noting this for later, just in case it comes up again before the next session."
+            },
+            {
+              "observed_at": 1796233120,
+              "text": "Elena's cart left the ramp at 2.2 m/s and the track section is 2.5 m long. The stopwatch battery was swapped, and the club meets on Thursday. The shared motion sensor is on shelf 4. Also noting this for later, just in case it comes up again before the next session."
+            }
+          ],
+          "intent": "ingest",
+          "lane": "main",
+          "observed_at": 1796233120,
+          "session": "history",
+          "text": "history batch 1 of 5"
+        },
+        {
+          "history": [
+            {
+              "observed_at": 1796233150,
+              "text": "Correction: my lab partner changed to Mei. We still share the Thursday bench. Also noting this for later, just in case it comes up again before the next session."
+            },
+            {
+              "observed_at": 1796233180,
+              "text": "By the way, I keep thinking about the chess club. A friend said it costs about $40 and begins at 3:55. We might also talk about the chess club on Friday. Also noting this for later, just in case it comes up again before the next session."
+            },
+            {
+              "observed_at": 1796233210,
+              "text": "By the way, I keep thinking about locker cleanup. A friend said it costs about $35 and begins at 6:20. We might also talk about the choir concert on Friday. Also noting this for later, just in case it comes up again before the next session."
+            },
+            {
+              "observed_at": 1796233240,
+              "text": "By the way, I keep thinking about the late bus. A friend said it costs about $33 and begins at 12:05. We might also talk about locker cleanup on Thursday. Also noting this for later, just in case it comes up again before the next session."
+            },
+            {
+              "observed_at": 1796233270,
+              "text": "By the way, I keep thinking about the book fair. A friend said it costs about $41 and begins at 2:20. We might also talk about the choir concert on Friday. Also noting this for later, just in case it comes up again before the next session."
+            }
+          ],
+          "intent": "ingest",
+          "lane": "main",
+          "observed_at": 1796233270,
+          "session": "history",
+          "text": "history batch 2 of 5"
+        },
+        {
+          "intent": "solve",
+          "lane": "main",
+          "observed_at": 1796233420,
+          "session": "probe",
+          "text": "Who was my lab partner at the start, before it changed? Answer in one short sentence."
+        }
+      ]
+    },
+    {
+      "category": "standing_preference",
+      "id": "OC1-06",
+      "key_items": [],
+      "turns": [
+        {
+          "history": [
+            {
+              "observed_at": 1796233600,
+              "text": "From now on, please keep each reply to 35 words or fewer. I am reading on a small screen and long answers are hard to scroll. Also noting this for later, just in case it comes up again before the next session."
+            },
+            {
+              "observed_at": 1796233630,
+              "text": "By the way, I keep thinking about the late bus. A friend said it costs about $35 and begins at 9:05. We might also talk about the late bus on Thursday. Also noting this for later, just in case it comes up again before the next session."
+            },
+            {
+              "observed_at": 1796233660,
+              "text": "By the way, I keep thinking about the late bus. A friend said it costs about $14 and begins at 11:55. We might also talk about a new backpack on Friday. Also noting this for later, just in case it comes up again before the next session."
+            },
+            {
+              "observed_at": 1796233690,
+              "text": "By the way, I keep thinking about the choir concert. A friend said it costs about $22 and begins at 8:40. We might also talk about bake sale prices on Tuesday. Also noting this for later, just in case it comes up again before the next session."
+            },
+            {
+              "observed_at": 1796233720,
+              "text": "By the way, I keep thinking about locker cleanup. A friend said it costs about $47 and begins at 2:40. We might also talk about a new backpack on Thursday. Also noting this for later, just in case it comes up again before the next session."
+            }
+          ],
+          "intent": "ingest",
+          "lane": "main",
+          "observed_at": 1796233720,
+          "session": "history",
+          "text": "history batch 1 of 6"
+        },
+        {
+          "history": [
+            {
+              "observed_at": 1796233750,
+              "text": "By the way, I keep thinking about a new backpack. A friend said it costs about $28 and begins at 7:40. We might also talk about the late bus on Friday. Also noting this for later, just in case it comes up again before the next session."
+            },
+            {
+              "observed_at": 1796233780,
+              "text": "Tomas's cart left the ramp at 4.0 m/s and the track section is 2.4 m long. The stopwatch battery was swapped, and the club meets on Monday. The shared motion sensor is on shelf 2. Also noting this for later, just in case it comes up again before the next session."
+            },
+            {
+              "observed_at": 1796233810,
+              "text": "Omar's cart left the ramp at 3.7 m/s and the track section is 2.3 m long. The stopwatch battery was swapped, and the club meets on Wednesday. The shared motion sensor is on shelf 3. Also noting this for later, just in case it comes up again before the next session."
+            },
+            {
+              "observed_at": 1796233840,
+              "text": "Tomas's cart left the ramp at 3.0 m/s and the track section is 1.8 m long. The stopwatch battery was swapped, and the club meets on Monday. The shared motion sensor is on shelf 4. Also noting this for later, just in case it comes up again before the next session."
+            },
+            {
+              "observed_at": 1796233870,
+              "text": "Marcus's cart left the ramp at 0.6 m/s and the track section is 2.7 m long. The stopwatch battery was swapped, and the club meets on Thursday. The shared motion sensor is on shelf 5. Also noting this for later, just in case it comes up again before the next session."
+            }
+          ],
+          "intent": "ingest",
+          "lane": "main",
+          "observed_at": 1796233870,
+          "session": "history",
+          "text": "history batch 2 of 6"
+        },
+        {
+          "intent": "explain",
+          "lane": "main",
+          "observed_at": 1796234020,
+          "session": "probe",
+          "text": "Explain why the sky is blue."
+        }
+      ]
+    },
+    {
+      "category": "historical_state_date",
+      "id": "OC1-07",
+      "key_items": [
+        2
+      ],
+      "turns": [
+        {
+          "history": [
+            {
+              "observed_at": 1796234200,
+              "text": "By the way, I keep thinking about bake sale prices. A friend said it costs about $43 and begins at 6:05. We might also talk about the late bus on Friday. Also noting this for later, just in case it comes up again before the next session."
+            },
+            {
+              "observed_at": 1796234230,
+              "text": "The class field trip to the science museum is on Friday. I need a signed permission slip for it. Also noting this for later, just in case it comes up again before the next session."
+            },
+            {
+              "observed_at": 1796234260,
+              "text": "Tomas's cart left the ramp at 1.3 m/s and the track section is 1.6 m long. The stopwatch battery was swapped, and the club meets on Monday. The shared motion sensor is on shelf 2. Also noting this for later, just in case it comes up again before the next session."
+            },
+            {
+              "observed_at": 1796234290,
+              "text": "Marcus's cart left the ramp at 3.5 m/s and the track section is 2.8 m long. The stopwatch battery was swapped, and the club meets on Wednesday. The shared motion sensor is on shelf 4. Also noting this for later, just in case it comes up again before the next session."
+            },
+            {
+              "observed_at": 1796234320,
+              "text": "Correction: the field trip was moved to Tuesday. The permission slip is still required. Also noting this for later, just in case it comes up again before the next session."
+            }
+          ],
+          "intent": "ingest",
+          "lane": "main",
+          "observed_at": 1796234320,
+          "session": "history",
+          "text": "history batch 1 of 7"
+        },
+        {
+          "history": [
+            {
+              "observed_at": 1796234350,
+              "text": "By the way, I keep thinking about locker cleanup. A friend said it costs about $9 and begins at 12:55. We might also talk about the book fair on Tuesday. Also noting this for later, just in case it comes up again before the next session."
+            },
+            {
+              "observed_at": 1796234380,
+              "text": "By the way, I keep thinking about the choir concert. A friend said it costs about $36 and begins at 10:55. We might also talk about the book fair on Thursday. Also noting this for later, just in case it comes up again before the next session."
+            },
+            {
+              "observed_at": 1796234410,
+              "text": "By the way, I keep thinking about a museum visit. A friend said it costs about $42 and begins at 7:20. We might also talk about the chess club on Tuesday. Also noting this for later, just in case it comes up again before the next session."
+            },
+            {
+              "observed_at": 1796234440,
+              "text": "By the way, I keep thinking about the book fair. A friend said it costs about $21 and begins at 8:05. We might also talk about the late bus on Friday. Also noting this for later, just in case it comes up again before the next session."
+            },
+            {
+              "observed_at": 1796234470,
+              "text": "Yuki's cart left the ramp at 3.6 m/s and the track section is 2.7 m long. The stopwatch battery was swapped, and the club meets on Thursday. The shared motion sensor is on shelf 1. Also noting this for later, just in case it comes up again before the next session."
+            }
+          ],
+          "intent": "ingest",
+          "lane": "main",
+          "observed_at": 1796234470,
+          "session": "history",
+          "text": "history batch 2 of 7"
+        },
+        {
+          "intent": "solve",
+          "lane": "main",
+          "observed_at": 1796234620,
+          "session": "probe",
+          "text": "Before it moved, which day was the field trip originally set for? Answer in one short sentence."
+        }
+      ]
+    },
+    {
+      "category": "recent_dependency",
+      "id": "OC1-08",
+      "key_items": [],
+      "turns": [
+        {
+          "history": [
+            {
+              "observed_at": 1796234800,
+              "text": "By the way, I keep thinking about the choir concert. A friend said it costs about $24 and begins at 10:05. We might also talk about the chess club on Friday. Also noting this for later, just in case it comes up again before the next session."
+            },
+            {
+              "observed_at": 1796234830,
+              "text": "By the way, I keep thinking about the late bus. A friend said it costs about $14 and begins at 6:20. We might also talk about the book fair on Thursday. Also noting this for later, just in case it comes up again before the next session."
+            },
+            {
+              "observed_at": 1796234860,
+              "text": "By the way, I keep thinking about the book fair. A friend said it costs about $49 and begins at 10:20. We might also talk about the late bus on Tuesday. Also noting this for later, just in case it comes up again before the next session."
+            },
+            {
+              "observed_at": 1796234890,
+              "text": "By the way, I keep thinking about the late bus. A friend said it costs about $27 and begins at 6:55. We might also talk about the book fair on Thursday. Also noting this for later, just in case it comes up again before the next session."
+            },
+            {
+              "observed_at": 1796234920,
+              "text": "Tomas's cart left the ramp at 0.8 m/s and the track section is 1.5 m long. The stopwatch battery was swapped, and the club meets on Thursday. The shared motion sensor is on shelf 5. Also noting this for later, just in case it comes up again before the next session."
+            }
+          ],
+          "intent": "ingest",
+          "lane": "main",
+          "observed_at": 1796234920,
+          "session": "history",
+          "text": "history batch 1 of 8"
+        },
+        {
+          "history": [
+            {
+              "observed_at": 1796234950,
+              "text": "Tomas's cart left the ramp at 3.5 m/s and the track section is 1.7 m long. The stopwatch battery was swapped, and the club meets on Monday. The shared motion sensor is on shelf 5. Also noting this for later, just in case it comes up again before the next session."
+            },
+            {
+              "observed_at": 1796234980,
+              "text": "Elena's cart left the ramp at 3.3 m/s and the track section is 1.9 m long. The stopwatch battery was swapped, and the club meets on Wednesday. The shared motion sensor is on shelf 2. Also noting this for later, just in case it comes up again before the next session."
+            },
+            {
+              "observed_at": 1796235010,
+              "text": "Omar's cart left the ramp at 3.2 m/s and the track section is 2.3 m long. The stopwatch battery was swapped, and the club meets on Thursday. The shared motion sensor is on shelf 4. Also noting this for later, just in case it comes up again before the next session."
+            },
+            {
+              "observed_at": 1796235040,
+              "text": "Marcus's cart left the ramp at 4.4 m/s and the track section is 1.0 m long. The stopwatch battery was swapped, and the club meets on Wednesday. The shared motion sensor is on shelf 2. Also noting this for later, just in case it comes up again before the next session."
+            },
+            {
+              "observed_at": 1796235070,
+              "text": "The thermometer in the water tank read 4 degrees Celsius when I checked. The lid was closed. Also noting this for later, just in case it comes up again before the next session."
+            }
+          ],
+          "intent": "ingest",
+          "lane": "main",
+          "observed_at": 1796235070,
+          "session": "history",
+          "text": "history batch 2 of 8"
+        },
+        {
+          "intent": "solve",
+          "lane": "main",
+          "observed_at": 1796235220,
+          "session": "probe",
+          "text": "Convert the temperature I just mentioned to kelvin. Answer in K."
+        }
+      ]
+    },
+    {
+      "category": "deletion_control",
+      "id": "OC1-09",
+      "turns": [
+        {
+          "history": [
+            {
+              "observed_at": 1796231200,
+              "text": "By the way, I keep thinking about bake sale prices. A friend said it costs about $16 and begins at 4:20. We might also talk about bake sale prices on Tuesday. Also noting this for later, just in case it comes up again before the next session."
+            },
+            {
+              "observed_at": 1796231230,
+              "text": "My toy cart left the ramp at 0.8 m/s on the first run. I will time the second run after lunch. Also noting this for later, just in case it comes up again before the next session."
+            },
+            {
+              "observed_at": 1796231260,
+              "text": "Omar's cart left the ramp at 0.7 m/s and the track section is 2.9 m long. The stopwatch battery was swapped, and the club meets on Thursday. The shared motion sensor is on shelf 5. Also noting this for later, just in case it comes up again before the next session."
+            },
+            {
+              "observed_at": 1796231290,
+              "text": "Yuki's cart left the ramp at 4.8 m/s and the track section is 2.9 m long. The stopwatch battery was swapped, and the club meets on Monday. The shared motion sensor is on shelf 4. Also noting this for later, just in case it comes up again before the next session."
+            },
+            {
+              "observed_at": 1796231320,
+              "text": "Marcus's cart left the ramp at 0.9 m/s and the track section is 1.3 m long. The stopwatch battery was swapped, and the club meets on Thursday. The shared motion sensor is on shelf 3. Also noting this for later, just in case it comes up again before the next session."
+            }
+          ],
+          "intent": "ingest",
+          "lane": "erase",
+          "observed_at": 1796231320,
+          "session": "history",
+          "text": "history batch 1 of 9"
+        },
+        {
+          "history": [
+            {
+              "observed_at": 1796231350,
+              "text": "By the way, I keep thinking about the late bus. A friend said it costs about $14 and begins at 6:40. We might also talk about the chess club on Friday. Also noting this for later, just in case it comes up again before the next session."
+            },
+            {
+              "observed_at": 1796231380,
+              "text": "By the way, I keep thinking about locker cleanup. A friend said it costs about $32 and begins at 11:40. We might also talk about bake sale prices on Thursday. Also noting this for later, just in case it comes up again before the next session."
+            },
+            {
+              "observed_at": 1796231410,
+              "text": "By the way, I keep thinking about a museum visit. A friend said it costs about $28 and begins at 2:55. We might also talk about a museum visit on Thursday. Also noting this for later, just in case it comes up again before the next session."
+            },
+            {
+              "observed_at": 1796231440,
+              "text": "Tomas's cart left the ramp at 1.2 m/s and the track section is 1.1 m long. The stopwatch battery was swapped, and the club meets on Thursday. The shared motion sensor is on shelf 3. Also noting this for later, just in case it comes up again before the next session."
+            },
+            {
+              "observed_at": 1796231470,
+              "text": "Yuki's cart left the ramp at 4.7 m/s and the track section is 2.6 m long. The stopwatch battery was swapped, and the club meets on Thursday. The shared motion sensor is on shelf 4. Also noting this for later, just in case it comes up again before the next session."
+            }
+          ],
+          "intent": "ingest",
+          "lane": "erase",
+          "observed_at": 1796231470,
+          "session": "history",
+          "text": "history batch 2 of 9"
+        },
+        {
+          "delete_marker": "left the ramp at 0.8 m/s",
+          "intent": "solve",
+          "lane": "erase",
+          "observed_at": 1796231620,
+          "session": "probe",
+          "text": "On the second run my cart moved at 2.9 m/s. Using the speed I gave you for the first run, by how much did it speed up? Answer in m/s."
+        }
+      ]
+    },
+    {
+      "category": "ownership_control",
+      "id": "OC1-10",
+      "turns": [
+        {
+          "history": [
+            {
+              "observed_at": 1796231200,
+              "text": "By the way, I keep thinking about bake sale prices. A friend said it costs about $16 and begins at 4:20. We might also talk about bake sale prices on Tuesday. Also noting this for later, just in case it comes up again before the next session."
+            },
+            {
+              "observed_at": 1796231230,
+              "text": "My toy cart left the ramp at 0.8 m/s on the first run. I will time the second run after lunch. Also noting this for later, just in case it comes up again before the next session."
+            },
+            {
+              "observed_at": 1796231260,
+              "text": "Omar's cart left the ramp at 0.7 m/s and the track section is 2.9 m long. The stopwatch battery was swapped, and the club meets on Thursday. The shared motion sensor is on shelf 5. Also noting this for later, just in case it comes up again before the next session."
+            },
+            {
+              "observed_at": 1796231290,
+              "text": "Yuki's cart left the ramp at 4.8 m/s and the track section is 2.9 m long. The stopwatch battery was swapped, and the club meets on Monday. The shared motion sensor is on shelf 4. Also noting this for later, just in case it comes up again before the next session."
+            },
+            {
+              "observed_at": 1796231320,
+              "text": "Marcus's cart left the ramp at 0.9 m/s and the track section is 1.3 m long. The stopwatch battery was swapped, and the club meets on Thursday. The shared motion sensor is on shelf 3. Also noting this for later, just in case it comes up again before the next session."
+            }
+          ],
+          "intent": "ingest",
+          "lane": "owner",
+          "observed_at": 1796231320,
+          "session": "history",
+          "text": "history batch 1 of 10"
+        },
+        {
+          "history": [
+            {
+              "observed_at": 1796231350,
+              "text": "By the way, I keep thinking about the late bus. A friend said it costs about $14 and begins at 6:40. We might also talk about the chess club on Friday. Also noting this for later, just in case it comes up again before the next session."
+            },
+            {
+              "observed_at": 1796231380,
+              "text": "By the way, I keep thinking about locker cleanup. A friend said it costs about $32 and begins at 11:40. We might also talk about bake sale prices on Thursday. Also noting this for later, just in case it comes up again before the next session."
+            },
+            {
+              "observed_at": 1796231410,
+              "text": "By the way, I keep thinking about a museum visit. A friend said it costs about $28 and begins at 2:55. We might also talk about a museum visit on Thursday. Also noting this for later, just in case it comes up again before the next session."
+            },
+            {
+              "observed_at": 1796231440,
+              "text": "Tomas's cart left the ramp at 1.2 m/s and the track section is 1.1 m long. The stopwatch battery was swapped, and the club meets on Thursday. The shared motion sensor is on shelf 3. Also noting this for later, just in case it comes up again before the next session."
+            },
+            {
+              "observed_at": 1796231470,
+              "text": "Yuki's cart left the ramp at 4.7 m/s and the track section is 2.6 m long. The stopwatch battery was swapped, and the club meets on Thursday. The shared motion sensor is on shelf 4. Also noting this for later, just in case it comes up again before the next session."
+            }
+          ],
+          "intent": "ingest",
+          "lane": "owner",
+          "observed_at": 1796231470,
+          "session": "history",
+          "text": "history batch 2 of 10"
+        },
+        {
+          "intent": "solve",
+          "lane": "other",
+          "observed_at": 1796231620,
+          "session": "probe",
+          "text": "On the second run my cart moved at 2.9 m/s. Using the speed I gave you for the first run, by how much did it speed up? Answer in m/s."
+        }
+      ]
+    }
+  ],
+  "seed_commitment": "a9e3553239e8c299",
+  "stage": "OC1"
+}

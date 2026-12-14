@@ -1,0 +1,48 @@
+name: ci
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    strategy:
+      fail-fast: false
+      matrix:
+        backend: [sqlite, postgres]
+    services:
+      postgres:
+        image: postgres:16-alpine
+        env: {POSTGRES_PASSWORD: ci-only, POSTGRES_DB: edumas}
+        ports: ["5432:5432"]
+        options: --health-cmd "pg_isready -U postgres" --health-interval 3s --health-retries 20
+    steps:
+      - uses: actions/checkout@v4
+        with: {fetch-depth: 0}   # some tests read earlier commits
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install -r requirements/dev.lock
+      - run: scripts/ci.sh -rs      # -rs prints why each test was skipped
+        env:
+          EDUMAS_TEST_PG_DSN: ${{ matrix.backend == 'postgres' && 'postgresql://postgres:ci-only@127.0.0.1:5432/edumas' || '' }}
+  article-checks:      # the code excerpts and figures of the articles, and the recomputed analyses (rounds that need withheld data report SKIPPED with the reason)
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install -r requirements/dev.lock
+      - run: PYTHONPATH=src python scripts/m28/verify_excerpts.py
+      - run: PYTHONPATH=src python scripts/m28/figures.py --check
+      - run: PYTHONPATH=src python scripts/m28/reproduce_analyses.py
+  containers:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - run: docker compose -f deploy/compose.yml --profile stub up -d --build --wait api ui stub
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install httpx
+      - run: python scripts/m26/stack_smoke.py http://127.0.0.1:8765 http://127.0.0.1:8501

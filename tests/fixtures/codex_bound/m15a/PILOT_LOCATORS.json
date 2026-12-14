@@ -1,0 +1,1231 @@
+{
+  "pilot_public_locators": [
+    {
+      "id": "P001",
+      "source": "SciBench",
+      "file": "sci-chemmc.json",
+      "row": 25,
+      "source_id": "1-11 ",
+      "domain": "chemistry",
+      "recipe": "text only; solve including physical units where required"
+    },
+    {
+      "id": "P002",
+      "source": "SciBench",
+      "file": "sci-atkins.json",
+      "row": 3,
+      "source_id": " e3.1(a)(b)",
+      "domain": "chemistry",
+      "recipe": "text only; solve including physical units where required"
+    },
+    {
+      "id": "P003",
+      "source": "SciBench",
+      "file": "sci-atkins.json",
+      "row": 99,
+      "source_id": "e2.1(a)(b)",
+      "domain": "chemistry",
+      "recipe": "text only; solve including physical units where required"
+    },
+    {
+      "id": "P004",
+      "source": "SciBench",
+      "file": "sci-atkins.json",
+      "row": 96,
+      "source_id": " e2.1(a)(a)",
+      "domain": "chemistry",
+      "recipe": "text only; solve including physical units where required"
+    },
+    {
+      "id": "P005",
+      "source": "SciBench",
+      "file": "sci-chemmc.json",
+      "row": 30,
+      "source_id": " 1-14",
+      "domain": "chemistry",
+      "recipe": "text only; solve including physical units where required"
+    },
+    {
+      "id": "P006",
+      "source": "SciBench",
+      "file": "sci-atkins.json",
+      "row": 68,
+      "source_id": "e3.5(a)(a) ",
+      "domain": "chemistry",
+      "recipe": "text only; solve including physical units where required"
+    },
+    {
+      "id": "P007",
+      "source": "SciBench",
+      "file": "sci-atkins.json",
+      "row": 89,
+      "source_id": "p3.37 ",
+      "domain": "chemistry",
+      "recipe": "text only; solve including physical units where required"
+    },
+    {
+      "id": "P008",
+      "source": "SciBench",
+      "file": "sci-chemmc.json",
+      "row": 19,
+      "source_id": " D-4",
+      "domain": "chemistry",
+      "recipe": "text only; solve including physical units where required"
+    },
+    {
+      "id": "P009",
+      "source": "SciBench",
+      "file": "sci-atkins.json",
+      "row": 98,
+      "source_id": " p1.5(c)",
+      "domain": "chemistry",
+      "recipe": "text only; solve including physical units where required"
+    },
+    {
+      "id": "P010",
+      "source": "SciBench",
+      "file": "sci-atkins.json",
+      "row": 45,
+      "source_id": "  e1.6(a)",
+      "domain": "chemistry",
+      "recipe": "text only; solve including physical units where required"
+    },
+    {
+      "id": "P011",
+      "source": "SciBench",
+      "file": "sci-atkins.json",
+      "row": 83,
+      "source_id": " p2.11(b)",
+      "domain": "chemistry",
+      "recipe": "text only; solve including physical units where required"
+    },
+    {
+      "id": "P012",
+      "source": "SciBench",
+      "file": "sci-atkins.json",
+      "row": 40,
+      "source_id": " e1.20(a)(b)",
+      "domain": "chemistry",
+      "recipe": "text only; solve including physical units where required"
+    },
+    {
+      "id": "P013",
+      "source": "SciBench",
+      "file": "sci-chemmc.json",
+      "row": 29,
+      "source_id": "1-46 ",
+      "domain": "chemistry",
+      "recipe": "text only; solve including physical units where required"
+    },
+    {
+      "id": "P014",
+      "source": "SciBench",
+      "file": "sci-atkins.json",
+      "row": 86,
+      "source_id": " e1.14(a)(b)",
+      "domain": "chemistry",
+      "recipe": "text only; solve including physical units where required"
+    },
+    {
+      "id": "P015",
+      "source": "SciBench",
+      "file": "sci-chemmc.json",
+      "row": 32,
+      "source_id": " 1-7",
+      "domain": "chemistry",
+      "recipe": "text only; solve including physical units where required"
+    },
+    {
+      "id": "P016",
+      "source": "SciBench",
+      "file": "sci-thermo.json",
+      "row": 19,
+      "source_id": " 17.15",
+      "domain": "physics",
+      "recipe": "text only; solve including physical units where required"
+    },
+    {
+      "id": "P017",
+      "source": "SciBench",
+      "file": "sci-class.json",
+      "row": 47,
+      "source_id": " 14.12",
+      "domain": "physics",
+      "recipe": "text only; solve including physical units where required"
+    },
+    {
+      "id": "P018",
+      "source": "SciBench",
+      "file": "sci-thermo.json",
+      "row": 0,
+      "source_id": " 11.9",
+      "domain": "physics",
+      "recipe": "text only; solve including physical units where required"
+    },
+    {
+      "id": "P019",
+      "source": "SciBench",
+      "file": "sci-matter.json",
+      "row": 41,
+      "source_id": " 18.1",
+      "domain": "physics",
+      "recipe": "text only; solve including physical units where required"
+    },
+    {
+      "id": "P020",
+      "source": "SciBench",
+      "file": "sci-matter.json",
+      "row": 2,
+      "source_id": " 69.2(a)",
+      "domain": "physics",
+      "recipe": "text only; solve including physical units where required"
+    },
+    {
+      "id": "P021",
+      "source": "SciBench",
+      "file": "sci-fund.json",
+      "row": 47,
+      "source_id": " Question 22.57",
+      "domain": "physics",
+      "recipe": "text only; solve including physical units where required"
+    },
+    {
+      "id": "P022",
+      "source": "SciBench",
+      "file": "sci-fund.json",
+      "row": 2,
+      "source_id": " 1.01",
+      "domain": "physics",
+      "recipe": "text only; solve including physical units where required"
+    },
+    {
+      "id": "P023",
+      "source": "SciBench",
+      "file": "sci-quan.json",
+      "row": 8,
+      "source_id": " 2.13",
+      "domain": "physics",
+      "recipe": "text only; solve including physical units where required"
+    },
+    {
+      "id": "P024",
+      "source": "SciBench",
+      "file": "sci-fund.json",
+      "row": 5,
+      "source_id": " 3.05",
+      "domain": "physics",
+      "recipe": "text only; solve including physical units where required"
+    },
+    {
+      "id": "P025",
+      "source": "SciBench",
+      "file": "sci-thermo.json",
+      "row": 15,
+      "source_id": " 1.5",
+      "domain": "physics",
+      "recipe": "text only; solve including physical units where required"
+    },
+    {
+      "id": "P026",
+      "source": "SciBench",
+      "file": "sci-fund.json",
+      "row": 40,
+      "source_id": " Question 22.55",
+      "domain": "physics",
+      "recipe": "text only; solve including physical units where required"
+    },
+    {
+      "id": "P027",
+      "source": "SciBench",
+      "file": "sci-class.json",
+      "row": 12,
+      "source_id": " Problem 2.26",
+      "domain": "physics",
+      "recipe": "text only; solve including physical units where required"
+    },
+    {
+      "id": "P028",
+      "source": "SciBench",
+      "file": "sci-fund.json",
+      "row": 21,
+      "source_id": " Question 22.77",
+      "domain": "physics",
+      "recipe": "text only; solve including physical units where required"
+    },
+    {
+      "id": "P029",
+      "source": "SciBench",
+      "file": "sci-thermo.json",
+      "row": 52,
+      "source_id": " 10.13",
+      "domain": "physics",
+      "recipe": "text only; solve including physical units where required"
+    },
+    {
+      "id": "P030",
+      "source": "SciBench",
+      "file": "sci-thermo.json",
+      "row": 60,
+      "source_id": " 3.5",
+      "domain": "physics",
+      "recipe": "text only; solve including physical units where required"
+    },
+    {
+      "id": "P031",
+      "source": "SciBench",
+      "file": "sci-stat.json",
+      "row": 21,
+      "source_id": "5.9-1 (a) ",
+      "domain": "mathematics",
+      "recipe": "text only; solve including physical units where required"
+    },
+    {
+      "id": "P032",
+      "source": "SciBench",
+      "file": "sci-calculus.json",
+      "row": 5,
+      "source_id": " 6.2.55",
+      "domain": "mathematics",
+      "recipe": "text only; solve including physical units where required"
+    },
+    {
+      "id": "P033",
+      "source": "SciBench",
+      "file": "sci-stat.json",
+      "row": 11,
+      "source_id": " 5.5-15 (a)",
+      "domain": "mathematics",
+      "recipe": "text only; solve including physical units where required"
+    },
+    {
+      "id": "P034",
+      "source": "SciBench",
+      "file": "sci-stat.json",
+      "row": 43,
+      "source_id": " 5.5-9 (a)",
+      "domain": "mathematics",
+      "recipe": "text only; solve including physical units where required"
+    },
+    {
+      "id": "P035",
+      "source": "SciBench",
+      "file": "sci-stat.json",
+      "row": 44,
+      "source_id": " Problem 1.4.15",
+      "domain": "mathematics",
+      "recipe": "text only; solve including physical units where required"
+    },
+    {
+      "id": "P036",
+      "source": "SciBench",
+      "file": "sci-calculus.json",
+      "row": 7,
+      "source_id": " 10.6.27",
+      "domain": "mathematics",
+      "recipe": "text only; solve including physical units where required"
+    },
+    {
+      "id": "P037",
+      "source": "SciBench",
+      "file": "sci-calculus.json",
+      "row": 28,
+      "source_id": "16.7.47 ",
+      "domain": "mathematics",
+      "recipe": "text only; solve including physical units where required"
+    },
+    {
+      "id": "P038",
+      "source": "SciBench",
+      "file": "sci-calculus.json",
+      "row": 37,
+      "source_id": " 6.2.53",
+      "domain": "mathematics",
+      "recipe": "text only; solve including physical units where required"
+    },
+    {
+      "id": "P039",
+      "source": "SciBench",
+      "file": "sci-calculus.json",
+      "row": 31,
+      "source_id": " 6.4.1(a)",
+      "domain": "mathematics",
+      "recipe": "text only; solve including physical units where required"
+    },
+    {
+      "id": "P040",
+      "source": "SciBench",
+      "file": "sci-stat.json",
+      "row": 2,
+      "source_id": " 5.6-13",
+      "domain": "mathematics",
+      "recipe": "text only; solve including physical units where required"
+    },
+    {
+      "id": "P041",
+      "source": "SciBench",
+      "file": "sci-calculus.json",
+      "row": 23,
+      "source_id": " D.89",
+      "domain": "mathematics",
+      "recipe": "text only; solve including physical units where required"
+    },
+    {
+      "id": "P042",
+      "source": "SciBench",
+      "file": "sci-diff.json",
+      "row": 25,
+      "source_id": "page 60-6",
+      "domain": "mathematics",
+      "recipe": "text only; solve including physical units where required"
+    },
+    {
+      "id": "P043",
+      "source": "SciBench",
+      "file": "sci-calculus.json",
+      "row": 16,
+      "source_id": " 14.4.39",
+      "domain": "mathematics",
+      "recipe": "text only; solve including physical units where required"
+    },
+    {
+      "id": "P044",
+      "source": "SciBench",
+      "file": "sci-stat.json",
+      "row": 64,
+      "source_id": " Problem 1.4.17",
+      "domain": "mathematics",
+      "recipe": "text only; solve including physical units where required"
+    },
+    {
+      "id": "P045",
+      "source": "SciBench",
+      "file": "sci-calculus.json",
+      "row": 15,
+      "source_id": " 12.3.51",
+      "domain": "mathematics",
+      "recipe": "text only; solve including physical units where required"
+    },
+    {
+      "id": "P046",
+      "source": "MathDial",
+      "file": "md-train.jsonl",
+      "row": 1556,
+      "source_id": 5000115,
+      "domain": "word_problem",
+      "recipe": "question and supplied attempted work; one hint-only turn"
+    },
+    {
+      "id": "P047",
+      "source": "MathDial",
+      "file": "md-train.jsonl",
+      "row": 1134,
+      "source_id": 5000738,
+      "domain": "word_problem",
+      "recipe": "question and supplied attempted work; one hint-only turn"
+    },
+    {
+      "id": "P048",
+      "source": "MathDial",
+      "file": "md-train.jsonl",
+      "row": 1207,
+      "source_id": 5000769,
+      "domain": "word_problem",
+      "recipe": "question and supplied attempted work; one hint-only turn"
+    },
+    {
+      "id": "P049",
+      "source": "MathDial",
+      "file": "md-train.jsonl",
+      "row": 2061,
+      "source_id": 5000216,
+      "domain": "word_problem",
+      "recipe": "question and supplied attempted work; one hint-only turn"
+    },
+    {
+      "id": "P050",
+      "source": "MathDial",
+      "file": "md-train.jsonl",
+      "row": 2015,
+      "source_id": 5000938,
+      "domain": "word_problem",
+      "recipe": "question and supplied attempted work; one hint-only turn"
+    },
+    {
+      "id": "P051",
+      "source": "MathDial",
+      "file": "md-train.jsonl",
+      "row": 351,
+      "source_id": 5001006,
+      "domain": "word_problem",
+      "recipe": "question and supplied attempted work; one hint-only turn"
+    },
+    {
+      "id": "P052",
+      "source": "MathDial",
+      "file": "md-train.jsonl",
+      "row": 1168,
+      "source_id": 5000192,
+      "domain": "word_problem",
+      "recipe": "question and supplied attempted work; one hint-only turn"
+    },
+    {
+      "id": "P053",
+      "source": "MathDial",
+      "file": "md-train.jsonl",
+      "row": 676,
+      "source_id": 5000934,
+      "domain": "word_problem",
+      "recipe": "question and supplied attempted work; one hint-only turn"
+    },
+    {
+      "id": "P054",
+      "source": "MathDial",
+      "file": "md-train.jsonl",
+      "row": 1847,
+      "source_id": 5000942,
+      "domain": "word_problem",
+      "recipe": "question and supplied attempted work; one hint-only turn"
+    },
+    {
+      "id": "P055",
+      "source": "MathDial",
+      "file": "md-train.jsonl",
+      "row": 1390,
+      "source_id": 5000124,
+      "domain": "word_problem",
+      "recipe": "question and supplied attempted work; one hint-only turn"
+    },
+    {
+      "id": "P056",
+      "source": "MathDial",
+      "file": "md-train.jsonl",
+      "row": 1475,
+      "source_id": 5000532,
+      "domain": "word_problem",
+      "recipe": "question and supplied attempted work; one hint-only turn"
+    },
+    {
+      "id": "P057",
+      "source": "MathDial",
+      "file": "md-train.jsonl",
+      "row": 1788,
+      "source_id": 5000191,
+      "domain": "word_problem",
+      "recipe": "question and supplied attempted work; one hint-only turn"
+    },
+    {
+      "id": "P058",
+      "source": "MathDial",
+      "file": "md-train.jsonl",
+      "row": 1253,
+      "source_id": 5001023,
+      "domain": "word_problem",
+      "recipe": "question and supplied attempted work; one hint-only turn"
+    },
+    {
+      "id": "P059",
+      "source": "MathDial",
+      "file": "md-train.jsonl",
+      "row": 1598,
+      "source_id": 5000974,
+      "domain": "word_problem",
+      "recipe": "question and supplied attempted work; one hint-only turn"
+    },
+    {
+      "id": "P060",
+      "source": "MathDial",
+      "file": "md-train.jsonl",
+      "row": 1588,
+      "source_id": 5000003,
+      "domain": "word_problem",
+      "recipe": "question and supplied attempted work; one hint-only turn"
+    },
+    {
+      "id": "P061",
+      "source": "MathDial",
+      "file": "md-train.jsonl",
+      "row": 66,
+      "source_id": 5000515,
+      "domain": "word_problem",
+      "recipe": "question and supplied attempted work; one hint-only turn"
+    },
+    {
+      "id": "P062",
+      "source": "MathDial",
+      "file": "md-train.jsonl",
+      "row": 1892,
+      "source_id": 5000230,
+      "domain": "word_problem",
+      "recipe": "question and supplied attempted work; one hint-only turn"
+    },
+    {
+      "id": "P063",
+      "source": "MathDial",
+      "file": "md-train.jsonl",
+      "row": 783,
+      "source_id": 5000583,
+      "domain": "word_problem",
+      "recipe": "question and supplied attempted work; one hint-only turn"
+    },
+    {
+      "id": "P064",
+      "source": "MathDial",
+      "file": "md-train.jsonl",
+      "row": 2174,
+      "source_id": 5000247,
+      "domain": "word_problem",
+      "recipe": "question and supplied attempted work; one hint-only turn"
+    },
+    {
+      "id": "P065",
+      "source": "MathDial",
+      "file": "md-train.jsonl",
+      "row": 611,
+      "source_id": 5001089,
+      "domain": "word_problem",
+      "recipe": "question and supplied attempted work; one hint-only turn"
+    },
+    {
+      "id": "P066",
+      "source": "MathDial",
+      "file": "md-train.jsonl",
+      "row": 2175,
+      "source_id": 5000558,
+      "domain": "word_problem",
+      "recipe": "question and supplied attempted work; one hint-only turn"
+    },
+    {
+      "id": "P067",
+      "source": "MathDial",
+      "file": "md-train.jsonl",
+      "row": 790,
+      "source_id": 5000584,
+      "domain": "word_problem",
+      "recipe": "question and supplied attempted work; one hint-only turn"
+    },
+    {
+      "id": "P068",
+      "source": "MathDial",
+      "file": "md-train.jsonl",
+      "row": 1834,
+      "source_id": 5000561,
+      "domain": "word_problem",
+      "recipe": "question and supplied attempted work; one hint-only turn"
+    },
+    {
+      "id": "P069",
+      "source": "MathDial",
+      "file": "md-train.jsonl",
+      "row": 2213,
+      "source_id": 6000000,
+      "domain": "word_problem",
+      "recipe": "question and supplied attempted work; one hint-only turn"
+    },
+    {
+      "id": "P070",
+      "source": "MathDial",
+      "file": "md-train.jsonl",
+      "row": 280,
+      "source_id": 5000269,
+      "domain": "word_problem",
+      "recipe": "question and supplied attempted work; one hint-only turn"
+    },
+    {
+      "id": "P071",
+      "source": "MathDial",
+      "file": "md-train.jsonl",
+      "row": 532,
+      "source_id": 5000880,
+      "domain": "word_problem",
+      "recipe": "question and supplied attempted work; one hint-only turn"
+    },
+    {
+      "id": "P072",
+      "source": "MathDial",
+      "file": "md-train.jsonl",
+      "row": 1760,
+      "source_id": 5000482,
+      "domain": "word_problem",
+      "recipe": "question and supplied attempted work; one hint-only turn"
+    },
+    {
+      "id": "P073",
+      "source": "MathDial",
+      "file": "md-train.jsonl",
+      "row": 791,
+      "source_id": 5000200,
+      "domain": "word_problem",
+      "recipe": "question and supplied attempted work; one hint-only turn"
+    },
+    {
+      "id": "P074",
+      "source": "MathDial",
+      "file": "md-train.jsonl",
+      "row": 716,
+      "source_id": 5000911,
+      "domain": "word_problem",
+      "recipe": "question and supplied attempted work; one hint-only turn"
+    },
+    {
+      "id": "P075",
+      "source": "MathDial",
+      "file": "md-train.jsonl",
+      "row": 1586,
+      "source_id": 5000700,
+      "domain": "word_problem",
+      "recipe": "question and supplied attempted work; one hint-only turn"
+    },
+    {
+      "id": "P076",
+      "source": "MathDial",
+      "file": "md-train.jsonl",
+      "row": 1112,
+      "source_id": 5000242,
+      "domain": "word_problem",
+      "recipe": "question and supplied attempted work; one hint-only turn"
+    },
+    {
+      "id": "P077",
+      "source": "MathDial",
+      "file": "md-train.jsonl",
+      "row": 2021,
+      "source_id": 5000796,
+      "domain": "word_problem",
+      "recipe": "question and supplied attempted work; one hint-only turn"
+    },
+    {
+      "id": "P078",
+      "source": "MathDial",
+      "file": "md-train.jsonl",
+      "row": 1223,
+      "source_id": 5000026,
+      "domain": "word_problem",
+      "recipe": "question and supplied attempted work; one hint-only turn"
+    },
+    {
+      "id": "P079",
+      "source": "MathDial",
+      "file": "md-train.jsonl",
+      "row": 788,
+      "source_id": 5000053,
+      "domain": "word_problem",
+      "recipe": "question and supplied attempted work; one hint-only turn"
+    },
+    {
+      "id": "P080",
+      "source": "MathDial",
+      "file": "md-train.jsonl",
+      "row": 1385,
+      "source_id": 5000006,
+      "domain": "word_problem",
+      "recipe": "question and supplied attempted work; one hint-only turn"
+    },
+    {
+      "id": "P081",
+      "source": "MathDial",
+      "file": "md-train.jsonl",
+      "row": 1652,
+      "source_id": 5000235,
+      "domain": "word_problem",
+      "recipe": "question and supplied attempted work; one hint-only turn"
+    },
+    {
+      "id": "P082",
+      "source": "MathDial",
+      "file": "md-train.jsonl",
+      "row": 994,
+      "source_id": 5000132,
+      "domain": "word_problem",
+      "recipe": "question and supplied attempted work; one hint-only turn"
+    },
+    {
+      "id": "P083",
+      "source": "MathDial",
+      "file": "md-train.jsonl",
+      "row": 2084,
+      "source_id": 5000628,
+      "domain": "word_problem",
+      "recipe": "question and supplied attempted work; one hint-only turn"
+    },
+    {
+      "id": "P084",
+      "source": "MathDial",
+      "file": "md-train.jsonl",
+      "row": 1397,
+      "source_id": 5000299,
+      "domain": "word_problem",
+      "recipe": "question and supplied attempted work; one hint-only turn"
+    },
+    {
+      "id": "P085",
+      "source": "MathDial",
+      "file": "md-train.jsonl",
+      "row": 1215,
+      "source_id": 5000068,
+      "domain": "word_problem",
+      "recipe": "question and supplied attempted work; one hint-only turn"
+    },
+    {
+      "id": "P086",
+      "source": "MathDial",
+      "file": "md-train.jsonl",
+      "row": 488,
+      "source_id": 5001007,
+      "domain": "word_problem",
+      "recipe": "question and supplied attempted work; one hint-only turn"
+    },
+    {
+      "id": "P087",
+      "source": "MathDial",
+      "file": "md-train.jsonl",
+      "row": 2090,
+      "source_id": 5001056,
+      "domain": "word_problem",
+      "recipe": "question and supplied attempted work; one hint-only turn"
+    },
+    {
+      "id": "P088",
+      "source": "MathDial",
+      "file": "md-train.jsonl",
+      "row": 1414,
+      "source_id": 5000793,
+      "domain": "word_problem",
+      "recipe": "question and supplied attempted work; one hint-only turn"
+    },
+    {
+      "id": "P089",
+      "source": "MathDial",
+      "file": "md-train.jsonl",
+      "row": 124,
+      "source_id": 5001028,
+      "domain": "word_problem",
+      "recipe": "question and supplied attempted work; one hint-only turn"
+    },
+    {
+      "id": "P090",
+      "source": "MathDial",
+      "file": "md-train.jsonl",
+      "row": 1404,
+      "source_id": 5000186,
+      "domain": "word_problem",
+      "recipe": "question and supplied attempted work; one hint-only turn"
+    },
+    {
+      "id": "P091",
+      "source": "MathTutorBench",
+      "file": "mtb-short.json",
+      "row": 581,
+      "source_id": 5000337,
+      "domain": "tutor_scaffold",
+      "learner_turn_index": 1,
+      "recipe": "problem and prefix through first usable learner turn; no reference solution or later turn"
+    },
+    {
+      "id": "P092",
+      "source": "MathTutorBench",
+      "file": "mtb-short.json",
+      "row": 688,
+      "source_id": 5000255,
+      "domain": "tutor_scaffold",
+      "learner_turn_index": 1,
+      "recipe": "problem and prefix through first usable learner turn; no reference solution or later turn"
+    },
+    {
+      "id": "P093",
+      "source": "MathTutorBench",
+      "file": "mtb-short.json",
+      "row": 455,
+      "source_id": 6000031,
+      "domain": "tutor_scaffold",
+      "learner_turn_index": 1,
+      "recipe": "problem and prefix through first usable learner turn; no reference solution or later turn"
+    },
+    {
+      "id": "P094",
+      "source": "MathTutorBench",
+      "file": "mtb-short.json",
+      "row": 373,
+      "source_id": 5001065,
+      "domain": "tutor_scaffold",
+      "learner_turn_index": 1,
+      "recipe": "problem and prefix through first usable learner turn; no reference solution or later turn"
+    },
+    {
+      "id": "P095",
+      "source": "MathTutorBench",
+      "file": "mtb-short.json",
+      "row": 744,
+      "source_id": 5000808,
+      "domain": "tutor_scaffold",
+      "learner_turn_index": 1,
+      "recipe": "problem and prefix through first usable learner turn; no reference solution or later turn"
+    },
+    {
+      "id": "P096",
+      "source": "MathTutorBench",
+      "file": "mtb-short.json",
+      "row": 28,
+      "source_id": 5000653,
+      "domain": "tutor_scaffold",
+      "learner_turn_index": 1,
+      "recipe": "problem and prefix through first usable learner turn; no reference solution or later turn"
+    },
+    {
+      "id": "P097",
+      "source": "MathTutorBench",
+      "file": "mtb-short.json",
+      "row": 337,
+      "source_id": 5000388,
+      "domain": "tutor_scaffold",
+      "learner_turn_index": 2,
+      "recipe": "problem and prefix through first usable learner turn; no reference solution or later turn"
+    },
+    {
+      "id": "P098",
+      "source": "MathTutorBench",
+      "file": "mtb-short.json",
+      "row": 820,
+      "source_id": 5000539,
+      "domain": "tutor_scaffold",
+      "learner_turn_index": 1,
+      "recipe": "problem and prefix through first usable learner turn; no reference solution or later turn"
+    },
+    {
+      "id": "P099",
+      "source": "MathTutorBench",
+      "file": "mtb-short.json",
+      "row": 592,
+      "source_id": 5000039,
+      "domain": "tutor_scaffold",
+      "learner_turn_index": 1,
+      "recipe": "problem and prefix through first usable learner turn; no reference solution or later turn"
+    },
+    {
+      "id": "P100",
+      "source": "MathTutorBench",
+      "file": "mtb-short.json",
+      "row": 429,
+      "source_id": 6000032,
+      "domain": "tutor_scaffold",
+      "learner_turn_index": 1,
+      "recipe": "problem and prefix through first usable learner turn; no reference solution or later turn"
+    },
+    {
+      "id": "P101",
+      "source": "MathTutorBench",
+      "file": "mtb-short.json",
+      "row": 856,
+      "source_id": 5001126,
+      "domain": "tutor_scaffold",
+      "learner_turn_index": 1,
+      "recipe": "problem and prefix through first usable learner turn; no reference solution or later turn"
+    },
+    {
+      "id": "P102",
+      "source": "MathTutorBench",
+      "file": "mtb-short.json",
+      "row": 296,
+      "source_id": 5000518,
+      "domain": "tutor_scaffold",
+      "learner_turn_index": 1,
+      "recipe": "problem and prefix through first usable learner turn; no reference solution or later turn"
+    },
+    {
+      "id": "P103",
+      "source": "MathTutorBench",
+      "file": "mtb-short.json",
+      "row": 519,
+      "source_id": 6000001,
+      "domain": "tutor_scaffold",
+      "learner_turn_index": 1,
+      "recipe": "problem and prefix through first usable learner turn; no reference solution or later turn"
+    },
+    {
+      "id": "P104",
+      "source": "MathTutorBench",
+      "file": "mtb-short.json",
+      "row": 280,
+      "source_id": 5000901,
+      "domain": "tutor_scaffold",
+      "learner_turn_index": 1,
+      "recipe": "problem and prefix through first usable learner turn; no reference solution or later turn"
+    },
+    {
+      "id": "P105",
+      "source": "MathTutorBench",
+      "file": "mtb-hard.json",
+      "row": 103,
+      "source_id": 5000541,
+      "domain": "tutor_scaffold",
+      "learner_turn_index": 1,
+      "recipe": "problem and prefix through first usable learner turn; no reference solution or later turn"
+    },
+    {
+      "id": "P106",
+      "source": "MathTutorBench",
+      "file": "mtb-short.json",
+      "row": 415,
+      "source_id": 5000351,
+      "domain": "tutor_scaffold",
+      "learner_turn_index": 1,
+      "recipe": "problem and prefix through first usable learner turn; no reference solution or later turn"
+    },
+    {
+      "id": "P107",
+      "source": "MathTutorBench",
+      "file": "mtb-short.json",
+      "row": 734,
+      "source_id": 5000874,
+      "domain": "tutor_scaffold",
+      "learner_turn_index": 1,
+      "recipe": "problem and prefix through first usable learner turn; no reference solution or later turn"
+    },
+    {
+      "id": "P108",
+      "source": "MathTutorBench",
+      "file": "mtb-short.json",
+      "row": 14,
+      "source_id": 5000365,
+      "domain": "tutor_scaffold",
+      "learner_turn_index": 1,
+      "recipe": "problem and prefix through first usable learner turn; no reference solution or later turn"
+    },
+    {
+      "id": "P109",
+      "source": "MathTutorBench",
+      "file": "mtb-short.json",
+      "row": 303,
+      "source_id": 5000609,
+      "domain": "tutor_scaffold",
+      "learner_turn_index": 1,
+      "recipe": "problem and prefix through first usable learner turn; no reference solution or later turn"
+    },
+    {
+      "id": "P110",
+      "source": "MathTutorBench",
+      "file": "mtb-short.json",
+      "row": 198,
+      "source_id": 5000282,
+      "domain": "tutor_scaffold",
+      "learner_turn_index": 1,
+      "recipe": "problem and prefix through first usable learner turn; no reference solution or later turn"
+    },
+    {
+      "id": "P111",
+      "source": "MathTutorBench",
+      "file": "mtb-short.json",
+      "row": 897,
+      "source_id": 6000070,
+      "domain": "tutor_scaffold",
+      "learner_turn_index": 1,
+      "recipe": "problem and prefix through first usable learner turn; no reference solution or later turn"
+    },
+    {
+      "id": "P112",
+      "source": "MathTutorBench",
+      "file": "mtb-short.json",
+      "row": 310,
+      "source_id": 5000886,
+      "domain": "tutor_scaffold",
+      "learner_turn_index": 2,
+      "recipe": "problem and prefix through first usable learner turn; no reference solution or later turn"
+    },
+    {
+      "id": "P113",
+      "source": "MathTutorBench",
+      "file": "mtb-short.json",
+      "row": 724,
+      "source_id": 5000474,
+      "domain": "tutor_scaffold",
+      "learner_turn_index": 1,
+      "recipe": "problem and prefix through first usable learner turn; no reference solution or later turn"
+    },
+    {
+      "id": "P114",
+      "source": "MathTutorBench",
+      "file": "mtb-hard.json",
+      "row": 162,
+      "source_id": 5000056,
+      "domain": "tutor_scaffold",
+      "learner_turn_index": 1,
+      "recipe": "problem and prefix through first usable learner turn; no reference solution or later turn"
+    },
+    {
+      "id": "P115",
+      "source": "MathTutorBench",
+      "file": "mtb-short.json",
+      "row": 457,
+      "source_id": 6000060,
+      "domain": "tutor_scaffold",
+      "learner_turn_index": 1,
+      "recipe": "problem and prefix through first usable learner turn; no reference solution or later turn"
+    },
+    {
+      "id": "P116",
+      "source": "MathTutorBench",
+      "file": "mtb-short.json",
+      "row": 469,
+      "source_id": 6000042,
+      "domain": "tutor_scaffold",
+      "learner_turn_index": 1,
+      "recipe": "problem and prefix through first usable learner turn; no reference solution or later turn"
+    },
+    {
+      "id": "P117",
+      "source": "MathTutorBench",
+      "file": "mtb-short.json",
+      "row": 366,
+      "source_id": 5000330,
+      "domain": "tutor_scaffold",
+      "learner_turn_index": 1,
+      "recipe": "problem and prefix through first usable learner turn; no reference solution or later turn"
+    },
+    {
+      "id": "P118",
+      "source": "MathTutorBench",
+      "file": "mtb-short.json",
+      "row": 685,
+      "source_id": 5000718,
+      "domain": "tutor_scaffold",
+      "learner_turn_index": 1,
+      "recipe": "problem and prefix through first usable learner turn; no reference solution or later turn"
+    },
+    {
+      "id": "P119",
+      "source": "MathTutorBench",
+      "file": "mtb-short.json",
+      "row": 191,
+      "source_id": 5000645,
+      "domain": "tutor_scaffold",
+      "learner_turn_index": 4,
+      "recipe": "problem and prefix through first usable learner turn; no reference solution or later turn"
+    },
+    {
+      "id": "P120",
+      "source": "MathTutorBench",
+      "file": "mtb-short.json",
+      "row": 574,
+      "source_id": 5000010,
+      "domain": "tutor_scaffold",
+      "learner_turn_index": 1,
+      "recipe": "problem and prefix through first usable learner turn; no reference solution or later turn"
+    }
+  ],
+  "sources": {
+    "md-test.jsonl": {
+      "sha256": "3ec54ee8ab921dc6191bf5e2ee766d4e7916b4264394eb17a6be9b3fe486e50b",
+      "rows": 599
+    },
+    "md-train.jsonl": {
+      "sha256": "d6135869c02dccf8d14756fa2f0367c5352922bb263ec22dc0eeace4da815d43",
+      "rows": 2262
+    },
+    "sci-atkins.json": {
+      "sha256": "458308ae6d925dddbab5fbf5fe25ba6b891a8394d879b0a45b8ee78e44e29ae2",
+      "rows": 105
+    },
+    "sci-calculus.json": {
+      "sha256": "d49cd6accc96a72626ffe55268fccf45b1494b16cc0d51b3a58d7783cc196771",
+      "rows": 42
+    },
+    "sci-chemmc.json": {
+      "sha256": "0f09239b4a9e7befc78f8ff9b512d0eab381c360e7021ae7a87228ffdcedf964",
+      "rows": 38
+    },
+    "sci-class.json": {
+      "sha256": "1fc4a41a03237c71073f6bec0b2f4ef1b687b3458a1183a7b98542f7ce9d33a3",
+      "rows": 56
+    },
+    "sci-diff.json": {
+      "sha256": "f6d4962acb52d54f37965ad588d42f77b4e5509b8d4bbd6989a0448c83c7e242",
+      "rows": 50
+    },
+    "sci-fund.json": {
+      "sha256": "7a7a8b8e408552aea5663b14b02ad6e6c19534156b58dea6319869c0c361e022",
+      "rows": 71
+    },
+    "sci-matter.json": {
+      "sha256": "1820a5d853231e4a9075142df0cef62d27272af6c1b032fde56664baf9b71c3c",
+      "rows": 47
+    },
+    "sci-quan.json": {
+      "sha256": "82ff2e6863f63b72a5ff860d3b75b505919430e79511fb149cd9df83f2d95c2c",
+      "rows": 33
+    },
+    "sci-stat.json": {
+      "sha256": "233a0a01e2ec1e81cc416ac964217f9c329e18f922d5d278cfc1c2d28e3c54eb",
+      "rows": 72
+    },
+    "sci-thermo.json": {
+      "sha256": "4f2f4eeb5c673c0c5ae52141f1deff5a4c4247309aa76331189ce2e462315cb5",
+      "rows": 66
+    },
+    "mtb-hard.json": {
+      "sha256": "29a18632ae1c90395d7871513ff006363c781b955a7cd8ca403688ac1d2edfe4",
+      "rows": 327
+    },
+    "mtb-short.json": {
+      "sha256": "96609c808383eea57d16bb24a49f302a9d84ffa323571c5989e57638bbaf2066",
+      "rows": 1150
+    }
+  },
+  "historical_runtime_checks": {
+    "data/eval/dev_runtime.jsonl": {
+      "sha256": "dc8f4c8c14c9d2c11b8a882f580b6883291902ccb69456057b58e8a3863990e8",
+      "rows": 24
+    },
+    "data/eval/frozen_runtime.jsonl": {
+      "sha256": "2c322e4f7009da82c8bd1e6420417452af62eea2b6f5eb0b58d63b6475f0e837",
+      "rows": 48
+    },
+    "data/eval/skill_routing_dev.jsonl": {
+      "sha256": "30608d641d82645a484dd7a9d1fbdffaed0a8208fb3aa451369c726e8067b846",
+      "rows": 24
+    },
+    "data/eval/skill_routing_dev2.jsonl": {
+      "sha256": "b0ac0d8bd1270c6ddc0e7d6e03cd4636502c1851ec854467aeb03e9dd470f3e5",
+      "rows": 48
+    },
+    "data/eval/m9b_tasks.jsonl": {
+      "sha256": "93a2374d5cb1734f4c1c118365ed7e5786baa451f6f9452ca8d48f9710b93f01",
+      "rows": 20
+    },
+    "codex_memory_eval/datasets/skills_runtime.jsonl": {
+      "sha256": "9a7f7c4ffd9fe14fbd3b0615efbec47f7453abe3916654d5bc1e826d49eb779a",
+      "rows": 21
+    },
+    "codex_memory_eval/datasets/initial24_runtime.jsonl": {
+      "sha256": "87b1402b26821e7a3c8e3e44ef4c4070a889e7787f474f6d4b8f54a864dd5b0a",
+      "rows": 24
+    },
+    "codex_memory_eval/datasets/expanded96_runtime.jsonl": {
+      "sha256": "4b35fd0535432cf6247a6ac053cd4c5c8edbc3b8adf33b0597164772fee5e5bb",
+      "rows": 96
+    },
+    "codex_memory_eval/datasets/mathtutor_runtime.jsonl": {
+      "sha256": "b9a2a3615b999a0606ddbe602db90df9defb52d73d6325c4d47476d1526c872a",
+      "rows": 60
+    }
+  },
+  "matching": "exact normalized, numeric-masked full stem or Jaccard >= 0.82 over word 5-grams; canonical MathDial question ID joined to MTB",
+  "mtb_attribution": {
+    "exact_mathdial_derived": 1240,
+    "weak_prefix": 27,
+    "unproven_or_ambiguous": 210
+  },
+  "provisional_joint_capacity_check": {
+    "SciBench/chemistry": 80,
+    "SciBench/physics": 80,
+    "SciBench/mathematics": 80,
+    "MathDial/word_problem": 240,
+    "MathTutorBench/tutor_scaffold": 160
+  },
+  "pending_800_capacity_upper_bounds": {
+    "SciBench/chemistry": 101,
+    "SciBench/physics": 249,
+    "SciBench/mathematics": 132,
+    "MathDial/word_problem": 342,
+    "MathTutorBench/tutor_scaffold": 585
+  },
+  "pilot_longitudinal_file_sha256": "4edf77ef25eac4ca156935601e02199c23e1607f7e2c80ab249805e89b06afa0"
+}

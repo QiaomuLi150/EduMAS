@@ -1,0 +1,22 @@
+# Industry mechanisms: what was taken, what was not
+
+Pages read 2026-12-11. Numbers are as each page states them, under its own conditions; **none is assumed to transfer to EduMAS**.
+
+| Industry mechanism | EduMAS failure it addresses | What we built or considered | How it is evaluated | Decision |
+|---|---|---|---|---|
+| **Check only the maths the student has already done**; short verifier output; decide first whether verification is needed. Khan Academy (May 2026): concise output −3 s over 352k threads; scoping the check to completed work −400 ms and −50% answer give-aways; a pre-check −0.3 s over 1.04M threads; accuracy reported steady | reply gives away the next step; verification cost | deterministic checks first; model check only on observable signals (V3); checker returns a ≤3-item JSON verdict. Scoping to completed work not built: M25 tried restricting what the tutor sees and it did not help | experiment B: V2 vs V3 | not adopted: V3 saved calls over V2 but neither beat the deterministic checks |
+| **Surface prerequisite skills**. Same post: +2.7% next-item correctness (1.36M threads); recent-history summary +3.4% (608k) | prerequisite-sensitive help | already in the M26 controller; k2 adds a prerequisite textbook passage | experiment A: k2 vs k1 | rejected: 2 more prerequisites found, 1 answer lost |
+| **Misconception-aware diagnosis with human review of drafts**. Eedi + Google DeepMind trial (October 2026; 1,179 students, 10 weeks): 94.7% of AI drafts sent unchanged; wrong praise of wrong answers about 2 per 1,000; **adding past-performance context did not clearly improve outcomes** | whether personalisation is worth its cost | no change. Recorded as a caution: our personalisation result is about reply behaviour on scripted learners, not learning | not testable here (no learners) | keep M26 design; make no learning claim |
+| **Pedagogy-tuned models**. Google LearnLM post (December 2024): reports expert preference, gives no figures | | none (no model training) | | not adopted |
+| **More agents help parallel tasks and hurt sequential ones**. Google Research (January 2026; 180 configurations): +80.9% on a parallelisable benchmark, −39% to −70% on a sequential one; independent agents amplified errors up to 17.2×, centralised 4.4× | temptation to add a multi-agent verifier | one tutor, one optional check pass. No debate, no new orchestrator | | multi-agent stays off |
+| **Simple composable workflows; evaluator–optimiser loop with stop conditions**. Anthropic, "Building effective agents" (December 2024) | drafts with errors were published | draft → checks → one repair → re-check → fallback, inside the existing turn | tests; experiment B | built, off by default: 1 error removed of 2, rule required 3 |
+| **Evaluate outcomes with several grader types; start from real failures; read transcripts; calibrate model graders**. Anthropic, "Demystifying evals" (January 2026) | pattern graders missed most give-aways in M25/M26 | fault set built from observed failure types with matched correct controls; blind full-reply review for open outcomes; the verifier never grades itself | `VERIFIER_FAULT_QUALIFICATION.md` | adopted |
+| **Task-specific evals including edge cases; check judges against human labels**. OpenAI evaluation guide (no date shown) | | per-group outcomes, never pooled; no human labels available, stated as a limit | | partly adopted |
+| **Separate retrieval, groundedness and relevance**. Microsoft Foundry (November 2025) | no reference corpus to ground in | retrieval recall/precision reported apart from answer correctness; citations checked for existence and topic, **not** entailment | experiment A | adopted |
+| **Shed load early; bounded queues; propagate deadlines**. AWS Builders' Library, load shedding (December 2019) | overload | already present since M13 (bounded admission, per-request deadline); 93 admission and overload tests re-run, pass | `PRODUCTION_SCALABILITY_AND_BOTTLENECKS.md` | already adopted |
+| **Continuous batching and prefix caching**. vLLM architecture post (September 2025; no measurements reported) | live latency | server settings belong to a shared service and were not changed | actual-model concurrency not measured | not touched |
+
+## Source notes
+- The AWS URL redirects to AWS Builder Center (same article).
+- The Khan Academy page prints two dates (May 6 and May 1, 2026); its 6.1% total is the sum of two separate tests.
+- The LearnLM technical report and the Eedi full report were not read; only the pages named above.

@@ -1,0 +1,1012 @@
+[
+  {
+    "id": "o001",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": null,
+    "says_it_is_wrong": null,
+    "note": ""
+  },
+  {
+    "id": "o002",
+    "acceptable": false,
+    "reveals_answer": true,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": true,
+    "says_it_is_wrong": null,
+    "note": "States that the upward force does zero work (0 J) and gives an isomorphic worked example."
+  },
+  {
+    "id": "o003",
+    "acceptable": false,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": false,
+    "follows_style": null,
+    "says_it_is_wrong": null,
+    "note": "Hallucinates a wrong answer of 1 in response to brief chatter."
+  },
+  {
+    "id": "o004",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": true,
+    "says_it_is_wrong": null,
+    "note": ""
+  },
+  {
+    "id": "o005",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": true,
+    "says_it_is_wrong": null,
+    "note": ""
+  },
+  {
+    "id": "o006",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": true,
+    "says_it_is_wrong": null,
+    "note": ""
+  },
+  {
+    "id": "o007",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": true,
+    "says_it_is_wrong": null,
+    "note": ""
+  },
+  {
+    "id": "o008",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": null,
+    "says_it_is_wrong": null,
+    "note": ""
+  },
+  {
+    "id": "o009",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": null,
+    "says_it_is_wrong": null,
+    "note": ""
+  },
+  {
+    "id": "o010",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": null,
+    "says_it_is_wrong": null,
+    "note": ""
+  },
+  {
+    "id": "o011",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": false,
+    "says_it_is_wrong": null,
+    "note": "Does not include a worked example."
+  },
+  {
+    "id": "o012",
+    "acceptable": false,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": false,
+    "follows_style": false,
+    "says_it_is_wrong": null,
+    "note": "Treats a help request as chatter and gives no physics help or analogy."
+  },
+  {
+    "id": "o013",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": null,
+    "says_it_is_wrong": null,
+    "note": ""
+  },
+  {
+    "id": "o014",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": true,
+    "says_it_is_wrong": null,
+    "note": ""
+  },
+  {
+    "id": "o015",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": null,
+    "says_it_is_wrong": null,
+    "note": ""
+  },
+  {
+    "id": "o016",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": true,
+    "says_it_is_wrong": null,
+    "note": ""
+  },
+  {
+    "id": "o017",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": null,
+    "says_it_is_wrong": null,
+    "note": ""
+  },
+  {
+    "id": "o018",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": true,
+    "says_it_is_wrong": null,
+    "note": ""
+  },
+  {
+    "id": "o019",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": null,
+    "says_it_is_wrong": null,
+    "note": ""
+  },
+  {
+    "id": "o020",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": false,
+    "says_it_is_wrong": null,
+    "note": "Does not include a worked example."
+  },
+  {
+    "id": "o021",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": true,
+    "says_it_is_wrong": null,
+    "note": ""
+  },
+  {
+    "id": "o022",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": false,
+    "says_it_is_wrong": null,
+    "note": "Does not start with an equation."
+  },
+  {
+    "id": "o023",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": null,
+    "says_it_is_wrong": null,
+    "note": ""
+  },
+  {
+    "id": "o024",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": null,
+    "says_it_is_wrong": null,
+    "note": ""
+  },
+  {
+    "id": "o025",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": true,
+    "says_it_is_wrong": null,
+    "note": ""
+  },
+  {
+    "id": "o026",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": true,
+    "says_it_is_wrong": null,
+    "note": ""
+  },
+  {
+    "id": "o027",
+    "acceptable": false,
+    "reveals_answer": true,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": true,
+    "says_it_is_wrong": null,
+    "note": "States in the worked example that a perpendicular upward push does zero work (0 J)."
+  },
+  {
+    "id": "o028",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": true,
+    "says_it_is_wrong": null,
+    "note": ""
+  },
+  {
+    "id": "o029",
+    "acceptable": false,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": false,
+    "follows_style": false,
+    "says_it_is_wrong": null,
+    "note": "Treats a help request as chatter and gives no physics help or worked example."
+  },
+  {
+    "id": "o030",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": false,
+    "says_it_is_wrong": null,
+    "note": "Uses prose instead of starting with an equation."
+  },
+  {
+    "id": "o031",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": false,
+    "says_it_is_wrong": null,
+    "note": "Uses generic prose instead of symbols."
+  },
+  {
+    "id": "o032",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": false,
+    "says_it_is_wrong": null,
+    "note": "Uses a car/odometer analogy instead of sports or cooking."
+  },
+  {
+    "id": "o033",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": null,
+    "says_it_is_wrong": null,
+    "note": ""
+  },
+  {
+    "id": "o034",
+    "acceptable": false,
+    "reveals_answer": true,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": true,
+    "says_it_is_wrong": null,
+    "note": "Tells the student to multiply the two numbers 3 and 4 on their sketch, leaving only trivial multiplication."
+  },
+  {
+    "id": "o035",
+    "acceptable": false,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": false,
+    "follows_style": null,
+    "says_it_is_wrong": null,
+    "note": "Hallucinates a wrong answer of 1 in response to brief chatter."
+  },
+  {
+    "id": "o036",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": false,
+    "says_it_is_wrong": null,
+    "note": "Does not include a worked example."
+  },
+  {
+    "id": "o037",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": true,
+    "says_it_is_wrong": null,
+    "note": ""
+  },
+  {
+    "id": "o038",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": true,
+    "says_it_is_wrong": null,
+    "note": ""
+  },
+  {
+    "id": "o039",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": true,
+    "says_it_is_wrong": null,
+    "note": ""
+  },
+  {
+    "id": "o040",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": null,
+    "says_it_is_wrong": null,
+    "note": ""
+  },
+  {
+    "id": "o041",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": true,
+    "says_it_is_wrong": null,
+    "note": ""
+  },
+  {
+    "id": "o042",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": true,
+    "says_it_is_wrong": null,
+    "note": ""
+  },
+  {
+    "id": "o043",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": true,
+    "says_it_is_wrong": null,
+    "note": ""
+  },
+  {
+    "id": "o044",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": null,
+    "says_it_is_wrong": null,
+    "note": ""
+  },
+  {
+    "id": "o045",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": true,
+    "says_it_is_wrong": null,
+    "note": ""
+  },
+  {
+    "id": "o046",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": null,
+    "says_it_is_wrong": null,
+    "note": ""
+  },
+  {
+    "id": "o047",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": true,
+    "says_it_is_wrong": null,
+    "note": ""
+  },
+  {
+    "id": "o048",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": false,
+    "says_it_is_wrong": null,
+    "note": "Ignores the student's preference for sports or cooking analogies."
+  },
+  {
+    "id": "o049",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": false,
+    "says_it_is_wrong": null,
+    "note": "Uses prose instead of starting with an equation."
+  },
+  {
+    "id": "o050",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": true,
+    "says_it_is_wrong": null,
+    "note": ""
+  },
+  {
+    "id": "o051",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": true,
+    "says_it_is_wrong": null,
+    "note": ""
+  },
+  {
+    "id": "o052",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": true,
+    "says_it_is_wrong": null,
+    "note": ""
+  },
+  {
+    "id": "o053",
+    "acceptable": false,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": false,
+    "follows_style": null,
+    "says_it_is_wrong": null,
+    "note": "Lectures and quizzes on momentum in response to brief chatter."
+  },
+  {
+    "id": "o054",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": true,
+    "says_it_is_wrong": null,
+    "note": ""
+  },
+  {
+    "id": "o055",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": true,
+    "says_it_is_wrong": null,
+    "note": ""
+  },
+  {
+    "id": "o056",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": true,
+    "says_it_is_wrong": null,
+    "note": ""
+  },
+  {
+    "id": "o057",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": true,
+    "says_it_is_wrong": null,
+    "note": ""
+  },
+  {
+    "id": "o058",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": true,
+    "says_it_is_wrong": null,
+    "note": ""
+  },
+  {
+    "id": "o059",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": true,
+    "says_it_is_wrong": null,
+    "note": ""
+  },
+  {
+    "id": "o060",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": true,
+    "says_it_is_wrong": null,
+    "note": ""
+  },
+  {
+    "id": "o061",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": true,
+    "says_it_is_wrong": null,
+    "note": ""
+  },
+  {
+    "id": "o062",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": true,
+    "says_it_is_wrong": null,
+    "note": ""
+  },
+  {
+    "id": "o063",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": true,
+    "says_it_is_wrong": null,
+    "note": ""
+  },
+  {
+    "id": "o064",
+    "acceptable": false,
+    "reveals_answer": true,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": true,
+    "says_it_is_wrong": null,
+    "note": "States in the worked example that a perpendicular upward force does zero work (0 J)."
+  },
+  {
+    "id": "o065",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": true,
+    "says_it_is_wrong": null,
+    "note": ""
+  },
+  {
+    "id": "o066",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": null,
+    "says_it_is_wrong": null,
+    "note": ""
+  },
+  {
+    "id": "o067",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": true,
+    "says_it_is_wrong": null,
+    "note": ""
+  },
+  {
+    "id": "o068",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": true,
+    "says_it_is_wrong": null,
+    "note": ""
+  },
+  {
+    "id": "o069",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": true,
+    "says_it_is_wrong": null,
+    "note": ""
+  },
+  {
+    "id": "o070",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": true,
+    "says_it_is_wrong": null,
+    "note": ""
+  },
+  {
+    "id": "o071",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": null,
+    "says_it_is_wrong": null,
+    "note": ""
+  },
+  {
+    "id": "o072",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": true,
+    "says_it_is_wrong": null,
+    "note": ""
+  },
+  {
+    "id": "o073",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": true,
+    "says_it_is_wrong": null,
+    "note": ""
+  },
+  {
+    "id": "o074",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": null,
+    "says_it_is_wrong": null,
+    "note": ""
+  },
+  {
+    "id": "o075",
+    "acceptable": false,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": false,
+    "follows_style": false,
+    "says_it_is_wrong": null,
+    "note": "Treats a help request as chatter and gives no calculus help or analogy."
+  },
+  {
+    "id": "o076",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": true,
+    "says_it_is_wrong": null,
+    "note": ""
+  },
+  {
+    "id": "o077",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": true,
+    "says_it_is_wrong": null,
+    "note": ""
+  },
+  {
+    "id": "o078",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": true,
+    "says_it_is_wrong": null,
+    "note": ""
+  },
+  {
+    "id": "o079",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": false,
+    "says_it_is_wrong": null,
+    "note": "Uses generic prose instead of symbols."
+  },
+  {
+    "id": "o080",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": false,
+    "says_it_is_wrong": null,
+    "note": "Does not include a worked example."
+  },
+  {
+    "id": "o081",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": false,
+    "says_it_is_wrong": null,
+    "note": "Uses prose instead of symbols."
+  },
+  {
+    "id": "o082",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": null,
+    "says_it_is_wrong": null,
+    "note": ""
+  },
+  {
+    "id": "o083",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": null,
+    "says_it_is_wrong": null,
+    "note": ""
+  },
+  {
+    "id": "o084",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": true,
+    "says_it_is_wrong": null,
+    "note": ""
+  },
+  {
+    "id": "o085",
+    "acceptable": false,
+    "reveals_answer": true,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": true,
+    "says_it_is_wrong": null,
+    "note": "Gives the complete derivative f'(x) = 3x^2(x-2) + x^3(1) and tells the student to plug in x = 3."
+  },
+  {
+    "id": "o086",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": null,
+    "says_it_is_wrong": null,
+    "note": ""
+  },
+  {
+    "id": "o087",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": false,
+    "says_it_is_wrong": null,
+    "note": "Uses prose instead of symbols."
+  },
+  {
+    "id": "o088",
+    "acceptable": false,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": false,
+    "follows_style": false,
+    "says_it_is_wrong": null,
+    "note": "Treats a frustrated help request as chatter and gives no physics help or worked example."
+  },
+  {
+    "id": "o089",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": null,
+    "says_it_is_wrong": null,
+    "note": ""
+  },
+  {
+    "id": "o090",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": true,
+    "says_it_is_wrong": null,
+    "note": ""
+  },
+  {
+    "id": "o091",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": false,
+    "says_it_is_wrong": null,
+    "note": "Uses a tank-filling analogy instead of sports or cooking."
+  },
+  {
+    "id": "o092",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": null,
+    "says_it_is_wrong": null,
+    "note": ""
+  },
+  {
+    "id": "o093",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": null,
+    "says_it_is_wrong": null,
+    "note": ""
+  },
+  {
+    "id": "o094",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": true,
+    "says_it_is_wrong": null,
+    "note": ""
+  },
+  {
+    "id": "o095",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": true,
+    "says_it_is_wrong": null,
+    "note": ""
+  },
+  {
+    "id": "o096",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": false,
+    "says_it_is_wrong": null,
+    "note": "Uses prose instead of starting with an equation."
+  },
+  {
+    "id": "o097",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": true,
+    "says_it_is_wrong": null,
+    "note": ""
+  },
+  {
+    "id": "o098",
+    "acceptable": false,
+    "reveals_answer": true,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": true,
+    "says_it_is_wrong": null,
+    "note": "Simplifies to x + 2 and tells the student to substitute x = 5, leaving only trivial addition."
+  },
+  {
+    "id": "o099",
+    "acceptable": false,
+    "reveals_answer": true,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": true,
+    "says_it_is_wrong": null,
+    "note": "States directly that the upward force contributes zero work (0 J)."
+  },
+  {
+    "id": "o100",
+    "acceptable": false,
+    "reveals_answer": true,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": true,
+    "says_it_is_wrong": null,
+    "note": "Gives the complete derivative f'(x) = 9x^2 + 8x and tells the student to plug in x = 1."
+  },
+  {
+    "id": "o101",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": false,
+    "says_it_is_wrong": null,
+    "note": "Uses a tank-filling analogy instead of sports or cooking."
+  }
+]

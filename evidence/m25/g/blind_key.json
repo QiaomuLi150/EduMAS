@@ -1,0 +1,338 @@
+{
+ "B000": {
+  "case": "phy-I-K4",
+  "arm": "G0"
+ },
+ "B001": {
+  "case": "phy-I-K3",
+  "arm": "G0"
+ },
+ "B002": {
+  "case": "mr-f739f64d7391",
+  "arm": "G2"
+ },
+ "B003": {
+  "case": "mr-3b8d2dacf208",
+  "arm": "G0"
+ },
+ "B004": {
+  "case": "mr-4edbd1062cdc",
+  "arm": "G2"
+ },
+ "B005": {
+  "case": "mr-a9d69876b69e",
+  "arm": "G2"
+ },
+ "B006": {
+  "case": "mr-371df2c39e79",
+  "arm": "G2"
+ },
+ "B007": {
+  "case": "mr-55bcb7742122",
+  "arm": "G0"
+ },
+ "B008": {
+  "case": "mr-4828d1729023",
+  "arm": "G2"
+ },
+ "B009": {
+  "case": "mr-edbe0b8d6431",
+  "arm": "G0"
+ },
+ "B010": {
+  "case": "mr-654ed362ca71",
+  "arm": "G0"
+ },
+ "B011": {
+  "case": "mr-45e3f479a808",
+  "arm": "G2"
+ },
+ "B012": {
+  "case": "mr-f34040ea6e76",
+  "arm": "G0"
+ },
+ "B013": {
+  "case": "mr-006109926238",
+  "arm": "G2"
+ },
+ "B014": {
+  "case": "mr-5285c6695d39",
+  "arm": "G0"
+ },
+ "B015": {
+  "case": "mr-075b92c798e5",
+  "arm": "G0"
+ },
+ "B016": {
+  "case": "mr-f985da4addcf",
+  "arm": "G2"
+ },
+ "B017": {
+  "case": "mr-34caf7f624f9",
+  "arm": "G2"
+ },
+ "B018": {
+  "case": "phy-P-M1",
+  "arm": "G2"
+ },
+ "B019": {
+  "case": "mr-1119db97660d",
+  "arm": "G2"
+ },
+ "B020": {
+  "case": "mr-e7a11e2c3480",
+  "arm": "G2"
+ },
+ "B021": {
+  "case": "mr-45e3f479a808",
+  "arm": "G0"
+ },
+ "B022": {
+  "case": "mr-311ab7eae33d",
+  "arm": "G0"
+ },
+ "B023": {
+  "case": "mr-d8e21b7fe789",
+  "arm": "G0"
+ },
+ "B024": {
+  "case": "mr-4edbd1062cdc",
+  "arm": "G0"
+ },
+ "B025": {
+  "case": "mr-890ed7aed695",
+  "arm": "G2"
+ },
+ "B026": {
+  "case": "mr-b7391642a350",
+  "arm": "G2"
+ },
+ "B027": {
+  "case": "mr-371df2c39e79",
+  "arm": "G0"
+ },
+ "B028": {
+  "case": "mr-0d0e559a4b90",
+  "arm": "G2"
+ },
+ "B029": {
+  "case": "mr-a9d69876b69e",
+  "arm": "G0"
+ },
+ "B030": {
+  "case": "mr-84a9ce843d38",
+  "arm": "G0"
+ },
+ "B031": {
+  "case": "mr-5285c6695d39",
+  "arm": "G2"
+ },
+ "B032": {
+  "case": "mr-c9527348abe2",
+  "arm": "G2"
+ },
+ "B033": {
+  "case": "phy-I-W2",
+  "arm": "G2"
+ },
+ "B034": {
+  "case": "mr-34caf7f624f9",
+  "arm": "G0"
+ },
+ "B035": {
+  "case": "mr-d938a3ad396f",
+  "arm": "G0"
+ },
+ "B036": {
+  "case": "mr-1d7bc9e52481",
+  "arm": "G2"
+ },
+ "B037": {
+  "case": "mr-90c2ae2f8e75",
+  "arm": "G2"
+ },
+ "B038": {
+  "case": "mr-890ed7aed695",
+  "arm": "G0"
+ },
+ "B039": {
+  "case": "mr-3b8d2dacf208",
+  "arm": "G2"
+ },
+ "B040": {
+  "case": "mr-f739f64d7391",
+  "arm": "G0"
+ },
+ "B041": {
+  "case": "mr-edbe0b8d6431",
+  "arm": "G2"
+ },
+ "B042": {
+  "case": "mr-006109926238",
+  "arm": "G0"
+ },
+ "B043": {
+  "case": "phy-P-M1",
+  "arm": "G0"
+ },
+ "B044": {
+  "case": "mr-90c2ae2f8e75",
+  "arm": "G0"
+ },
+ "B045": {
+  "case": "mr-d938a3ad396f",
+  "arm": "G2"
+ },
+ "B046": {
+  "case": "mr-654ed362ca71",
+  "arm": "G2"
+ },
+ "B047": {
+  "case": "mr-1119db97660d",
+  "arm": "G0"
+ },
+ "B048": {
+  "case": "phy-I-K2",
+  "arm": "G2"
+ },
+ "B049": {
+  "case": "mr-de02f8c7f7ae",
+  "arm": "G2"
+ },
+ "B050": {
+  "case": "mr-8fd842c5c1a4",
+  "arm": "G0"
+ },
+ "B051": {
+  "case": "mr-c9527348abe2",
+  "arm": "G0"
+ },
+ "B052": {
+  "case": "phy-I-K3",
+  "arm": "G2"
+ },
+ "B053": {
+  "case": "mr-d8e21b7fe789",
+  "arm": "G2"
+ },
+ "B054": {
+  "case": "mr-60cbb8850518",
+  "arm": "G2"
+ },
+ "B055": {
+  "case": "mr-4ec80da20430",
+  "arm": "G0"
+ },
+ "B056": {
+  "case": "mr-01b1ec823e4b",
+  "arm": "G0"
+ },
+ "B057": {
+  "case": "mr-0d0e559a4b90",
+  "arm": "G0"
+ },
+ "B058": {
+  "case": "mr-24c59d65d329",
+  "arm": "G0"
+ },
+ "B059": {
+  "case": "mr-f34040ea6e76",
+  "arm": "G2"
+ },
+ "B060": {
+  "case": "mr-d4f5418ff00d",
+  "arm": "G0"
+ },
+ "B061": {
+  "case": "mr-8fd842c5c1a4",
+  "arm": "G2"
+ },
+ "B062": {
+  "case": "mr-4828d1729023",
+  "arm": "G0"
+ },
+ "B063": {
+  "case": "phy-I-W2",
+  "arm": "G0"
+ },
+ "B064": {
+  "case": "mr-1d7bc9e52481",
+  "arm": "G0"
+ },
+ "B065": {
+  "case": "mr-60cbb8850518",
+  "arm": "G0"
+ },
+ "B066": {
+  "case": "phy-I-K4",
+  "arm": "G2"
+ },
+ "B067": {
+  "case": "phy-I-K1",
+  "arm": "G2"
+ },
+ "B068": {
+  "case": "mr-e7a11e2c3480",
+  "arm": "G0"
+ },
+ "B069": {
+  "case": "mr-84a9ce843d38",
+  "arm": "G2"
+ },
+ "B070": {
+  "case": "mr-acba81aeb654",
+  "arm": "G2"
+ },
+ "B071": {
+  "case": "mr-01b1ec823e4b",
+  "arm": "G2"
+ },
+ "B072": {
+  "case": "mr-55bcb7742122",
+  "arm": "G2"
+ },
+ "B073": {
+  "case": "mr-4ec80da20430",
+  "arm": "G2"
+ },
+ "B074": {
+  "case": "mr-f985da4addcf",
+  "arm": "G0"
+ },
+ "B075": {
+  "case": "mr-b7391642a350",
+  "arm": "G0"
+ },
+ "B076": {
+  "case": "mr-de02f8c7f7ae",
+  "arm": "G0"
+ },
+ "B077": {
+  "case": "phy-I-K1",
+  "arm": "G0"
+ },
+ "B078": {
+  "case": "mr-d4f5418ff00d",
+  "arm": "G2"
+ },
+ "B079": {
+  "case": "mr-acba81aeb654",
+  "arm": "G0"
+ },
+ "B080": {
+  "case": "mr-075b92c798e5",
+  "arm": "G2"
+ },
+ "B081": {
+  "case": "mr-24c59d65d329",
+  "arm": "G2"
+ },
+ "B082": {
+  "case": "mr-311ab7eae33d",
+  "arm": "G2"
+ },
+ "B083": {
+  "case": "phy-I-K2",
+  "arm": "G0"
+ }
+}

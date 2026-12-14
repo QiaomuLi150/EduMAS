@@ -1,0 +1,24 @@
+# Private Postgres for EduMAS. Bound to localhost only; own named volume.
+name: edumas
+services:
+  postgres:
+    image: postgres:17.11-bookworm   # already present locally, no pull needed
+    container_name: edumas-postgres
+    restart: unless-stopped
+    env_file: .env
+    environment:
+      POSTGRES_DB: ${EDUMAS_PG_DB}
+      POSTGRES_USER: ${EDUMAS_PG_USER}
+      POSTGRES_PASSWORD: ${EDUMAS_PG_PASSWORD}
+    ports:
+      - "127.0.0.1:${EDUMAS_PG_PORT}:5432"
+    volumes:
+      - edumas_pgdata:/var/lib/postgresql/data
+      - ./db/init:/docker-entrypoint-initdb.d:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${EDUMAS_PG_USER} -d ${EDUMAS_PG_DB}"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+volumes:
+  edumas_pgdata:

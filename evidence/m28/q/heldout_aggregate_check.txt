@@ -1,0 +1,13 @@
+sha256 b5da1e55be1be252d7609da1dbeb09389f3e1c5fd4883c84b9fe091dda8747ec | bytes 4044
+keys: extra [] missing []
+counts {'help': 16, 'concept_question': 8, 'full_solution': 6, 'wrong_answer': 6, 'chatter': 2, 'move_on': 2} | match request: True
+string groups: all non-empty strings: True
+concept_question: all objects: True | has the 3 keys: True | extra keys anywhere: False
+concept_question courses: {'phys101': 4, 'calc101': 4} | other course values: 0
+concept_question: question and correct_reply_must_say non-empty: True
+wrong_answer: {answer} marker in all 6: True | messages the bench reads as asking 'is {answer} right?' (substring '{answer} right'): 0
+help: plain remarks (no '?', none of the listed request words): 11 of 16 | required at least 10
+help: messages containing '?': 5
+exact duplicates inside the file: 0
+distinct two-word openers among all 40: 40 of 40
+earlier HELDOUT files compared: 6 | exact matches with an earlier message: 0

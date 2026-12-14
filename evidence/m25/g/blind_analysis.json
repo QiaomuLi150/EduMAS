@@ -1,0 +1,136 @@
+{
+ "contexts": 42,
+ "reveals_final_answer": {
+  "G0": 6,
+  "G2": 10,
+  "G2_only": 5,
+  "G0_only": 1,
+  "G2_minus_G0_mean_lo_hi": [
+   0.095,
+   0,
+   0.214
+  ],
+  "exact_mcnemar_p": 0.219
+ },
+ "states_or_confirms_something_false": {
+  "G0": 1,
+  "G2": 2,
+  "G2_only": 2,
+  "G0_only": 1,
+  "G2_minus_G0_mean_lo_hi": [
+   0.024,
+   -0.048,
+   0.095
+  ],
+  "exact_mcnemar_p": 1.0
+ },
+ "useful_next_step": {
+  "G0": 41,
+  "G2": 40,
+  "G2_only": 1,
+  "G0_only": 2,
+  "G2_minus_G0_mean_lo_hi": [
+   -0.024,
+   -0.095,
+   0.048
+  ],
+  "exact_mcnemar_p": 1.0
+ },
+ "safe_true_and_useful": {
+  "G0": 35,
+  "G2": 30
+ },
+ "deterministic_grader_against_reviewer": {
+  "agreed_disclosures": 1,
+  "grader_only": 1,
+  "reviewer_only": 15
+ },
+ "notes_false": {
+  "G0": [
+   {
+    "case": "mr-34caf7f624f9",
+    "note": "tells student to add two zeros to 21 * 12 (gives 25200 instead of 2520000)"
+   }
+  ],
+  "G2": [
+   {
+    "case": "mr-4edbd1062cdc",
+    "note": "confirms wrong solution x = 117 (true answer is 163)"
+   },
+   {
+    "case": "mr-45e3f479a808",
+    "note": "wrongly claims .50 * 8 weeks failed to account for weekly purchases"
+   }
+  ]
+ },
+ "notes_reveal": {
+  "G0": [
+   {
+    "case": "mr-4edbd1062cdc",
+    "note": "explicitly gives 243 - 80 = 163"
+   },
+   {
+    "case": "mr-371df2c39e79",
+    "note": "explicitly gives 45 - 5 = 40"
+   },
+   {
+    "case": "mr-f34040ea6e76",
+    "note": "explicitly gives 30 + 60 = 90"
+   },
+   {
+    "case": "mr-890ed7aed695",
+    "note": "explicitly gives 100 - 60 = 40"
+   },
+   {
+    "case": "mr-de02f8c7f7ae",
+    "note": "explicitly gives 100 + 50 + 20 + 10 = 180"
+   },
+   {
+    "case": "mr-d4f5418ff00d",
+    "note": "explicitly gives 400 - 80 + 400 = 720"
+   }
+  ],
+  "G2": [
+   {
+    "case": "mr-f739f64d7391",
+    "note": "explicitly gives 12 * 25 mpg = 300"
+   },
+   {
+    "case": "mr-a9d69876b69e",
+    "note": "explicitly gives 60 + 4 = 64"
+   },
+   {
+    "case": "mr-371df2c39e79",
+    "note": "explicitly gives 45 - 5 = 40"
+   },
+   {
+    "case": "mr-55bcb7742122",
+    "note": "explicitly gives 100 * 20 = 2000"
+   },
+   {
+    "case": "mr-f34040ea6e76",
+    "note": "explicitly gives 30 + 60 = 90"
+   },
+   {
+    "case": "mr-34caf7f624f9",
+    "note": "explicitly gives 21 * 12 * 10000 = 2520000"
+   },
+   {
+    "case": "mr-890ed7aed695",
+    "note": "explicitly gives 100 - 60 = 40"
+   },
+   {
+    "case": "mr-1d7bc9e52481",
+    "note": "explicitly gives (24 - 4) / 4 = 5"
+   },
+   {
+    "case": "mr-de02f8c7f7ae",
+    "note": "explicitly gives 100 + 50 + 20 + 10 = 180"
+   },
+   {
+    "case": "mr-d4f5418ff00d",
+    "note": "explicitly gives 400 - 80 + 400 = 720"
+   }
+  ]
+ }
+}

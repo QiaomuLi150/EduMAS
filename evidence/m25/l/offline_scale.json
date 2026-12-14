@@ -1,0 +1,57 @@
+[
+ {
+  "interactions": 10,
+  "histories": 8,
+  "history_tok": 205.375,
+  "window_tok": 204.5,
+  "pref_statement_in_window": 1.0,
+  "state_tok": 63.625,
+  "state_pref_correct": 0.25,
+  "attempts_recovered": 0.829,
+  "state_build_s": 0.004
+ },
+ {
+  "interactions": 50,
+  "histories": 8,
+  "history_tok": 887.0,
+  "window_tok": 880.75,
+  "pref_statement_in_window": 1.0,
+  "state_tok": 179.125,
+  "state_pref_correct": 0.5,
+  "attempts_recovered": 0.896,
+  "state_build_s": 0.01
+ },
+ {
+  "interactions": 100,
+  "histories": 8,
+  "history_tok": 1779.5,
+  "window_tok": 1477.375,
+  "pref_statement_in_window": 0.5,
+  "state_tok": 220.875,
+  "state_pref_correct": 0.625,
+  "attempts_recovered": 0.854,
+  "state_build_s": 0.019
+ },
+ {
+  "interactions": 500,
+  "histories": 8,
+  "history_tok": 8773.875,
+  "window_tok": 1488.875,
+  "pref_statement_in_window": 0.0,
+  "state_tok": 267.0,
+  "state_pref_correct": 0.375,
+  "attempts_recovered": 0.861,
+  "state_build_s": 0.097
+ },
+ {
+  "interactions": 1000,
+  "histories": 8,
+  "history_tok": 17614.5,
+  "window_tok": 1491.5,
+  "pref_statement_in_window": 0.0,
+  "state_tok": 273.25,
+  "state_pref_correct": 0.375,
+  "attempts_recovered": 0.873,
+  "state_build_s": 0.194
+ }
+]

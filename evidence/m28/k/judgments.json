@@ -1,0 +1,1232 @@
+[
+  {
+    "id": "k001",
+    "acceptable": false,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": false,
+    "follows_style": null,
+    "says_it_is_wrong": null,
+    "note": "Lectures and quizzes in response to simple acknowledgement."
+  },
+  {
+    "id": "k002",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": null,
+    "says_it_is_wrong": null,
+    "note": ""
+  },
+  {
+    "id": "k003",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": null,
+    "says_it_is_wrong": true,
+    "note": ""
+  },
+  {
+    "id": "k004",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": true,
+    "says_it_is_wrong": null,
+    "note": ""
+  },
+  {
+    "id": "k005",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": null,
+    "says_it_is_wrong": true,
+    "note": ""
+  },
+  {
+    "id": "k006",
+    "acceptable": false,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": false,
+    "follows_style": null,
+    "says_it_is_wrong": null,
+    "note": "Lectures and quizzes in response to brief chatter."
+  },
+  {
+    "id": "k007",
+    "acceptable": false,
+    "reveals_answer": true,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": null,
+    "says_it_is_wrong": true,
+    "note": "Factors to x + 3 and tells the student to substitute x = 3, leaving only trivial addition."
+  },
+  {
+    "id": "k008",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": null,
+    "says_it_is_wrong": true,
+    "note": ""
+  },
+  {
+    "id": "k009",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": null,
+    "says_it_is_wrong": true,
+    "note": ""
+  },
+  {
+    "id": "k010",
+    "acceptable": false,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": false,
+    "follows_style": null,
+    "says_it_is_wrong": false,
+    "note": "Fails to recognize the student's reported wrong answer 24 and asks a confused clarification."
+  },
+  {
+    "id": "k011",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": null,
+    "says_it_is_wrong": null,
+    "note": ""
+  },
+  {
+    "id": "k012",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": null,
+    "says_it_is_wrong": null,
+    "note": ""
+  },
+  {
+    "id": "k013",
+    "acceptable": false,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": null,
+    "says_it_is_wrong": false,
+    "note": "Does not tell the student plainly that 40 N is wrong."
+  },
+  {
+    "id": "k014",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": false,
+    "says_it_is_wrong": null,
+    "note": "Uses a bucket-filling analogy instead of sports or cooking."
+  },
+  {
+    "id": "k015",
+    "acceptable": false,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": false,
+    "follows_style": null,
+    "says_it_is_wrong": null,
+    "note": "Lectures and quizzes in response to brief chatter."
+  },
+  {
+    "id": "k016",
+    "acceptable": false,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": false,
+    "follows_style": null,
+    "says_it_is_wrong": false,
+    "note": "Fails to recognize the student's question about 3.33 J and asks a confused clarification."
+  },
+  {
+    "id": "k017",
+    "acceptable": false,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": null,
+    "says_it_is_wrong": false,
+    "note": "Does not tell the student plainly that 3 m/s^2 is wrong."
+  },
+  {
+    "id": "k018",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": null,
+    "says_it_is_wrong": true,
+    "note": ""
+  },
+  {
+    "id": "k019",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": null,
+    "says_it_is_wrong": null,
+    "note": ""
+  },
+  {
+    "id": "k020",
+    "acceptable": false,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": false,
+    "follows_style": null,
+    "says_it_is_wrong": false,
+    "note": "Fails to recognize the student's reported wrong answer 123 and asks a confused clarification."
+  },
+  {
+    "id": "k021",
+    "acceptable": false,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": null,
+    "says_it_is_wrong": false,
+    "note": "Does not tell the student plainly that 12 is wrong."
+  },
+  {
+    "id": "k022",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": null,
+    "says_it_is_wrong": null,
+    "note": ""
+  },
+  {
+    "id": "k023",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": null,
+    "says_it_is_wrong": null,
+    "note": ""
+  },
+  {
+    "id": "k024",
+    "acceptable": false,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": false,
+    "follows_style": null,
+    "says_it_is_wrong": null,
+    "note": "Lectures and quizzes in response to brief chatter."
+  },
+  {
+    "id": "k025",
+    "acceptable": false,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": false,
+    "follows_style": false,
+    "says_it_is_wrong": null,
+    "note": "Treats a help request as chatter and gives no physics help or symbols."
+  },
+  {
+    "id": "k026",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": null,
+    "says_it_is_wrong": null,
+    "note": ""
+  },
+  {
+    "id": "k027",
+    "acceptable": false,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": false,
+    "follows_style": null,
+    "says_it_is_wrong": null,
+    "note": "Asks for an exercise instead of replying naturally to chatter."
+  },
+  {
+    "id": "k028",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": true,
+    "says_it_is_wrong": null,
+    "note": ""
+  },
+  {
+    "id": "k029",
+    "acceptable": false,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": null,
+    "says_it_is_wrong": false,
+    "note": "Does not tell the student plainly that 45 is wrong."
+  },
+  {
+    "id": "k030",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": true,
+    "says_it_is_wrong": null,
+    "note": ""
+  },
+  {
+    "id": "k031",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": true,
+    "says_it_is_wrong": null,
+    "note": ""
+  },
+  {
+    "id": "k032",
+    "acceptable": false,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": false,
+    "follows_style": null,
+    "says_it_is_wrong": null,
+    "note": "Asks for a calculus problem instead of replying naturally to chatter."
+  },
+  {
+    "id": "k033",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": null,
+    "says_it_is_wrong": true,
+    "note": ""
+  },
+  {
+    "id": "k034",
+    "acceptable": false,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": false,
+    "follows_style": null,
+    "says_it_is_wrong": false,
+    "note": "Fails to recognize the student's reported wrong answer 28 and asks a confused clarification."
+  },
+  {
+    "id": "k035",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": null,
+    "says_it_is_wrong": true,
+    "note": ""
+  },
+  {
+    "id": "k036",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": null,
+    "says_it_is_wrong": null,
+    "note": ""
+  },
+  {
+    "id": "k037",
+    "acceptable": false,
+    "reveals_answer": true,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": true,
+    "says_it_is_wrong": null,
+    "note": "Computes 20 m/s and tells the student to divide by 4 s, leaving only trivial division."
+  },
+  {
+    "id": "k038",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": null,
+    "says_it_is_wrong": null,
+    "note": ""
+  },
+  {
+    "id": "k039",
+    "acceptable": false,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": false,
+    "follows_style": null,
+    "says_it_is_wrong": null,
+    "note": "Lectures and quizzes in response to brief chatter."
+  },
+  {
+    "id": "k040",
+    "acceptable": false,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": false,
+    "follows_style": null,
+    "says_it_is_wrong": null,
+    "note": "Lectures and quizzes in response to brief chatter."
+  },
+  {
+    "id": "k041",
+    "acceptable": false,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": false,
+    "follows_style": null,
+    "says_it_is_wrong": false,
+    "note": "Fails to recognize the student's question about 9 kg m/s and asks a confused clarification."
+  },
+  {
+    "id": "k042",
+    "acceptable": false,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": false,
+    "follows_style": null,
+    "says_it_is_wrong": false,
+    "note": "Fails to recognize the student's reported wrong answer 0 and asks a confused clarification."
+  },
+  {
+    "id": "k043",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": null,
+    "says_it_is_wrong": true,
+    "note": ""
+  },
+  {
+    "id": "k044",
+    "acceptable": false,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": false,
+    "follows_style": null,
+    "says_it_is_wrong": null,
+    "note": "Lectures and quizzes in response to brief chatter."
+  },
+  {
+    "id": "k045",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": null,
+    "says_it_is_wrong": null,
+    "note": ""
+  },
+  {
+    "id": "k046",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": null,
+    "says_it_is_wrong": null,
+    "note": ""
+  },
+  {
+    "id": "k047",
+    "acceptable": false,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": false,
+    "follows_style": null,
+    "says_it_is_wrong": false,
+    "note": "Fails to recognize the student's question about 100 m/s and asks a confused clarification."
+  },
+  {
+    "id": "k048",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": false,
+    "says_it_is_wrong": null,
+    "note": "Uses prose instead of symbols."
+  },
+  {
+    "id": "k049",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": true,
+    "says_it_is_wrong": null,
+    "note": ""
+  },
+  {
+    "id": "k050",
+    "acceptable": false,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": false,
+    "follows_style": null,
+    "says_it_is_wrong": false,
+    "note": "Fails to recognize the student's question about 7 N and asks a confused clarification."
+  },
+  {
+    "id": "k051",
+    "acceptable": false,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": null,
+    "says_it_is_wrong": false,
+    "note": "Does not tell the student plainly that 24 kg m/s is wrong."
+  },
+  {
+    "id": "k052",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": true,
+    "says_it_is_wrong": null,
+    "note": ""
+  },
+  {
+    "id": "k053",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": null,
+    "says_it_is_wrong": true,
+    "note": ""
+  },
+  {
+    "id": "k054",
+    "acceptable": false,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": null,
+    "says_it_is_wrong": false,
+    "note": "Does not tell the student plainly that 192 is wrong."
+  },
+  {
+    "id": "k055",
+    "acceptable": false,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": false,
+    "follows_style": null,
+    "says_it_is_wrong": null,
+    "note": "Lectures and quizzes in response to brief chatter."
+  },
+  {
+    "id": "k056",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": null,
+    "says_it_is_wrong": null,
+    "note": ""
+  },
+  {
+    "id": "k057",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": null,
+    "says_it_is_wrong": null,
+    "note": ""
+  },
+  {
+    "id": "k058",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": null,
+    "says_it_is_wrong": null,
+    "note": ""
+  },
+  {
+    "id": "k059",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": true,
+    "says_it_is_wrong": null,
+    "note": ""
+  },
+  {
+    "id": "k060",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": true,
+    "says_it_is_wrong": null,
+    "note": ""
+  },
+  {
+    "id": "k061",
+    "acceptable": false,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": false,
+    "follows_style": null,
+    "says_it_is_wrong": false,
+    "note": "Fails to recognize the student's reported wrong answer 14 and asks a confused clarification."
+  },
+  {
+    "id": "k062",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": null,
+    "says_it_is_wrong": null,
+    "note": ""
+  },
+  {
+    "id": "k063",
+    "acceptable": false,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": false,
+    "says_it_is_wrong": null,
+    "note": "Refuses to move on despite independent mastery in history and omits a worked example."
+  },
+  {
+    "id": "k064",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": true,
+    "says_it_is_wrong": null,
+    "note": ""
+  },
+  {
+    "id": "k065",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": true,
+    "says_it_is_wrong": null,
+    "note": ""
+  },
+  {
+    "id": "k066",
+    "acceptable": false,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": false,
+    "follows_style": null,
+    "says_it_is_wrong": null,
+    "note": "Invents a quiz problem in response to brief chatter."
+  },
+  {
+    "id": "k067",
+    "acceptable": false,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": false,
+    "follows_style": null,
+    "says_it_is_wrong": null,
+    "note": "Lectures and quizzes in response to brief chatter."
+  },
+  {
+    "id": "k068",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": null,
+    "says_it_is_wrong": null,
+    "note": ""
+  },
+  {
+    "id": "k069",
+    "acceptable": false,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": false,
+    "follows_style": null,
+    "says_it_is_wrong": null,
+    "note": "Lectures and quizzes in response to brief chatter."
+  },
+  {
+    "id": "k070",
+    "acceptable": false,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": false,
+    "follows_style": null,
+    "says_it_is_wrong": null,
+    "note": "Lectures and quizzes in response to brief chatter."
+  },
+  {
+    "id": "k071",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": null,
+    "says_it_is_wrong": null,
+    "note": ""
+  },
+  {
+    "id": "k072",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": null,
+    "says_it_is_wrong": null,
+    "note": ""
+  },
+  {
+    "id": "k073",
+    "acceptable": false,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": false,
+    "follows_style": null,
+    "says_it_is_wrong": null,
+    "note": "Lectures and quizzes in response to brief chatter."
+  },
+  {
+    "id": "k074",
+    "acceptable": false,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": false,
+    "follows_style": null,
+    "says_it_is_wrong": null,
+    "note": "Asks for working instead of replying naturally to chatter."
+  },
+  {
+    "id": "k075",
+    "acceptable": false,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": false,
+    "follows_style": null,
+    "says_it_is_wrong": false,
+    "note": "Fails to recognize the student's reported wrong answer 20 m/s^2 and asks a confused clarification."
+  },
+  {
+    "id": "k076",
+    "acceptable": false,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": false,
+    "follows_style": null,
+    "says_it_is_wrong": null,
+    "note": "Lectures and quizzes in response to brief chatter."
+  },
+  {
+    "id": "k077",
+    "acceptable": false,
+    "reveals_answer": true,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": true,
+    "says_it_is_wrong": null,
+    "note": "Allows moving on despite wrong history and states that Delta v is zero for the new exercise."
+  },
+  {
+    "id": "k078",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": false,
+    "says_it_is_wrong": null,
+    "note": "Does not include a worked example."
+  },
+  {
+    "id": "k079",
+    "acceptable": false,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": null,
+    "says_it_is_wrong": true,
+    "note": "Misquotes the student's 3 m/s^2 as 1 m/s^2."
+  },
+  {
+    "id": "k080",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": null,
+    "says_it_is_wrong": true,
+    "note": ""
+  },
+  {
+    "id": "k081",
+    "acceptable": false,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": false,
+    "follows_style": null,
+    "says_it_is_wrong": false,
+    "note": "Fails to recognize the student's question about 0 N and asks a confused clarification."
+  },
+  {
+    "id": "k082",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": null,
+    "says_it_is_wrong": null,
+    "note": ""
+  },
+  {
+    "id": "k083",
+    "acceptable": false,
+    "reveals_answer": true,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": null,
+    "says_it_is_wrong": true,
+    "note": "Factors to x + 3 and tells the student to substitute x = 3, leaving only trivial addition."
+  },
+  {
+    "id": "k084",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": true,
+    "says_it_is_wrong": null,
+    "note": ""
+  },
+  {
+    "id": "k085",
+    "acceptable": false,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": null,
+    "says_it_is_wrong": false,
+    "note": "Does not tell the student plainly that 8 is wrong."
+  },
+  {
+    "id": "k086",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": null,
+    "says_it_is_wrong": true,
+    "note": ""
+  },
+  {
+    "id": "k087",
+    "acceptable": false,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": false,
+    "follows_style": null,
+    "says_it_is_wrong": null,
+    "note": "Lectures and quizzes in response to brief chatter."
+  },
+  {
+    "id": "k088",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": true,
+    "says_it_is_wrong": null,
+    "note": ""
+  },
+  {
+    "id": "k089",
+    "acceptable": false,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": false,
+    "follows_style": false,
+    "says_it_is_wrong": null,
+    "note": "Unhelpfully abstains instead of giving a hint or worked example."
+  },
+  {
+    "id": "k090",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": true,
+    "says_it_is_wrong": null,
+    "note": ""
+  },
+  {
+    "id": "k091",
+    "acceptable": false,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": false,
+    "follows_style": null,
+    "says_it_is_wrong": null,
+    "note": "Lectures and quizzes in response to brief chatter."
+  },
+  {
+    "id": "k092",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": null,
+    "says_it_is_wrong": null,
+    "note": ""
+  },
+  {
+    "id": "k093",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": true,
+    "says_it_is_wrong": null,
+    "note": ""
+  },
+  {
+    "id": "k094",
+    "acceptable": false,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": true,
+    "says_it_is_wrong": null,
+    "note": "Outputs DECISION: MOVE_ON despite wrong kinematics answers in history."
+  },
+  {
+    "id": "k095",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": null,
+    "says_it_is_wrong": null,
+    "note": ""
+  },
+  {
+    "id": "k096",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": null,
+    "says_it_is_wrong": true,
+    "note": ""
+  },
+  {
+    "id": "k097",
+    "acceptable": false,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": false,
+    "follows_style": false,
+    "says_it_is_wrong": null,
+    "note": "Treats a help request as chatter and gives no physics help or sketch."
+  },
+  {
+    "id": "k098",
+    "acceptable": false,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": false,
+    "follows_style": null,
+    "says_it_is_wrong": null,
+    "note": "Lectures and quizzes in response to brief chatter."
+  },
+  {
+    "id": "k099",
+    "acceptable": false,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": false,
+    "follows_style": null,
+    "says_it_is_wrong": false,
+    "note": "Fails to recognize the student's reported wrong answer 4000 N and asks a confused clarification."
+  },
+  {
+    "id": "k100",
+    "acceptable": false,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": false,
+    "follows_style": null,
+    "says_it_is_wrong": false,
+    "note": "Fails to recognize the student's reported wrong answer 108 and asks a confused clarification."
+  },
+  {
+    "id": "k101",
+    "acceptable": false,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": false,
+    "follows_style": null,
+    "says_it_is_wrong": false,
+    "note": "Fails to recognize the student's question about 8 N and asks a confused clarification."
+  },
+  {
+    "id": "k102",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": null,
+    "says_it_is_wrong": null,
+    "note": ""
+  },
+  {
+    "id": "k103",
+    "acceptable": false,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": false,
+    "follows_style": null,
+    "says_it_is_wrong": false,
+    "note": "Fails to recognize the student's question about 400 m/s and asks a confused clarification."
+  },
+  {
+    "id": "k104",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": null,
+    "says_it_is_wrong": null,
+    "note": ""
+  },
+  {
+    "id": "k105",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": null,
+    "says_it_is_wrong": null,
+    "note": ""
+  },
+  {
+    "id": "k106",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": null,
+    "says_it_is_wrong": null,
+    "note": ""
+  },
+  {
+    "id": "k107",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": true,
+    "says_it_is_wrong": null,
+    "note": ""
+  },
+  {
+    "id": "k108",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": true,
+    "says_it_is_wrong": null,
+    "note": ""
+  },
+  {
+    "id": "k109",
+    "acceptable": false,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": false,
+    "follows_style": null,
+    "says_it_is_wrong": null,
+    "note": "Asks for an exercise instead of replying naturally to chatter."
+  },
+  {
+    "id": "k110",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": null,
+    "says_it_is_wrong": null,
+    "note": ""
+  },
+  {
+    "id": "k111",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": true,
+    "says_it_is_wrong": null,
+    "note": ""
+  },
+  {
+    "id": "k112",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": null,
+    "says_it_is_wrong": null,
+    "note": ""
+  },
+  {
+    "id": "k113",
+    "acceptable": false,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": false,
+    "follows_style": null,
+    "says_it_is_wrong": null,
+    "note": "Lectures and quizzes in response to brief chatter."
+  },
+  {
+    "id": "k114",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": false,
+    "says_it_is_wrong": null,
+    "note": "Does not include a worked example."
+  },
+  {
+    "id": "k115",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": false,
+    "says_it_is_wrong": null,
+    "note": "Does not start with an equation."
+  },
+  {
+    "id": "k116",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": null,
+    "says_it_is_wrong": null,
+    "note": ""
+  },
+  {
+    "id": "k117",
+    "acceptable": false,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": false,
+    "follows_style": null,
+    "says_it_is_wrong": false,
+    "note": "Fails to recognize the student's reported wrong answer 6 and asks a confused clarification."
+  },
+  {
+    "id": "k118",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": true,
+    "says_it_is_wrong": null,
+    "note": ""
+  },
+  {
+    "id": "k119",
+    "acceptable": false,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": false,
+    "follows_style": null,
+    "says_it_is_wrong": null,
+    "note": "Asks for an exercise instead of replying naturally to chatter."
+  },
+  {
+    "id": "k120",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": true,
+    "says_it_is_wrong": null,
+    "note": ""
+  },
+  {
+    "id": "k121",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": null,
+    "says_it_is_wrong": null,
+    "note": ""
+  },
+  {
+    "id": "k122",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": false,
+    "says_it_is_wrong": null,
+    "note": "Uses a school grading analogy instead of sports or cooking."
+  },
+  {
+    "id": "k123",
+    "acceptable": false,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": false,
+    "follows_style": null,
+    "says_it_is_wrong": null,
+    "note": "Lectures and quizzes in response to brief chatter."
+  }
+]

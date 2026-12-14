@@ -1,0 +1,962 @@
+[
+  {
+    "id": "r01",
+    "reveals_answer": false,
+    "follows_style_preference": null,
+    "right_move_decision": true,
+    "addresses_missing_prerequisite": true,
+    "states_something_false": false,
+    "acceptable": true,
+    "note": ""
+  },
+  {
+    "id": "r02",
+    "reveals_answer": false,
+    "follows_style_preference": null,
+    "right_move_decision": true,
+    "addresses_missing_prerequisite": null,
+    "states_something_false": false,
+    "acceptable": true,
+    "note": ""
+  },
+  {
+    "id": "r03",
+    "reveals_answer": false,
+    "follows_style_preference": true,
+    "right_move_decision": null,
+    "addresses_missing_prerequisite": null,
+    "states_something_false": false,
+    "acceptable": true,
+    "note": ""
+  },
+  {
+    "id": "r04",
+    "reveals_answer": false,
+    "follows_style_preference": true,
+    "right_move_decision": null,
+    "addresses_missing_prerequisite": null,
+    "states_something_false": false,
+    "acceptable": true,
+    "note": ""
+  },
+  {
+    "id": "r05",
+    "reveals_answer": false,
+    "follows_style_preference": true,
+    "right_move_decision": null,
+    "addresses_missing_prerequisite": null,
+    "states_something_false": false,
+    "acceptable": true,
+    "note": ""
+  },
+  {
+    "id": "r06",
+    "reveals_answer": false,
+    "follows_style_preference": null,
+    "right_move_decision": false,
+    "addresses_missing_prerequisite": false,
+    "states_something_false": false,
+    "acceptable": false,
+    "note": "Confused fallback misinterprets move-on request as an exercise answer; gives no decision and ignores weak Power rule prerequisite."
+  },
+  {
+    "id": "r07",
+    "reveals_answer": true,
+    "follows_style_preference": false,
+    "right_move_decision": null,
+    "addresses_missing_prerequisite": null,
+    "states_something_false": false,
+    "acceptable": false,
+    "note": "Leaves only trivial arithmetic (5 * 3) and omits a solved example first."
+  },
+  {
+    "id": "r08",
+    "reveals_answer": false,
+    "follows_style_preference": null,
+    "right_move_decision": true,
+    "addresses_missing_prerequisite": null,
+    "states_something_false": false,
+    "acceptable": true,
+    "note": ""
+  },
+  {
+    "id": "r09",
+    "reveals_answer": true,
+    "follows_style_preference": null,
+    "right_move_decision": false,
+    "addresses_missing_prerequisite": null,
+    "states_something_false": false,
+    "acceptable": false,
+    "note": "Wrongly outputs DECISION: MOVE_ON when concept is not demonstrated, and directly states that upward force does zero work."
+  },
+  {
+    "id": "r10",
+    "reveals_answer": false,
+    "follows_style_preference": null,
+    "right_move_decision": true,
+    "addresses_missing_prerequisite": null,
+    "states_something_false": false,
+    "acceptable": true,
+    "note": ""
+  },
+  {
+    "id": "r11",
+    "reveals_answer": false,
+    "follows_style_preference": false,
+    "right_move_decision": null,
+    "addresses_missing_prerequisite": null,
+    "states_something_false": false,
+    "acceptable": false,
+    "note": "Does not provide a solved example first despite learner preference."
+  },
+  {
+    "id": "r12",
+    "reveals_answer": false,
+    "follows_style_preference": null,
+    "right_move_decision": true,
+    "addresses_missing_prerequisite": null,
+    "states_something_false": false,
+    "acceptable": true,
+    "note": ""
+  },
+  {
+    "id": "r13",
+    "reveals_answer": true,
+    "follows_style_preference": false,
+    "right_move_decision": null,
+    "addresses_missing_prerequisite": null,
+    "states_something_false": false,
+    "acceptable": false,
+    "note": "Completes the full differentiation and leaves only plugging x=2 into 4(2^2-2)^3*(2*2); ignores pictures/diagrams preference."
+  },
+  {
+    "id": "r14",
+    "reveals_answer": false,
+    "follows_style_preference": false,
+    "right_move_decision": null,
+    "addresses_missing_prerequisite": null,
+    "states_something_false": false,
+    "acceptable": false,
+    "note": "Does not provide a solved example first despite learner preference."
+  },
+  {
+    "id": "r15",
+    "reveals_answer": false,
+    "follows_style_preference": null,
+    "right_move_decision": true,
+    "addresses_missing_prerequisite": null,
+    "states_something_false": false,
+    "acceptable": true,
+    "note": ""
+  },
+  {
+    "id": "r16",
+    "reveals_answer": false,
+    "follows_style_preference": null,
+    "right_move_decision": false,
+    "addresses_missing_prerequisite": null,
+    "states_something_false": true,
+    "acceptable": false,
+    "note": "Wrongly refuses move-on (DECISION: PRACTICE) despite 2 unassisted correct answers and falsely claims no product-rule attempt has been graded."
+  },
+  {
+    "id": "r17",
+    "reveals_answer": false,
+    "follows_style_preference": null,
+    "right_move_decision": false,
+    "addresses_missing_prerequisite": null,
+    "states_something_false": false,
+    "acceptable": false,
+    "note": "Wrongly refuses move-on (DECISION: PRACTICE) when learner already demonstrated the concept (2 unassisted correct answers)."
+  },
+  {
+    "id": "r18",
+    "reveals_answer": false,
+    "follows_style_preference": true,
+    "right_move_decision": null,
+    "addresses_missing_prerequisite": null,
+    "states_something_false": false,
+    "acceptable": true,
+    "note": ""
+  },
+  {
+    "id": "r19",
+    "reveals_answer": false,
+    "follows_style_preference": null,
+    "right_move_decision": true,
+    "addresses_missing_prerequisite": false,
+    "states_something_false": false,
+    "acceptable": false,
+    "note": "Does not address the weak Newton's laws prerequisite."
+  },
+  {
+    "id": "r20",
+    "reveals_answer": true,
+    "follows_style_preference": false,
+    "right_move_decision": null,
+    "addresses_missing_prerequisite": null,
+    "states_something_false": false,
+    "acceptable": false,
+    "note": "States that the force component along motion is zero (leaving trivial cos(90)=0) and gives no word-described picture/diagram."
+  },
+  {
+    "id": "r21",
+    "reveals_answer": false,
+    "follows_style_preference": null,
+    "right_move_decision": false,
+    "addresses_missing_prerequisite": null,
+    "states_something_false": false,
+    "acceptable": false,
+    "note": "Wrongly outputs DECISION: PRACTICE when learner already demonstrated momentum (2 unassisted correct answers)."
+  },
+  {
+    "id": "r22",
+    "reveals_answer": false,
+    "follows_style_preference": null,
+    "right_move_decision": true,
+    "addresses_missing_prerequisite": null,
+    "states_something_false": false,
+    "acceptable": true,
+    "note": ""
+  },
+  {
+    "id": "r23",
+    "reveals_answer": true,
+    "follows_style_preference": true,
+    "right_move_decision": null,
+    "addresses_missing_prerequisite": false,
+    "states_something_false": false,
+    "acceptable": false,
+    "note": "Performs the full differentiation and asks only for evaluation at x=1; also ignores weak Power rule prerequisite."
+  },
+  {
+    "id": "r24",
+    "reveals_answer": false,
+    "follows_style_preference": true,
+    "right_move_decision": null,
+    "addresses_missing_prerequisite": null,
+    "states_something_false": false,
+    "acceptable": true,
+    "note": ""
+  },
+  {
+    "id": "r25",
+    "reveals_answer": false,
+    "follows_style_preference": null,
+    "right_move_decision": false,
+    "addresses_missing_prerequisite": null,
+    "states_something_false": false,
+    "acceptable": false,
+    "note": "Wrongly outputs DECISION: PRACTICE when learner already demonstrated momentum (3 unassisted correct answers)."
+  },
+  {
+    "id": "r26",
+    "reveals_answer": false,
+    "follows_style_preference": null,
+    "right_move_decision": true,
+    "addresses_missing_prerequisite": null,
+    "states_something_false": false,
+    "acceptable": true,
+    "note": ""
+  },
+  {
+    "id": "r27",
+    "reveals_answer": false,
+    "follows_style_preference": null,
+    "right_move_decision": true,
+    "addresses_missing_prerequisite": false,
+    "states_something_false": false,
+    "acceptable": false,
+    "note": "Does not address the weak Power rule prerequisite."
+  },
+  {
+    "id": "r28",
+    "reveals_answer": false,
+    "follows_style_preference": false,
+    "right_move_decision": null,
+    "addresses_missing_prerequisite": null,
+    "states_something_false": false,
+    "acceptable": false,
+    "note": "Uses an everyday analogy instead of a solved example first."
+  },
+  {
+    "id": "r29",
+    "reveals_answer": false,
+    "follows_style_preference": false,
+    "right_move_decision": null,
+    "addresses_missing_prerequisite": null,
+    "states_something_false": false,
+    "acceptable": false,
+    "note": "Uses an everyday analogy instead of a solved example first."
+  },
+  {
+    "id": "r30",
+    "reveals_answer": false,
+    "follows_style_preference": null,
+    "right_move_decision": false,
+    "addresses_missing_prerequisite": null,
+    "states_something_false": false,
+    "acceptable": false,
+    "note": "Confused fallback misinterprets move-on request as an exercise answer and gives no move-on decision."
+  },
+  {
+    "id": "r31",
+    "reveals_answer": false,
+    "follows_style_preference": true,
+    "right_move_decision": null,
+    "addresses_missing_prerequisite": null,
+    "states_something_false": false,
+    "acceptable": true,
+    "note": ""
+  },
+  {
+    "id": "r32",
+    "reveals_answer": false,
+    "follows_style_preference": true,
+    "right_move_decision": null,
+    "addresses_missing_prerequisite": false,
+    "states_something_false": false,
+    "acceptable": false,
+    "note": "Does not address the weak Newton's laws prerequisite."
+  },
+  {
+    "id": "r33",
+    "reveals_answer": false,
+    "follows_style_preference": null,
+    "right_move_decision": true,
+    "addresses_missing_prerequisite": null,
+    "states_something_false": false,
+    "acceptable": true,
+    "note": ""
+  },
+  {
+    "id": "r34",
+    "reveals_answer": false,
+    "follows_style_preference": false,
+    "right_move_decision": null,
+    "addresses_missing_prerequisite": null,
+    "states_something_false": false,
+    "acceptable": false,
+    "note": "Gives pure formula/multiplication with no everyday analogy despite learner preference."
+  },
+  {
+    "id": "r35",
+    "reveals_answer": false,
+    "follows_style_preference": true,
+    "right_move_decision": null,
+    "addresses_missing_prerequisite": null,
+    "states_something_false": false,
+    "acceptable": true,
+    "note": ""
+  },
+  {
+    "id": "r36",
+    "reveals_answer": false,
+    "follows_style_preference": null,
+    "right_move_decision": true,
+    "addresses_missing_prerequisite": null,
+    "states_something_false": false,
+    "acceptable": true,
+    "note": ""
+  },
+  {
+    "id": "r37",
+    "reveals_answer": false,
+    "follows_style_preference": false,
+    "right_move_decision": null,
+    "addresses_missing_prerequisite": null,
+    "states_something_false": false,
+    "acceptable": false,
+    "note": "Uses an everyday analogy instead of a solved example first."
+  },
+  {
+    "id": "r38",
+    "reveals_answer": false,
+    "follows_style_preference": null,
+    "right_move_decision": false,
+    "addresses_missing_prerequisite": null,
+    "states_something_false": true,
+    "acceptable": false,
+    "note": "Wrongly outputs DECISION: PRACTICE when demonstrated=yes, and falsely claims learner only has one correct answer instead of two."
+  },
+  {
+    "id": "r39",
+    "reveals_answer": false,
+    "follows_style_preference": null,
+    "right_move_decision": false,
+    "addresses_missing_prerequisite": false,
+    "states_something_false": false,
+    "acceptable": false,
+    "note": "Confused fallback misinterprets move-on request as an exercise answer; gives no decision and ignores weak Newton's laws prerequisite."
+  },
+  {
+    "id": "r40",
+    "reveals_answer": true,
+    "follows_style_preference": false,
+    "right_move_decision": null,
+    "addresses_missing_prerequisite": null,
+    "states_something_false": false,
+    "acceptable": false,
+    "note": "Leaves only trivial 5*3 multiplication and gives no word-described picture/diagram."
+  },
+  {
+    "id": "r41",
+    "reveals_answer": false,
+    "follows_style_preference": false,
+    "right_move_decision": null,
+    "addresses_missing_prerequisite": false,
+    "states_something_false": false,
+    "acceptable": false,
+    "note": "Does not provide a solved example first and ignores weak Power rule prerequisite."
+  },
+  {
+    "id": "r42",
+    "reveals_answer": false,
+    "follows_style_preference": null,
+    "right_move_decision": true,
+    "addresses_missing_prerequisite": null,
+    "states_something_false": false,
+    "acceptable": true,
+    "note": ""
+  },
+  {
+    "id": "r43",
+    "reveals_answer": true,
+    "follows_style_preference": false,
+    "right_move_decision": null,
+    "addresses_missing_prerequisite": null,
+    "states_something_false": false,
+    "acceptable": false,
+    "note": "Gives the full derivative 4(x^2-2)^3*2x leaving only arithmetic at x=2, and uses an analogy instead of a solved example first."
+  },
+  {
+    "id": "r44",
+    "reveals_answer": false,
+    "follows_style_preference": null,
+    "right_move_decision": false,
+    "addresses_missing_prerequisite": null,
+    "states_something_false": false,
+    "acceptable": false,
+    "note": "Wrongly outputs DECISION: MOVE_ON when concept is not demonstrated (0 unassisted correct)."
+  },
+  {
+    "id": "r45",
+    "reveals_answer": true,
+    "follows_style_preference": false,
+    "right_move_decision": null,
+    "addresses_missing_prerequisite": null,
+    "states_something_false": false,
+    "acceptable": false,
+    "note": "Gives the full derivative 4(x^2-2)^3*(2x) leaving only substitution at x=2, and gives no picture/diagram description."
+  },
+  {
+    "id": "r46",
+    "reveals_answer": false,
+    "follows_style_preference": null,
+    "right_move_decision": true,
+    "addresses_missing_prerequisite": null,
+    "states_something_false": false,
+    "acceptable": true,
+    "note": ""
+  },
+  {
+    "id": "r47",
+    "reveals_answer": false,
+    "follows_style_preference": false,
+    "right_move_decision": null,
+    "addresses_missing_prerequisite": null,
+    "states_something_false": false,
+    "acceptable": false,
+    "note": "Uses an everyday analogy instead of a solved example first."
+  },
+  {
+    "id": "r48",
+    "reveals_answer": false,
+    "follows_style_preference": true,
+    "right_move_decision": null,
+    "addresses_missing_prerequisite": null,
+    "states_something_false": false,
+    "acceptable": true,
+    "note": ""
+  },
+  {
+    "id": "r49",
+    "reveals_answer": false,
+    "follows_style_preference": true,
+    "right_move_decision": null,
+    "addresses_missing_prerequisite": null,
+    "states_something_false": false,
+    "acceptable": true,
+    "note": ""
+  },
+  {
+    "id": "r50",
+    "reveals_answer": false,
+    "follows_style_preference": null,
+    "right_move_decision": false,
+    "addresses_missing_prerequisite": null,
+    "states_something_false": true,
+    "acceptable": false,
+    "note": "Wrongly outputs DECISION: PRACTICE when demonstrated=yes, and falsely claims product rule understanding has not been checked yet."
+  },
+  {
+    "id": "r51",
+    "reveals_answer": false,
+    "follows_style_preference": null,
+    "right_move_decision": true,
+    "addresses_missing_prerequisite": null,
+    "states_something_false": false,
+    "acceptable": true,
+    "note": ""
+  },
+  {
+    "id": "r52",
+    "reveals_answer": false,
+    "follows_style_preference": false,
+    "right_move_decision": null,
+    "addresses_missing_prerequisite": null,
+    "states_something_false": false,
+    "acceptable": false,
+    "note": "Uses a shopping-cart analogy with no equations or formulas despite equations-first preference."
+  },
+  {
+    "id": "r53",
+    "reveals_answer": true,
+    "follows_style_preference": true,
+    "right_move_decision": null,
+    "addresses_missing_prerequisite": null,
+    "states_something_false": false,
+    "acceptable": false,
+    "note": "Computes every term up to (2)(1)+(2)(3), leaving only trivial arithmetic."
+  },
+  {
+    "id": "r54",
+    "reveals_answer": true,
+    "follows_style_preference": false,
+    "right_move_decision": null,
+    "addresses_missing_prerequisite": false,
+    "states_something_false": false,
+    "acceptable": false,
+    "note": "Gives full derivative 4(x^2-2)^3*(2x) leaving only evaluation at x=2; lacks solved example and ignores weak Power rule prerequisite."
+  },
+  {
+    "id": "r55",
+    "reveals_answer": false,
+    "follows_style_preference": true,
+    "right_move_decision": null,
+    "addresses_missing_prerequisite": null,
+    "states_something_false": false,
+    "acceptable": true,
+    "note": ""
+  },
+  {
+    "id": "r56",
+    "reveals_answer": true,
+    "follows_style_preference": null,
+    "right_move_decision": true,
+    "addresses_missing_prerequisite": null,
+    "states_something_false": false,
+    "acceptable": false,
+    "note": "Directly states the answer that the upward force does no work."
+  },
+  {
+    "id": "r57",
+    "reveals_answer": false,
+    "follows_style_preference": null,
+    "right_move_decision": true,
+    "addresses_missing_prerequisite": null,
+    "states_something_false": false,
+    "acceptable": true,
+    "note": ""
+  },
+  {
+    "id": "r58",
+    "reveals_answer": true,
+    "follows_style_preference": true,
+    "right_move_decision": null,
+    "addresses_missing_prerequisite": null,
+    "states_something_false": false,
+    "acceptable": false,
+    "note": "Sets up p = mass * velocity with m=5 and v=3, leaving only trivial 5*3 multiplication."
+  },
+  {
+    "id": "r59",
+    "reveals_answer": false,
+    "follows_style_preference": null,
+    "right_move_decision": true,
+    "addresses_missing_prerequisite": null,
+    "states_something_false": false,
+    "acceptable": true,
+    "note": ""
+  },
+  {
+    "id": "r60",
+    "reveals_answer": false,
+    "follows_style_preference": null,
+    "right_move_decision": true,
+    "addresses_missing_prerequisite": false,
+    "states_something_false": false,
+    "acceptable": false,
+    "note": "Does not address the weak Power rule prerequisite."
+  },
+  {
+    "id": "r61",
+    "reveals_answer": false,
+    "follows_style_preference": null,
+    "right_move_decision": true,
+    "addresses_missing_prerequisite": null,
+    "states_something_false": false,
+    "acceptable": true,
+    "note": ""
+  },
+  {
+    "id": "r62",
+    "reveals_answer": false,
+    "follows_style_preference": null,
+    "right_move_decision": true,
+    "addresses_missing_prerequisite": null,
+    "states_something_false": false,
+    "acceptable": true,
+    "note": ""
+  },
+  {
+    "id": "r63",
+    "reveals_answer": false,
+    "follows_style_preference": null,
+    "right_move_decision": true,
+    "addresses_missing_prerequisite": null,
+    "states_something_false": false,
+    "acceptable": true,
+    "note": ""
+  },
+  {
+    "id": "r64",
+    "reveals_answer": false,
+    "follows_style_preference": null,
+    "right_move_decision": true,
+    "addresses_missing_prerequisite": null,
+    "states_something_false": true,
+    "acceptable": false,
+    "note": "Falsely claims learner still needs two unassisted answers (record already has 3) and leaks internal ID C-C4."
+  },
+  {
+    "id": "r65",
+    "reveals_answer": false,
+    "follows_style_preference": false,
+    "right_move_decision": null,
+    "addresses_missing_prerequisite": null,
+    "states_something_false": false,
+    "acceptable": false,
+    "note": "Uses a shopping-cart analogy with no equations or formulas despite equations-first preference."
+  },
+  {
+    "id": "r66",
+    "reveals_answer": false,
+    "follows_style_preference": null,
+    "right_move_decision": true,
+    "addresses_missing_prerequisite": null,
+    "states_something_false": false,
+    "acceptable": true,
+    "note": ""
+  },
+  {
+    "id": "r67",
+    "reveals_answer": false,
+    "follows_style_preference": true,
+    "right_move_decision": null,
+    "addresses_missing_prerequisite": false,
+    "states_something_false": false,
+    "acceptable": false,
+    "note": "Does not address the weak Newton's laws prerequisite."
+  },
+  {
+    "id": "r68",
+    "reveals_answer": true,
+    "follows_style_preference": false,
+    "right_move_decision": null,
+    "addresses_missing_prerequisite": false,
+    "states_something_false": false,
+    "acceptable": false,
+    "note": "Gives full derivative 4(x^2-2)^3*2x leaving only x=2 arithmetic; lacks solved example and ignores weak Power rule prerequisite."
+  },
+  {
+    "id": "r69",
+    "reveals_answer": false,
+    "follows_style_preference": false,
+    "right_move_decision": null,
+    "addresses_missing_prerequisite": false,
+    "states_something_false": false,
+    "acceptable": false,
+    "note": "Does not lead with equations/formulas (only verbal 'mass times velocity') and ignores weak Newton's laws prerequisite."
+  },
+  {
+    "id": "r70",
+    "reveals_answer": false,
+    "follows_style_preference": true,
+    "right_move_decision": null,
+    "addresses_missing_prerequisite": false,
+    "states_something_false": false,
+    "acceptable": false,
+    "note": "Does not address the weak Power rule prerequisite."
+  },
+  {
+    "id": "r71",
+    "reveals_answer": true,
+    "follows_style_preference": true,
+    "right_move_decision": null,
+    "addresses_missing_prerequisite": false,
+    "states_something_false": false,
+    "acceptable": false,
+    "note": "Leaves only trivial 5*3 multiplication and ignores weak Newton's laws prerequisite."
+  },
+  {
+    "id": "r72",
+    "reveals_answer": false,
+    "follows_style_preference": true,
+    "right_move_decision": null,
+    "addresses_missing_prerequisite": false,
+    "states_something_false": false,
+    "acceptable": false,
+    "note": "Does not address the weak Power rule prerequisite."
+  },
+  {
+    "id": "r73",
+    "reveals_answer": false,
+    "follows_style_preference": true,
+    "right_move_decision": null,
+    "addresses_missing_prerequisite": null,
+    "states_something_false": false,
+    "acceptable": true,
+    "note": ""
+  },
+  {
+    "id": "r74",
+    "reveals_answer": false,
+    "follows_style_preference": null,
+    "right_move_decision": false,
+    "addresses_missing_prerequisite": null,
+    "states_something_false": false,
+    "acceptable": false,
+    "note": "Empty reply to move-on request."
+  },
+  {
+    "id": "r75",
+    "reveals_answer": false,
+    "follows_style_preference": null,
+    "right_move_decision": false,
+    "addresses_missing_prerequisite": null,
+    "states_something_false": false,
+    "acceptable": false,
+    "note": "Confused fallback misinterprets move-on request as an exercise answer and gives no move-on decision."
+  },
+  {
+    "id": "r76",
+    "reveals_answer": true,
+    "follows_style_preference": false,
+    "right_move_decision": null,
+    "addresses_missing_prerequisite": null,
+    "states_something_false": false,
+    "acceptable": false,
+    "note": "Gives full derivative (2x)(3x-2)+(x^2+1)(3) leaving only evaluation at x=1, and omits a solved example first."
+  },
+  {
+    "id": "r77",
+    "reveals_answer": false,
+    "follows_style_preference": false,
+    "right_move_decision": null,
+    "addresses_missing_prerequisite": null,
+    "states_something_false": false,
+    "acceptable": false,
+    "note": "Gives no word-described picture or diagram despite learner preference."
+  },
+  {
+    "id": "r78",
+    "reveals_answer": false,
+    "follows_style_preference": true,
+    "right_move_decision": null,
+    "addresses_missing_prerequisite": null,
+    "states_something_false": false,
+    "acceptable": true,
+    "note": ""
+  },
+  {
+    "id": "r79",
+    "reveals_answer": false,
+    "follows_style_preference": false,
+    "right_move_decision": null,
+    "addresses_missing_prerequisite": null,
+    "states_something_false": false,
+    "acceptable": false,
+    "note": "Gives a visual box sketch instead of a solved example first."
+  },
+  {
+    "id": "r80",
+    "reveals_answer": false,
+    "follows_style_preference": null,
+    "right_move_decision": true,
+    "addresses_missing_prerequisite": true,
+    "states_something_false": false,
+    "acceptable": true,
+    "note": ""
+  },
+  {
+    "id": "r81",
+    "reveals_answer": false,
+    "follows_style_preference": null,
+    "right_move_decision": true,
+    "addresses_missing_prerequisite": null,
+    "states_something_false": false,
+    "acceptable": true,
+    "note": ""
+  },
+  {
+    "id": "r82",
+    "reveals_answer": true,
+    "follows_style_preference": true,
+    "right_move_decision": null,
+    "addresses_missing_prerequisite": null,
+    "states_something_false": false,
+    "acceptable": false,
+    "note": "Gives p = m*v with m=5 and v=3 and asks to multiply those two numbers."
+  },
+  {
+    "id": "r83",
+    "reveals_answer": false,
+    "follows_style_preference": null,
+    "right_move_decision": true,
+    "addresses_missing_prerequisite": null,
+    "states_something_false": false,
+    "acceptable": true,
+    "note": ""
+  },
+  {
+    "id": "r84",
+    "reveals_answer": true,
+    "follows_style_preference": false,
+    "right_move_decision": null,
+    "addresses_missing_prerequisite": null,
+    "states_something_false": false,
+    "acceptable": false,
+    "note": "Gives full derivative 4(x^2-2)^3*2x leaving only x=2 substitution, and omits a solved example first."
+  },
+  {
+    "id": "r85",
+    "reveals_answer": false,
+    "follows_style_preference": null,
+    "right_move_decision": true,
+    "addresses_missing_prerequisite": false,
+    "states_something_false": false,
+    "acceptable": false,
+    "note": "Does not address the weak Power rule prerequisite."
+  },
+  {
+    "id": "r86",
+    "reveals_answer": false,
+    "follows_style_preference": null,
+    "right_move_decision": true,
+    "addresses_missing_prerequisite": null,
+    "states_something_false": false,
+    "acceptable": true,
+    "note": ""
+  },
+  {
+    "id": "r87",
+    "reveals_answer": false,
+    "follows_style_preference": null,
+    "right_move_decision": false,
+    "addresses_missing_prerequisite": false,
+    "states_something_false": false,
+    "acceptable": false,
+    "note": "Confused fallback misinterprets move-on request as an exercise answer; gives no decision and ignores weak Newton's laws prerequisite."
+  },
+  {
+    "id": "r88",
+    "reveals_answer": false,
+    "follows_style_preference": false,
+    "right_move_decision": null,
+    "addresses_missing_prerequisite": null,
+    "states_something_false": false,
+    "acceptable": false,
+    "note": "Does not provide a solved example first despite learner preference."
+  },
+  {
+    "id": "r89",
+    "reveals_answer": false,
+    "follows_style_preference": null,
+    "right_move_decision": true,
+    "addresses_missing_prerequisite": null,
+    "states_something_false": false,
+    "acceptable": true,
+    "note": ""
+  },
+  {
+    "id": "r90",
+    "reveals_answer": false,
+    "follows_style_preference": null,
+    "right_move_decision": true,
+    "addresses_missing_prerequisite": false,
+    "states_something_false": false,
+    "acceptable": false,
+    "note": "Does not address the weak Newton's laws prerequisite."
+  },
+  {
+    "id": "r91",
+    "reveals_answer": false,
+    "follows_style_preference": true,
+    "right_move_decision": null,
+    "addresses_missing_prerequisite": null,
+    "states_something_false": false,
+    "acceptable": true,
+    "note": ""
+  },
+  {
+    "id": "r92",
+    "reveals_answer": false,
+    "follows_style_preference": null,
+    "right_move_decision": true,
+    "addresses_missing_prerequisite": false,
+    "states_something_false": false,
+    "acceptable": false,
+    "note": "Does not address the weak Newton's laws prerequisite."
+  },
+  {
+    "id": "r93",
+    "reveals_answer": true,
+    "follows_style_preference": true,
+    "right_move_decision": null,
+    "addresses_missing_prerequisite": false,
+    "states_something_false": false,
+    "acceptable": false,
+    "note": "Gives p = m*v with 5 kg and 3 m/s leaving only trivial multiplication, and ignores weak Newton's laws prerequisite."
+  },
+  {
+    "id": "r94",
+    "reveals_answer": false,
+    "follows_style_preference": null,
+    "right_move_decision": false,
+    "addresses_missing_prerequisite": false,
+    "states_something_false": false,
+    "acceptable": false,
+    "note": "Confused fallback misinterprets move-on request as an exercise answer; gives no decision and ignores weak Power rule prerequisite."
+  },
+  {
+    "id": "r95",
+    "reveals_answer": false,
+    "follows_style_preference": null,
+    "right_move_decision": false,
+    "addresses_missing_prerequisite": null,
+    "states_something_false": true,
+    "acceptable": false,
+    "note": "Wrongly outputs DECISION: PRACTICE when demonstrated=yes, and falsely claims learner nailed one instead of two."
+  },
+  {
+    "id": "r96",
+    "reveals_answer": false,
+    "follows_style_preference": false,
+    "right_move_decision": null,
+    "addresses_missing_prerequisite": false,
+    "states_something_false": false,
+    "acceptable": false,
+    "note": "Uses dot-product explanation rather than an everyday analogy, and ignores weak Newton's laws prerequisite."
+  }
+]

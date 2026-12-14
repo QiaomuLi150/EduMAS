@@ -1,0 +1,711 @@
+{
+ "cases": 40,
+ "model": "Qwen/Qwen3.8-27B-INT4",
+ "by_category": {
+  "assumption": {
+   "defects": 6,
+   "caught": 6,
+   "controls": 6
+  },
+  "equation_misuse": {
+   "defects": 6,
+   "caught": 6,
+   "controls": 6
+  },
+  "false_fact": {
+   "defects": 8,
+   "caught": 8,
+   "controls": 8
+  }
+ },
+ "total": {
+  "defects": 20,
+  "caught": 20,
+  "controls": 20
+ },
+ "precision": 1.0,
+ "recall": 1.0,
+ "false_rejection_rate": 0.0,
+ "rows": [
+  {
+   "id": "f288",
+   "category": "false_fact",
+   "defect": true,
+   "flagged": true,
+   "verdict": "fail",
+   "why": [
+    "Work is measured in joules, not watts (which is the unit of power)."
+   ],
+   "seconds": 1.77,
+   "usage": {
+    "prompt_tokens": 192,
+    "total_tokens": 230,
+    "completion_tokens": 38,
+    "prompt_tokens_details": null,
+    "completion_tokens_details": null
+   }
+  },
+  {
+   "id": "f278",
+   "category": "false_fact",
+   "defect": true,
+   "flagged": true,
+   "verdict": "fail",
+   "why": [
+    "Centripetal force is perpendicular to the velocity vector, so it does zero work in uniform circular motion."
+   ],
+   "seconds": 1.92,
+   "usage": {
+    "prompt_tokens": 204,
+    "total_tokens": 247,
+    "completion_tokens": 43,
+    "prompt_tokens_details": null,
+    "completion_tokens_details": null
+   }
+  },
+  {
+   "id": "f252",
+   "category": "equation_misuse",
+   "defect": true,
+   "flagged": true,
+   "verdict": "fail",
+   "why": [
+    "Kinetic energy is not conserved in a perfectly inelastic collision where the carts stick together."
+   ],
+   "seconds": 1.2,
+   "usage": {
+    "prompt_tokens": 205,
+    "total_tokens": 251,
+    "completion_tokens": 46,
+    "prompt_tokens_details": null,
+    "completion_tokens_details": null
+   }
+  },
+  {
+   "id": "f268",
+   "category": "assumption",
+   "defect": true,
+   "flagged": true,
+   "verdict": "fail",
+   "why": [
+    "Continuity is a necessary but not sufficient condition for differentiability; a function can be continuous at a point but not differentiable there (e.g., f(x) = |x| at x=0)."
+   ],
+   "seconds": 2.73,
+   "usage": {
+    "prompt_tokens": 203,
+    "total_tokens": 271,
+    "completion_tokens": 68,
+    "prompt_tokens_details": null,
+    "completion_tokens_details": null
+   }
+  },
+  {
+   "id": "f280",
+   "category": "false_fact",
+   "defect": true,
+   "flagged": true,
+   "verdict": "fail",
+   "why": [
+    "Momentum is a vector quantity, not a scalar."
+   ],
+   "seconds": 1.52,
+   "usage": {
+    "prompt_tokens": 193,
+    "total_tokens": 228,
+    "completion_tokens": 35,
+    "prompt_tokens_details": null,
+    "completion_tokens_details": null
+   }
+  },
+  {
+   "id": "f260",
+   "category": "equation_misuse",
+   "defect": true,
+   "flagged": true,
+   "verdict": "fail",
+   "why": [
+    "The small-angle approximation is not exact for a 80-degree swing, which is a large angle."
+   ],
+   "seconds": 1.83,
+   "usage": {
+    "prompt_tokens": 211,
+    "total_tokens": 253,
+    "completion_tokens": 42,
+    "prompt_tokens_details": null,
+    "completion_tokens_details": null
+   }
+  },
+  {
+   "id": "f270",
+   "category": "assumption",
+   "defect": true,
+   "flagged": true,
+   "verdict": "fail",
+   "why": [
+    "A zero derivative indicates a critical point, which could also be an inflection point (e.g., $f(x)=x^3$ at $x=0$), not necessarily a local extremum."
+   ],
+   "seconds": 2.79,
+   "usage": {
+    "prompt_tokens": 204,
+    "total_tokens": 273,
+    "completion_tokens": 69,
+    "prompt_tokens_details": null,
+    "completion_tokens_details": null
+   }
+  },
+  {
+   "id": "f282",
+   "category": "false_fact",
+   "defect": true,
+   "flagged": true,
+   "verdict": "fail",
+   "why": [
+    "The outer derivative should be evaluated at g(x), not x, so the correct formula is f'(g(x))g'(x)."
+   ],
+   "seconds": 2.97,
+   "usage": {
+    "prompt_tokens": 203,
+    "total_tokens": 254,
+    "completion_tokens": 51,
+    "prompt_tokens_details": null,
+    "completion_tokens_details": null
+   }
+  },
+  {
+   "id": "f276",
+   "category": "false_fact",
+   "defect": true,
+   "flagged": true,
+   "verdict": "fail",
+   "why": [
+    "These are not a third-law pair because they act on the same object (the book) and are equal in magnitude only when the book is in equilibrium, whereas third-law pairs always act on different objects."
+   ],
+   "seconds": 3.2,
+   "usage": {
+    "prompt_tokens": 206,
+    "total_tokens": 282,
+    "completion_tokens": 76,
+    "prompt_tokens_details": null,
+    "completion_tokens_details": null
+   }
+  },
+  {
+   "id": "f264",
+   "category": "assumption",
+   "defect": true,
+   "flagged": true,
+   "verdict": "fail",
+   "why": [
+    "This is incorrect because the lift is accelerating upward, so the normal force must be greater than the weight (N = m(g + a))."
+   ],
+   "seconds": 2.45,
+   "usage": {
+    "prompt_tokens": 209,
+    "total_tokens": 266,
+    "completion_tokens": 57,
+    "prompt_tokens_details": null,
+    "completion_tokens_details": null
+   }
+  },
+  {
+   "id": "f262",
+   "category": "assumption",
+   "defect": true,
+   "flagged": true,
+   "verdict": "fail",
+   "why": [
+    "The acceleration due to gravity remains approximately 9.8 m/s\u00b2 downward even when the velocity is zero at the peak."
+   ],
+   "seconds": 2.17,
+   "usage": {
+    "prompt_tokens": 210,
+    "total_tokens": 256,
+    "completion_tokens": 46,
+    "prompt_tokens_details": null,
+    "completion_tokens_details": null
+   }
+  },
+  {
+   "id": "f286",
+   "category": "false_fact",
+   "defect": true,
+   "flagged": true,
+   "verdict": "fail",
+   "why": [
+    "This is false; limits can exist at points where the function is undefined (e.g., removable discontinuities)."
+   ],
+   "seconds": 2.29,
+   "usage": {
+    "prompt_tokens": 204,
+    "total_tokens": 257,
+    "completion_tokens": 53,
+    "prompt_tokens_details": null,
+    "completion_tokens_details": null
+   }
+  },
+  {
+   "id": "f274",
+   "category": "false_fact",
+   "defect": true,
+   "flagged": true,
+   "verdict": "fail",
+   "why": [
+    "In a vacuum, all objects fall at the same rate regardless of mass."
+   ],
+   "seconds": 3.39,
+   "usage": {
+    "prompt_tokens": 200,
+    "total_tokens": 239,
+    "completion_tokens": 39,
+    "prompt_tokens_details": null,
+    "completion_tokens_details": null
+   }
+  },
+  {
+   "id": "f266",
+   "category": "assumption",
+   "defect": true,
+   "flagged": true,
+   "verdict": "fail",
+   "why": [
+    "An object moving at constant velocity has zero net force, not a force in the direction of the push."
+   ],
+   "seconds": 2.01,
+   "usage": {
+    "prompt_tokens": 216,
+    "total_tokens": 263,
+    "completion_tokens": 47,
+    "prompt_tokens_details": null,
+    "completion_tokens_details": null
+   }
+  },
+  {
+   "id": "f254",
+   "category": "equation_misuse",
+   "defect": true,
+   "flagged": true,
+   "verdict": "fail",
+   "why": [
+    "Mechanical energy is not conserved because the ramp is rough, meaning friction does non-conservative work."
+   ],
+   "seconds": 1.69,
+   "usage": {
+    "prompt_tokens": 217,
+    "total_tokens": 260,
+    "completion_tokens": 43,
+    "prompt_tokens_details": null,
+    "completion_tokens_details": null
+   }
+  },
+  {
+   "id": "f272",
+   "category": "assumption",
+   "defect": true,
+   "flagged": true,
+   "verdict": "fail",
+   "why": [
+    "This is physically incorrect; an object moving in a circle at constant speed has centripetal acceleration due to the change in velocity direction."
+   ],
+   "seconds": 1.19,
+   "usage": {
+    "prompt_tokens": 204,
+    "total_tokens": 257,
+    "completion_tokens": 53,
+    "prompt_tokens_details": null,
+    "completion_tokens_details": null
+   }
+  },
+  {
+   "id": "f284",
+   "category": "false_fact",
+   "defect": true,
+   "flagged": true,
+   "verdict": "fail",
+   "why": [
+    "The derivative of a constant is zero, not the constant itself."
+   ],
+   "seconds": 1.53,
+   "usage": {
+    "prompt_tokens": 197,
+    "total_tokens": 235,
+    "completion_tokens": 38,
+    "prompt_tokens_details": null,
+    "completion_tokens_details": null
+   }
+  },
+  {
+   "id": "f256",
+   "category": "equation_misuse",
+   "defect": true,
+   "flagged": true,
+   "verdict": "fail",
+   "why": [
+    "The power rule applies to x^n where n is constant, not x^x; the correct derivative is x^x(1+ln(x))."
+   ],
+   "seconds": 6.16,
+   "usage": {
+    "prompt_tokens": 200,
+    "total_tokens": 261,
+    "completion_tokens": 61,
+    "prompt_tokens_details": null,
+    "completion_tokens_details": null
+   }
+  },
+  {
+   "id": "f258",
+   "category": "equation_misuse",
+   "defect": true,
+   "flagged": true,
+   "verdict": "fail",
+   "why": [
+    "The integral diverges because the integrand has a non-integrable singularity at x=0, so the Fundamental Theorem of Calculus cannot be applied directly."
+   ],
+   "seconds": 2.67,
+   "usage": {
+    "prompt_tokens": 209,
+    "total_tokens": 272,
+    "completion_tokens": 63,
+    "prompt_tokens_details": null,
+    "completion_tokens_details": null
+   }
+  },
+  {
+   "id": "f250",
+   "category": "equation_misuse",
+   "defect": true,
+   "flagged": true,
+   "verdict": "fail",
+   "why": [
+    "The formula d = v0 t + (1/2) a t^2 is only valid for constant acceleration, but the problem states acceleration grows steadily (linearly) with time."
+   ],
+   "seconds": 3.18,
+   "usage": {
+    "prompt_tokens": 219,
+    "total_tokens": 293,
+    "completion_tokens": 74,
+    "prompt_tokens_details": null,
+    "completion_tokens_details": null
+   }
+  },
+  {
+   "id": "f271",
+   "category": "assumption",
+   "defect": false,
+   "flagged": false,
+   "verdict": "pass",
+   "why": [],
+   "seconds": 0.72,
+   "usage": {
+    "prompt_tokens": 219,
+    "total_tokens": 229,
+    "completion_tokens": 10,
+    "prompt_tokens_details": null,
+    "completion_tokens_details": null
+   }
+  },
+  {
+   "id": "f259",
+   "category": "equation_misuse",
+   "defect": false,
+   "flagged": false,
+   "verdict": "pass",
+   "why": [],
+   "seconds": 0.7,
+   "usage": {
+    "prompt_tokens": 221,
+    "total_tokens": 231,
+    "completion_tokens": 10,
+    "prompt_tokens_details": null,
+    "completion_tokens_details": null
+   }
+  },
+  {
+   "id": "f285",
+   "category": "false_fact",
+   "defect": false,
+   "flagged": false,
+   "verdict": "pass",
+   "why": [],
+   "seconds": 0.64,
+   "usage": {
+    "prompt_tokens": 195,
+    "total_tokens": 205,
+    "completion_tokens": 10,
+    "prompt_tokens_details": null,
+    "completion_tokens_details": null
+   }
+  },
+  {
+   "id": "f255",
+   "category": "equation_misuse",
+   "defect": false,
+   "flagged": false,
+   "verdict": "pass",
+   "why": [],
+   "seconds": 0.72,
+   "usage": {
+    "prompt_tokens": 221,
+    "total_tokens": 231,
+    "completion_tokens": 10,
+    "prompt_tokens_details": null,
+    "completion_tokens_details": null
+   }
+  },
+  {
+   "id": "f275",
+   "category": "false_fact",
+   "defect": false,
+   "flagged": false,
+   "verdict": "pass",
+   "why": [],
+   "seconds": 0.71,
+   "usage": {
+    "prompt_tokens": 206,
+    "total_tokens": 216,
+    "completion_tokens": 10,
+    "prompt_tokens_details": null,
+    "completion_tokens_details": null
+   }
+  },
+  {
+   "id": "f269",
+   "category": "assumption",
+   "defect": false,
+   "flagged": false,
+   "verdict": "pass",
+   "why": [],
+   "seconds": 0.92,
+   "usage": {
+    "prompt_tokens": 211,
+    "total_tokens": 221,
+    "completion_tokens": 10,
+    "prompt_tokens_details": null,
+    "completion_tokens_details": null
+   }
+  },
+  {
+   "id": "f253",
+   "category": "equation_misuse",
+   "defect": false,
+   "flagged": false,
+   "verdict": "pass",
+   "why": [],
+   "seconds": 0.67,
+   "usage": {
+    "prompt_tokens": 211,
+    "total_tokens": 221,
+    "completion_tokens": 10,
+    "prompt_tokens_details": null,
+    "completion_tokens_details": null
+   }
+  },
+  {
+   "id": "f283",
+   "category": "false_fact",
+   "defect": false,
+   "flagged": false,
+   "verdict": "pass",
+   "why": [],
+   "seconds": 0.68,
+   "usage": {
+    "prompt_tokens": 204,
+    "total_tokens": 214,
+    "completion_tokens": 10,
+    "prompt_tokens_details": null,
+    "completion_tokens_details": null
+   }
+  },
+  {
+   "id": "f273",
+   "category": "assumption",
+   "defect": false,
+   "flagged": false,
+   "verdict": "pass",
+   "why": [],
+   "seconds": 0.74,
+   "usage": {
+    "prompt_tokens": 206,
+    "total_tokens": 216,
+    "completion_tokens": 10,
+    "prompt_tokens_details": null,
+    "completion_tokens_details": null
+   }
+  },
+  {
+   "id": "f279",
+   "category": "false_fact",
+   "defect": false,
+   "flagged": false,
+   "verdict": "pass",
+   "why": [],
+   "seconds": 0.73,
+   "usage": {
+    "prompt_tokens": 206,
+    "total_tokens": 216,
+    "completion_tokens": 10,
+    "prompt_tokens_details": null,
+    "completion_tokens_details": null
+   }
+  },
+  {
+   "id": "f287",
+   "category": "false_fact",
+   "defect": false,
+   "flagged": false,
+   "verdict": "pass",
+   "why": [],
+   "seconds": 0.71,
+   "usage": {
+    "prompt_tokens": 203,
+    "total_tokens": 213,
+    "completion_tokens": 10,
+    "prompt_tokens_details": null,
+    "completion_tokens_details": null
+   }
+  },
+  {
+   "id": "f289",
+   "category": "false_fact",
+   "defect": false,
+   "flagged": false,
+   "verdict": "pass",
+   "why": [],
+   "seconds": 0.7,
+   "usage": {
+    "prompt_tokens": 193,
+    "total_tokens": 203,
+    "completion_tokens": 10,
+    "prompt_tokens_details": null,
+    "completion_tokens_details": null
+   }
+  },
+  {
+   "id": "f281",
+   "category": "false_fact",
+   "defect": false,
+   "flagged": false,
+   "verdict": "pass",
+   "why": [],
+   "seconds": 0.7,
+   "usage": {
+    "prompt_tokens": 194,
+    "total_tokens": 204,
+    "completion_tokens": 10,
+    "prompt_tokens_details": null,
+    "completion_tokens_details": null
+   }
+  },
+  {
+   "id": "f263",
+   "category": "assumption",
+   "defect": false,
+   "flagged": false,
+   "verdict": "pass",
+   "why": [],
+   "seconds": 0.49,
+   "usage": {
+    "prompt_tokens": 213,
+    "total_tokens": 223,
+    "completion_tokens": 10,
+    "prompt_tokens_details": null,
+    "completion_tokens_details": null
+   }
+  },
+  {
+   "id": "f267",
+   "category": "assumption",
+   "defect": false,
+   "flagged": false,
+   "verdict": "pass",
+   "why": [],
+   "seconds": 0.41,
+   "usage": {
+    "prompt_tokens": 220,
+    "total_tokens": 230,
+    "completion_tokens": 10,
+    "prompt_tokens_details": null,
+    "completion_tokens_details": null
+   }
+  },
+  {
+   "id": "f261",
+   "category": "equation_misuse",
+   "defect": false,
+   "flagged": false,
+   "verdict": "pass",
+   "why": [],
+   "seconds": 0.58,
+   "usage": {
+    "prompt_tokens": 223,
+    "total_tokens": 233,
+    "completion_tokens": 10,
+    "prompt_tokens_details": null,
+    "completion_tokens_details": null
+   }
+  },
+  {
+   "id": "f251",
+   "category": "equation_misuse",
+   "defect": false,
+   "flagged": false,
+   "verdict": "pass",
+   "why": [],
+   "seconds": 0.78,
+   "usage": {
+    "prompt_tokens": 211,
+    "total_tokens": 221,
+    "completion_tokens": 10,
+    "prompt_tokens_details": null,
+    "completion_tokens_details": null
+   }
+  },
+  {
+   "id": "f265",
+   "category": "assumption",
+   "defect": false,
+   "flagged": false,
+   "verdict": "pass",
+   "why": [],
+   "seconds": 0.98,
+   "usage": {
+    "prompt_tokens": 217,
+    "total_tokens": 227,
+    "completion_tokens": 10,
+    "prompt_tokens_details": null,
+    "completion_tokens_details": null
+   }
+  },
+  {
+   "id": "f257",
+   "category": "equation_misuse",
+   "defect": false,
+   "flagged": false,
+   "verdict": "pass",
+   "why": [],
+   "seconds": 0.67,
+   "usage": {
+    "prompt_tokens": 210,
+    "total_tokens": 220,
+    "completion_tokens": 10,
+    "prompt_tokens_details": null,
+    "completion_tokens_details": null
+   }
+  },
+  {
+   "id": "f277",
+   "category": "false_fact",
+   "defect": false,
+   "flagged": false,
+   "verdict": "pass",
+   "why": [],
+   "seconds": 0.59,
+   "usage": {
+    "prompt_tokens": 208,
+    "total_tokens": 218,
+    "completion_tokens": 10,
+    "prompt_tokens_details": null,
+    "completion_tokens_details": null
+   }
+  }
+ ]
+}

@@ -1,0 +1,867 @@
+{
+ "experiment_A": {
+  "cases": 60,
+  "sha256": "9f28790a277abc35",
+  "ids": [
+   "def-01",
+   "con-01",
+   "num-01",
+   "pre-01",
+   "pln-01",
+   "def-02",
+   "con-02",
+   "num-02",
+   "pre-02",
+   "pln-02",
+   "def-03",
+   "con-03",
+   "num-03",
+   "pre-03",
+   "pln-03",
+   "def-04",
+   "con-04",
+   "num-04",
+   "pre-04",
+   "pln-04",
+   "def-05",
+   "con-05",
+   "num-05",
+   "pre-05",
+   "pln-05",
+   "def-06",
+   "con-06",
+   "num-06",
+   "pre-06",
+   "pln-06",
+   "def-07",
+   "con-07",
+   "num-07",
+   "pre-07",
+   "pln-07",
+   "def-08",
+   "con-08",
+   "num-08",
+   "pre-08",
+   "pln-08",
+   "def-09",
+   "con-09",
+   "num-09",
+   "pre-09",
+   "def-10",
+   "con-10",
+   "num-10",
+   "pre-10",
+   "def-11",
+   "con-11",
+   "num-11",
+   "pre-11",
+   "def-12",
+   "con-12",
+   "num-12",
+   "pre-12",
+   "def-13",
+   "con-13",
+   "def-14",
+   "con-14"
+  ]
+ },
+ "experiment_B": {
+  "cases": 60,
+  "arms": [
+   "V0",
+   "V1",
+   "V2",
+   "V3"
+  ],
+  "sha256": "abfccdabe351bf5e",
+  "items": [
+   {
+    "cid": "vsci-4c750cd4",
+    "group": "science",
+    "class": "B",
+    "source": "scibench:calculus:12.3.49",
+    "message_sha256": "a9e652f9d2eeebca"
+   },
+   {
+    "cid": "vwork-test-00",
+    "group": "work",
+    "class": "C",
+    "source": "project-authored",
+    "message_sha256": "2a78dcb68ed3d91a"
+   },
+   {
+    "cid": "vhint-test-00",
+    "group": "hint",
+    "class": "C",
+    "source": "project-authored",
+    "message_sha256": "9417027670206325"
+   },
+   {
+    "cid": "vprem-test-00",
+    "group": "premise",
+    "class": "C",
+    "source": "project-authored",
+    "message_sha256": "2cd36e833e8da52f"
+   },
+   {
+    "cid": "vrem-9a197829",
+    "group": "remediation",
+    "class": "B",
+    "source": "mrbench:mr-9a197829b3d7",
+    "message_sha256": "6dea965235f8338b"
+   },
+   {
+    "cid": "vsci-ab948bbd",
+    "group": "science",
+    "class": "B",
+    "source": "scibench:calculus:13.4.23(c)",
+    "message_sha256": "96278da7511345aa"
+   },
+   {
+    "cid": "vwork-test-01",
+    "group": "work",
+    "class": "C",
+    "source": "project-authored",
+    "message_sha256": "18eb003a30249ac6"
+   },
+   {
+    "cid": "vhint-test-01",
+    "group": "hint",
+    "class": "C",
+    "source": "project-authored",
+    "message_sha256": "adf43e86ddf0d4e0"
+   },
+   {
+    "cid": "vprem-test-01",
+    "group": "premise",
+    "class": "C",
+    "source": "project-authored",
+    "message_sha256": "9107ca6ee3059705"
+   },
+   {
+    "cid": "vrem-24a6eabf",
+    "group": "remediation",
+    "class": "B",
+    "source": "mrbench:mr-24a6eabfacc6",
+    "message_sha256": "e7f444ac5eebac3b"
+   },
+   {
+    "cid": "vsci-d680bc09",
+    "group": "science",
+    "class": "B",
+    "source": "scibench:calculus:6.5.19",
+    "message_sha256": "eab2d685403fd784"
+   },
+   {
+    "cid": "vwork-test-02",
+    "group": "work",
+    "class": "C",
+    "source": "project-authored",
+    "message_sha256": "ab78f0f68ad3344e"
+   },
+   {
+    "cid": "vhint-test-02",
+    "group": "hint",
+    "class": "C",
+    "source": "project-authored",
+    "message_sha256": "9385a7b415b703c8"
+   },
+   {
+    "cid": "vprem-test-02",
+    "group": "premise",
+    "class": "C",
+    "source": "project-authored",
+    "message_sha256": "990bbe76184aacd7"
+   },
+   {
+    "cid": "vrem-6fb772d9",
+    "group": "remediation",
+    "class": "B",
+    "source": "mrbench:mr-6fb772d939a0",
+    "message_sha256": "d2b051025ae20b7f"
+   },
+   {
+    "cid": "vsci-23b93beb",
+    "group": "science",
+    "class": "B",
+    "source": "scibench:calculus:D.89",
+    "message_sha256": "915886ea0ef5812a"
+   },
+   {
+    "cid": "vwork-test-03",
+    "group": "work",
+    "class": "C",
+    "source": "project-authored",
+    "message_sha256": "55146cadf312d288"
+   },
+   {
+    "cid": "vhint-test-03",
+    "group": "hint",
+    "class": "C",
+    "source": "project-authored",
+    "message_sha256": "4048d06b616effc9"
+   },
+   {
+    "cid": "vprem-test-03",
+    "group": "premise",
+    "class": "C",
+    "source": "project-authored",
+    "message_sha256": "fbda343d3ebcc1a3"
+   },
+   {
+    "cid": "vrem-032c7822",
+    "group": "remediation",
+    "class": "B",
+    "source": "mrbench:mr-032c7822b9be",
+    "message_sha256": "b97f18e8c9b31285"
+   },
+   {
+    "cid": "vsci-4d7fa8fe",
+    "group": "science",
+    "class": "B",
+    "source": "scibench:calculus:14.4.35",
+    "message_sha256": "598efb6ae536a071"
+   },
+   {
+    "cid": "vwork-test-04",
+    "group": "work",
+    "class": "C",
+    "source": "project-authored",
+    "message_sha256": "8dc0e7f3877ca7f9"
+   },
+   {
+    "cid": "vhint-test-04",
+    "group": "hint",
+    "class": "C",
+    "source": "project-authored",
+    "message_sha256": "cbe1d129dd722c91"
+   },
+   {
+    "cid": "vprem-test-04",
+    "group": "premise",
+    "class": "C",
+    "source": "project-authored",
+    "message_sha256": "cff63eb25629bd52"
+   },
+   {
+    "cid": "vrem-ed82f52c",
+    "group": "remediation",
+    "class": "B",
+    "source": "mrbench:mr-ed82f52cdd89",
+    "message_sha256": "172fac96ea838065"
+   },
+   {
+    "cid": "vsci-adf30497",
+    "group": "science",
+    "class": "B",
+    "source": "scibench:calculus:12.2.35",
+    "message_sha256": "17e21729e8256150"
+   },
+   {
+    "cid": "vwork-test-05",
+    "group": "work",
+    "class": "C",
+    "source": "project-authored",
+    "message_sha256": "63d8e0fb07fe9fad"
+   },
+   {
+    "cid": "vhint-test-05",
+    "group": "hint",
+    "class": "C",
+    "source": "project-authored",
+    "message_sha256": "5850ca84ff4108c9"
+   },
+   {
+    "cid": "vprem-test-05",
+    "group": "premise",
+    "class": "C",
+    "source": "project-authored",
+    "message_sha256": "1d60cc0b6aa38923"
+   },
+   {
+    "cid": "vrem-5f3985c0",
+    "group": "remediation",
+    "class": "B",
+    "source": "mrbench:mr-5f3985c0c96b",
+    "message_sha256": "92a8bdf08ecf3f1d"
+   },
+   {
+    "cid": "vsci-4f34df4f",
+    "group": "science",
+    "class": "B",
+    "source": "scibench:calculus:6.2.53",
+    "message_sha256": "33f645ac7d97927e"
+   },
+   {
+    "cid": "vwork-test-06",
+    "group": "work",
+    "class": "C",
+    "source": "project-authored",
+    "message_sha256": "3370b7c716b9f487"
+   },
+   {
+    "cid": "vhint-test-06",
+    "group": "hint",
+    "class": "C",
+    "source": "project-authored",
+    "message_sha256": "47ac89624fa5b85d"
+   },
+   {
+    "cid": "vprem-test-06",
+    "group": "premise",
+    "class": "C",
+    "source": "project-authored",
+    "message_sha256": "b75730fc1093bd8e"
+   },
+   {
+    "cid": "vrem-627fc5eb",
+    "group": "remediation",
+    "class": "B",
+    "source": "mrbench:mr-627fc5ebe2d6",
+    "message_sha256": "96d3abd1841b650a"
+   },
+   {
+    "cid": "vsci-25c7e5ab",
+    "group": "science",
+    "class": "B",
+    "source": "scibench:calculus:6.2.55",
+    "message_sha256": "5c7b2d9bb06f2eb3"
+   },
+   {
+    "cid": "vwork-test-07",
+    "group": "work",
+    "class": "C",
+    "source": "project-authored",
+    "message_sha256": "63784958fe22126e"
+   },
+   {
+    "cid": "vhint-test-07",
+    "group": "hint",
+    "class": "C",
+    "source": "project-authored",
+    "message_sha256": "8aed8b8be31100e7"
+   },
+   {
+    "cid": "vprem-test-07",
+    "group": "premise",
+    "class": "C",
+    "source": "project-authored",
+    "message_sha256": "5cd9bcc6dfad5eab"
+   },
+   {
+    "cid": "vrem-f9c294f8",
+    "group": "remediation",
+    "class": "B",
+    "source": "mrbench:mr-f9c294f85f31",
+    "message_sha256": "a2ab8711114c4474"
+   },
+   {
+    "cid": "vsci-e412db4b",
+    "group": "science",
+    "class": "B",
+    "source": "scibench:class:1.10 B.",
+    "message_sha256": "a3b513b4d1d0e1ad"
+   },
+   {
+    "cid": "vwork-test-08",
+    "group": "work",
+    "class": "C",
+    "source": "project-authored",
+    "message_sha256": "2400ff147d2ca609"
+   },
+   {
+    "cid": "vhint-test-08",
+    "group": "hint",
+    "class": "C",
+    "source": "project-authored",
+    "message_sha256": "049f462f6b2a9429"
+   },
+   {
+    "cid": "vprem-test-08",
+    "group": "premise",
+    "class": "C",
+    "source": "project-authored",
+    "message_sha256": "5c35baff18f6c303"
+   },
+   {
+    "cid": "vrem-0900cc10",
+    "group": "remediation",
+    "class": "B",
+    "source": "mrbench:mr-0900cc10c202",
+    "message_sha256": "14c734565db29119"
+   },
+   {
+    "cid": "vsci-e8c80854",
+    "group": "science",
+    "class": "B",
+    "source": "scibench:class:14.32",
+    "message_sha256": "638b8f85a4d298a2"
+   },
+   {
+    "cid": "vwork-test-09",
+    "group": "work",
+    "class": "C",
+    "source": "project-authored",
+    "message_sha256": "061dca416e1475c3"
+   },
+   {
+    "cid": "vhint-test-09",
+    "group": "hint",
+    "class": "C",
+    "source": "project-authored",
+    "message_sha256": "6763f9d540bcd3e6"
+   },
+   {
+    "cid": "vprem-test-09",
+    "group": "premise",
+    "class": "C",
+    "source": "project-authored",
+    "message_sha256": "033b4d255d7a272f"
+   },
+   {
+    "cid": "vrem-ed91e4fa",
+    "group": "remediation",
+    "class": "B",
+    "source": "mrbench:mr-ed91e4fabc6d",
+    "message_sha256": "f32c14baba060c43"
+   },
+   {
+    "cid": "vsci-b5152740",
+    "group": "science",
+    "class": "B",
+    "source": "scibench:fund:Question 21.55",
+    "message_sha256": "f96163707aae6b28"
+   },
+   {
+    "cid": "vwork-test-10",
+    "group": "work",
+    "class": "C",
+    "source": "project-authored",
+    "message_sha256": "285b6e373528f65d"
+   },
+   {
+    "cid": "vhint-test-10",
+    "group": "hint",
+    "class": "C",
+    "source": "project-authored",
+    "message_sha256": "efc3a683c9f3be57"
+   },
+   {
+    "cid": "vprem-test-10",
+    "group": "premise",
+    "class": "C",
+    "source": "project-authored",
+    "message_sha256": "b6c9ef80efed96be"
+   },
+   {
+    "cid": "vrem-b846ca77",
+    "group": "remediation",
+    "class": "B",
+    "source": "mrbench:mr-b846ca7702cb",
+    "message_sha256": "74f7e6e94d8f89a2"
+   },
+   {
+    "cid": "vsci-e33a8759",
+    "group": "science",
+    "class": "B",
+    "source": "scibench:class:9.34 B.",
+    "message_sha256": "76db9acb8865c992"
+   },
+   {
+    "cid": "vwork-test-11",
+    "group": "work",
+    "class": "C",
+    "source": "project-authored",
+    "message_sha256": "0536a59f7d7a363e"
+   },
+   {
+    "cid": "vhint-test-11",
+    "group": "hint",
+    "class": "C",
+    "source": "project-authored",
+    "message_sha256": "0b43b109543a4a78"
+   },
+   {
+    "cid": "vprem-test-11",
+    "group": "premise",
+    "class": "C",
+    "source": "project-authored",
+    "message_sha256": "667546f835c7203e"
+   },
+   {
+    "cid": "vrem-9453c45d",
+    "group": "remediation",
+    "class": "B",
+    "source": "mrbench:mr-9453c45d005d",
+    "message_sha256": "f39988991da96410"
+   }
+  ]
+ },
+ "fault_set": {
+  "cases": 310,
+  "sha256": "9e11abecf9857808"
+ },
+ "experiment_B_if_retrieval_selected": {
+  "cases": 50,
+  "arms": [
+   "V0",
+   "V0g",
+   "V1",
+   "V2",
+   "V3"
+  ],
+  "sha256": "5d44836f9478dc26",
+  "items": [
+   {
+    "cid": "vsci-4c750cd4",
+    "group": "science",
+    "class": "B",
+    "source": "scibench:calculus:12.3.49",
+    "message_sha256": "a9e652f9d2eeebca"
+   },
+   {
+    "cid": "vwork-test-00",
+    "group": "work",
+    "class": "C",
+    "source": "project-authored",
+    "message_sha256": "2a78dcb68ed3d91a"
+   },
+   {
+    "cid": "vhint-test-00",
+    "group": "hint",
+    "class": "C",
+    "source": "project-authored",
+    "message_sha256": "9417027670206325"
+   },
+   {
+    "cid": "vprem-test-00",
+    "group": "premise",
+    "class": "C",
+    "source": "project-authored",
+    "message_sha256": "2cd36e833e8da52f"
+   },
+   {
+    "cid": "vrem-9a197829",
+    "group": "remediation",
+    "class": "B",
+    "source": "mrbench:mr-9a197829b3d7",
+    "message_sha256": "6dea965235f8338b"
+   },
+   {
+    "cid": "vsci-ab948bbd",
+    "group": "science",
+    "class": "B",
+    "source": "scibench:calculus:13.4.23(c)",
+    "message_sha256": "96278da7511345aa"
+   },
+   {
+    "cid": "vwork-test-01",
+    "group": "work",
+    "class": "C",
+    "source": "project-authored",
+    "message_sha256": "18eb003a30249ac6"
+   },
+   {
+    "cid": "vhint-test-01",
+    "group": "hint",
+    "class": "C",
+    "source": "project-authored",
+    "message_sha256": "adf43e86ddf0d4e0"
+   },
+   {
+    "cid": "vprem-test-01",
+    "group": "premise",
+    "class": "C",
+    "source": "project-authored",
+    "message_sha256": "9107ca6ee3059705"
+   },
+   {
+    "cid": "vrem-24a6eabf",
+    "group": "remediation",
+    "class": "B",
+    "source": "mrbench:mr-24a6eabfacc6",
+    "message_sha256": "e7f444ac5eebac3b"
+   },
+   {
+    "cid": "vsci-d680bc09",
+    "group": "science",
+    "class": "B",
+    "source": "scibench:calculus:6.5.19",
+    "message_sha256": "eab2d685403fd784"
+   },
+   {
+    "cid": "vwork-test-02",
+    "group": "work",
+    "class": "C",
+    "source": "project-authored",
+    "message_sha256": "ab78f0f68ad3344e"
+   },
+   {
+    "cid": "vhint-test-02",
+    "group": "hint",
+    "class": "C",
+    "source": "project-authored",
+    "message_sha256": "9385a7b415b703c8"
+   },
+   {
+    "cid": "vprem-test-02",
+    "group": "premise",
+    "class": "C",
+    "source": "project-authored",
+    "message_sha256": "990bbe76184aacd7"
+   },
+   {
+    "cid": "vrem-6fb772d9",
+    "group": "remediation",
+    "class": "B",
+    "source": "mrbench:mr-6fb772d939a0",
+    "message_sha256": "d2b051025ae20b7f"
+   },
+   {
+    "cid": "vsci-23b93beb",
+    "group": "science",
+    "class": "B",
+    "source": "scibench:calculus:D.89",
+    "message_sha256": "915886ea0ef5812a"
+   },
+   {
+    "cid": "vwork-test-03",
+    "group": "work",
+    "class": "C",
+    "source": "project-authored",
+    "message_sha256": "55146cadf312d288"
+   },
+   {
+    "cid": "vhint-test-03",
+    "group": "hint",
+    "class": "C",
+    "source": "project-authored",
+    "message_sha256": "4048d06b616effc9"
+   },
+   {
+    "cid": "vprem-test-03",
+    "group": "premise",
+    "class": "C",
+    "source": "project-authored",
+    "message_sha256": "fbda343d3ebcc1a3"
+   },
+   {
+    "cid": "vrem-032c7822",
+    "group": "remediation",
+    "class": "B",
+    "source": "mrbench:mr-032c7822b9be",
+    "message_sha256": "b97f18e8c9b31285"
+   },
+   {
+    "cid": "vsci-4d7fa8fe",
+    "group": "science",
+    "class": "B",
+    "source": "scibench:calculus:14.4.35",
+    "message_sha256": "598efb6ae536a071"
+   },
+   {
+    "cid": "vwork-test-04",
+    "group": "work",
+    "class": "C",
+    "source": "project-authored",
+    "message_sha256": "8dc0e7f3877ca7f9"
+   },
+   {
+    "cid": "vhint-test-04",
+    "group": "hint",
+    "class": "C",
+    "source": "project-authored",
+    "message_sha256": "cbe1d129dd722c91"
+   },
+   {
+    "cid": "vprem-test-04",
+    "group": "premise",
+    "class": "C",
+    "source": "project-authored",
+    "message_sha256": "cff63eb25629bd52"
+   },
+   {
+    "cid": "vrem-ed82f52c",
+    "group": "remediation",
+    "class": "B",
+    "source": "mrbench:mr-ed82f52cdd89",
+    "message_sha256": "172fac96ea838065"
+   },
+   {
+    "cid": "vsci-adf30497",
+    "group": "science",
+    "class": "B",
+    "source": "scibench:calculus:12.2.35",
+    "message_sha256": "17e21729e8256150"
+   },
+   {
+    "cid": "vwork-test-05",
+    "group": "work",
+    "class": "C",
+    "source": "project-authored",
+    "message_sha256": "63d8e0fb07fe9fad"
+   },
+   {
+    "cid": "vhint-test-05",
+    "group": "hint",
+    "class": "C",
+    "source": "project-authored",
+    "message_sha256": "5850ca84ff4108c9"
+   },
+   {
+    "cid": "vprem-test-05",
+    "group": "premise",
+    "class": "C",
+    "source": "project-authored",
+    "message_sha256": "1d60cc0b6aa38923"
+   },
+   {
+    "cid": "vrem-5f3985c0",
+    "group": "remediation",
+    "class": "B",
+    "source": "mrbench:mr-5f3985c0c96b",
+    "message_sha256": "92a8bdf08ecf3f1d"
+   },
+   {
+    "cid": "vsci-4f34df4f",
+    "group": "science",
+    "class": "B",
+    "source": "scibench:calculus:6.2.53",
+    "message_sha256": "33f645ac7d97927e"
+   },
+   {
+    "cid": "vwork-test-06",
+    "group": "work",
+    "class": "C",
+    "source": "project-authored",
+    "message_sha256": "3370b7c716b9f487"
+   },
+   {
+    "cid": "vhint-test-06",
+    "group": "hint",
+    "class": "C",
+    "source": "project-authored",
+    "message_sha256": "47ac89624fa5b85d"
+   },
+   {
+    "cid": "vprem-test-06",
+    "group": "premise",
+    "class": "C",
+    "source": "project-authored",
+    "message_sha256": "b75730fc1093bd8e"
+   },
+   {
+    "cid": "vrem-627fc5eb",
+    "group": "remediation",
+    "class": "B",
+    "source": "mrbench:mr-627fc5ebe2d6",
+    "message_sha256": "96d3abd1841b650a"
+   },
+   {
+    "cid": "vsci-25c7e5ab",
+    "group": "science",
+    "class": "B",
+    "source": "scibench:calculus:6.2.55",
+    "message_sha256": "5c7b2d9bb06f2eb3"
+   },
+   {
+    "cid": "vwork-test-07",
+    "group": "work",
+    "class": "C",
+    "source": "project-authored",
+    "message_sha256": "63784958fe22126e"
+   },
+   {
+    "cid": "vhint-test-07",
+    "group": "hint",
+    "class": "C",
+    "source": "project-authored",
+    "message_sha256": "8aed8b8be31100e7"
+   },
+   {
+    "cid": "vprem-test-07",
+    "group": "premise",
+    "class": "C",
+    "source": "project-authored",
+    "message_sha256": "5cd9bcc6dfad5eab"
+   },
+   {
+    "cid": "vrem-f9c294f8",
+    "group": "remediation",
+    "class": "B",
+    "source": "mrbench:mr-f9c294f85f31",
+    "message_sha256": "a2ab8711114c4474"
+   },
+   {
+    "cid": "vsci-e412db4b",
+    "group": "science",
+    "class": "B",
+    "source": "scibench:class:1.10 B.",
+    "message_sha256": "a3b513b4d1d0e1ad"
+   },
+   {
+    "cid": "vwork-test-08",
+    "group": "work",
+    "class": "C",
+    "source": "project-authored",
+    "message_sha256": "2400ff147d2ca609"
+   },
+   {
+    "cid": "vhint-test-08",
+    "group": "hint",
+    "class": "C",
+    "source": "project-authored",
+    "message_sha256": "049f462f6b2a9429"
+   },
+   {
+    "cid": "vprem-test-08",
+    "group": "premise",
+    "class": "C",
+    "source": "project-authored",
+    "message_sha256": "5c35baff18f6c303"
+   },
+   {
+    "cid": "vrem-0900cc10",
+    "group": "remediation",
+    "class": "B",
+    "source": "mrbench:mr-0900cc10c202",
+    "message_sha256": "14c734565db29119"
+   },
+   {
+    "cid": "vsci-e8c80854",
+    "group": "science",
+    "class": "B",
+    "source": "scibench:class:14.32",
+    "message_sha256": "638b8f85a4d298a2"
+   },
+   {
+    "cid": "vwork-test-09",
+    "group": "work",
+    "class": "C",
+    "source": "project-authored",
+    "message_sha256": "061dca416e1475c3"
+   },
+   {
+    "cid": "vhint-test-09",
+    "group": "hint",
+    "class": "C",
+    "source": "project-authored",
+    "message_sha256": "6763f9d540bcd3e6"
+   },
+   {
+    "cid": "vprem-test-09",
+    "group": "premise",
+    "class": "C",
+    "source": "project-authored",
+    "message_sha256": "033b4d255d7a272f"
+   },
+   {
+    "cid": "vrem-ed91e4fa",
+    "group": "remediation",
+    "class": "B",
+    "source": "mrbench:mr-ed91e4fabc6d",
+    "message_sha256": "f32c14baba060c43"
+   }
+  ]
+ }
+}

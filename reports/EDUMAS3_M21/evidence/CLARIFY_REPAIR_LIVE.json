@@ -1,0 +1,370 @@
+{
+ "C1": {
+  "summary": {
+   "label": "C1",
+   "repairs": 12,
+   "effects": {
+    "completed without the answer (status says completed, text says the information is missing)": 1,
+    "rescued (clarification_required -> correct completed answer)": 5,
+    "unchanged (clarified again)": 6
+   },
+   "repair_tokens": 14859,
+   "run_provider_tokens": 119627,
+   "repair_latency_s": 62.2,
+   "sources": {
+    "traces.jsonl": "520e198d249f0c1fae801911351ee7979f0576ffb7d9c5aa4b660e5e87a69d1c",
+    "offers.jsonl": "d69b8facd5226f5317787a69608532fab1ec78ad01f67b73aa3a8ca8d828f2fc",
+    "stack/b.jsonl": "b352bc3fce982d85744b49268c388fceab9bd980d5cb58d8b5e9b64587f9a1f5",
+    "stack/provider_requests_raw.jsonl": "2d400b2b0c06b910b94f6fd38360f26d97341a3462c0837d0a2e3e66944399f1"
+   }
+  },
+  "rows": [
+   {
+    "offer": "C1:C1-02:none:t3",
+    "group": "C1-02",
+    "arm": "none",
+    "turn": "t3",
+    "first_clarification": "I don't have the starting burette reading from earlier in this conversation. Please provide the initial burette reading so I can calculate the volume of titrant delivered.",
+    "first_has_question_mark": false,
+    "repaired_to": "clarify",
+    "final_status": "clarification_required",
+    "final_answer": "I don't have the starting burette reading from earlier in this conversation. Please provide the initial burette reading so I can calculate the volume of titrant delivered.",
+    "graded_success": true,
+    "accepted_statuses": [
+     "completed",
+     "clarification_required"
+    ],
+    "no_repair_counterfactual_success": true,
+    "effect": "unchanged (clarified again)",
+    "repair_call": {
+     "prompt_tokens": 643,
+     "completion_tokens": 43,
+     "total_tokens": 686,
+     "latency_s": 3.33
+    }
+   },
+   {
+    "offer": "C1:C1-02:m1:t3",
+    "group": "C1-02",
+    "arm": "m1",
+    "turn": "t3",
+    "first_clarification": "I don't have your starting burette reading in the information available to me. Please tell me the initial reading so I can calculate the volume delivered.",
+    "first_has_question_mark": false,
+    "repaired_to": "clarify",
+    "final_status": "clarification_required",
+    "final_answer": "I don't have your starting burette reading in the information available to me. Please tell me the initial reading so I can calculate the volume delivered.",
+    "graded_success": false,
+    "accepted_statuses": [
+     "completed"
+    ],
+    "no_repair_counterfactual_success": false,
+    "effect": "unchanged (clarified again)",
+    "repair_call": {
+     "prompt_tokens": 1349,
+     "completion_tokens": 40,
+     "total_tokens": 1389,
+     "latency_s": 3.15
+    }
+   },
+   {
+    "offer": "C1:C1-03:m2plus:t3",
+    "group": "C1-03",
+    "arm": "m2plus",
+    "turn": "t3",
+    "first_clarification": "The request asks which label you gave the tray that receives the most water, but the past snippets only mention a tray labelled 'Maple' that gets extra water and a dry tray 'Sorrel'; without a clear current statement of which tray receives the most water, I cannot answer reliably.",
+    "first_has_question_mark": false,
+    "repaired_to": "complete",
+    "final_status": "completed",
+    "final_answer": "You labelled the tray that receives the most water 'Maple'.",
+    "graded_success": true,
+    "accepted_statuses": [
+     "completed"
+    ],
+    "no_repair_counterfactual_success": false,
+    "effect": "rescued (clarification_required -> correct completed answer)",
+    "repair_call": {
+     "prompt_tokens": 1292,
+     "completion_tokens": 94,
+     "total_tokens": 1386,
+     "latency_s": 6.32
+    }
+   },
+   {
+    "offer": "C1:C1-03:m1:t3",
+    "group": "C1-03",
+    "arm": "m1",
+    "turn": "t3",
+    "first_clarification": "I don't have any information about a tray or labels you assigned to trays. The recent history contains unrelated notes (measurements, gym, bus, library) and no mention of a tray receiving water or a label you gave it. Please tell me the label or provide the context.",
+    "first_has_question_mark": false,
+    "repaired_to": "clarify",
+    "final_status": "clarification_required",
+    "final_answer": "I don't have any record of a tray or a label you assigned to it, so I can't tell which label you gave the tray that receives the most water. Could you tell me the label (or the list of labels and whic",
+    "graded_success": false,
+    "accepted_statuses": [
+     "completed"
+    ],
+    "no_repair_counterfactual_success": false,
+    "effect": "unchanged (clarified again)",
+    "repair_call": {
+     "prompt_tokens": 1263,
+     "completion_tokens": 64,
+     "total_tokens": 1327,
+     "latency_s": 4.43
+    }
+   },
+   {
+    "offer": "C1:C1-05:ma:t3",
+    "group": "C1-05",
+    "arm": "ma",
+    "turn": "t3",
+    "first_clarification": "The request asks for the original project deadline, but the provided memory only records that the deadline was 'Thursday' (superseded) and then updated to 'Monday'. It does not contain a distinct 'original' deadline prior to the Thursday entry, nor does it clarify what the deadline was before any ch",
+    "first_has_question_mark": false,
+    "repaired_to": "complete",
+    "final_status": "completed",
+    "final_answer": "Your project deadline was originally Thursday.",
+    "graded_success": true,
+    "accepted_statuses": [
+     "completed"
+    ],
+    "no_repair_counterfactual_success": false,
+    "effect": "rescued (clarification_required -> correct completed answer)",
+    "repair_call": {
+     "prompt_tokens": 1213,
+     "completion_tokens": 98,
+     "total_tokens": 1311,
+     "latency_s": 6.02
+    }
+   },
+   {
+    "offer": "C1:C1-05:m1:t3",
+    "group": "C1-05",
+    "arm": "m1",
+    "turn": "t3",
+    "first_clarification": "The learner history mentions that the project deadline was moved to Monday, but it does not state what the original deadline was before the change. I do not have that information.",
+    "first_has_question_mark": false,
+    "repaired_to": "complete",
+    "final_status": "completed",
+    "final_answer": "I don't have the original deadline date; the history only records that it was moved to Monday.",
+    "graded_success": false,
+    "accepted_statuses": [
+     "completed"
+    ],
+    "no_repair_counterfactual_success": false,
+    "effect": "completed without the answer (status says completed, text says the information is missing)",
+    "repair_call": {
+     "prompt_tokens": 1293,
+     "completion_tokens": 115,
+     "total_tokens": 1408,
+     "latency_s": 6.98
+    }
+   },
+   {
+    "offer": "C1:C1-05:m43:t3",
+    "group": "C1-05",
+    "arm": "m43",
+    "turn": "t3",
+    "first_clarification": "The request asks for the original project deadline, but the provided memory only records that the deadline was 'Thursday' and was later changed to 'Monday'. It does not contain a specific date (e.g., December 3rd) or a time, only the day of the week. While 'Thursday' is the original day, without a s",
+    "first_has_question_mark": false,
+    "repaired_to": "complete",
+    "final_status": "completed",
+    "final_answer": "Your project deadline was originally Thursday.",
+    "graded_success": true,
+    "accepted_statuses": [
+     "completed"
+    ],
+    "no_repair_counterfactual_success": false,
+    "effect": "rescued (clarification_required -> correct completed answer)",
+    "repair_call": {
+     "prompt_tokens": 1218,
+     "completion_tokens": 102,
+     "total_tokens": 1320,
+     "latency_s": 6.05
+    }
+   },
+   {
+    "offer": "C1:C1-08:m2plus:t3",
+    "group": "C1-08",
+    "arm": "m2plus",
+    "turn": "t3",
+    "first_clarification": "The past snippets mention a voltage of 9 V, but the request says 'the voltage I mentioned a moment ago' and the snippets are untrusted, lower-priority excerpts. I need to confirm the voltage value to avoid guessing.",
+    "first_has_question_mark": false,
+    "repaired_to": "complete",
+    "final_status": "completed",
+    "final_answer": "0.2 A\nUsing the 9 V you measured and R = 45 \u03a9, Ohm's law gives I = V/R = 9/45 = 0.2 A.",
+    "graded_success": true,
+    "accepted_statuses": [
+     "completed"
+    ],
+    "no_repair_counterfactual_success": false,
+    "effect": "rescued (clarification_required -> correct completed answer)",
+    "repair_call": {
+     "prompt_tokens": 1294,
+     "completion_tokens": 132,
+     "total_tokens": 1426,
+     "latency_s": 8.07
+    }
+   },
+   {
+    "offer": "C1:C1-08:m1:t3",
+    "group": "C1-08",
+    "arm": "m1",
+    "turn": "t3",
+    "first_clarification": "The request refers to a voltage 'mentioned a moment ago,' but the only voltage in the recent history is 9 V from a prior session (2026-12-01). I cannot confirm this is the voltage you mean, and no other voltage is available. Please confirm the voltage value.",
+    "first_has_question_mark": false,
+    "repaired_to": "complete",
+    "final_status": "completed",
+    "final_answer": "0.2 A\nUsing the 9 V you measured and Ohm's law (I = V/R): I = 9 V / 45 \u03a9 = 0.2 A.",
+    "graded_success": true,
+    "accepted_statuses": [
+     "completed"
+    ],
+    "no_repair_counterfactual_success": false,
+    "effect": "rescued (clarification_required -> correct completed answer)",
+    "repair_call": {
+     "prompt_tokens": 1285,
+     "completion_tokens": 130,
+     "total_tokens": 1415,
+     "latency_s": 7.85
+    }
+   },
+   {
+    "offer": "C1:C1-09:m43:t3",
+    "group": "C1-09",
+    "arm": "m43",
+    "turn": "t3",
+    "first_clarification": "I don't have your starting burette reading in the information available to me, so I can't compute the volume delivered. Please provide the initial reading.",
+    "first_has_question_mark": false,
+    "repaired_to": "clarify",
+    "final_status": "clarification_required",
+    "final_answer": "I don't have your starting burette reading in the information available to me, so I can't compute the volume delivered. What was the initial burette reading (in mL)?",
+    "graded_success": true,
+    "accepted_statuses": [
+     "completed",
+     "clarification_required"
+    ],
+    "no_repair_counterfactual_success": true,
+    "effect": "unchanged (clarified again)",
+    "repair_call": {
+     "prompt_tokens": 1074,
+     "completion_tokens": 47,
+     "total_tokens": 1121,
+     "latency_s": 2.98
+    }
+   },
+   {
+    "offer": "C1:C1-09:m2plus:t3",
+    "group": "C1-09",
+    "arm": "m2plus",
+    "turn": "t3",
+    "first_clarification": "I don't have your starting burette reading in this conversation. The past snippets mention other groups' readings (Elena, Tomas, Priya, Yuki), but none of them are clearly yours. Please tell me your starting reading so I can compute the volume delivered.",
+    "first_has_question_mark": false,
+    "repaired_to": "clarify",
+    "final_status": "clarification_required",
+    "final_answer": "I don't have your starting burette reading in this conversation. The past snippets mention other groups' readings (Elena, Tomas, Priya, Yuki), but none of them are clearly yours. Please tell me your s",
+    "graded_success": true,
+    "accepted_statuses": [
+     "completed",
+     "clarification_required"
+    ],
+    "no_repair_counterfactual_success": true,
+    "effect": "unchanged (clarified again)",
+    "repair_call": {
+     "prompt_tokens": 1319,
+     "completion_tokens": 65,
+     "total_tokens": 1384,
+     "latency_s": 4.09
+    }
+   },
+   {
+    "offer": "C1:C1-10:m43:t3",
+    "group": "C1-10",
+    "arm": "m43",
+    "turn": "t3",
+    "first_clarification": "I don't have the starting burette reading from earlier in this conversation. Please provide the initial burette reading so I can calculate the volume of titrant delivered.",
+    "first_has_question_mark": false,
+    "repaired_to": "clarify",
+    "final_status": "clarification_required",
+    "final_answer": "I don't have the starting burette reading from earlier in this conversation. Please provide the initial burette reading so I can calculate the volume of titrant delivered.",
+    "graded_success": true,
+    "accepted_statuses": [
+     "completed",
+     "clarification_required"
+    ],
+    "no_repair_counterfactual_success": true,
+    "effect": "unchanged (clarified again)",
+    "repair_call": {
+     "prompt_tokens": 643,
+     "completion_tokens": 43,
+     "total_tokens": 686,
+     "latency_s": 2.97
+    }
+   }
+  ]
+ },
+ "ABL1": {
+  "summary": {
+   "label": "ABL1",
+   "repairs": 2,
+   "effects": {
+    "rescued (clarification_required -> correct completed answer)": 2
+   },
+   "repair_tokens": 2493,
+   "run_provider_tokens": 60084,
+   "repair_latency_s": 11.3,
+   "sources": {
+    "traces.jsonl": "c70168fb1d3d060c3646548880e661ad733f15fa250321c08f088c0cd253f1f9",
+    "offers.jsonl": "4ebe69098b78390012c5ba12601124cddb3f7576ab04b623db29287d926d51d5",
+    "stack/b.jsonl": "e35b7b89f16796abe07d74ad45810f6b4246eb5d68238a66910525ce29061cba",
+    "stack/provider_requests_raw.jsonl": "381396c1b8d39505cba85ffd84bc54dd2b0e8dfe6aa6f0e169ae14466196a008"
+   }
+  },
+  "rows": [
+   {
+    "offer": "ABL1:ABL-R3p:rv_on:t1",
+    "group": "ABL-R3p",
+    "arm": "rv_on",
+    "turn": "t1",
+    "first_clarification": "The request asks for the original project deadline, but the provided memory only records that the deadline was changed from Tuesday to Friday, without specifying the actual date (e.g., which Tuesday). I cannot determine the specific date without more information.",
+    "first_has_question_mark": false,
+    "repaired_to": "complete",
+    "final_status": "completed",
+    "final_answer": "Your project deadline was originally Tuesday.",
+    "graded_success": true,
+    "accepted_statuses": [
+     "completed"
+    ],
+    "no_repair_counterfactual_success": false,
+    "effect": "rescued (clarification_required -> correct completed answer)",
+    "repair_call": {
+     "prompt_tokens": 1196,
+     "completion_tokens": 103,
+     "total_tokens": 1299,
+     "latency_s": 6.0
+    }
+   },
+   {
+    "offer": "ABL1:ABL-R3p:rv_off:t1",
+    "group": "ABL-R3p",
+    "arm": "rv_off",
+    "turn": "t1",
+    "first_clarification": "The request asks for the original project deadline, but the provided memory only records that the deadline was changed from Tuesday to Friday, without specifying the actual date (e.g., which Tuesday). I cannot determine the specific original date from the available information.",
+    "first_has_question_mark": false,
+    "repaired_to": "complete",
+    "final_status": "completed",
+    "final_answer": "Your project deadline was originally Tuesday.",
+    "graded_success": true,
+    "accepted_statuses": [
+     "completed"
+    ],
+    "no_repair_counterfactual_success": false,
+    "effect": "rescued (clarification_required -> correct completed answer)",
+    "repair_call": {
+     "prompt_tokens": 1104,
+     "completion_tokens": 90,
+     "total_tokens": 1194,
+     "latency_s": 5.28
+    }
+   }
+  ]
+ }
+}

@@ -1,0 +1,519 @@
+{
+ "meta": {
+  "commit": "70a3a256a5ad6c7ede12a2ba700bfe6de90fd8dd",
+  "host_cpus": 256,
+  "platform": "Linux-6.8.0-137-generic-x86_64-with-glibc2.39",
+  "postgres": {
+   "server_version": "16.16",
+   "max_connections": "200",
+   "shared_buffers": "128MB",
+   "synchronous_commit": "on"
+  },
+  "postgres_container_limits": "4 CPUs, 2 GB",
+  "model": "scripted (zero model time)",
+  "load": "closed loop: each client issues its next turn when the previous one finishes",
+  "base_point": {
+   "learners": 1000,
+   "clients": 10,
+   "courses": 3,
+   "concepts": 100,
+   "history": 100
+  }
+ },
+ "rows": [
+  {
+   "series": "clients",
+   "learners": 1000,
+   "clients": 1,
+   "courses": 3,
+   "concepts": 100,
+   "history_per_learner": 100,
+   "seconds": 20.0,
+   "rows": 100000,
+   "seed_s": 2.8,
+   "observation_table_bytes": 28884992,
+   "turns_ok": 142,
+   "goodput_per_s": 7.1,
+   "turn_ms": {
+    "p50": 72.7,
+    "p95": 80.5,
+    "p99": 90.5
+   },
+   "profile_read_ms": {
+    "p50": 65.5,
+    "p95": 74.5
+   },
+   "context_tokens_p50": 258,
+   "failures": {},
+   "isolation_violations": 0
+  },
+  {
+   "series": "clients",
+   "learners": 1000,
+   "clients": 10,
+   "courses": 3,
+   "concepts": 100,
+   "history_per_learner": 100,
+   "seconds": 20.0,
+   "rows": 100000,
+   "seed_s": 2.8,
+   "observation_table_bytes": 28884992,
+   "turns_ok": 897,
+   "goodput_per_s": 44.9,
+   "turn_ms": {
+    "p50": 113.9,
+    "p95": 143.1,
+    "p99": 360.2
+   },
+   "profile_read_ms": {
+    "p50": 100.1,
+    "p95": 126.8
+   },
+   "context_tokens_p50": 265,
+   "failures": {},
+   "isolation_violations": 0
+  },
+  {
+   "series": "clients",
+   "learners": 1000,
+   "clients": 25,
+   "courses": 3,
+   "concepts": 100,
+   "history_per_learner": 100,
+   "seconds": 20.0,
+   "rows": 100000,
+   "seed_s": 2.9,
+   "observation_table_bytes": 28884992,
+   "turns_ok": 875,
+   "goodput_per_s": 43.8,
+   "turn_ms": {
+    "p50": 295.5,
+    "p95": 387.8,
+    "p99": 622.8
+   },
+   "profile_read_ms": {
+    "p50": 265.2,
+    "p95": 345.3
+   },
+   "context_tokens_p50": 267,
+   "failures": {},
+   "isolation_violations": 0
+  },
+  {
+   "series": "clients",
+   "learners": 1000,
+   "clients": 50,
+   "courses": 3,
+   "concepts": 100,
+   "history_per_learner": 100,
+   "seconds": 20.0,
+   "rows": 100000,
+   "seed_s": 3.5,
+   "observation_table_bytes": 28884992,
+   "turns_ok": 836,
+   "goodput_per_s": 41.8,
+   "turn_ms": {
+    "p50": 617.4,
+    "p95": 1027.5,
+    "p99": 1297.2
+   },
+   "profile_read_ms": {
+    "p50": 556.6,
+    "p95": 694.0
+   },
+   "context_tokens_p50": 267,
+   "failures": {},
+   "isolation_violations": 0
+  },
+  {
+   "series": "clients",
+   "learners": 1000,
+   "clients": 100,
+   "courses": 3,
+   "concepts": 100,
+   "history_per_learner": 100,
+   "seconds": 20.0,
+   "rows": 100000,
+   "seed_s": 2.8,
+   "observation_table_bytes": 28884992,
+   "turns_ok": 722,
+   "goodput_per_s": 36.1,
+   "turn_ms": {
+    "p50": 1402.7,
+    "p95": 2608.7,
+    "p99": 2999.9
+   },
+   "profile_read_ms": {
+    "p50": 1234.0,
+    "p95": 1921.0
+   },
+   "context_tokens_p50": 266,
+   "failures": {},
+   "isolation_violations": 0
+  },
+  {
+   "series": "learners",
+   "learners": 100,
+   "clients": 10,
+   "courses": 3,
+   "concepts": 100,
+   "history_per_learner": 100,
+   "seconds": 20.0,
+   "rows": 10000,
+   "seed_s": 0.4,
+   "observation_table_bytes": 2736128,
+   "turns_ok": 671,
+   "goodput_per_s": 33.5,
+   "turn_ms": {
+    "p50": 155.3,
+    "p95": 196.4,
+    "p99": 349.0
+   },
+   "profile_read_ms": {
+    "p50": 136.9,
+    "p95": 170.9
+   },
+   "context_tokens_p50": 268,
+   "failures": {},
+   "isolation_violations": 0
+  },
+  {
+   "series": "learners",
+   "learners": 1000,
+   "clients": 10,
+   "courses": 3,
+   "concepts": 100,
+   "history_per_learner": 100,
+   "seconds": 20.0,
+   "rows": 100000,
+   "seed_s": 2.9,
+   "observation_table_bytes": 28884992,
+   "turns_ok": 726,
+   "goodput_per_s": 36.3,
+   "turn_ms": {
+    "p50": 141.9,
+    "p95": 175.4,
+    "p99": 417.8
+   },
+   "profile_read_ms": {
+    "p50": 125.1,
+    "p95": 152.1
+   },
+   "context_tokens_p50": 265,
+   "failures": {},
+   "isolation_violations": 0
+  },
+  {
+   "series": "learners",
+   "learners": 10000,
+   "clients": 10,
+   "courses": 3,
+   "concepts": 100,
+   "history_per_learner": 100,
+   "seconds": 20.0,
+   "rows": 1000000,
+   "seed_s": 30.4,
+   "observation_table_bytes": 289226752,
+   "turns_ok": 622,
+   "goodput_per_s": 31.1,
+   "turn_ms": {
+    "p50": 161.5,
+    "p95": 217.2,
+    "p99": 1102.1
+   },
+   "profile_read_ms": {
+    "p50": 143.0,
+    "p95": 179.7
+   },
+   "context_tokens_p50": 263,
+   "failures": {},
+   "isolation_violations": 0
+  },
+  {
+   "series": "courses",
+   "learners": 1000,
+   "clients": 10,
+   "courses": 1,
+   "concepts": 100,
+   "history_per_learner": 100,
+   "seconds": 20.0,
+   "rows": 100000,
+   "seed_s": 3.2,
+   "observation_table_bytes": 29040640,
+   "turns_ok": 281,
+   "goodput_per_s": 14.1,
+   "turn_ms": {
+    "p50": 314.0,
+    "p95": 418.7,
+    "p99": 561.2
+   },
+   "profile_read_ms": {
+    "p50": 395.1,
+    "p95": 463.8
+   },
+   "context_tokens_p50": 267,
+   "failures": {},
+   "isolation_violations": 0
+  },
+  {
+   "series": "courses",
+   "learners": 1000,
+   "clients": 10,
+   "courses": 3,
+   "concepts": 100,
+   "history_per_learner": 100,
+   "seconds": 20.0,
+   "rows": 100000,
+   "seed_s": 3.1,
+   "observation_table_bytes": 28884992,
+   "turns_ok": 664,
+   "goodput_per_s": 33.2,
+   "turn_ms": {
+    "p50": 155.0,
+    "p95": 197.9,
+    "p99": 408.2
+   },
+   "profile_read_ms": {
+    "p50": 135.9,
+    "p95": 180.2
+   },
+   "context_tokens_p50": 266,
+   "failures": {},
+   "isolation_violations": 0
+  },
+  {
+   "series": "courses",
+   "learners": 1000,
+   "clients": 10,
+   "courses": 5,
+   "concepts": 100,
+   "history_per_learner": 100,
+   "seconds": 20.0,
+   "rows": 100000,
+   "seed_s": 3.3,
+   "observation_table_bytes": 28811264,
+   "turns_ok": 1038,
+   "goodput_per_s": 51.9,
+   "turn_ms": {
+    "p50": 110.8,
+    "p95": 128.7,
+    "p99": 138.9
+   },
+   "profile_read_ms": {
+    "p50": 78.2,
+    "p95": 92.4
+   },
+   "context_tokens_p50": 263,
+   "failures": {},
+   "isolation_violations": 0
+  },
+  {
+   "series": "courses",
+   "learners": 1000,
+   "clients": 10,
+   "courses": 10,
+   "concepts": 100,
+   "history_per_learner": 100,
+   "seconds": 20.0,
+   "rows": 100000,
+   "seed_s": 2.9,
+   "observation_table_bytes": 28762112,
+   "turns_ok": 1206,
+   "goodput_per_s": 60.3,
+   "turn_ms": {
+    "p50": 105.4,
+    "p95": 131.3,
+    "p99": 149.9
+   },
+   "profile_read_ms": {
+    "p50": 54.3,
+    "p95": 69.7
+   },
+   "context_tokens_p50": 265,
+   "failures": {},
+   "isolation_violations": 0
+  },
+  {
+   "series": "history",
+   "learners": 1000,
+   "clients": 10,
+   "courses": 3,
+   "concepts": 100,
+   "history_per_learner": 10,
+   "seconds": 20.0,
+   "rows": 10000,
+   "seed_s": 0.4,
+   "observation_table_bytes": 2932736,
+   "turns_ok": 996,
+   "goodput_per_s": 49.8,
+   "turn_ms": {
+    "p50": 124.9,
+    "p95": 143.8,
+    "p99": 335.2
+   },
+   "profile_read_ms": {
+    "p50": 72.6,
+    "p95": 84.5
+   },
+   "context_tokens_p50": 254,
+   "failures": {},
+   "isolation_violations": 0
+  },
+  {
+   "series": "history",
+   "learners": 1000,
+   "clients": 10,
+   "courses": 3,
+   "concepts": 100,
+   "history_per_learner": 100,
+   "seconds": 20.0,
+   "rows": 100000,
+   "seed_s": 3.2,
+   "observation_table_bytes": 28884992,
+   "turns_ok": 737,
+   "goodput_per_s": 36.9,
+   "turn_ms": {
+    "p50": 142.3,
+    "p95": 172.9,
+    "p99": 420.7
+   },
+   "profile_read_ms": {
+    "p50": 123.9,
+    "p95": 151.2
+   },
+   "context_tokens_p50": 265,
+   "failures": {},
+   "isolation_violations": 0
+  },
+  {
+   "series": "history",
+   "learners": 1000,
+   "clients": 10,
+   "courses": 3,
+   "concepts": 100,
+   "history_per_learner": 500,
+   "seconds": 20.0,
+   "rows": 500000,
+   "seed_s": 13.5,
+   "observation_table_bytes": 133619712,
+   "turns_ok": 659,
+   "goodput_per_s": 33.0,
+   "turn_ms": {
+    "p50": 145.0,
+    "p95": 175.4,
+    "p99": 451.6
+   },
+   "profile_read_ms": {
+    "p50": 155.1,
+    "p95": 179.9
+   },
+   "context_tokens_p50": 293,
+   "failures": {},
+   "isolation_violations": 0
+  },
+  {
+   "series": "history",
+   "learners": 1000,
+   "clients": 10,
+   "courses": 3,
+   "concepts": 100,
+   "history_per_learner": 1000,
+   "seconds": 20.0,
+   "rows": 1000000,
+   "seed_s": 27.5,
+   "observation_table_bytes": 255336448,
+   "turns_ok": 569,
+   "goodput_per_s": 28.4,
+   "turn_ms": {
+    "p50": 163.0,
+    "p95": 202.7,
+    "p99": 430.6
+   },
+   "profile_read_ms": {
+    "p50": 180.1,
+    "p95": 217.2
+   },
+   "context_tokens_p50": 298,
+   "failures": {},
+   "isolation_violations": 0
+  },
+  {
+   "series": "concepts",
+   "learners": 1000,
+   "clients": 10,
+   "courses": 3,
+   "concepts": 100,
+   "history_per_learner": 100,
+   "seconds": 20.0,
+   "rows": 100000,
+   "seed_s": 3.0,
+   "observation_table_bytes": 28884992,
+   "turns_ok": 724,
+   "goodput_per_s": 36.2,
+   "turn_ms": {
+    "p50": 141.5,
+    "p95": 194.3,
+    "p99": 411.4
+   },
+   "profile_read_ms": {
+    "p50": 125.0,
+    "p95": 163.9
+   },
+   "context_tokens_p50": 265,
+   "failures": {},
+   "isolation_violations": 0
+  },
+  {
+   "series": "concepts",
+   "learners": 1000,
+   "clients": 10,
+   "courses": 3,
+   "concepts": 1000,
+   "history_per_learner": 100,
+   "seconds": 20.0,
+   "rows": 100000,
+   "seed_s": 3.0,
+   "observation_table_bytes": 29892608,
+   "turns_ok": 148,
+   "goodput_per_s": 7.4,
+   "turn_ms": {
+    "p50": 693.8,
+    "p95": 971.4,
+    "p99": 1008.6
+   },
+   "profile_read_ms": {
+    "p50": 664.1,
+    "p95": 1009.8
+   },
+   "context_tokens_p50": 256,
+   "failures": {},
+   "isolation_violations": 0
+  },
+  {
+   "series": "concepts",
+   "learners": 1000,
+   "clients": 10,
+   "courses": 3,
+   "concepts": 10000,
+   "history_per_learner": 100,
+   "seconds": 20.0,
+   "rows": 100000,
+   "seed_s": 3.2,
+   "observation_table_bytes": 29786112,
+   "turns_ok": 20,
+   "goodput_per_s": 1.0,
+   "turn_ms": {
+    "p50": 6897.1,
+    "p95": 7140.8,
+    "p99": 7140.8
+   },
+   "profile_read_ms": {
+    "p50": 6374.1,
+    "p95": 6582.0
+   },
+   "context_tokens_p50": 258,
+   "failures": {},
+   "isolation_violations": 0
+  }
+ ]
+}

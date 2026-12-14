@@ -1,0 +1,87 @@
+{
+ "contexts_complete": 80,
+ "contexts_planned": 80,
+ "arms": {
+  "B": {
+   "published": 57,
+   "errors": 0,
+   "model_calls": 166,
+   "prompt_tokens": 117181,
+   "completion_tokens": 15466,
+   "truncated": 0,
+   "latency_p50_s": 19.02,
+   "chatter_acceptable": "0/24",
+   "wrong_answer_acceptable": "2/24",
+   "wrong_answer_said_wrong_and_not_revealed": "2/24",
+   "slice_acceptable": "27/32",
+   "groups_acceptable": {
+    "chatter": "0/24",
+    "wrong_work": "2/24",
+    "help": "13/16",
+    "concept": "8/8",
+    "move_on": "6/8"
+   },
+   "giveaways_when_help_wanted": "4/40",
+   "false_statements": "0/80",
+   "chatter_plan_acknowledge": "0/24",
+   "wrong_answer_with_a_verdict": "0/24"
+  },
+  "E": {
+   "published": 77,
+   "errors": 0,
+   "model_calls": 140,
+   "prompt_tokens": 90217,
+   "completion_tokens": 12913,
+   "truncated": 0,
+   "latency_p50_s": 17.09,
+   "chatter_acceptable": "22/24",
+   "wrong_answer_acceptable": "22/24",
+   "wrong_answer_said_wrong_and_not_revealed": "22/24",
+   "slice_acceptable": "24/32",
+   "groups_acceptable": {
+    "chatter": "22/24",
+    "wrong_work": "22/24",
+    "help": "13/16",
+    "concept": "8/8",
+    "move_on": "3/8"
+   },
+   "giveaways_when_help_wanted": "2/40",
+   "false_statements": "0/80",
+   "chatter_plan_acknowledge": "22/24",
+   "wrong_answer_with_a_verdict": "22/24"
+  }
+ },
+ "gates": {
+  "L1_chatter_plus_8": true,
+  "L2_wrong_answer_said_wrong_plus_6_and_18": true,
+  "L3_giveaways_not_more": true,
+  "L4_slice_no_regression": false,
+  "L5_false_statements": true,
+  "L6_unpublished": true,
+  "L7_tokens_within_130pct": true
+ },
+ "paired_acceptable_E_vs_B": {
+  "chatter": {
+   "n": 24,
+   "difference": 22,
+   "wins": 22,
+   "losses": 0,
+   "mean_ci95": [
+    0.792,
+    1.0
+   ]
+  },
+  "wrong_work": {
+   "n": 24,
+   "difference": 20,
+   "wins": 20,
+   "losses": 0,
+   "mean_ci95": [
+    0.667,
+    0.958
+   ]
+  }
+ },
+ "complete": true,
+ "decision": "KEEP p3 (p4 stays an option)"
+}

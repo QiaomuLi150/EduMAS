@@ -1,0 +1,9 @@
+test_m14c_process                         2 passed, 1 warning in 13.83s
+test_m23_durable                          78 passed, 81 warnings in 197.46s (0:03:17)
+test_m26_stale_learner_state              30 passed, 43 warnings in 80.21s (0:01:20)
+test_m26f_reliability                     30 passed, 41 warnings in 68.15s (0:01:08)
+test_m26f_multicourse_app                 36 passed, 1 warning in 27.20s
+test_depth_preference_reaches_the_prompt  24 passed, 1 warning in 4.68s
+test_m28f_p9                              90 passed, 5 xfailed, 1 warning in 30.72s
+test_m28r_assistance_records              4 passed, 1 warning in 2.41s
+test_m28_1                                77 passed, 5 skipped, 1 warning in 27.22s

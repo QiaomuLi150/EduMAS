@@ -1,0 +1,45 @@
+{
+ "commit": "8c539322b9b907f094b3d6cfc431c9ceefd3c510",
+ "model": "Qwen/Qwen3.8-27B-INT4",
+ "checks": {
+  "session_starts": true,
+  "course_provenance_shown": true,
+  "calculus_selected": true,
+  "calculus_exercise_offered": true,
+  "calculus_wrong_answer_recorded": true,
+  "calculus_help_request_gets_a_hint": true,
+  "helped_answer_not_counted_as_unaided": true,
+  "a_different_exercise_for_the_unaided_check": true,
+  "unaided_answer_recorded": true,
+  "calculus_explanation_replied": true,
+  "global_preference_saved": true,
+  "course_preference_overrides_here": true,
+  "other_course_is_a_clean_room": true,
+  "other_course_keeps_global_preference": true,
+  "calculus_record_not_shown_in_mechanics": true,
+  "mechanics_exercise_offered": true,
+  "mechanics_help_request_answered": true,
+  "progress_survives_server_restart_and_reload": true,
+  "correcting_an_answer_changes_the_record": true,
+  "removing_a_record_deletes_it": true,
+  "no_page_errors": true,
+  "no_exception_box": true
+ },
+ "passed": 22,
+ "of": 22,
+ "observed": {
+  "hint_contains_final_number": false
+ },
+ "turns": 8,
+ "turn_seconds_median": 20.3,
+ "turn_seconds_max": 23.8,
+ "errors": [],
+ "meter": {
+  "encoder_requests": 0,
+  "encoder_tokens": 0,
+  "interactions": 8,
+  "offers": 8,
+  "starts": 13,
+  "tokens": 24174
+ }
+}

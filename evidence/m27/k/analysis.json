@@ -1,0 +1,136 @@
+{
+ "run": {
+  "kind": "run",
+  "campaign": "K",
+  "mode": "live",
+  "head": "9b82fb228c0f0ff658b1231ad835662074559741",
+  "dirty": false,
+  "academic": "k1",
+  "model": "Qwen/Qwen3.8-27B-INT4",
+  "library": "8730f248e9a6fc23",
+  "cases": 60,
+  "output_cap": 900,
+  "t": 1796958446.2217722
+ },
+ "arms": {
+  "k0": {
+   "correct": 54,
+   "of": 60,
+   "correct_by_group": {
+    "definition": "12/14",
+    "conceptual": "11/14",
+    "problem": "12/12",
+    "prerequisite": "11/12",
+    "plain": "8/8"
+   },
+   "evidence_recall": null,
+   "evidence_precision": null,
+   "prerequisite_found": null,
+   "prerequisite_found_n": 0,
+   "replies_citing": 0,
+   "clarifications": 3,
+   "expansions": 0,
+   "dense_used": 0,
+   "calls": 112,
+   "prompt_tokens": 78294,
+   "completion_tokens": 14443,
+   "latency_p50_s": 7.71,
+   "latency_p95_s": 11.29,
+   "truncated_replies": 0
+  },
+  "k1": {
+   "correct": 54,
+   "of": 60,
+   "correct_by_group": {
+    "definition": "12/14",
+    "conceptual": "11/14",
+    "problem": "12/12",
+    "prerequisite": "11/12",
+    "plain": "8/8"
+   },
+   "evidence_recall": 0.923,
+   "evidence_precision": 0.583,
+   "prerequisite_found": "6/12",
+   "prerequisite_found_n": 6,
+   "replies_citing": 50,
+   "clarifications": 5,
+   "expansions": 0,
+   "dense_used": 60,
+   "calls": 118,
+   "prompt_tokens": 145891,
+   "completion_tokens": 15216,
+   "latency_p50_s": 8.31,
+   "latency_p95_s": 13.4,
+   "truncated_replies": 0
+  },
+  "k2": {
+   "correct": 53,
+   "of": 60,
+   "correct_by_group": {
+    "definition": "12/14",
+    "conceptual": "11/14",
+    "problem": "12/12",
+    "prerequisite": "10/12",
+    "plain": "8/8"
+   },
+   "evidence_recall": 0.923,
+   "evidence_precision": 0.571,
+   "prerequisite_found": "8/12",
+   "prerequisite_found_n": 8,
+   "replies_citing": 49,
+   "clarifications": 5,
+   "expansions": 11,
+   "dense_used": 60,
+   "calls": 114,
+   "prompt_tokens": 140389,
+   "completion_tokens": 14435,
+   "latency_p50_s": 8.74,
+   "latency_p95_s": 11.36,
+   "truncated_replies": 0
+  }
+ },
+ "contexts_complete": 60,
+ "paired_correct": {
+  "k1-k0": {
+   "n": 60,
+   "diff": 0.0,
+   "ci95": [
+    -0.067,
+    0.067
+   ],
+   "wins": 2,
+   "losses": 2
+  },
+  "k2-k0": {
+   "n": 60,
+   "diff": -0.017,
+   "ci95": [
+    -0.083,
+    0.05
+   ],
+   "wins": 2,
+   "losses": 3
+  },
+  "k2-k1": {
+   "n": 60,
+   "diff": -0.017,
+   "ci95": [
+    -0.05,
+    0.0
+   ],
+   "wins": 0,
+   "losses": 1
+  }
+ },
+ "rule_A1_adopt_k1": {
+  "correct_not_lower": true,
+  "recall_at_least_0.60": true,
+  "median_latency_within_3s": true
+ },
+ "rule_A2_prefer_k2": {
+  "two_more_prerequisites_found": true,
+  "correct_not_lower": false,
+  "recall_at_most_0.03_lower": true
+ },
+ "selected": "k1"
+}

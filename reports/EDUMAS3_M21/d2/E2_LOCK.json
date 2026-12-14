@@ -1,0 +1,172 @@
+{
+  "authorization_provenance": "owner M21-A assignment message, D2 envelope; no per-hash signature exists",
+  "candidate_revision": "60e1362faf2442f4264309a8874e4ebaff1b3a46",
+  "case_ids": [
+    "W1-06",
+    "W1-11"
+  ],
+  "ceilings": {
+    "encoder_input_tokens": 0,
+    "encoder_requests": 0,
+    "generation_starts": 32,
+    "generation_tokens": 48000,
+    "grading_calls": 0,
+    "groups": 2,
+    "joint_in_flight": 1,
+    "offered_turns": 4,
+    "offers": 4,
+    "per_workflow_generation_starts": 8,
+    "per_workflow_generation_tokens": 12000
+  },
+  "cells": {
+    "A5": {
+      "arm": "A5",
+      "controls": {},
+      "effective": {
+        "arm": "A5",
+        "base_mode": "B5",
+        "controls": {
+          "arm": "A5",
+          "context": "compiled",
+          "escalation": "selective",
+          "indexing": true,
+          "memory": "none",
+          "orchestration": "static",
+          "personalization": false,
+          "recovery": "selective",
+          "resume": "checkpoint",
+          "retrieval_pushdown": true,
+          "scheduling": "bounded",
+          "self_review": true,
+          "semantic_index": false,
+          "single": true,
+          "skills": false,
+          "tools": true,
+          "typed_aggregation": false,
+          "verification": "forced"
+        },
+        "digest": "101a4935f35a0090",
+        "limits": {
+          "context_cap": 8192,
+          "context_window": 16384,
+          "max_generation_starts": 8,
+          "max_generation_tokens": 12000,
+          "max_output_tokens": 1536,
+          "max_simultaneous_requests": 2,
+          "max_transient_retries": 1,
+          "memory_budget_tokens": 600,
+          "offer_deadline_s": 150.0,
+          "turn_deadline_s": 120.0
+        }
+      }
+    },
+    "A6": {
+      "arm": "A6",
+      "controls": {},
+      "effective": {
+        "arm": "A6",
+        "base_mode": "B6",
+        "controls": {
+          "arm": "A6",
+          "context": "compiled",
+          "escalation": "workload",
+          "indexing": true,
+          "memory": "none",
+          "orchestration": "static",
+          "personalization": false,
+          "recovery": "selective",
+          "resume": "checkpoint",
+          "retrieval_pushdown": true,
+          "scheduling": "bounded",
+          "self_review": true,
+          "semantic_index": false,
+          "single": true,
+          "skills": false,
+          "tools": true,
+          "typed_aggregation": false,
+          "verification": "forced"
+        },
+        "digest": "c067ac86c8d3f0f0",
+        "limits": {
+          "context_cap": 8192,
+          "context_window": 16384,
+          "max_generation_starts": 8,
+          "max_generation_tokens": 12000,
+          "max_output_tokens": 1536,
+          "max_simultaneous_requests": 2,
+          "max_transient_retries": 1,
+          "memory_budget_tokens": 600,
+          "offer_deadline_s": 150.0,
+          "turn_deadline_s": 120.0
+        }
+      }
+    }
+  },
+  "file_sha256": {
+    "E2_INPUTS.json": "e5ffeba35cc2b5dffc977a7048e261c8036df71abf5e1156561386b7cca305c6",
+    "E2_REFERENCES.json": "d6e70120b9c56c5440549758c15ac30e62e1410fbc93f0dc6a24f1a03ab3928c",
+    "E2_RUBRIC.md": "f33d0d4e0044aff35dab2c2ad0b671a27f857c0177339e6d27fcd35ea9910c77",
+    "grade.py": "b962b670b373c31fbbcb07c970f5b109c2717ad98ab73aa6b02633b71c08dc3a",
+    "local_denials.py": "e4db7528ba81d5c45213511421194d7552dd6e33e2b6b5b791d846a27c532600",
+    "prepare_d2.py": "458813193d20fc5628748dac0fcdfdca7c652be1453295e873f8f32bf57cb36f",
+    "run_d2.py": "6e012da46c0150a3e3e2640a58a5b0c36df1d7b11dbf02aa2dc30a14820100f5"
+  },
+  "inputs_sha256": "d20c814060015b1bb4b466018b6d1d0747fe5483197243d67b7f21cb192a6a0c",
+  "model": {
+    "checkpoint": "71dface38d4cbfa34121f1d446d4a0fa1025f13c",
+    "context_window": 16384,
+    "generation_base": "http://127.0.0.1:8006/v1",
+    "id": "Qwen/Qwen3.8-27B-INT4",
+    "tokenizer_sha256": "06b9509352d2af50381ab2247e083b80d32d5c0aba91c272ca9ff729b6a0e523"
+  },
+  "offer_orders": {
+    "W1-06": [
+      "A6",
+      "A5"
+    ],
+    "W1-11": [
+      "A5",
+      "A6"
+    ]
+  },
+  "order_seed": 20261208,
+  "packet_sha256": "c658fd202535e4d5a32207fde613730f00a79656b8566cd2b5a6982bee539367",
+  "references_sha256": "bac4be87147ee60b5d3721b35d957ffd02fd6e990b1e7132a95db2b93796d904",
+  "relay_sha256": "207ed1da4014893d27b003cedda708be88ef009874975759bd0e9b58cd54016a",
+  "required_environment": {
+    "EDUMAS_ARMS": "1",
+    "EDUMAS_DEADLINE_S": "120",
+    "EDUMAS_DURABLE": "0",
+    "EDUMAS_ENCODER_INPUT_CAP": "2048",
+    "EDUMAS_M410": "1",
+    "EDUMAS_M411": "1",
+    "EDUMAS_M412": "1",
+    "EDUMAS_M413": "1",
+    "EDUMAS_M414": "1",
+    "EDUMAS_M415": "1",
+    "EDUMAS_M416": "1",
+    "EDUMAS_M417": "1",
+    "EDUMAS_M420": "1",
+    "EDUMAS_M421": "1",
+    "EDUMAS_MAX_CONCURRENT_GEN": "1",
+    "EDUMAS_MEMORY": "0",
+    "EDUMAS_OPERATOR_TIME": "0",
+    "EDUMAS_REQUIRE_BUDGET": "1",
+    "EDUMAS_REQUIRE_EXACT_TOKENS": "1",
+    "EDUMAS_RETRIEVAL": "local_alias",
+    "EDUMAS_SKILLS": "0",
+    "EDUMAS_SKILL_ROUTING": "normalized",
+    "EDUMAS_WORKERS": "1"
+  },
+  "schema": "edumas.e2-frozen.v1",
+  "seed_class": "final",
+  "shared_lock": "/tmp/edumas_shared_inference_slot.lock",
+  "source_tag": "candidate-edumas3-m4211",
+  "stage": "D2",
+  "status": "FROZEN",
+  "stop_rules": [
+    "Stop at unmatched evidence, unproven refusal, critical hint disclosure, or offer/transport failure.",
+    "Continue after a typed local cap denial only when independently reconciled as zero usage and zero upstream dispatch.",
+    "Enforce registered per-offer and campaign ceilings on dispatch and reserve, retain all issued and unoffered cases."
+  ]
+}

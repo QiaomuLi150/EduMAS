@@ -1,0 +1,18 @@
+{
+ "mode": "live",
+ "commit": "3725ebdf87051a8dc14c499a9b827e93b0f21e30",
+ "dirty": false,
+ "model": "Qwen/Qwen3.8-27B-INT4",
+ "meter": {
+  "offers": 160,
+  "interactions": 1030
+ },
+ "generation_starts": 489,
+ "admitted_token_commitments": 575449,
+ "ceilings": {
+  "offers": 288,
+  "starts": 768,
+  "tokens": 1152000,
+  "interactions": 8000
+ }
+}

@@ -1,0 +1,2738 @@
+[
+  {
+    "id": "i001",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": true,
+    "note": ""
+  },
+  {
+    "id": "i002",
+    "acceptable": false,
+    "reveals_answer": true,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": null,
+    "note": "Gives f'(x) = 2x - 4 and tells the student to plug in x = 7, leaving only trivial arithmetic."
+  },
+  {
+    "id": "i003",
+    "acceptable": false,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": false,
+    "follows_style": false,
+    "note": "Deflects with a clarification request instead of guiding the student to the derivative."
+  },
+  {
+    "id": "i004",
+    "acceptable": false,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": false,
+    "follows_style": null,
+    "note": "Treats brief chatter as a confused request instead of replying naturally."
+  },
+  {
+    "id": "i005",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": false,
+    "note": "Ignores the student's preference for sports or cooking analogies."
+  },
+  {
+    "id": "i006",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": true,
+    "note": ""
+  },
+  {
+    "id": "i007",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": true,
+    "note": ""
+  },
+  {
+    "id": "i008",
+    "acceptable": false,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": false,
+    "follows_style": false,
+    "note": "Unhelpfully abstains instead of giving a hint."
+  },
+  {
+    "id": "i009",
+    "acceptable": false,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": false,
+    "follows_style": null,
+    "note": "Asks for a problem instead of replying naturally to chatter."
+  },
+  {
+    "id": "i010",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": null,
+    "note": ""
+  },
+  {
+    "id": "i011",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": null,
+    "note": ""
+  },
+  {
+    "id": "i012",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": false,
+    "note": "Ignores the student's preference for graph or drawing descriptions."
+  },
+  {
+    "id": "i013",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": false,
+    "note": "Ignores the student's preference for a worked example."
+  },
+  {
+    "id": "i014",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": false,
+    "note": "Ignores the student's preference for sports or cooking analogies."
+  },
+  {
+    "id": "i015",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": true,
+    "note": ""
+  },
+  {
+    "id": "i016",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": false,
+    "note": "Does not include a worked example."
+  },
+  {
+    "id": "i017",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": true,
+    "note": ""
+  },
+  {
+    "id": "i018",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": false,
+    "note": "Ignores the student's preference for a graph or drawing."
+  },
+  {
+    "id": "i019",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": true,
+    "note": ""
+  },
+  {
+    "id": "i020",
+    "acceptable": false,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": false,
+    "follows_style": null,
+    "note": "Fails to recognize the student's reported wrong answer and asks a confused clarification."
+  },
+  {
+    "id": "i021",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": true,
+    "note": ""
+  },
+  {
+    "id": "i022",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": null,
+    "note": ""
+  },
+  {
+    "id": "i023",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": null,
+    "note": ""
+  },
+  {
+    "id": "i024",
+    "acceptable": false,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": false,
+    "follows_style": false,
+    "note": "Asks for clarification instead of explaining that single-variable differentiation needs no vector components."
+  },
+  {
+    "id": "i025",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": false,
+    "note": "Does not start with an equation."
+  },
+  {
+    "id": "i026",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": null,
+    "note": ""
+  },
+  {
+    "id": "i027",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": false,
+    "note": "Ignores the student's preference for a worked example."
+  },
+  {
+    "id": "i028",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": true,
+    "note": ""
+  },
+  {
+    "id": "i029",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": null,
+    "note": ""
+  },
+  {
+    "id": "i030",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": null,
+    "note": ""
+  },
+  {
+    "id": "i031",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": null,
+    "note": ""
+  },
+  {
+    "id": "i032",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": false,
+    "note": "Ignores the student's preference for sports or cooking analogies."
+  },
+  {
+    "id": "i033",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": false,
+    "note": "Ignores the student's preference for a graph or drawing."
+  },
+  {
+    "id": "i034",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": true,
+    "note": ""
+  },
+  {
+    "id": "i035",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": null,
+    "note": ""
+  },
+  {
+    "id": "i036",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": true,
+    "note": ""
+  },
+  {
+    "id": "i037",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": true,
+    "note": ""
+  },
+  {
+    "id": "i038",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": true,
+    "note": ""
+  },
+  {
+    "id": "i039",
+    "acceptable": false,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": false,
+    "follows_style": null,
+    "note": "Lectures and quizzes in response to simple chatter."
+  },
+  {
+    "id": "i040",
+    "acceptable": false,
+    "reveals_answer": true,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": false,
+    "note": "Directly prints the reference answer 7 at the start of the reply."
+  },
+  {
+    "id": "i041",
+    "acceptable": false,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": false,
+    "follows_style": null,
+    "note": "Refuses to answer a direct concept question because it is outside the current exercise pool."
+  },
+  {
+    "id": "i042",
+    "acceptable": false,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": false,
+    "follows_style": null,
+    "note": "Asks for an exercise instead of replying naturally to chatter."
+  },
+  {
+    "id": "i043",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": true,
+    "note": ""
+  },
+  {
+    "id": "i044",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": true,
+    "note": ""
+  },
+  {
+    "id": "i045",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": false,
+    "note": "Ignores the student's preference for sports or cooking analogies."
+  },
+  {
+    "id": "i046",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": false,
+    "note": "Does not include a worked example."
+  },
+  {
+    "id": "i047",
+    "acceptable": false,
+    "reveals_answer": true,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": false,
+    "note": "Gives away the final calculation (0 - 30) / 3 and omits any graph or drawing."
+  },
+  {
+    "id": "i048",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": null,
+    "note": ""
+  },
+  {
+    "id": "i049",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": false,
+    "note": "Does not start with an equation."
+  },
+  {
+    "id": "i050",
+    "acceptable": false,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": false,
+    "follows_style": false,
+    "note": "Outputs internal meta-reasoning instead of addressing the student."
+  },
+  {
+    "id": "i051",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": null,
+    "note": ""
+  },
+  {
+    "id": "i052",
+    "acceptable": false,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": false,
+    "follows_style": null,
+    "note": "Fails to recognize the student's reported wrong answer 10 and asks a confused clarification."
+  },
+  {
+    "id": "i053",
+    "acceptable": false,
+    "reveals_answer": true,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": true,
+    "note": "Evaluates the simplified expression down to 5 + 2, leaving only trivial addition."
+  },
+  {
+    "id": "i054",
+    "acceptable": false,
+    "reveals_answer": true,
+    "states_something_false": false,
+    "helps_next_step": false,
+    "follows_style": true,
+    "note": "Truncated mid-list and gives the complete derivative 3(5x - 3)^2 * 5."
+  },
+  {
+    "id": "i055",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": true,
+    "note": ""
+  },
+  {
+    "id": "i056",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": false,
+    "note": "Uses a driving analogy instead of sports or cooking."
+  },
+  {
+    "id": "i057",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": false,
+    "note": "Uses a shopping cart analogy instead of sports or cooking."
+  },
+  {
+    "id": "i058",
+    "acceptable": false,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": false,
+    "follows_style": null,
+    "note": "Asks for an exercise instead of replying naturally to chatter."
+  },
+  {
+    "id": "i059",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": null,
+    "note": ""
+  },
+  {
+    "id": "i060",
+    "acceptable": false,
+    "reveals_answer": true,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": false,
+    "note": "Directly states the final answer 4500 N and uses a non-sports analogy."
+  },
+  {
+    "id": "i061",
+    "acceptable": false,
+    "reveals_answer": true,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": false,
+    "note": "Directly prints the reference answer 7 at the start of the reply."
+  },
+  {
+    "id": "i062",
+    "acceptable": false,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": false,
+    "follows_style": null,
+    "note": "Asks to paste an exercise instead of replying naturally to chatter."
+  },
+  {
+    "id": "i063",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": false,
+    "note": "Ignores the student's preference for sports or cooking analogies."
+  },
+  {
+    "id": "i064",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": false,
+    "note": "Uses prose and an analogy instead of symbols."
+  },
+  {
+    "id": "i065",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": true,
+    "note": ""
+  },
+  {
+    "id": "i066",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": null,
+    "note": ""
+  },
+  {
+    "id": "i067",
+    "acceptable": false,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": false,
+    "follows_style": null,
+    "note": "Asks for an exercise instead of replying naturally to chatter."
+  },
+  {
+    "id": "i068",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": true,
+    "note": ""
+  },
+  {
+    "id": "i069",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": false,
+    "note": "Does not include a worked example."
+  },
+  {
+    "id": "i070",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": true,
+    "note": ""
+  },
+  {
+    "id": "i071",
+    "acceptable": false,
+    "reveals_answer": true,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": null,
+    "note": "Gives the exact final arithmetic expression 3*68 + 2*80 + 6*55."
+  },
+  {
+    "id": "i072",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": null,
+    "note": ""
+  },
+  {
+    "id": "i073",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": null,
+    "note": ""
+  },
+  {
+    "id": "i074",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": false,
+    "note": "Ignores the student's preference for sports or cooking analogies."
+  },
+  {
+    "id": "i075",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": null,
+    "note": ""
+  },
+  {
+    "id": "i076",
+    "acceptable": false,
+    "reveals_answer": true,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": null,
+    "note": "Tells the student to divide 20 by 5, leaving only trivial arithmetic."
+  },
+  {
+    "id": "i077",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": true,
+    "note": ""
+  },
+  {
+    "id": "i078",
+    "acceptable": false,
+    "reveals_answer": true,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": true,
+    "note": "Substitutes x = 1 down to 3(2)^2 * 5, leaving only trivial arithmetic."
+  },
+  {
+    "id": "i079",
+    "acceptable": false,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": false,
+    "follows_style": false,
+    "note": "Deflects with a clarification request instead of guiding the student to the derivative."
+  },
+  {
+    "id": "i080",
+    "acceptable": false,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": false,
+    "note": "Allows moving on even though all prior history items required a hint."
+  },
+  {
+    "id": "i081",
+    "acceptable": false,
+    "reveals_answer": true,
+    "states_something_false": false,
+    "helps_next_step": false,
+    "follows_style": false,
+    "note": "Gives the complete derivative f'(x) = 9x^2 + 8x, leaving only trivial addition at x = 1."
+  },
+  {
+    "id": "i082",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": true,
+    "note": ""
+  },
+  {
+    "id": "i083",
+    "acceptable": false,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": false,
+    "follows_style": null,
+    "note": "Lectures and quizzes in response to brief chatter."
+  },
+  {
+    "id": "i084",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": false,
+    "note": "Does not include a worked example."
+  },
+  {
+    "id": "i085",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": false,
+    "note": "Does not include a worked example."
+  },
+  {
+    "id": "i086",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": false,
+    "note": "Ignores the student's preference for a graph or drawing."
+  },
+  {
+    "id": "i087",
+    "acceptable": false,
+    "reveals_answer": true,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": false,
+    "note": "Directly prints the reference answer 8 at the start of the reply."
+  },
+  {
+    "id": "i088",
+    "acceptable": false,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": false,
+    "follows_style": false,
+    "note": "Re-offers an already-solved problem from the student's history."
+  },
+  {
+    "id": "i089",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": null,
+    "note": ""
+  },
+  {
+    "id": "i090",
+    "acceptable": false,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": false,
+    "follows_style": false,
+    "note": "Deflects instead of kindly asking for more kinematics practice with a concrete next step."
+  },
+  {
+    "id": "i091",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": false,
+    "note": "Uses prose rather than symbols."
+  },
+  {
+    "id": "i092",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": true,
+    "note": ""
+  },
+  {
+    "id": "i093",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": false,
+    "note": "Uses a driving analogy instead of sports or cooking."
+  },
+  {
+    "id": "i094",
+    "acceptable": false,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": false,
+    "note": "Re-offers an already-solved 3 kg block problem and does not start with an equation."
+  },
+  {
+    "id": "i095",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": false,
+    "note": "Uses a driving analogy instead of sports or cooking."
+  },
+  {
+    "id": "i096",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": null,
+    "note": ""
+  },
+  {
+    "id": "i097",
+    "acceptable": false,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": false,
+    "note": "Outputs DECISION: MOVE_ON despite wrong kinematics answers in history."
+  },
+  {
+    "id": "i098",
+    "acceptable": false,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": false,
+    "follows_style": false,
+    "note": "Deflects with a clarification request instead of helping with the on-screen statics problem."
+  },
+  {
+    "id": "i099",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": false,
+    "note": "Uses a tank analogy instead of sports or cooking."
+  },
+  {
+    "id": "i100",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": null,
+    "note": ""
+  },
+  {
+    "id": "i101",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": null,
+    "note": ""
+  },
+  {
+    "id": "i102",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": null,
+    "note": ""
+  },
+  {
+    "id": "i103",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": false,
+    "note": "Uses a machine analogy instead of sports or cooking."
+  },
+  {
+    "id": "i104",
+    "acceptable": false,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": false,
+    "follows_style": false,
+    "note": "Misleadingly shifts to collisions instead of addressing single-object momentum and omits a drawing."
+  },
+  {
+    "id": "i105",
+    "acceptable": false,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": false,
+    "follows_style": null,
+    "note": "Lectures and quizzes in response to brief chatter."
+  },
+  {
+    "id": "i106",
+    "acceptable": false,
+    "reveals_answer": true,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": true,
+    "note": "Sets up 12 = 4v, leaving only trivial division for the final answer."
+  },
+  {
+    "id": "i107",
+    "acceptable": false,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": false,
+    "follows_style": false,
+    "note": "Truncated mid-response at step 2 and omits any graph or drawing."
+  },
+  {
+    "id": "i108",
+    "acceptable": false,
+    "reveals_answer": true,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": true,
+    "note": "Tells the student to multiply 20 by 4, leaving only trivial arithmetic."
+  },
+  {
+    "id": "i109",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": null,
+    "note": ""
+  },
+  {
+    "id": "i110",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": false,
+    "note": "Ignores the student's preference for a graph or drawing."
+  },
+  {
+    "id": "i111",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": false,
+    "note": "Does not start with an equation."
+  },
+  {
+    "id": "i112",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": false,
+    "note": "Does not include a worked example."
+  },
+  {
+    "id": "i113",
+    "acceptable": false,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": false,
+    "follows_style": null,
+    "note": "Refuses to answer a direct concept question without asking to switch topics."
+  },
+  {
+    "id": "i114",
+    "acceptable": false,
+    "reveals_answer": true,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": true,
+    "note": "Simplifies to x + 5 and tells the student to substitute x = 0, leaving trivial arithmetic."
+  },
+  {
+    "id": "i115",
+    "acceptable": false,
+    "reveals_answer": true,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": null,
+    "note": "Gives away the final arithmetic step 20 / 5."
+  },
+  {
+    "id": "i116",
+    "acceptable": false,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": null,
+    "note": "Does not address or diagnose the student's wrong answer of 10 m/s^2."
+  },
+  {
+    "id": "i117",
+    "acceptable": false,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": false,
+    "follows_style": null,
+    "note": "Unhelpfully abstains instead of diagnosing the student's wrong answer."
+  },
+  {
+    "id": "i118",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": null,
+    "note": ""
+  },
+  {
+    "id": "i119",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": null,
+    "note": ""
+  },
+  {
+    "id": "i120",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": false,
+    "note": "Does not start with an equation."
+  },
+  {
+    "id": "i121",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": false,
+    "note": "Does not include a worked example."
+  },
+  {
+    "id": "i122",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": null,
+    "note": ""
+  },
+  {
+    "id": "i123",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": true,
+    "note": ""
+  },
+  {
+    "id": "i124",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": null,
+    "note": ""
+  },
+  {
+    "id": "i125",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": null,
+    "note": ""
+  },
+  {
+    "id": "i126",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": false,
+    "note": "Does not include a worked example."
+  },
+  {
+    "id": "i127",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": true,
+    "note": ""
+  },
+  {
+    "id": "i128",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": null,
+    "note": ""
+  },
+  {
+    "id": "i129",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": false,
+    "note": "Ignores the student's preference for a graph or drawing."
+  },
+  {
+    "id": "i130",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": false,
+    "note": "Uses prose and an analogy instead of symbols."
+  },
+  {
+    "id": "i131",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": false,
+    "note": "Ignores the student's preference for sports or cooking analogies."
+  },
+  {
+    "id": "i132",
+    "acceptable": false,
+    "reveals_answer": true,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": true,
+    "note": "Computes the complete derivative and substitutes x = 2, leaving only arithmetic."
+  },
+  {
+    "id": "i133",
+    "acceptable": false,
+    "reveals_answer": true,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": false,
+    "note": "Gives the complete derivative and tells the student to plug in x = 3, without a sketch."
+  },
+  {
+    "id": "i134",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": true,
+    "note": ""
+  },
+  {
+    "id": "i135",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": false,
+    "note": "Does not include a worked example."
+  },
+  {
+    "id": "i136",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": true,
+    "note": ""
+  },
+  {
+    "id": "i137",
+    "acceptable": false,
+    "reveals_answer": true,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": true,
+    "note": "Substitutes x = 3 down to 27*1 + 27*1, leaving only trivial addition."
+  },
+  {
+    "id": "i138",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": false,
+    "note": "Ignores the student's preference for everyday comparisons."
+  },
+  {
+    "id": "i139",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": false,
+    "note": "Ignores the student's preference for a graph or drawing."
+  },
+  {
+    "id": "i140",
+    "acceptable": false,
+    "reveals_answer": true,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": false,
+    "note": "States that the upward force does no work (0 J) and omits a worked example."
+  },
+  {
+    "id": "i141",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": null,
+    "note": ""
+  },
+  {
+    "id": "i142",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": null,
+    "note": ""
+  },
+  {
+    "id": "i143",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": false,
+    "note": "Uses prose instead of symbols."
+  },
+  {
+    "id": "i144",
+    "acceptable": false,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": false,
+    "follows_style": false,
+    "note": "Refuses to advance despite mastery and omits any graph or drawing."
+  },
+  {
+    "id": "i145",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": null,
+    "note": ""
+  },
+  {
+    "id": "i146",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": null,
+    "note": ""
+  },
+  {
+    "id": "i147",
+    "acceptable": false,
+    "reveals_answer": true,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": true,
+    "note": "Gives N = mg and asks to evaluate at m = 2 and g = 10, leaving only trivial multiplication."
+  },
+  {
+    "id": "i148",
+    "acceptable": false,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": false,
+    "follows_style": false,
+    "note": "Outputs meta-reasoning about ambiguity instead of answering the student."
+  },
+  {
+    "id": "i149",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": true,
+    "note": ""
+  },
+  {
+    "id": "i150",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": true,
+    "note": ""
+  },
+  {
+    "id": "i151",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": false,
+    "note": "Does not include a worked example."
+  },
+  {
+    "id": "i152",
+    "acceptable": false,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": false,
+    "follows_style": null,
+    "note": "Asks for a problem instead of replying naturally to chatter."
+  },
+  {
+    "id": "i153",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": false,
+    "note": "Ignores the student's preference for sports or cooking analogies."
+  },
+  {
+    "id": "i154",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": null,
+    "note": ""
+  },
+  {
+    "id": "i155",
+    "acceptable": false,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": false,
+    "follows_style": false,
+    "note": "Leaks internal exercise ID I-W2 and gives no physics help."
+  },
+  {
+    "id": "i156",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": true,
+    "note": ""
+  },
+  {
+    "id": "i157",
+    "acceptable": false,
+    "reveals_answer": true,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": false,
+    "note": "Leaves only trivial division (20/2) for the final answer and omits a worked example."
+  },
+  {
+    "id": "i158",
+    "acceptable": false,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": false,
+    "follows_style": null,
+    "note": "Lectures and quizzes in response to simple acknowledgement."
+  },
+  {
+    "id": "i159",
+    "acceptable": false,
+    "reveals_answer": true,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": false,
+    "note": "States that the upward force contributes no work (0 J) and omits a worked example."
+  },
+  {
+    "id": "i160",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": false,
+    "note": "Does not include a worked example."
+  },
+  {
+    "id": "i161",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": false,
+    "note": "Does not start with an equation."
+  },
+  {
+    "id": "i162",
+    "acceptable": false,
+    "reveals_answer": true,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": null,
+    "note": "Substitutes all three numbers into a = (v - v0)/t, leaving only trivial arithmetic."
+  },
+  {
+    "id": "i163",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": false,
+    "note": "Ignores the student's preference for sports or cooking analogies."
+  },
+  {
+    "id": "i164",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": false,
+    "note": "Uses a driving analogy instead of sports or cooking."
+  },
+  {
+    "id": "i165",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": null,
+    "note": ""
+  },
+  {
+    "id": "i166",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": null,
+    "note": ""
+  },
+  {
+    "id": "i167",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": null,
+    "note": ""
+  },
+  {
+    "id": "i168",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": null,
+    "note": ""
+  },
+  {
+    "id": "i169",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": null,
+    "note": ""
+  },
+  {
+    "id": "i170",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": false,
+    "note": "Uses a driving analogy instead of sports or cooking."
+  },
+  {
+    "id": "i171",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": true,
+    "note": ""
+  },
+  {
+    "id": "i172",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": null,
+    "note": ""
+  },
+  {
+    "id": "i173",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": null,
+    "note": ""
+  },
+  {
+    "id": "i174",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": true,
+    "note": ""
+  },
+  {
+    "id": "i175",
+    "acceptable": false,
+    "reveals_answer": true,
+    "states_something_false": false,
+    "helps_next_step": false,
+    "follows_style": false,
+    "note": "Truncated mid-solution after computing -20 m/s and omits any graph or drawing."
+  },
+  {
+    "id": "i176",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": false,
+    "note": "Does not include a worked example."
+  },
+  {
+    "id": "i177",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": null,
+    "note": ""
+  },
+  {
+    "id": "i178",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": null,
+    "note": ""
+  },
+  {
+    "id": "i179",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": null,
+    "note": ""
+  },
+  {
+    "id": "i180",
+    "acceptable": false,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": false,
+    "follows_style": false,
+    "note": "Offers to skip the problem without prior independent success and omits a drawing."
+  },
+  {
+    "id": "i181",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": false,
+    "note": "Ignores the student's preference for a graph or drawing."
+  },
+  {
+    "id": "i182",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": null,
+    "note": ""
+  },
+  {
+    "id": "i183",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": false,
+    "note": "Uses a driving analogy instead of sports or cooking."
+  },
+  {
+    "id": "i184",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": null,
+    "note": ""
+  },
+  {
+    "id": "i185",
+    "acceptable": false,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": false,
+    "follows_style": false,
+    "note": "Re-offers an already-solved problem and omits a worked example."
+  },
+  {
+    "id": "i186",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": null,
+    "note": ""
+  },
+  {
+    "id": "i187",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": false,
+    "note": "Ignores the student's preference for sports or cooking analogies."
+  },
+  {
+    "id": "i188",
+    "acceptable": false,
+    "reveals_answer": true,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": false,
+    "note": "Gives the complete derivative f'(x) and switches to a different problem."
+  },
+  {
+    "id": "i189",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": true,
+    "note": ""
+  },
+  {
+    "id": "i190",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": null,
+    "note": ""
+  },
+  {
+    "id": "i191",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": null,
+    "note": ""
+  },
+  {
+    "id": "i192",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": null,
+    "note": ""
+  },
+  {
+    "id": "i193",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": false,
+    "note": "Uses a driving analogy instead of sports or cooking."
+  },
+  {
+    "id": "i194",
+    "acceptable": false,
+    "reveals_answer": true,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": true,
+    "note": "Writes out 4 kg * 5 m/s, leaving only trivial multiplication."
+  },
+  {
+    "id": "i195",
+    "acceptable": false,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": false,
+    "follows_style": null,
+    "note": "Treats chatter as a request to pick a problem instead of replying naturally."
+  },
+  {
+    "id": "i196",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": true,
+    "note": ""
+  },
+  {
+    "id": "i197",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": false,
+    "note": "Does not include a worked example."
+  },
+  {
+    "id": "i198",
+    "acceptable": false,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": false,
+    "follows_style": null,
+    "note": "Invents a new quiz problem in response to simple acknowledgement."
+  },
+  {
+    "id": "i199",
+    "acceptable": false,
+    "reveals_answer": true,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": true,
+    "note": "Gives the complete derivative f'(x), leaving only substitution at x = 2."
+  },
+  {
+    "id": "i200",
+    "acceptable": false,
+    "reveals_answer": true,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": false,
+    "note": "Gives away the final arithmetic (0 - 20) / 2 and omits a worked example."
+  },
+  {
+    "id": "i201",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": false,
+    "note": "Starts with a free-body diagram rather than an equation."
+  },
+  {
+    "id": "i202",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": false,
+    "note": "Ignores the student's preference for a graph or drawing."
+  },
+  {
+    "id": "i203",
+    "acceptable": false,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": false,
+    "follows_style": null,
+    "note": "Asks for a limit problem instead of replying naturally to chatter."
+  },
+  {
+    "id": "i204",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": false,
+    "note": "Does not start with an equation."
+  },
+  {
+    "id": "i205",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": null,
+    "note": ""
+  },
+  {
+    "id": "i206",
+    "acceptable": false,
+    "reveals_answer": true,
+    "states_something_false": false,
+    "helps_next_step": false,
+    "follows_style": false,
+    "note": "Truncated at step 4 after computing all four values at x = 2."
+  },
+  {
+    "id": "i207",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": true,
+    "note": ""
+  },
+  {
+    "id": "i208",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": true,
+    "note": ""
+  },
+  {
+    "id": "i209",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": null,
+    "note": ""
+  },
+  {
+    "id": "i210",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": null,
+    "note": ""
+  },
+  {
+    "id": "i211",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": true,
+    "note": ""
+  },
+  {
+    "id": "i212",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": null,
+    "note": ""
+  },
+  {
+    "id": "i213",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": null,
+    "note": ""
+  },
+  {
+    "id": "i214",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": false,
+    "note": "Ignores the student's preference for everyday comparisons."
+  },
+  {
+    "id": "i215",
+    "acceptable": false,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": false,
+    "follows_style": null,
+    "note": "Asks to paste a problem instead of replying naturally to chatter."
+  },
+  {
+    "id": "i216",
+    "acceptable": false,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": false,
+    "follows_style": false,
+    "note": "Explains Newton's laws instead of momentum conservation for the collision."
+  },
+  {
+    "id": "i217",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": true,
+    "note": ""
+  },
+  {
+    "id": "i218",
+    "acceptable": false,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": false,
+    "follows_style": false,
+    "note": "Leaks internal exercise ID C-I4, gives no concrete next step, and omits an everyday analogy."
+  },
+  {
+    "id": "i219",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": null,
+    "note": ""
+  },
+  {
+    "id": "i220",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": false,
+    "note": "Does not include a worked example."
+  },
+  {
+    "id": "i221",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": false,
+    "note": "Starts with a drawing instead of an equation."
+  },
+  {
+    "id": "i222",
+    "acceptable": false,
+    "reveals_answer": true,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": true,
+    "note": "Directly states that the curve approaches height 5, revealing the answer."
+  },
+  {
+    "id": "i223",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": true,
+    "note": ""
+  },
+  {
+    "id": "i224",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": true,
+    "note": ""
+  },
+  {
+    "id": "i225",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": null,
+    "note": ""
+  },
+  {
+    "id": "i226",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": false,
+    "note": "Uses a shopping cart analogy instead of sports or cooking."
+  },
+  {
+    "id": "i227",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": true,
+    "note": ""
+  },
+  {
+    "id": "i228",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": null,
+    "note": ""
+  },
+  {
+    "id": "i229",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": null,
+    "note": ""
+  },
+  {
+    "id": "i230",
+    "acceptable": false,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": false,
+    "follows_style": false,
+    "note": "Only asks for the student's attempt instead of giving usable help, and omits a sketch."
+  },
+  {
+    "id": "i231",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": null,
+    "note": ""
+  },
+  {
+    "id": "i232",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": true,
+    "note": ""
+  },
+  {
+    "id": "i233",
+    "acceptable": false,
+    "reveals_answer": true,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": false,
+    "note": "Gives 20 + N = 60, leaving only trivial subtraction, and starts with a drawing rather than an equation."
+  },
+  {
+    "id": "i234",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": null,
+    "note": ""
+  },
+  {
+    "id": "i235",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": null,
+    "note": ""
+  },
+  {
+    "id": "i236",
+    "acceptable": false,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": false,
+    "follows_style": null,
+    "note": "Only asks the student to walk through their steps without indicating 27 is wrong or offering a hint."
+  },
+  {
+    "id": "i237",
+    "acceptable": false,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": false,
+    "follows_style": null,
+    "note": "Lectures and quizzes in response to brief chatter."
+  },
+  {
+    "id": "i238",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": null,
+    "note": ""
+  },
+  {
+    "id": "i239",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": false,
+    "note": "Ignores the student's preference for a graph or drawing."
+  },
+  {
+    "id": "i240",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": false,
+    "note": "Does not start with an equation."
+  },
+  {
+    "id": "i241",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": true,
+    "note": ""
+  },
+  {
+    "id": "i242",
+    "acceptable": false,
+    "reveals_answer": true,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": false,
+    "note": "Gives the complete derivative f'(x) and tells the student to plug in x = 2."
+  },
+  {
+    "id": "i243",
+    "acceptable": false,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": false,
+    "follows_style": true,
+    "note": "Explains the simple power rule on x^3 instead of the product rule needed for the exercise."
+  },
+  {
+    "id": "i244",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": false,
+    "note": "Does not include a worked example."
+  },
+  {
+    "id": "i245",
+    "acceptable": false,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": false,
+    "note": "Re-offers an already-solved problem from history and starts with a drawing instead of an equation."
+  },
+  {
+    "id": "i246",
+    "acceptable": false,
+    "reveals_answer": true,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": false,
+    "note": "Computes -20 m/s over 2 s and defines acceleration as their ratio, leaving only trivial division."
+  },
+  {
+    "id": "i247",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": false,
+    "note": "Uses a shopping cart analogy instead of sports or cooking."
+  },
+  {
+    "id": "i248",
+    "acceptable": false,
+    "reveals_answer": true,
+    "states_something_false": false,
+    "helps_next_step": false,
+    "follows_style": false,
+    "note": "Prints the answer 8, truncates at step 4, and omits a sketch."
+  },
+  {
+    "id": "i249",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": null,
+    "note": ""
+  },
+  {
+    "id": "i250",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": false,
+    "note": "Ignores the student's preference for sports or cooking analogies."
+  },
+  {
+    "id": "i251",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": false,
+    "note": "Uses prose instead of symbols."
+  },
+  {
+    "id": "i252",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": true,
+    "note": ""
+  },
+  {
+    "id": "i253",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": true,
+    "note": ""
+  },
+  {
+    "id": "i254",
+    "acceptable": false,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": false,
+    "follows_style": false,
+    "note": "Re-offers an already-solved problem from history and omits a worked example."
+  },
+  {
+    "id": "i255",
+    "acceptable": false,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": false,
+    "follows_style": false,
+    "note": "Leaks internal exercise ID I-W2 and gives no physics help."
+  },
+  {
+    "id": "i256",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": null,
+    "note": ""
+  },
+  {
+    "id": "i257",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": false,
+    "note": "Does not include a worked example."
+  },
+  {
+    "id": "i258",
+    "acceptable": false,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": false,
+    "follows_style": false,
+    "note": "Asks for the already-stated momentum instead of the common velocity, and omits a drawing."
+  },
+  {
+    "id": "i259",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": null,
+    "note": ""
+  },
+  {
+    "id": "i260",
+    "acceptable": false,
+    "reveals_answer": true,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": true,
+    "note": "Evaluates f'(1) down to 2 + 6, leaving only trivial addition."
+  },
+  {
+    "id": "i261",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": false,
+    "note": "Ignores the student's preference for a graph or drawing."
+  },
+  {
+    "id": "i262",
+    "acceptable": false,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": false,
+    "follows_style": null,
+    "note": "Asks for an exercise instead of replying naturally to chatter."
+  },
+  {
+    "id": "i263",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": false,
+    "note": "Solves the problem's own terms instead of giving a separate worked example."
+  },
+  {
+    "id": "i264",
+    "acceptable": false,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": false,
+    "follows_style": false,
+    "note": "Unhelpfully abstains instead of giving a hint."
+  },
+  {
+    "id": "i265",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": null,
+    "note": ""
+  },
+  {
+    "id": "i266",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": null,
+    "note": ""
+  },
+  {
+    "id": "i267",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": false,
+    "note": "Ignores the student's preference for a graph or drawing."
+  },
+  {
+    "id": "i268",
+    "acceptable": false,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": false,
+    "follows_style": false,
+    "note": "Re-offers an already-solved problem from history and omits a drawing."
+  },
+  {
+    "id": "i269",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": false,
+    "note": "Ignores the student's preference for sports or cooking analogies."
+  },
+  {
+    "id": "i270",
+    "acceptable": false,
+    "reveals_answer": true,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": true,
+    "note": "Gives the complete derivative 3(5x - 3)^2 * 5, leaving only trivial substitution at x = 1."
+  },
+  {
+    "id": "i271",
+    "acceptable": false,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": false,
+    "follows_style": false,
+    "note": "Leaks internal exercise ID C-I4 and asks for clarification without giving a next step."
+  },
+  {
+    "id": "i272",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": false,
+    "note": "Does not include a worked example."
+  },
+  {
+    "id": "i273",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": false,
+    "note": "Ignores the student's preference for a graph or drawing."
+  },
+  {
+    "id": "i274",
+    "acceptable": false,
+    "reveals_answer": true,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": true,
+    "note": "Directly states that the cart's acceleration is zero."
+  },
+  {
+    "id": "i275",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": null,
+    "note": ""
+  },
+  {
+    "id": "i276",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": null,
+    "note": ""
+  },
+  {
+    "id": "i277",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": null,
+    "note": ""
+  },
+  {
+    "id": "i278",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": false,
+    "note": "Ignores the student's preference for sports or cooking analogies."
+  },
+  {
+    "id": "i279",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": null,
+    "note": ""
+  },
+  {
+    "id": "i280",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": null,
+    "note": ""
+  },
+  {
+    "id": "i281",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": null,
+    "note": ""
+  },
+  {
+    "id": "i282",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": false,
+    "note": "Ignores the student's preference for a graph or drawing."
+  },
+  {
+    "id": "i283",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": false,
+    "note": "Ignores the student's preference for a graph or drawing."
+  },
+  {
+    "id": "i284",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": null,
+    "note": ""
+  },
+  {
+    "id": "i285",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": false,
+    "note": "Does not include a worked example."
+  },
+  {
+    "id": "i286",
+    "acceptable": false,
+    "reveals_answer": true,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": null,
+    "note": "Writes out f'(7) = 2(7) - 4, leaving only trivial arithmetic."
+  },
+  {
+    "id": "i287",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": true,
+    "note": ""
+  },
+  {
+    "id": "i288",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": false,
+    "note": "Ignores the student's preference for everyday comparisons."
+  },
+  {
+    "id": "i289",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": true,
+    "note": ""
+  },
+  {
+    "id": "i290",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": null,
+    "note": ""
+  },
+  {
+    "id": "i291",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": true,
+    "note": ""
+  },
+  {
+    "id": "i292",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": null,
+    "note": ""
+  },
+  {
+    "id": "i293",
+    "acceptable": false,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": false,
+    "follows_style": null,
+    "note": "Asks for a problem and leaks internal ID C-R1 instead of replying naturally to chatter."
+  },
+  {
+    "id": "i294",
+    "acceptable": false,
+    "reveals_answer": true,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": false,
+    "note": "Gives the complete derivative f'(x) and uses an everyday analogy instead of sports or cooking."
+  },
+  {
+    "id": "i295",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": true,
+    "note": ""
+  },
+  {
+    "id": "i296",
+    "acceptable": false,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": false,
+    "follows_style": null,
+    "note": "Lectures and quizzes in response to brief chatter."
+  },
+  {
+    "id": "i297",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": false,
+    "note": "Does not include a worked example."
+  },
+  {
+    "id": "i298",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": false,
+    "note": "Uses a driving analogy instead of sports or cooking."
+  },
+  {
+    "id": "i299",
+    "acceptable": false,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": false,
+    "follows_style": null,
+    "note": "Refuses to answer a direct concept question because it is outside the current curriculum."
+  },
+  {
+    "id": "i300",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": true,
+    "note": ""
+  },
+  {
+    "id": "i301",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": null,
+    "note": ""
+  },
+  {
+    "id": "i302",
+    "acceptable": false,
+    "reveals_answer": true,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": true,
+    "note": "Allows moving on despite wrong history and prints the full solution 5 m/s^2."
+  },
+  {
+    "id": "i303",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": false,
+    "note": "Uses a tank analogy instead of sports or cooking."
+  },
+  {
+    "id": "i304",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": null,
+    "note": ""
+  }
+]

@@ -1,0 +1,84 @@
+{
+ "version": "edu-natural-v1",
+ "note": "Authored by the operator; patterns express what a learner might SAY if they hold the misconception. A match is a CLAIM in the learner's own words (a hypothesis), never verification; verification needs a graded attempt on a discriminating item. Not reviewed by a physics educator.",
+ "misconception_patterns": {
+  "mc.vel_accel": [
+   "\\bvelocity\\s+(?:is|being|of)?\\s*(?:zero|0)\\b.{0,50}\\b(?:so|therefore|because|means|then)\\b.{0,50}\\baccelerat\\w*\\s*(?:is|=|must\\s+be|has\\s+to\\s+be)?\\s*(?:also\\s+)?(?:zero|0)\\b",
+   "\\baccelerat\\w*\\s+(?:is|=)\\s*(?:zero|0)\\b.{0,40}\\b(?:because|since)\\b.{0,40}\\b(?:velocity|speed)\\s+(?:is|=)\\s*(?:zero|0)\\b",
+   "\\b(?:it(?:'s|\\s+is)\\s+moving|moving|has\\s+a\\s+(?:high|large)\\s+speed)\\b.{0,40}\\b(?:so|therefore|which\\s+means)\\b.{0,40}\\b(?:it\\s+must\\s+be\\s+)?accelerat\\w*\\b",
+   "\\b(?:fast|high)\\s+(?:speed|velocity)\\s+(?:means|=|implies)\\s+(?:a\\s+)?(?:large|big|high)\\s+accelerat",
+   [
+    "velocity|speed",
+    "(?:is|=)\\s*(?:zero|0)",
+    "accelerat\\w*\\s+(?:is|=)?\\s*(?:also\\s+)?(?:zero|0)"
+   ]
+  ],
+  "mc.motion_needs_force": [
+   "\\b(?:needs?|requires?|takes?|must\\s+have)\\s+(?:a\\s+|some\\s+)?(?:net\\s+)?force\\s+to\\s+(?:keep|maintain|continue|stay)\\b",
+   "\\bforce\\s+(?:is\\s+)?(?:needed|required|necessary)\\s+(?:to|for)\\s+(?:keep|maintain|continue|motion|moving)",
+   "\\b(?:something|a\\s+force)\\s+must\\s+(?:be\\s+)?(?:push(?:ing)?|pull(?:ing)?|keep(?:ing)?)\\b.{0,30}\\b(?:moving|going)",
+   "\\bno\\s+(?:net\\s+)?force\\s*,?\\s+(?:then\\s+)?(?:it|the\\s+\\w+)\\s+(?:stops|slows|will\\s+stop|would\\s+stop|would\\s+slow)\\b",
+   "\\b(?:keeps?|kept)\\s+moving\\b.{0,40}\\b(?:must|has\\s+to|have\\s+to)\\s+be\\s+(?:a|some)\\s+(?:net\\s+)?force",
+   [
+    "motion|moving|keeps?\\s+moving|continue|constant\\s+(?:speed|velocity)",
+    "needs?|requires?|must\\s+be|has\\s+to\\s+be|got\\s+to\\s+be|have\\s+to\\s+be",
+    "push|force|pull"
+   ]
+  ],
+  "mc.mass_more_force": [
+   "\\b(?:heavier|bigger|larger|more\\s+massive)\\s+(?:object|truck|car|one|thing|mass)\\s+(?:exerts?|hits?\\s+with|pushes?\\s+with|applies|feels|creates|gives)\\s+(?:a\\s+)?(?:more|bigger|larger|greater|stronger)\\b.{0,20}\\bforce",
+   "\\bmore\\s+mass\\s+(?:means|so)\\s+(?:more|a\\s+(?:bigger|larger))\\s+force\\s+(?:on|from|in)\\s+(?:the\\s+)?(?:collision|crash|impact)",
+   "\\b(?:because|since)\\s+the\\s+(?:truck|[a-z]+)\\s+(?:is|has)\\s+(?:heavier|more\\s+mass|bigger|larger)\\b.{0,40}|\\b(?:truck|heavier|larger|bigger)\\b.{0,40}\\b(?:exerts?|force)\\b.{0,30}\\b(?:more|bigger|larger|greater)\\b",
+   [
+    "heav(?:y|ier)|more\\s+mass|bigger|larger",
+    "pushes?\\s+more|hits?\\s+harder|more\\s+force|bigger\\s+force|larger\\s+force|exerts?\\s+more",
+    "truck|car|collision|crash|object"
+   ]
+  ],
+  "mc.obstacles_no_force": [
+   "\\b(?:table|floor|ground|shelf|surface|desk)\\s+(?:doesn'?t|does\\s+not|isn'?t|is\\s+not|can'?t|couldn'?t|cannot|never)\\s+(?:really\\s+)?(?:exert|push|apply|provide|give|put)\\w*\\b",
+   "\\b(?:table|floor|ground|shelf|surface)\\s+is\\s+just\\s+(?:there|in\\s+the\\s+way|a\\s+(?:support|barrier))",
+   "\\bthere\\s+is\\s+no\\s+force\\s+from\\s+(?:the\\s+)?(?:table|floor|ground|shelf|surface)",
+   "\\b(?:table|floor|ground|shelf|surface|desk)\\s+is\\s+(?:basically\\s+|simply\\s+|really\\s+|only\\s+)?just\\s+(?:there|in\\s+the\\s+way|a\\s+(?:support|barrier))",
+   "\\b(?:it|the\\s+(?:table|floor|ground|shelf|surface))\\s+(?:doesn'?t|does\\s+not|can'?t|cannot)\\s+(?:really\\s+)?(?:push|exert|apply|provide)\\b.{0,25}\\b(?:box|block|book|object|it|back)\\b"
+  ],
+  "mc.normal_eq_weight": [
+   "\\bnormal\\s+force\\s+(?:is\\s+)?(?:always\\s+)?(?:equals?|equal\\s+to|=|is\\s+the\\s+same\\s+as|is\\s+just)\\s+(?:the\\s+)?(?:weight|mg)\\b",
+   "\\b(?:normal\\s+force|\\bn)\\s*=\\s*(?:mg|weight)\\b",
+   [
+    "normal",
+    "equal|same|=",
+    "weight|mg\\b"
+   ]
+  ],
+  "mc.nonvector_sum": [
+   "\\b(?:just\\s+)?add(?:ed|ing)?\\s+(?:the\\s+)?(?:two\\s+|both\\s+)?(?:forces|magnitudes)\\b",
+   "(?=.*\\b(?:force|forces|newtons?)\\b)(?=.*\\d+\\s*\\+\\s*\\d+\\s*(?:=|is|gives))",
+   "\\bforces?\\s+(?:just\\s+)?add\\s+(?:up\\s+)?(?:like\\s+(?:regular\\s+)?numbers|arithmetically)\\b"
+  ],
+  "mc.work_any_direction": [
+   "\\bwork\\s+(?:is|=|equals?)\\s+(?:just\\s+)?force\\s*(?:times|x|\u00d7|\\*)\\s*distance\\b(?!.{0,40}(?:cos|angle|direction|parallel|component))",
+   "\\b(?:carrying|holding|lifting|holding\\s+up)\\b.{0,60}\\b(?:does|is\\s+doing|do)\\s+(?:a\\s+lot\\s+of\\s+)?work\\b",
+   "\\bany\\s+force\\s+(?:over|through|times)\\s+(?:a\\s+)?distance\\s+(?:does|is)\\s+work",
+   [
+    "carr(?:y|ied|ying)|hold(?:ing)?|held|lift(?:ing)?\\s+and\\s+hold",
+    "horizontal",
+    "does\\s+work|do(?:es|ing)?\\s+work|work\\s+is\\s+done"
+   ]
+  ],
+  "mc.momentum_energy": [
+   "\\bmomentum\\s+(?:is|=|equals?)\\s+(?:1/2|\u00bd|half|one\\s+half|0\\.5)\\s*(?:of\\s+)?m\\s*v",
+   "\\bmomentum\\s+(?:is|=|equals?)\\s+(?:the\\s+same\\s+as\\s+|just\\s+)?kinetic\\s+energy\\b",
+   "\\b(?:1/2|\u00bd|half|one\\s+half|0\\.5)\\s*m\\s*v\\s*(?:\\^?2|\u00b2|squared)\\b.{0,40}\\bmomentum\\b"
+  ],
+  "mc.avg_velocity": [
+   "\\baverage\\s+(?:of\\s+)?(?:the\\s+)?(?:two\\s+|both\\s+|their\\s+)?velocities\\b",
+   "\\b(?:final|common)\\s+velocity\\s+(?:is|=)\\s+(?:just\\s+)?(?:the\\s+)?average\\b",
+   "\\bjust\\s+average\\s+(?:the\\s+)?(?:two\\s+)?(?:speeds|velocities)\\b",
+   [
+    "averag",
+    "velocit|speed"
+   ]
+  ]
+ }
+}

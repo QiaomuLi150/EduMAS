@@ -1,0 +1,75 @@
+{
+ "candidate": "candidate-edumas3-m28.1",
+ "branch": "edumas3-m28-1",
+ "reference": {
+  "tag": "candidate-edumas3-m28",
+  "commit": "139562907f427eceb5ffff23ccafc87e0f30564d"
+ },
+ "code_commit": "f40169630ea7e5b794353296b37eba9d20c32ecd",
+ "src_tree": "4e7c3d0c5cac15ca94addcb57600b732bf883108",
+ "defaults": {
+  "EDUMAS_PEDAGOGY": "p6",
+  "EDUMAS_ACADEMIC": "k0",
+  "EDUMAS_ASSURANCE": "off",
+  "EDUMAS_QUESTION_FIRST": "follows EDUMAS_PEDAGOGY",
+  "courses": "data/courses.json"
+ },
+ "model_used_in_evaluation": "Qwen/Qwen3.8-27B-INT4",
+ "tests": {
+  "full_with_postgres": {
+   "commit": "f401696",
+   "src_tree_equals_code_commit": true,
+   "passed": 2176,
+   "skipped": 17,
+   "deselected": 2
+  },
+  "exported_copy_no_databases": {
+   "commit": "f401696",
+   "passed": 2055,
+   "skipped": 111,
+   "deselected": 2
+  }
+ },
+ "heldout_messages_sha256": {
+  "K": "1e199144625dcb810e951f32c209e76e6517568dbcddf2e9039ed488b8c027f6",
+  "L": "f4fa5caa6107aad3f559500700677db5823569a002ed4b31a8702f2aa544f660",
+  "M": "cfd45adf73e86ff9854deca5ae02c5b735e0121638b1d6f85fd8ecef3ea6fbb3"
+ },
+ "decisions": {
+  "K_p4": "failed the wrong-answer gate (13/24, bar 18); not adopted",
+  "L_p5": "failed the regression gate (24 vs 27); not adopted",
+  "M_p6": "all seven gates passed; adopted as the default",
+  "open_weaknesses": "style following (25/50 vs 35/50 in M28-I, cause not established); 4/24 chat and 4/24 wrong-answer messages in M still not handled as intended; one help message taken for chat"
+ },
+ "sha256": {
+  "configs/release.env": "df6fddb41325bedbce724e46dd393e4f42656bf8d37021a586c5aa913a2b5e42",
+  "data/courses.json": "f78ecc87161a6c49ac019ae7ff8e965e3d72b536c7d568077cbb8e44ba316b2e",
+  "src/edumas/edu/instruct.py": "99a72938fff23054076869c23a6840cc5c0f169c2447dec7e6c4ec92a924fa52",
+  "src/edumas/edu/natural.py": "73b4b52ccd0eca70e77f2c0fdc1babece63cf9e834e0397e72125efd00dc14ad",
+  "src/edumas/edu/policy.py": "915984d7ac9393e4fa70bb213dfde3d1413787a7f56cce0cc89d4f4c65fa27c3",
+  "src/edumas/edu/context.py": "0a723c9ea9aa624eb24c11491b4cd8e0e9e7ed13ce2566bf1875bbabf4d3e4b4",
+  "src/edumas/service.py": "028c1d7319af82872e49296f37c26b22fa47040225ec3bf822064ccde62709b0",
+  "src/edumas/bench/m28k.py": "fd376bcda3bbc3a037d3d0c8c65ebc7c01e1e9608a412dfcbf32f8049dd0cf33",
+  "src/edumas/bench/m28l.py": "b5d2ae5ede90efa6074a2844e6fbfd53ffd9a4cf0ecf51a2733c772024475325",
+  "src/edumas/bench/m28m.py": "62a7ccc6af79f1db62cd535dfb8b4a1137cddce54a3f26a26c745b1e4ff656a3",
+  "evidence/m28/k/analysis.json": "840f1c212836b239e208d60c5d09590685b78a70fb0a8674c97f0fba9dfda190",
+  "evidence/m28/k/judgments.json": "514b02bb1bf25e38db973fa7216ea916adf40312ca8f6b78bbdaaa53565ecfa1",
+  "evidence/m28/k/blind_key.json": "4f00f95e6cb4dfcfc3391d668a1828fec1a032cae1f4e53303109ad96fbf91eb",
+  "evidence/m28/k/rows.jsonl": "e6be1418223d8fbf553b00124e47bec7ed67f216633b6209a70df4e166227cc6",
+  "reports/EDUMAS3_M28/PROTOCOL_M28K.md": "86cda9f7a1a29dfbf9c402cd45181f28e6aaf285ee0ea32b58e221523aad842f",
+  "evidence/m28/l/analysis.json": "91203eea4ead5eda14121f7980f952ab2105a7f21935895b501481392b390128",
+  "evidence/m28/l/judgments.json": "cb790a8ce179e6810064606a7c9258d059a5d3fe71cce4f34d600d8fa069cb5a",
+  "evidence/m28/l/blind_key.json": "8d2b4e47e8298dbef1f9ccc280cdfd2bf15ed9b5cb0a64d5fb519ef3a519e71d",
+  "evidence/m28/l/rows.jsonl": "5fc1d0dd3d2b5bf402e304aa1e6ab6443935a992c7e8653a0592e531b9b72557",
+  "reports/EDUMAS3_M28/PROTOCOL_M28L.md": "30672a5b386a8b94bba6220c44e3986ca1c1aaff903e9ef1cb23539bdc1a25b8",
+  "evidence/m28/m/analysis.json": "922624c4b55638db3010a152ca02a53b1a0e6d144c48e1d8677aa0d2014d2a6c",
+  "evidence/m28/m/judgments.json": "d73a77e997ea6cbd3abe741f6c31e58f85f9cff6123c87f4a2cc6d759c971359",
+  "evidence/m28/m/blind_key.json": "1afb1ee703b45a06b35f45bf0c011240d25eeba3399181257be65e04f37fe529",
+  "evidence/m28/m/rows.jsonl": "2dd7b96dcd49678480a5fdaebbb94b7482122ed74af9af8439976109e1c50642",
+  "reports/EDUMAS3_M28/PROTOCOL_M28M.md": "370127b6f96aa1195e7b39bd9bf5720796c30049b74d2f9d209320aef1023e91",
+  "reports/EDUMAS3_M28/OWNER_AUTHORIZATION_M281.md": "66a14ca796ceae1ea012f7d24faf07606776098ec14987460e04003f980303c9",
+  "reports/EDUMAS3_M28/OWNER_AUTHORIZATION_M281B.md": "f6b06cf5f881458915865e4ba5884dae0923f63cc4479cf33744b58adc6a350d",
+  "reports/EDUMAS3_M28/OWNER_AUTHORIZATION_M281C.md": "d1daa50f4faa0790578a4269441077ece8376c9691bc864ce434e276ebf2dd48",
+  "reports/EDUMAS3_M28/M28_1_OWNER_REPORT.md": "56557bffea23c2268d2cdd5d1b92707df760a9a32c8f3d85e3b40280c5eaaa23"
+ }
+}

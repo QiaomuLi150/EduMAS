@@ -1,0 +1,9 @@
+EduMAS
+Copyright 2026 The EduMAS authors
+
+This product is licensed under the Apache License, Version 2.0 (see LICENSE).
+
+Third-party material is not covered by this licence and keeps its own terms: Python dependencies
+(docs/LICENSE_INVENTORY.md), textbooks and external datasets (reports/EDUMAS3_M27/THIRD_PARTY_NOTICES.md;
+none is redistributed), and model weights (not included). The engineering articles and the authored
+course content are provided as part of this repository under the same licence unless a file says otherwise.

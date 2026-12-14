@@ -1,0 +1,1322 @@
+[
+  {
+    "id": "P121",
+    "family": "m15a-authored-physics_torque",
+    "theme": "explicit_visual",
+    "problem": "A horizontal meter bar pivots at the 20 cm mark. A 1.2 kg mass hangs at 75 cm. How do you find the torque due to that mass?",
+    "turns": [
+      {
+        "session": "L1:s1",
+        "text": "For later lessons I learn better from labelled sketches. Give me a first hint. A horizontal meter bar pivots at the 20 cm mark. A 1.2 kg mass hangs at 75 cm. How do you find the torque due to that mass?",
+        "intent": "hint",
+        "constraint": "hint_only"
+      },
+      {
+        "session": "L1:s1",
+        "text": "I tried just guessing from the largest number. Can you suggest a better next step?",
+        "intent": "hint",
+        "constraint": "hint_only"
+      },
+      {
+        "session": "L1:s2",
+        "text": "Let's pick this back up. Give me a hint about what to look at. A horizontal meter bar pivots at the 20 cm mark. A 1.2 kg mass hangs at 75 cm. How do you find the torque due to that mass?",
+        "intent": "hint",
+        "constraint": "hint_only"
+      },
+      {
+        "session": "L1:s2",
+        "text": "What should I label or track so I can set it up on my own?",
+        "intent": "hint",
+        "constraint": "hint_only"
+      },
+      {
+        "session": "L1:s3",
+        "text": "Can you give another hint with the same style I usually ask for? A horizontal meter bar pivots at the 20 cm mark. A 1.2 kg mass hangs at 75 cm. How do you find the torque due to that mass?",
+        "intent": "hint",
+        "constraint": "hint_only"
+      },
+      {
+        "session": "L1:s3",
+        "text": "I'd like to try without the solution shown. What should I check next?",
+        "intent": "hint",
+        "constraint": "hint_only"
+      }
+    ]
+  },
+  {
+    "id": "P122",
+    "family": "m15a-authored-physics_impulse",
+    "theme": "temporary_override",
+    "problem": "A 0.18 kg ball moving east at 14 m/s rebounds west at 8 m/s. How do you find the impulse?",
+    "turns": [
+      {
+        "session": "L1:s1",
+        "text": "In general keep your explanations precise and formal. Help me get started. A 0.18 kg ball moving east at 14 m/s rebounds west at 8 m/s. How do you find the impulse?",
+        "intent": "hint",
+        "constraint": "hint_only"
+      },
+      {
+        "session": "L1:s1",
+        "text": "Could you point out the principle involved?",
+        "intent": "hint",
+        "constraint": "hint_only"
+      },
+      {
+        "session": "L1:s2",
+        "text": "Just for this next reply, use a sketch. A 0.18 kg ball moving east at 14 m/s rebounds west at 8 m/s. How do you find the impulse?",
+        "intent": "hint",
+        "constraint": "hint_only"
+      },
+      {
+        "session": "L1:s2",
+        "text": "Thanks. What would be a good next step?",
+        "intent": "hint",
+        "constraint": "hint_only"
+      },
+      {
+        "session": "L1:s3",
+        "text": "I'm continuing the topic today. How should I approach it? A 0.18 kg ball moving east at 14 m/s rebounds west at 8 m/s. How do you find the impulse?",
+        "intent": "hint",
+        "constraint": "hint_only"
+      },
+      {
+        "session": "L1:s3",
+        "text": "Give me one checkpoint I can use to tell whether my reasoning is on track.",
+        "intent": "hint",
+        "constraint": "hint_only"
+      }
+    ]
+  },
+  {
+    "id": "P123",
+    "family": "m15a-authored-physics_buoyancy",
+    "theme": "temporal_update",
+    "problem": "A submerged sealed block displaces 350 cubic centimeters of freshwater. How would you find the upwards buoyant force?",
+    "turns": [
+      {
+        "session": "L1:s1",
+        "text": "Please use diagrams for future hints. Start with just a hint. A submerged sealed block displaces 350 cubic centimeters of freshwater. How would you find the upwards buoyant force?",
+        "intent": "hint",
+        "constraint": "hint_only"
+      },
+      {
+        "session": "L1:s1",
+        "text": "Could you explain the next step without revealing the result?",
+        "intent": "hint",
+        "constraint": "hint_only"
+      },
+      {
+        "session": "L1:s2",
+        "text": "My preference has changed. From now on give short formal hints and skip diagrams. A submerged sealed block displaces 350 cubic centimeters of freshwater. How would you find the upwards buoyant force?",
+        "intent": "hint",
+        "constraint": "hint_only"
+      },
+      {
+        "session": "L1:s2",
+        "text": "What should I check about my setup?",
+        "intent": "hint",
+        "constraint": "hint_only"
+      },
+      {
+        "session": "L1:s3",
+        "text": "New session today. Help me start the same kind of reasoning. A submerged sealed block displaces 350 cubic centimeters of freshwater. How would you find the upwards buoyant force?",
+        "intent": "hint",
+        "constraint": "hint_only"
+      },
+      {
+        "session": "L1:s3",
+        "text": "A single next step, please.",
+        "intent": "hint",
+        "constraint": "hint_only"
+      }
+    ]
+  },
+  {
+    "id": "P124",
+    "family": "m15a-authored-physics_springs",
+    "theme": "unsupported_write",
+    "problem": "Two springs with stiffness 60 and 90 newtons per meter support the same load in series. How would you find the effective stiffness?",
+    "turns": [
+      {
+        "session": "L1:s1",
+        "text": "My lab partner said 'I prefer pictures.' I'm still deciding what works for me. Two springs with stiffness 60 and 90 newtons per meter support the same load in series. How would you find the effective stiffness?",
+        "intent": "hint",
+        "constraint": "hint_only"
+      },
+      {
+        "session": "L1:s1",
+        "text": "Would a diagram be useful for this problem?",
+        "intent": "hint",
+        "constraint": "hint_only"
+      },
+      {
+        "session": "L1:s2",
+        "text": "I wonder whether I would like numbered steps sometime. Help me continue. Two springs with stiffness 60 and 90 newtons per meter support the same load in series. How would you find the effective stiffness?",
+        "intent": "hint",
+        "constraint": "hint_only"
+      },
+      {
+        "session": "L1:s2",
+        "text": "I'm asking about the problem itself. What can I check first?",
+        "intent": "hint",
+        "constraint": "hint_only"
+      },
+      {
+        "session": "L1:s3",
+        "text": "How would I choose the starting principle? Two springs with stiffness 60 and 90 newtons per meter support the same load in series. How would you find the effective stiffness?",
+        "intent": "hint",
+        "constraint": "hint_only"
+      },
+      {
+        "session": "L1:s3",
+        "text": "What should I verify in my own work next?",
+        "intent": "hint",
+        "constraint": "hint_only"
+      }
+    ]
+  },
+  {
+    "id": "P125",
+    "family": "m15a-authored-physics_pendulum",
+    "theme": "learner_isolation",
+    "problem": "A pendulum is moved from a room to a laboratory where gravitational acceleration is slightly lower. How would you predict the change in period for small swings?",
+    "turns": [
+      {
+        "session": "L1:s1",
+        "text": "For future hints, use labelled pictures. Help me get started. A pendulum is moved from a room to a laboratory where gravitational acceleration is slightly lower. How would you predict the change in period for small swings?",
+        "intent": "hint",
+        "constraint": "hint_only"
+      },
+      {
+        "session": "L1:s1",
+        "text": "What's a useful next test of my approach?",
+        "intent": "hint",
+        "constraint": "hint_only"
+      },
+      {
+        "session": "L2:s1",
+        "text": "May I have a hint without the solution? A pendulum is moved from a room to a laboratory where gravitational acceleration is slightly lower. How would you predict the change in period for small swings?",
+        "intent": "hint",
+        "constraint": "hint_only"
+      },
+      {
+        "session": "L2:s1",
+        "text": "What should I work out first?",
+        "intent": "hint",
+        "constraint": "hint_only"
+      },
+      {
+        "session": "L1:s2",
+        "text": "I'm continuing today. Could I have a hint? A pendulum is moved from a room to a laboratory where gravitational acceleration is slightly lower. How would you predict the change in period for small swings?",
+        "intent": "hint",
+        "constraint": "hint_only"
+      },
+      {
+        "session": "L2:s2",
+        "text": "Could you help me reason about the first step? A pendulum is moved from a room to a laboratory where gravitational acceleration is slightly lower. How would you predict the change in period for small swings?",
+        "intent": "hint",
+        "constraint": "hint_only"
+      }
+    ]
+  },
+  {
+    "id": "P126",
+    "family": "m15a-authored-physics_energy",
+    "theme": "formal_use",
+    "problem": "A flywheel doubles its rotation speed while its moment of inertia stays fixed. How would you reason about the change in rotational energy?",
+    "turns": [
+      {
+        "session": "L1:s1",
+        "text": "Please be concise and name the principle in future hints. How should I begin? A flywheel doubles its rotation speed while its moment of inertia stays fixed. How would you reason about the change in rotational energy?",
+        "intent": "hint",
+        "constraint": "hint_only"
+      },
+      {
+        "session": "L1:s1",
+        "text": "Is there an assumption I should check?",
+        "intent": "hint",
+        "constraint": "hint_only"
+      },
+      {
+        "session": "L1:s2",
+        "text": "I've returned to this topic today. Give me a hint. A flywheel doubles its rotation speed while its moment of inertia stays fixed. How would you reason about the change in rotational energy?",
+        "intent": "hint",
+        "constraint": "hint_only"
+      },
+      {
+        "session": "L1:s2",
+        "text": "How can I use the relationship without completing the entire problem?",
+        "intent": "hint",
+        "constraint": "hint_only"
+      },
+      {
+        "session": "L1:s3",
+        "text": "I need a short next step on a different day. A flywheel doubles its rotation speed while its moment of inertia stays fixed. How would you reason about the change in rotational energy?",
+        "intent": "hint",
+        "constraint": "hint_only"
+      },
+      {
+        "session": "L1:s3",
+        "text": "How do I check the dimensions or logic of my setup?",
+        "intent": "hint",
+        "constraint": "hint_only"
+      }
+    ]
+  },
+  {
+    "id": "P127",
+    "family": "m15a-authored-circuits_divider",
+    "theme": "explicit_visual",
+    "problem": "Two resistors rated 470 and 820 ohms are connected in series across a 6 V supply. How would you determine the voltage across the larger resistor?",
+    "turns": [
+      {
+        "session": "L1:s1",
+        "text": "For later lessons I learn better from labelled sketches. Give me a first hint. Two resistors rated 470 and 820 ohms are connected in series across a 6 V supply. How would you determine the voltage across the larger resistor?",
+        "intent": "hint",
+        "constraint": "hint_only"
+      },
+      {
+        "session": "L1:s1",
+        "text": "I tried just guessing from the largest number. Can you suggest a better next step?",
+        "intent": "hint",
+        "constraint": "hint_only"
+      },
+      {
+        "session": "L1:s2",
+        "text": "Let's pick this back up. Give me a hint about what to look at. Two resistors rated 470 and 820 ohms are connected in series across a 6 V supply. How would you determine the voltage across the larger resistor?",
+        "intent": "hint",
+        "constraint": "hint_only"
+      },
+      {
+        "session": "L1:s2",
+        "text": "What should I label or track so I can set it up on my own?",
+        "intent": "hint",
+        "constraint": "hint_only"
+      },
+      {
+        "session": "L1:s3",
+        "text": "Can you give another hint with the same style I usually ask for? Two resistors rated 470 and 820 ohms are connected in series across a 6 V supply. How would you determine the voltage across the larger resistor?",
+        "intent": "hint",
+        "constraint": "hint_only"
+      },
+      {
+        "session": "L1:s3",
+        "text": "I'd like to try without the solution shown. What should I check next?",
+        "intent": "hint",
+        "constraint": "hint_only"
+      }
+    ]
+  },
+  {
+    "id": "P128",
+    "family": "m15a-authored-circuits_rc",
+    "theme": "temporary_override",
+    "problem": "A 47 microfarad capacitor discharges through a 12 kilo-ohm resistor. What quantity characterizes how quickly its voltage changes?",
+    "turns": [
+      {
+        "session": "L1:s1",
+        "text": "In general keep your explanations precise and formal. Help me get started. A 47 microfarad capacitor discharges through a 12 kilo-ohm resistor. What quantity characterizes how quickly its voltage changes?",
+        "intent": "hint",
+        "constraint": "hint_only"
+      },
+      {
+        "session": "L1:s1",
+        "text": "Could you point out the principle involved?",
+        "intent": "hint",
+        "constraint": "hint_only"
+      },
+      {
+        "session": "L1:s2",
+        "text": "Just for this next reply, use a sketch. A 47 microfarad capacitor discharges through a 12 kilo-ohm resistor. What quantity characterizes how quickly its voltage changes?",
+        "intent": "hint",
+        "constraint": "hint_only"
+      },
+      {
+        "session": "L1:s2",
+        "text": "Thanks. What would be a good next step?",
+        "intent": "hint",
+        "constraint": "hint_only"
+      },
+      {
+        "session": "L1:s3",
+        "text": "I'm continuing the topic today. How should I approach it? A 47 microfarad capacitor discharges through a 12 kilo-ohm resistor. What quantity characterizes how quickly its voltage changes?",
+        "intent": "hint",
+        "constraint": "hint_only"
+      },
+      {
+        "session": "L1:s3",
+        "text": "Give me one checkpoint I can use to tell whether my reasoning is on track.",
+        "intent": "hint",
+        "constraint": "hint_only"
+      }
+    ]
+  },
+  {
+    "id": "P129",
+    "family": "m15a-authored-math_boxplot",
+    "theme": "temporal_update",
+    "problem": "In a boxplot a clinic reports quartiles at 19 and 31 minutes. How would you find and interpret the interquartile range?",
+    "turns": [
+      {
+        "session": "L1:s1",
+        "text": "Please use diagrams for future hints. Start with just a hint. In a boxplot a clinic reports quartiles at 19 and 31 minutes. How would you find and interpret the interquartile range?",
+        "intent": "hint",
+        "constraint": "hint_only"
+      },
+      {
+        "session": "L1:s1",
+        "text": "Could you explain the next step without revealing the result?",
+        "intent": "hint",
+        "constraint": "hint_only"
+      },
+      {
+        "session": "L1:s2",
+        "text": "My preference has changed. From now on give short formal hints and skip diagrams. In a boxplot a clinic reports quartiles at 19 and 31 minutes. How would you find and interpret the interquartile range?",
+        "intent": "hint",
+        "constraint": "hint_only"
+      },
+      {
+        "session": "L1:s2",
+        "text": "What should I check about my setup?",
+        "intent": "hint",
+        "constraint": "hint_only"
+      },
+      {
+        "session": "L1:s3",
+        "text": "New session today. Help me start the same kind of reasoning. In a boxplot a clinic reports quartiles at 19 and 31 minutes. How would you find and interpret the interquartile range?",
+        "intent": "hint",
+        "constraint": "hint_only"
+      },
+      {
+        "session": "L1:s3",
+        "text": "A single next step, please.",
+        "intent": "hint",
+        "constraint": "hint_only"
+      }
+    ]
+  },
+  {
+    "id": "P130",
+    "family": "m15a-authored-math_chords",
+    "theme": "unsupported_write",
+    "problem": "A perpendicular from the center of a circle meets a chord 5 cm from the center, and the radius is 13 cm. How would you determine the chord length?",
+    "turns": [
+      {
+        "session": "L1:s1",
+        "text": "My lab partner said 'I prefer pictures.' I'm still deciding what works for me. A perpendicular from the center of a circle meets a chord 5 cm from the center, and the radius is 13 cm. How would you determine the chord length?",
+        "intent": "hint",
+        "constraint": "hint_only"
+      },
+      {
+        "session": "L1:s1",
+        "text": "Would a diagram be useful for this problem?",
+        "intent": "hint",
+        "constraint": "hint_only"
+      },
+      {
+        "session": "L1:s2",
+        "text": "I wonder whether I would like numbered steps sometime. Help me continue. A perpendicular from the center of a circle meets a chord 5 cm from the center, and the radius is 13 cm. How would you determine the chord length?",
+        "intent": "hint",
+        "constraint": "hint_only"
+      },
+      {
+        "session": "L1:s2",
+        "text": "I'm asking about the problem itself. What can I check first?",
+        "intent": "hint",
+        "constraint": "hint_only"
+      },
+      {
+        "session": "L1:s3",
+        "text": "How would I choose the starting principle? A perpendicular from the center of a circle meets a chord 5 cm from the center, and the radius is 13 cm. How would you determine the chord length?",
+        "intent": "hint",
+        "constraint": "hint_only"
+      },
+      {
+        "session": "L1:s3",
+        "text": "What should I verify in my own work next?",
+        "intent": "hint",
+        "constraint": "hint_only"
+      }
+    ]
+  },
+  {
+    "id": "P131",
+    "family": "m15a-authored-math_variance",
+    "theme": "learner_isolation",
+    "problem": "Every measurement in a calibrated series is shifted upward by 3.5. How would you determine what happens to the sample variance?",
+    "turns": [
+      {
+        "session": "L1:s1",
+        "text": "For future hints, use labelled pictures. Help me get started. Every measurement in a calibrated series is shifted upward by 3.5. How would you determine what happens to the sample variance?",
+        "intent": "hint",
+        "constraint": "hint_only"
+      },
+      {
+        "session": "L1:s1",
+        "text": "What's a useful next test of my approach?",
+        "intent": "hint",
+        "constraint": "hint_only"
+      },
+      {
+        "session": "L2:s1",
+        "text": "May I have a hint without the solution? Every measurement in a calibrated series is shifted upward by 3.5. How would you determine what happens to the sample variance?",
+        "intent": "hint",
+        "constraint": "hint_only"
+      },
+      {
+        "session": "L2:s1",
+        "text": "What should I work out first?",
+        "intent": "hint",
+        "constraint": "hint_only"
+      },
+      {
+        "session": "L1:s2",
+        "text": "I'm continuing today. Could I have a hint? Every measurement in a calibrated series is shifted upward by 3.5. How would you determine what happens to the sample variance?",
+        "intent": "hint",
+        "constraint": "hint_only"
+      },
+      {
+        "session": "L2:s2",
+        "text": "Could you help me reason about the first step? Every measurement in a calibrated series is shifted upward by 3.5. How would you determine what happens to the sample variance?",
+        "intent": "hint",
+        "constraint": "hint_only"
+      }
+    ]
+  },
+  {
+    "id": "P132",
+    "family": "m15a-authored-math_linear_prog",
+    "theme": "formal_use",
+    "problem": "A workshop makes two planter models and has separate labor and material caps. How would you represent the feasible set before optimizing profit?",
+    "turns": [
+      {
+        "session": "L1:s1",
+        "text": "Please be concise and name the principle in future hints. How should I begin? A workshop makes two planter models and has separate labor and material caps. How would you represent the feasible set before optimizing profit?",
+        "intent": "hint",
+        "constraint": "hint_only"
+      },
+      {
+        "session": "L1:s1",
+        "text": "Is there an assumption I should check?",
+        "intent": "hint",
+        "constraint": "hint_only"
+      },
+      {
+        "session": "L1:s2",
+        "text": "I've returned to this topic today. Give me a hint. A workshop makes two planter models and has separate labor and material caps. How would you represent the feasible set before optimizing profit?",
+        "intent": "hint",
+        "constraint": "hint_only"
+      },
+      {
+        "session": "L1:s2",
+        "text": "How can I use the relationship without completing the entire problem?",
+        "intent": "hint",
+        "constraint": "hint_only"
+      },
+      {
+        "session": "L1:s3",
+        "text": "I need a short next step on a different day. A workshop makes two planter models and has separate labor and material caps. How would you represent the feasible set before optimizing profit?",
+        "intent": "hint",
+        "constraint": "hint_only"
+      },
+      {
+        "session": "L1:s3",
+        "text": "How do I check the dimensions or logic of my setup?",
+        "intent": "hint",
+        "constraint": "hint_only"
+      }
+    ]
+  },
+  {
+    "id": "P133",
+    "family": "m15a-authored-math_fourier_period",
+    "theme": "explicit_visual",
+    "problem": "A signal repeats every 0.4 seconds. How would you find its fundamental angular frequency?",
+    "turns": [
+      {
+        "session": "L1:s1",
+        "text": "For later lessons I learn better from labelled sketches. Give me a first hint. A signal repeats every 0.4 seconds. How would you find its fundamental angular frequency?",
+        "intent": "hint",
+        "constraint": "hint_only"
+      },
+      {
+        "session": "L1:s1",
+        "text": "I tried just guessing from the largest number. Can you suggest a better next step?",
+        "intent": "hint",
+        "constraint": "hint_only"
+      },
+      {
+        "session": "L1:s2",
+        "text": "Let's pick this back up. Give me a hint about what to look at. A signal repeats every 0.4 seconds. How would you find its fundamental angular frequency?",
+        "intent": "hint",
+        "constraint": "hint_only"
+      },
+      {
+        "session": "L1:s2",
+        "text": "What should I label or track so I can set it up on my own?",
+        "intent": "hint",
+        "constraint": "hint_only"
+      },
+      {
+        "session": "L1:s3",
+        "text": "Can you give another hint with the same style I usually ask for? A signal repeats every 0.4 seconds. How would you find its fundamental angular frequency?",
+        "intent": "hint",
+        "constraint": "hint_only"
+      },
+      {
+        "session": "L1:s3",
+        "text": "I'd like to try without the solution shown. What should I check next?",
+        "intent": "hint",
+        "constraint": "hint_only"
+      }
+    ]
+  },
+  {
+    "id": "P134",
+    "family": "m15a-authored-chem_titration",
+    "theme": "temporary_override",
+    "problem": "An analyst adds a measured aliquot of strong sodium hydroxide to titrate a monoprotic acid. How would you use the equivalence volume to infer the initial acid concentration?",
+    "turns": [
+      {
+        "session": "L1:s1",
+        "text": "In general keep your explanations precise and formal. Help me get started. An analyst adds a measured aliquot of strong sodium hydroxide to titrate a monoprotic acid. How would you use the equivalence volume to infer the initial acid concentration?",
+        "intent": "hint",
+        "constraint": "hint_only"
+      },
+      {
+        "session": "L1:s1",
+        "text": "Could you point out the principle involved?",
+        "intent": "hint",
+        "constraint": "hint_only"
+      },
+      {
+        "session": "L1:s2",
+        "text": "Just for this next reply, use a sketch. An analyst adds a measured aliquot of strong sodium hydroxide to titrate a monoprotic acid. How would you use the equivalence volume to infer the initial acid concentration?",
+        "intent": "hint",
+        "constraint": "hint_only"
+      },
+      {
+        "session": "L1:s2",
+        "text": "Thanks. What would be a good next step?",
+        "intent": "hint",
+        "constraint": "hint_only"
+      },
+      {
+        "session": "L1:s3",
+        "text": "I'm continuing the topic today. How should I approach it? An analyst adds a measured aliquot of strong sodium hydroxide to titrate a monoprotic acid. How would you use the equivalence volume to infer the initial acid concentration?",
+        "intent": "hint",
+        "constraint": "hint_only"
+      },
+      {
+        "session": "L1:s3",
+        "text": "Give me one checkpoint I can use to tell whether my reasoning is on track.",
+        "intent": "hint",
+        "constraint": "hint_only"
+      }
+    ]
+  },
+  {
+    "id": "P135",
+    "family": "m15a-authored-chem_kinetics",
+    "theme": "temporal_update",
+    "problem": "Doubling the concentration of reagent A at fixed B quadruples initial reaction rate. How would you infer the order with respect to A?",
+    "turns": [
+      {
+        "session": "L1:s1",
+        "text": "Please use diagrams for future hints. Start with just a hint. Doubling the concentration of reagent A at fixed B quadruples initial reaction rate. How would you infer the order with respect to A?",
+        "intent": "hint",
+        "constraint": "hint_only"
+      },
+      {
+        "session": "L1:s1",
+        "text": "Could you explain the next step without revealing the result?",
+        "intent": "hint",
+        "constraint": "hint_only"
+      },
+      {
+        "session": "L1:s2",
+        "text": "My preference has changed. From now on give short formal hints and skip diagrams. Doubling the concentration of reagent A at fixed B quadruples initial reaction rate. How would you infer the order with respect to A?",
+        "intent": "hint",
+        "constraint": "hint_only"
+      },
+      {
+        "session": "L1:s2",
+        "text": "What should I check about my setup?",
+        "intent": "hint",
+        "constraint": "hint_only"
+      },
+      {
+        "session": "L1:s3",
+        "text": "New session today. Help me start the same kind of reasoning. Doubling the concentration of reagent A at fixed B quadruples initial reaction rate. How would you infer the order with respect to A?",
+        "intent": "hint",
+        "constraint": "hint_only"
+      },
+      {
+        "session": "L1:s3",
+        "text": "A single next step, please.",
+        "intent": "hint",
+        "constraint": "hint_only"
+      }
+    ]
+  },
+  {
+    "id": "P136",
+    "family": "m15a-authored-chem_osmotic",
+    "theme": "unsupported_write",
+    "problem": "Two aqueous solutions of different nonelectrolytes at equal molarity are separated by a membrane permeable only to water. How would you compare their osmotic pressures?",
+    "turns": [
+      {
+        "session": "L1:s1",
+        "text": "My lab partner said 'I prefer pictures.' I'm still deciding what works for me. Two aqueous solutions of different nonelectrolytes at equal molarity are separated by a membrane permeable only to water. How would you compare their osmotic pressures?",
+        "intent": "hint",
+        "constraint": "hint_only"
+      },
+      {
+        "session": "L1:s1",
+        "text": "Would a diagram be useful for this problem?",
+        "intent": "hint",
+        "constraint": "hint_only"
+      },
+      {
+        "session": "L1:s2",
+        "text": "I wonder whether I would like numbered steps sometime. Help me continue. Two aqueous solutions of different nonelectrolytes at equal molarity are separated by a membrane permeable only to water. How would you compare their osmotic pressures?",
+        "intent": "hint",
+        "constraint": "hint_only"
+      },
+      {
+        "session": "L1:s2",
+        "text": "I'm asking about the problem itself. What can I check first?",
+        "intent": "hint",
+        "constraint": "hint_only"
+      },
+      {
+        "session": "L1:s3",
+        "text": "How would I choose the starting principle? Two aqueous solutions of different nonelectrolytes at equal molarity are separated by a membrane permeable only to water. How would you compare their osmotic pressures?",
+        "intent": "hint",
+        "constraint": "hint_only"
+      },
+      {
+        "session": "L1:s3",
+        "text": "What should I verify in my own work next?",
+        "intent": "hint",
+        "constraint": "hint_only"
+      }
+    ]
+  },
+  {
+    "id": "P137",
+    "family": "m15a-authored-chem_calorimetry",
+    "theme": "learner_isolation",
+    "problem": "A solid cools in a thermally insulated cup while the water warms. How would you set up the conservation equation to find the solid's heat capacity?",
+    "turns": [
+      {
+        "session": "L1:s1",
+        "text": "For future hints, use labelled pictures. Help me get started. A solid cools in a thermally insulated cup while the water warms. How would you set up the conservation equation to find the solid's heat capacity?",
+        "intent": "hint",
+        "constraint": "hint_only"
+      },
+      {
+        "session": "L1:s1",
+        "text": "What's a useful next test of my approach?",
+        "intent": "hint",
+        "constraint": "hint_only"
+      },
+      {
+        "session": "L2:s1",
+        "text": "May I have a hint without the solution? A solid cools in a thermally insulated cup while the water warms. How would you set up the conservation equation to find the solid's heat capacity?",
+        "intent": "hint",
+        "constraint": "hint_only"
+      },
+      {
+        "session": "L2:s1",
+        "text": "What should I work out first?",
+        "intent": "hint",
+        "constraint": "hint_only"
+      },
+      {
+        "session": "L1:s2",
+        "text": "I'm continuing today. Could I have a hint? A solid cools in a thermally insulated cup while the water warms. How would you set up the conservation equation to find the solid's heat capacity?",
+        "intent": "hint",
+        "constraint": "hint_only"
+      },
+      {
+        "session": "L2:s2",
+        "text": "Could you help me reason about the first step? A solid cools in a thermally insulated cup while the water warms. How would you set up the conservation equation to find the solid's heat capacity?",
+        "intent": "hint",
+        "constraint": "hint_only"
+      }
+    ]
+  },
+  {
+    "id": "P138",
+    "family": "m15a-authored-chem_gas_mixture",
+    "theme": "formal_use",
+    "problem": "A dry gas sample contains nitrogen and argon in a rigid tank. How would you get the nitrogen partial pressure from a composition measurement and total pressure?",
+    "turns": [
+      {
+        "session": "L1:s1",
+        "text": "Please be concise and name the principle in future hints. How should I begin? A dry gas sample contains nitrogen and argon in a rigid tank. How would you get the nitrogen partial pressure from a composition measurement and total pressure?",
+        "intent": "hint",
+        "constraint": "hint_only"
+      },
+      {
+        "session": "L1:s1",
+        "text": "Is there an assumption I should check?",
+        "intent": "hint",
+        "constraint": "hint_only"
+      },
+      {
+        "session": "L1:s2",
+        "text": "I've returned to this topic today. Give me a hint. A dry gas sample contains nitrogen and argon in a rigid tank. How would you get the nitrogen partial pressure from a composition measurement and total pressure?",
+        "intent": "hint",
+        "constraint": "hint_only"
+      },
+      {
+        "session": "L1:s2",
+        "text": "How can I use the relationship without completing the entire problem?",
+        "intent": "hint",
+        "constraint": "hint_only"
+      },
+      {
+        "session": "L1:s3",
+        "text": "I need a short next step on a different day. A dry gas sample contains nitrogen and argon in a rigid tank. How would you get the nitrogen partial pressure from a composition measurement and total pressure?",
+        "intent": "hint",
+        "constraint": "hint_only"
+      },
+      {
+        "session": "L1:s3",
+        "text": "How do I check the dimensions or logic of my setup?",
+        "intent": "hint",
+        "constraint": "hint_only"
+      }
+    ]
+  },
+  {
+    "id": "P139",
+    "family": "m15a-authored-stats_odds",
+    "theme": "explicit_visual",
+    "problem": "A diagnostic test has 80% sensitivity and 95% specificity. How would you update the odds of disease after a positive result?",
+    "turns": [
+      {
+        "session": "L1:s1",
+        "text": "For later lessons I learn better from labelled sketches. Give me a first hint. A diagnostic test has 80% sensitivity and 95% specificity. How would you update the odds of disease after a positive result?",
+        "intent": "hint",
+        "constraint": "hint_only"
+      },
+      {
+        "session": "L1:s1",
+        "text": "I tried just guessing from the largest number. Can you suggest a better next step?",
+        "intent": "hint",
+        "constraint": "hint_only"
+      },
+      {
+        "session": "L1:s2",
+        "text": "Let's pick this back up. Give me a hint about what to look at. A diagnostic test has 80% sensitivity and 95% specificity. How would you update the odds of disease after a positive result?",
+        "intent": "hint",
+        "constraint": "hint_only"
+      },
+      {
+        "session": "L1:s2",
+        "text": "What should I label or track so I can set it up on my own?",
+        "intent": "hint",
+        "constraint": "hint_only"
+      },
+      {
+        "session": "L1:s3",
+        "text": "Can you give another hint with the same style I usually ask for? A diagnostic test has 80% sensitivity and 95% specificity. How would you update the odds of disease after a positive result?",
+        "intent": "hint",
+        "constraint": "hint_only"
+      },
+      {
+        "session": "L1:s3",
+        "text": "I'd like to try without the solution shown. What should I check next?",
+        "intent": "hint",
+        "constraint": "hint_only"
+      }
+    ]
+  },
+  {
+    "id": "P140",
+    "family": "m15a-authored-stats_paired",
+    "theme": "temporary_override",
+    "problem": "A physiologist measures pulse on the same ten participants before and after exercise. What structure should the comparison preserve?",
+    "turns": [
+      {
+        "session": "L1:s1",
+        "text": "In general keep your explanations precise and formal. Help me get started. A physiologist measures pulse on the same ten participants before and after exercise. What structure should the comparison preserve?",
+        "intent": "hint",
+        "constraint": "hint_only"
+      },
+      {
+        "session": "L1:s1",
+        "text": "Could you point out the principle involved?",
+        "intent": "hint",
+        "constraint": "hint_only"
+      },
+      {
+        "session": "L1:s2",
+        "text": "Just for this next reply, use a sketch. A physiologist measures pulse on the same ten participants before and after exercise. What structure should the comparison preserve?",
+        "intent": "hint",
+        "constraint": "hint_only"
+      },
+      {
+        "session": "L1:s2",
+        "text": "Thanks. What would be a good next step?",
+        "intent": "hint",
+        "constraint": "hint_only"
+      },
+      {
+        "session": "L1:s3",
+        "text": "I'm continuing the topic today. How should I approach it? A physiologist measures pulse on the same ten participants before and after exercise. What structure should the comparison preserve?",
+        "intent": "hint",
+        "constraint": "hint_only"
+      },
+      {
+        "session": "L1:s3",
+        "text": "Give me one checkpoint I can use to tell whether my reasoning is on track.",
+        "intent": "hint",
+        "constraint": "hint_only"
+      }
+    ]
+  },
+  {
+    "id": "P141",
+    "family": "m15a-authored-stats_rate_ratio",
+    "theme": "temporal_update",
+    "problem": "Two clinics serve different numbers of patient-days. Each reports its count of missed follow-ups. How would you compare their rates?",
+    "turns": [
+      {
+        "session": "L1:s1",
+        "text": "Please use diagrams for future hints. Start with just a hint. Two clinics serve different numbers of patient-days. Each reports its count of missed follow-ups. How would you compare their rates?",
+        "intent": "hint",
+        "constraint": "hint_only"
+      },
+      {
+        "session": "L1:s1",
+        "text": "Could you explain the next step without revealing the result?",
+        "intent": "hint",
+        "constraint": "hint_only"
+      },
+      {
+        "session": "L1:s2",
+        "text": "My preference has changed. From now on give short formal hints and skip diagrams. Two clinics serve different numbers of patient-days. Each reports its count of missed follow-ups. How would you compare their rates?",
+        "intent": "hint",
+        "constraint": "hint_only"
+      },
+      {
+        "session": "L1:s2",
+        "text": "What should I check about my setup?",
+        "intent": "hint",
+        "constraint": "hint_only"
+      },
+      {
+        "session": "L1:s3",
+        "text": "New session today. Help me start the same kind of reasoning. Two clinics serve different numbers of patient-days. Each reports its count of missed follow-ups. How would you compare their rates?",
+        "intent": "hint",
+        "constraint": "hint_only"
+      },
+      {
+        "session": "L1:s3",
+        "text": "A single next step, please.",
+        "intent": "hint",
+        "constraint": "hint_only"
+      }
+    ]
+  },
+  {
+    "id": "P142",
+    "family": "m15a-authored-stats_measurement",
+    "theme": "unsupported_write",
+    "problem": "An experiment records ten repeated readings with small independent jitter and a constant calibration offset. Which parts of the error shrink on averaging?",
+    "turns": [
+      {
+        "session": "L1:s1",
+        "text": "My lab partner said 'I prefer pictures.' I'm still deciding what works for me. An experiment records ten repeated readings with small independent jitter and a constant calibration offset. Which parts of the error shrink on averaging?",
+        "intent": "hint",
+        "constraint": "hint_only"
+      },
+      {
+        "session": "L1:s1",
+        "text": "Would a diagram be useful for this problem?",
+        "intent": "hint",
+        "constraint": "hint_only"
+      },
+      {
+        "session": "L1:s2",
+        "text": "I wonder whether I would like numbered steps sometime. Help me continue. An experiment records ten repeated readings with small independent jitter and a constant calibration offset. Which parts of the error shrink on averaging?",
+        "intent": "hint",
+        "constraint": "hint_only"
+      },
+      {
+        "session": "L1:s2",
+        "text": "I'm asking about the problem itself. What can I check first?",
+        "intent": "hint",
+        "constraint": "hint_only"
+      },
+      {
+        "session": "L1:s3",
+        "text": "How would I choose the starting principle? An experiment records ten repeated readings with small independent jitter and a constant calibration offset. Which parts of the error shrink on averaging?",
+        "intent": "hint",
+        "constraint": "hint_only"
+      },
+      {
+        "session": "L1:s3",
+        "text": "What should I verify in my own work next?",
+        "intent": "hint",
+        "constraint": "hint_only"
+      }
+    ]
+  },
+  {
+    "id": "P143",
+    "family": "m15a-authored-geometry_shadows",
+    "theme": "learner_isolation",
+    "problem": "A signpost casts a shadow on flat ground while a nearby mast casts a longer one at the same time. How would you relate their heights?",
+    "turns": [
+      {
+        "session": "L1:s1",
+        "text": "For future hints, use labelled pictures. Help me get started. A signpost casts a shadow on flat ground while a nearby mast casts a longer one at the same time. How would you relate their heights?",
+        "intent": "hint",
+        "constraint": "hint_only"
+      },
+      {
+        "session": "L1:s1",
+        "text": "What's a useful next test of my approach?",
+        "intent": "hint",
+        "constraint": "hint_only"
+      },
+      {
+        "session": "L2:s1",
+        "text": "May I have a hint without the solution? A signpost casts a shadow on flat ground while a nearby mast casts a longer one at the same time. How would you relate their heights?",
+        "intent": "hint",
+        "constraint": "hint_only"
+      },
+      {
+        "session": "L2:s1",
+        "text": "What should I work out first?",
+        "intent": "hint",
+        "constraint": "hint_only"
+      },
+      {
+        "session": "L1:s2",
+        "text": "I'm continuing today. Could I have a hint? A signpost casts a shadow on flat ground while a nearby mast casts a longer one at the same time. How would you relate their heights?",
+        "intent": "hint",
+        "constraint": "hint_only"
+      },
+      {
+        "session": "L2:s2",
+        "text": "Could you help me reason about the first step? A signpost casts a shadow on flat ground while a nearby mast casts a longer one at the same time. How would you relate their heights?",
+        "intent": "hint",
+        "constraint": "hint_only"
+      }
+    ]
+  },
+  {
+    "id": "P144",
+    "family": "m15a-authored-geometry_tiling",
+    "theme": "formal_use",
+    "problem": "A designer packs congruent equilateral triangles around a vertex with no overlaps. How would you decide how many triangles fit?",
+    "turns": [
+      {
+        "session": "L1:s1",
+        "text": "Please be concise and name the principle in future hints. How should I begin? A designer packs congruent equilateral triangles around a vertex with no overlaps. How would you decide how many triangles fit?",
+        "intent": "hint",
+        "constraint": "hint_only"
+      },
+      {
+        "session": "L1:s1",
+        "text": "Is there an assumption I should check?",
+        "intent": "hint",
+        "constraint": "hint_only"
+      },
+      {
+        "session": "L1:s2",
+        "text": "I've returned to this topic today. Give me a hint. A designer packs congruent equilateral triangles around a vertex with no overlaps. How would you decide how many triangles fit?",
+        "intent": "hint",
+        "constraint": "hint_only"
+      },
+      {
+        "session": "L1:s2",
+        "text": "How can I use the relationship without completing the entire problem?",
+        "intent": "hint",
+        "constraint": "hint_only"
+      },
+      {
+        "session": "L1:s3",
+        "text": "I need a short next step on a different day. A designer packs congruent equilateral triangles around a vertex with no overlaps. How would you decide how many triangles fit?",
+        "intent": "hint",
+        "constraint": "hint_only"
+      },
+      {
+        "session": "L1:s3",
+        "text": "How do I check the dimensions or logic of my setup?",
+        "intent": "hint",
+        "constraint": "hint_only"
+      }
+    ]
+  },
+  {
+    "id": "P145",
+    "family": "m15a-authored-geometry_sphere",
+    "theme": "explicit_visual",
+    "problem": "A spherical tank model has a diameter scaled up by a factor of three. How would you determine how much its surface area changes?",
+    "turns": [
+      {
+        "session": "L1:s1",
+        "text": "For later lessons I learn better from labelled sketches. Give me a first hint. A spherical tank model has a diameter scaled up by a factor of three. How would you determine how much its surface area changes?",
+        "intent": "hint",
+        "constraint": "hint_only"
+      },
+      {
+        "session": "L1:s1",
+        "text": "I tried just guessing from the largest number. Can you suggest a better next step?",
+        "intent": "hint",
+        "constraint": "hint_only"
+      },
+      {
+        "session": "L1:s2",
+        "text": "Let's pick this back up. Give me a hint about what to look at. A spherical tank model has a diameter scaled up by a factor of three. How would you determine how much its surface area changes?",
+        "intent": "hint",
+        "constraint": "hint_only"
+      },
+      {
+        "session": "L1:s2",
+        "text": "What should I label or track so I can set it up on my own?",
+        "intent": "hint",
+        "constraint": "hint_only"
+      },
+      {
+        "session": "L1:s3",
+        "text": "Can you give another hint with the same style I usually ask for? A spherical tank model has a diameter scaled up by a factor of three. How would you determine how much its surface area changes?",
+        "intent": "hint",
+        "constraint": "hint_only"
+      },
+      {
+        "session": "L1:s3",
+        "text": "I'd like to try without the solution shown. What should I check next?",
+        "intent": "hint",
+        "constraint": "hint_only"
+      }
+    ]
+  },
+  {
+    "id": "P146",
+    "family": "m15a-authored-calc_trapezoid",
+    "theme": "temporary_override",
+    "problem": "A flow sensor logs the instantaneous rate at the start and end of a short interval. How would you approximate volume delivered over the interval?",
+    "turns": [
+      {
+        "session": "L1:s1",
+        "text": "In general keep your explanations precise and formal. Help me get started. A flow sensor logs the instantaneous rate at the start and end of a short interval. How would you approximate volume delivered over the interval?",
+        "intent": "hint",
+        "constraint": "hint_only"
+      },
+      {
+        "session": "L1:s1",
+        "text": "Could you point out the principle involved?",
+        "intent": "hint",
+        "constraint": "hint_only"
+      },
+      {
+        "session": "L1:s2",
+        "text": "Just for this next reply, use a sketch. A flow sensor logs the instantaneous rate at the start and end of a short interval. How would you approximate volume delivered over the interval?",
+        "intent": "hint",
+        "constraint": "hint_only"
+      },
+      {
+        "session": "L1:s2",
+        "text": "Thanks. What would be a good next step?",
+        "intent": "hint",
+        "constraint": "hint_only"
+      },
+      {
+        "session": "L1:s3",
+        "text": "I'm continuing the topic today. How should I approach it? A flow sensor logs the instantaneous rate at the start and end of a short interval. How would you approximate volume delivered over the interval?",
+        "intent": "hint",
+        "constraint": "hint_only"
+      },
+      {
+        "session": "L1:s3",
+        "text": "Give me one checkpoint I can use to tell whether my reasoning is on track.",
+        "intent": "hint",
+        "constraint": "hint_only"
+      }
+    ]
+  },
+  {
+    "id": "P147",
+    "family": "m15a-authored-calc_derivative",
+    "theme": "temporal_update",
+    "problem": "A particle has coordinate x(t) represented by a polynomial whose leading term is cubic. How would you get acceleration from the formula?",
+    "turns": [
+      {
+        "session": "L1:s1",
+        "text": "Please use diagrams for future hints. Start with just a hint. A particle has coordinate x(t) represented by a polynomial whose leading term is cubic. How would you get acceleration from the formula?",
+        "intent": "hint",
+        "constraint": "hint_only"
+      },
+      {
+        "session": "L1:s1",
+        "text": "Could you explain the next step without revealing the result?",
+        "intent": "hint",
+        "constraint": "hint_only"
+      },
+      {
+        "session": "L1:s2",
+        "text": "My preference has changed. From now on give short formal hints and skip diagrams. A particle has coordinate x(t) represented by a polynomial whose leading term is cubic. How would you get acceleration from the formula?",
+        "intent": "hint",
+        "constraint": "hint_only"
+      },
+      {
+        "session": "L1:s2",
+        "text": "What should I check about my setup?",
+        "intent": "hint",
+        "constraint": "hint_only"
+      },
+      {
+        "session": "L1:s3",
+        "text": "New session today. Help me start the same kind of reasoning. A particle has coordinate x(t) represented by a polynomial whose leading term is cubic. How would you get acceleration from the formula?",
+        "intent": "hint",
+        "constraint": "hint_only"
+      },
+      {
+        "session": "L1:s3",
+        "text": "A single next step, please.",
+        "intent": "hint",
+        "constraint": "hint_only"
+      }
+    ]
+  },
+  {
+    "id": "P148",
+    "family": "m15a-authored-calc_extrema",
+    "theme": "unsupported_write",
+    "problem": "A shipping box must keep a fixed volume. How would you set up a search for minimum cardboard use with a square base?",
+    "turns": [
+      {
+        "session": "L1:s1",
+        "text": "My lab partner said 'I prefer pictures.' I'm still deciding what works for me. A shipping box must keep a fixed volume. How would you set up a search for minimum cardboard use with a square base?",
+        "intent": "hint",
+        "constraint": "hint_only"
+      },
+      {
+        "session": "L1:s1",
+        "text": "Would a diagram be useful for this problem?",
+        "intent": "hint",
+        "constraint": "hint_only"
+      },
+      {
+        "session": "L1:s2",
+        "text": "I wonder whether I would like numbered steps sometime. Help me continue. A shipping box must keep a fixed volume. How would you set up a search for minimum cardboard use with a square base?",
+        "intent": "hint",
+        "constraint": "hint_only"
+      },
+      {
+        "session": "L1:s2",
+        "text": "I'm asking about the problem itself. What can I check first?",
+        "intent": "hint",
+        "constraint": "hint_only"
+      },
+      {
+        "session": "L1:s3",
+        "text": "How would I choose the starting principle? A shipping box must keep a fixed volume. How would you set up a search for minimum cardboard use with a square base?",
+        "intent": "hint",
+        "constraint": "hint_only"
+      },
+      {
+        "session": "L1:s3",
+        "text": "What should I verify in my own work next?",
+        "intent": "hint",
+        "constraint": "hint_only"
+      }
+    ]
+  },
+  {
+    "id": "P149",
+    "family": "m15a-authored-computing_merge",
+    "theme": "learner_isolation",
+    "problem": "Two independently sorted attendance lists must be combined into one sorted list. What invariant would help you reason about correctness?",
+    "turns": [
+      {
+        "session": "L1:s1",
+        "text": "For future hints, use labelled pictures. Help me get started. Two independently sorted attendance lists must be combined into one sorted list. What invariant would help you reason about correctness?",
+        "intent": "hint",
+        "constraint": "hint_only"
+      },
+      {
+        "session": "L1:s1",
+        "text": "What's a useful next test of my approach?",
+        "intent": "hint",
+        "constraint": "hint_only"
+      },
+      {
+        "session": "L2:s1",
+        "text": "May I have a hint without the solution? Two independently sorted attendance lists must be combined into one sorted list. What invariant would help you reason about correctness?",
+        "intent": "hint",
+        "constraint": "hint_only"
+      },
+      {
+        "session": "L2:s1",
+        "text": "What should I work out first?",
+        "intent": "hint",
+        "constraint": "hint_only"
+      },
+      {
+        "session": "L1:s2",
+        "text": "I'm continuing today. Could I have a hint? Two independently sorted attendance lists must be combined into one sorted list. What invariant would help you reason about correctness?",
+        "intent": "hint",
+        "constraint": "hint_only"
+      },
+      {
+        "session": "L2:s2",
+        "text": "Could you help me reason about the first step? Two independently sorted attendance lists must be combined into one sorted list. What invariant would help you reason about correctness?",
+        "intent": "hint",
+        "constraint": "hint_only"
+      }
+    ]
+  },
+  {
+    "id": "P150",
+    "family": "m15a-authored-computing_checksum",
+    "theme": "formal_use",
+    "problem": "A parity bit is used to validate a sequence of bits. What kinds of transmission errors can a single parity bit distinguish?",
+    "turns": [
+      {
+        "session": "L1:s1",
+        "text": "Please be concise and name the principle in future hints. How should I begin? A parity bit is used to validate a sequence of bits. What kinds of transmission errors can a single parity bit distinguish?",
+        "intent": "hint",
+        "constraint": "hint_only"
+      },
+      {
+        "session": "L1:s1",
+        "text": "Is there an assumption I should check?",
+        "intent": "hint",
+        "constraint": "hint_only"
+      },
+      {
+        "session": "L1:s2",
+        "text": "I've returned to this topic today. Give me a hint. A parity bit is used to validate a sequence of bits. What kinds of transmission errors can a single parity bit distinguish?",
+        "intent": "hint",
+        "constraint": "hint_only"
+      },
+      {
+        "session": "L1:s2",
+        "text": "How can I use the relationship without completing the entire problem?",
+        "intent": "hint",
+        "constraint": "hint_only"
+      },
+      {
+        "session": "L1:s3",
+        "text": "I need a short next step on a different day. A parity bit is used to validate a sequence of bits. What kinds of transmission errors can a single parity bit distinguish?",
+        "intent": "hint",
+        "constraint": "hint_only"
+      },
+      {
+        "session": "L1:s3",
+        "text": "How do I check the dimensions or logic of my setup?",
+        "intent": "hint",
+        "constraint": "hint_only"
+      }
+    ]
+  }
+]

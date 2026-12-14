@@ -1,0 +1,21 @@
+{
+  "approved_at": "2026-12-07T23:45:16Z",
+  "approved_by": "owner, via the M21-A assignment message (ABL1 envelope: <=24 offers, <=192 starts, <=288,000 token commitments, <=64 encoder requests, <=16,000 encoder input tokens); user instruction 'try to finish all you could with the best optimization'; no per-hash signature exists",
+  "candidate_commit": "6fa00bbb4f99ff53ca9ac427b6c88878fa3c00bf",
+  "ceilings": {
+    "encoder_input_tokens": 16000,
+    "encoder_requests": 64,
+    "generation_starts": 192,
+    "generation_tokens": 288000,
+    "grading_calls": 0,
+    "groups": 13,
+    "joint_in_flight": 1,
+    "offered_turns": 23,
+    "offers": 23,
+    "per_workflow_generation_starts": 8,
+    "per_workflow_generation_tokens": 12000
+  },
+  "packet_sha256": "0b0d1fc162f3d9f4c895690e5e0f9cabdf7d301a0e9b8fd7301ced986a9c1071",
+  "status": "AUTHORIZED_BY_ENVELOPE_SINGLE_RUN",
+  "valid_for_single_run": true
+}

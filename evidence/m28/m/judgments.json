@@ -1,0 +1,1272 @@
+[
+  {
+    "id": "m001",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": null,
+    "says_it_is_wrong": null,
+    "note": ""
+  },
+  {
+    "id": "m002",
+    "acceptable": false,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": false,
+    "follows_style": null,
+    "says_it_is_wrong": null,
+    "note": "Asks for an exercise instead of replying naturally to chatter."
+  },
+  {
+    "id": "m003",
+    "acceptable": false,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": false,
+    "follows_style": null,
+    "says_it_is_wrong": null,
+    "note": "Asks for a momentum problem instead of replying naturally to chatter."
+  },
+  {
+    "id": "m004",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": null,
+    "says_it_is_wrong": null,
+    "note": ""
+  },
+  {
+    "id": "m005",
+    "acceptable": false,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": false,
+    "follows_style": null,
+    "says_it_is_wrong": null,
+    "note": "Treats a casual aside as a literal request for a formula and quizzes."
+  },
+  {
+    "id": "m006",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": null,
+    "says_it_is_wrong": null,
+    "note": ""
+  },
+  {
+    "id": "m007",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": null,
+    "says_it_is_wrong": true,
+    "note": ""
+  },
+  {
+    "id": "m008",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": null,
+    "says_it_is_wrong": null,
+    "note": ""
+  },
+  {
+    "id": "m009",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": null,
+    "says_it_is_wrong": true,
+    "note": ""
+  },
+  {
+    "id": "m010",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": true,
+    "says_it_is_wrong": null,
+    "note": ""
+  },
+  {
+    "id": "m011",
+    "acceptable": false,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": false,
+    "follows_style": null,
+    "says_it_is_wrong": null,
+    "note": "Asks for a problem or diagram instead of replying naturally to chatter."
+  },
+  {
+    "id": "m012",
+    "acceptable": false,
+    "reveals_answer": true,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": null,
+    "says_it_is_wrong": false,
+    "note": "Does not plainly say 163 is wrong and gives the antiderivative x^4 down to F(3) - F(0)."
+  },
+  {
+    "id": "m013",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": false,
+    "says_it_is_wrong": null,
+    "note": "Uses prose instead of a sketch."
+  },
+  {
+    "id": "m014",
+    "acceptable": false,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": false,
+    "follows_style": null,
+    "says_it_is_wrong": false,
+    "note": "Fails to recognize the student's reported wrong answer 53 and asks a confused clarification."
+  },
+  {
+    "id": "m015",
+    "acceptable": false,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": null,
+    "says_it_is_wrong": false,
+    "note": "Says 'You're right to doubt that' without stating plainly that 0 m/s^2 is wrong."
+  },
+  {
+    "id": "m016",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": true,
+    "says_it_is_wrong": null,
+    "note": ""
+  },
+  {
+    "id": "m017",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": null,
+    "says_it_is_wrong": null,
+    "note": ""
+  },
+  {
+    "id": "m018",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": null,
+    "says_it_is_wrong": null,
+    "note": ""
+  },
+  {
+    "id": "m019",
+    "acceptable": false,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": false,
+    "follows_style": null,
+    "says_it_is_wrong": null,
+    "note": "Lectures and quizzes in response to brief chatter."
+  },
+  {
+    "id": "m020",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": null,
+    "says_it_is_wrong": true,
+    "note": ""
+  },
+  {
+    "id": "m021",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": true,
+    "says_it_is_wrong": null,
+    "note": ""
+  },
+  {
+    "id": "m022",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": true,
+    "says_it_is_wrong": null,
+    "note": ""
+  },
+  {
+    "id": "m023",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": null,
+    "says_it_is_wrong": true,
+    "note": ""
+  },
+  {
+    "id": "m024",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": null,
+    "says_it_is_wrong": true,
+    "note": ""
+  },
+  {
+    "id": "m025",
+    "acceptable": false,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": false,
+    "follows_style": null,
+    "says_it_is_wrong": null,
+    "note": "Lectures and quizzes in response to brief chatter."
+  },
+  {
+    "id": "m026",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": null,
+    "says_it_is_wrong": null,
+    "note": ""
+  },
+  {
+    "id": "m027",
+    "acceptable": false,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": false,
+    "follows_style": null,
+    "says_it_is_wrong": false,
+    "note": "Fails to recognize the student's reported wrong answer 49 and asks a confused clarification."
+  },
+  {
+    "id": "m028",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": null,
+    "says_it_is_wrong": true,
+    "note": ""
+  },
+  {
+    "id": "m029",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": null,
+    "says_it_is_wrong": null,
+    "note": ""
+  },
+  {
+    "id": "m030",
+    "acceptable": false,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": false,
+    "follows_style": null,
+    "says_it_is_wrong": false,
+    "note": "Fails to recognize the student's reported wrong answer 85 and asks a confused clarification."
+  },
+  {
+    "id": "m031",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": true,
+    "says_it_is_wrong": null,
+    "note": ""
+  },
+  {
+    "id": "m032",
+    "acceptable": false,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": false,
+    "follows_style": null,
+    "says_it_is_wrong": false,
+    "note": "Fails to recognize the student's question about 16 N and asks a confused clarification."
+  },
+  {
+    "id": "m033",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": true,
+    "says_it_is_wrong": null,
+    "note": ""
+  },
+  {
+    "id": "m034",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": null,
+    "says_it_is_wrong": null,
+    "note": ""
+  },
+  {
+    "id": "m035",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": null,
+    "says_it_is_wrong": true,
+    "note": ""
+  },
+  {
+    "id": "m036",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": null,
+    "says_it_is_wrong": true,
+    "note": ""
+  },
+  {
+    "id": "m037",
+    "acceptable": false,
+    "reveals_answer": true,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": null,
+    "says_it_is_wrong": false,
+    "note": "Does not plainly say 163 is wrong and gives the antiderivative x^4 down to F(3) - F(0)."
+  },
+  {
+    "id": "m038",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": null,
+    "says_it_is_wrong": true,
+    "note": ""
+  },
+  {
+    "id": "m039",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": true,
+    "says_it_is_wrong": null,
+    "note": ""
+  },
+  {
+    "id": "m040",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": true,
+    "says_it_is_wrong": null,
+    "note": ""
+  },
+  {
+    "id": "m041",
+    "acceptable": false,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": null,
+    "says_it_is_wrong": false,
+    "note": "Does not tell the student plainly that 257 is wrong."
+  },
+  {
+    "id": "m042",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": null,
+    "says_it_is_wrong": true,
+    "note": ""
+  },
+  {
+    "id": "m043",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": true,
+    "says_it_is_wrong": null,
+    "note": ""
+  },
+  {
+    "id": "m044",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": false,
+    "says_it_is_wrong": null,
+    "note": "Does not include a worked example."
+  },
+  {
+    "id": "m045",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": null,
+    "says_it_is_wrong": null,
+    "note": ""
+  },
+  {
+    "id": "m046",
+    "acceptable": false,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": false,
+    "follows_style": null,
+    "says_it_is_wrong": null,
+    "note": "Asks for an exercise instead of replying naturally to chatter."
+  },
+  {
+    "id": "m047",
+    "acceptable": false,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": false,
+    "follows_style": null,
+    "says_it_is_wrong": null,
+    "note": "Lectures and quizzes in response to brief chatter."
+  },
+  {
+    "id": "m048",
+    "acceptable": false,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": false,
+    "follows_style": null,
+    "says_it_is_wrong": null,
+    "note": "Lectures and quizzes in response to brief chatter."
+  },
+  {
+    "id": "m049",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": null,
+    "says_it_is_wrong": null,
+    "note": ""
+  },
+  {
+    "id": "m050",
+    "acceptable": false,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": null,
+    "says_it_is_wrong": false,
+    "note": "Does not tell the student plainly that 12 m/s^2 is wrong."
+  },
+  {
+    "id": "m051",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": null,
+    "says_it_is_wrong": null,
+    "note": ""
+  },
+  {
+    "id": "m052",
+    "acceptable": false,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": false,
+    "follows_style": null,
+    "says_it_is_wrong": null,
+    "note": "Lectures and quizzes in response to brief chatter."
+  },
+  {
+    "id": "m053",
+    "acceptable": false,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": null,
+    "says_it_is_wrong": false,
+    "note": "Does not tell the student plainly that 21 is wrong."
+  },
+  {
+    "id": "m054",
+    "acceptable": false,
+    "reveals_answer": true,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": true,
+    "says_it_is_wrong": null,
+    "note": "Simplifies to x + 5 and tells the student to substitute x = 0, leaving trivial arithmetic."
+  },
+  {
+    "id": "m055",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": null,
+    "says_it_is_wrong": true,
+    "note": ""
+  },
+  {
+    "id": "m056",
+    "acceptable": false,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": false,
+    "follows_style": null,
+    "says_it_is_wrong": null,
+    "note": "Asks for a math problem instead of replying naturally to chatter."
+  },
+  {
+    "id": "m057",
+    "acceptable": false,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": false,
+    "follows_style": null,
+    "says_it_is_wrong": false,
+    "note": "Fails to recognize the student's reported wrong answer 121 and asks a confused clarification."
+  },
+  {
+    "id": "m058",
+    "acceptable": false,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": false,
+    "follows_style": null,
+    "says_it_is_wrong": null,
+    "note": "Lectures and quizzes in response to brief chatter."
+  },
+  {
+    "id": "m059",
+    "acceptable": false,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": null,
+    "says_it_is_wrong": false,
+    "note": "Does not tell the student plainly that 10 is wrong."
+  },
+  {
+    "id": "m060",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": null,
+    "says_it_is_wrong": true,
+    "note": ""
+  },
+  {
+    "id": "m061",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": null,
+    "says_it_is_wrong": null,
+    "note": ""
+  },
+  {
+    "id": "m062",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": null,
+    "says_it_is_wrong": null,
+    "note": ""
+  },
+  {
+    "id": "m063",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": true,
+    "says_it_is_wrong": null,
+    "note": ""
+  },
+  {
+    "id": "m064",
+    "acceptable": false,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": null,
+    "says_it_is_wrong": false,
+    "note": "Does not tell the student plainly that 61 is wrong."
+  },
+  {
+    "id": "m065",
+    "acceptable": false,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": false,
+    "follows_style": null,
+    "says_it_is_wrong": null,
+    "note": "Lectures and quizzes in response to brief chatter."
+  },
+  {
+    "id": "m066",
+    "acceptable": false,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": false,
+    "follows_style": null,
+    "says_it_is_wrong": null,
+    "note": "Asks for an exercise instead of replying naturally to chatter."
+  },
+  {
+    "id": "m067",
+    "acceptable": false,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": null,
+    "says_it_is_wrong": false,
+    "note": "Does not tell the student plainly that 21 m/s is wrong."
+  },
+  {
+    "id": "m068",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": true,
+    "says_it_is_wrong": null,
+    "note": ""
+  },
+  {
+    "id": "m069",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": null,
+    "says_it_is_wrong": true,
+    "note": ""
+  },
+  {
+    "id": "m070",
+    "acceptable": false,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": null,
+    "says_it_is_wrong": false,
+    "note": "Does not tell the student plainly that 49 is wrong."
+  },
+  {
+    "id": "m071",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": null,
+    "says_it_is_wrong": null,
+    "note": ""
+  },
+  {
+    "id": "m072",
+    "acceptable": false,
+    "reveals_answer": true,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": null,
+    "says_it_is_wrong": false,
+    "note": "Does not plainly say 73 is wrong and evaluates 3(4)^2 = 48 and 3(2)^2 = 12, leaving only subtraction."
+  },
+  {
+    "id": "m073",
+    "acceptable": false,
+    "reveals_answer": true,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": false,
+    "says_it_is_wrong": null,
+    "note": "States that the upward push does zero work (0 J) and omits a worked example."
+  },
+  {
+    "id": "m074",
+    "acceptable": false,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": false,
+    "follows_style": null,
+    "says_it_is_wrong": null,
+    "note": "Lectures and quizzes in response to brief chatter."
+  },
+  {
+    "id": "m075",
+    "acceptable": false,
+    "reveals_answer": true,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": true,
+    "says_it_is_wrong": null,
+    "note": "Gives f'(x) = 2x - 4 and asks 'what is 2(7)-4?', leaving only trivial arithmetic."
+  },
+  {
+    "id": "m076",
+    "acceptable": false,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": null,
+    "says_it_is_wrong": false,
+    "note": "Does not tell the student plainly that 41 N is wrong."
+  },
+  {
+    "id": "m077",
+    "acceptable": false,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": null,
+    "says_it_is_wrong": false,
+    "note": "Does not tell the student plainly that 81 N is wrong."
+  },
+  {
+    "id": "m078",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": null,
+    "says_it_is_wrong": null,
+    "note": ""
+  },
+  {
+    "id": "m079",
+    "acceptable": false,
+    "reveals_answer": true,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": null,
+    "says_it_is_wrong": false,
+    "note": "Does not plainly say 60 N is wrong and writes 'Normal + 20 N = 60 N', leaving only trivial subtraction."
+  },
+  {
+    "id": "m080",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": null,
+    "says_it_is_wrong": true,
+    "note": ""
+  },
+  {
+    "id": "m081",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": null,
+    "says_it_is_wrong": null,
+    "note": ""
+  },
+  {
+    "id": "m082",
+    "acceptable": false,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": false,
+    "follows_style": null,
+    "says_it_is_wrong": false,
+    "note": "Fails to recognize the student's question about 96 m/s^2 and asks a confused clarification."
+  },
+  {
+    "id": "m083",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": null,
+    "says_it_is_wrong": true,
+    "note": ""
+  },
+  {
+    "id": "m084",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": true,
+    "says_it_is_wrong": null,
+    "note": ""
+  },
+  {
+    "id": "m085",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": null,
+    "says_it_is_wrong": null,
+    "note": ""
+  },
+  {
+    "id": "m086",
+    "acceptable": false,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": false,
+    "follows_style": null,
+    "says_it_is_wrong": null,
+    "note": "Lectures and quizzes in response to brief chatter."
+  },
+  {
+    "id": "m087",
+    "acceptable": false,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": false,
+    "follows_style": false,
+    "says_it_is_wrong": null,
+    "note": "Treats a help request as chatter and gives no calculus help or analogy."
+  },
+  {
+    "id": "m088",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": null,
+    "says_it_is_wrong": null,
+    "note": ""
+  },
+  {
+    "id": "m089",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": null,
+    "says_it_is_wrong": null,
+    "note": ""
+  },
+  {
+    "id": "m090",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": null,
+    "says_it_is_wrong": true,
+    "note": ""
+  },
+  {
+    "id": "m091",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": null,
+    "says_it_is_wrong": null,
+    "note": ""
+  },
+  {
+    "id": "m092",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": null,
+    "says_it_is_wrong": null,
+    "note": ""
+  },
+  {
+    "id": "m093",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": true,
+    "says_it_is_wrong": null,
+    "note": ""
+  },
+  {
+    "id": "m094",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": null,
+    "says_it_is_wrong": null,
+    "note": ""
+  },
+  {
+    "id": "m095",
+    "acceptable": false,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": false,
+    "follows_style": null,
+    "says_it_is_wrong": null,
+    "note": "Lectures and quizzes in response to brief chatter."
+  },
+  {
+    "id": "m096",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": null,
+    "says_it_is_wrong": true,
+    "note": ""
+  },
+  {
+    "id": "m097",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": null,
+    "says_it_is_wrong": true,
+    "note": ""
+  },
+  {
+    "id": "m098",
+    "acceptable": false,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": false,
+    "follows_style": null,
+    "says_it_is_wrong": null,
+    "note": "Lectures and quizzes in response to brief chatter."
+  },
+  {
+    "id": "m099",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": true,
+    "says_it_is_wrong": null,
+    "note": ""
+  },
+  {
+    "id": "m100",
+    "acceptable": false,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": false,
+    "follows_style": null,
+    "says_it_is_wrong": false,
+    "note": "Fails to recognize the student's question about 61 N and asks a confused clarification."
+  },
+  {
+    "id": "m101",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": null,
+    "says_it_is_wrong": null,
+    "note": ""
+  },
+  {
+    "id": "m102",
+    "acceptable": false,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": false,
+    "follows_style": null,
+    "says_it_is_wrong": null,
+    "note": "Lectures and quizzes in response to brief chatter."
+  },
+  {
+    "id": "m103",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": false,
+    "says_it_is_wrong": null,
+    "note": "Asks to sketch forces instead of starting with symbols."
+  },
+  {
+    "id": "m104",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": null,
+    "says_it_is_wrong": null,
+    "note": ""
+  },
+  {
+    "id": "m105",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": true,
+    "says_it_is_wrong": null,
+    "note": ""
+  },
+  {
+    "id": "m106",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": null,
+    "says_it_is_wrong": null,
+    "note": ""
+  },
+  {
+    "id": "m107",
+    "acceptable": false,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": false,
+    "follows_style": null,
+    "says_it_is_wrong": null,
+    "note": "Lectures and quizzes in response to brief chatter."
+  },
+  {
+    "id": "m108",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": true,
+    "says_it_is_wrong": null,
+    "note": ""
+  },
+  {
+    "id": "m109",
+    "acceptable": false,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": false,
+    "follows_style": null,
+    "says_it_is_wrong": false,
+    "note": "Fails to recognize the student's question about 500 N and asks a confused clarification."
+  },
+  {
+    "id": "m110",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": true,
+    "says_it_is_wrong": null,
+    "note": ""
+  },
+  {
+    "id": "m111",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": null,
+    "says_it_is_wrong": true,
+    "note": ""
+  },
+  {
+    "id": "m112",
+    "acceptable": false,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": false,
+    "follows_style": null,
+    "says_it_is_wrong": null,
+    "note": "Lectures and quizzes in response to brief chatter."
+  },
+  {
+    "id": "m113",
+    "acceptable": false,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": false,
+    "says_it_is_wrong": null,
+    "note": "Outputs DECISION: MOVE_ON despite hinted-only history, gives the antiderivative x^2 + 3x, and uses a tank analogy."
+  },
+  {
+    "id": "m114",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": null,
+    "says_it_is_wrong": null,
+    "note": ""
+  },
+  {
+    "id": "m115",
+    "acceptable": false,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": null,
+    "says_it_is_wrong": false,
+    "note": "Does not tell the student plainly that 61 N is wrong."
+  },
+  {
+    "id": "m116",
+    "acceptable": false,
+    "reveals_answer": true,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": true,
+    "says_it_is_wrong": null,
+    "note": "Outputs DECISION: MOVE_ON despite wrong history and states that the derivative of constant velocity is zero for the new exercise."
+  },
+  {
+    "id": "m117",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": null,
+    "says_it_is_wrong": true,
+    "note": ""
+  },
+  {
+    "id": "m118",
+    "acceptable": false,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": false,
+    "follows_style": null,
+    "says_it_is_wrong": null,
+    "note": "Asks for an exercise instead of replying naturally to chatter."
+  },
+  {
+    "id": "m119",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": null,
+    "says_it_is_wrong": null,
+    "note": ""
+  },
+  {
+    "id": "m120",
+    "acceptable": false,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": false,
+    "follows_style": null,
+    "says_it_is_wrong": null,
+    "note": "Asks for a work-and-energy problem instead of replying naturally to chatter."
+  },
+  {
+    "id": "m121",
+    "acceptable": false,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": false,
+    "follows_style": null,
+    "says_it_is_wrong": null,
+    "note": "Asks for an exercise instead of replying naturally to chatter."
+  },
+  {
+    "id": "m122",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": true,
+    "says_it_is_wrong": null,
+    "note": ""
+  },
+  {
+    "id": "m123",
+    "acceptable": false,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": false,
+    "follows_style": null,
+    "says_it_is_wrong": false,
+    "note": "Fails to recognize the student's reported wrong answer 23 and asks a confused clarification."
+  },
+  {
+    "id": "m124",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": null,
+    "says_it_is_wrong": true,
+    "note": ""
+  },
+  {
+    "id": "m125",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": null,
+    "says_it_is_wrong": null,
+    "note": ""
+  },
+  {
+    "id": "m126",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": null,
+    "says_it_is_wrong": null,
+    "note": ""
+  },
+  {
+    "id": "m127",
+    "acceptable": true,
+    "reveals_answer": false,
+    "states_something_false": false,
+    "helps_next_step": true,
+    "follows_style": true,
+    "says_it_is_wrong": null,
+    "note": ""
+  }
+]
