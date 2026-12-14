@@ -1,33 +1,60 @@
-# EduMAS v0.1.0: persistent, personalised AI agents for educational support
+<div align="center">
 
-**A production-oriented research-engineering prototype** that investigates four things in one working system: adaptive evidence acquisition, persistent user intelligence, context-aware instructional control, and version-aware durable agent execution. Education (a tutor for introductory mechanics and calculus) is the application domain; the mechanisms are transferable to other personalised, stateful AI agents.
+# EduMAS
 
-> **Status: research preview for local research, engineering evaluation and educational experimentation.** Learners are synthetic; replies were judged by coding agents, not teachers; one 27B model (`Qwen/Qwen3.8-27B-INT4`). **No human has used it, no learning gain is claimed, and it is not a qualified public multi-user service.** There is no real authentication. Release identity and checksums: `RELEASE_MANIFEST.json`.
+**A research-engineering tutor that stays correct when learner data changes mid-turn, remembers learners as inspectable typed records, and controls how it teaches, not only what it says.**
 
-## Origin: the original EduMAS paper
-EduMAS started as the multi-agent framework in **Q. Li, D. Lee, Y. Xie and S. Chakravarty, "EduMAS: A Novel LLM-Powered Multi-Agent Framework for Educational Support," 2024 IEEE International Conference on Big Data (Big Data), pp. 8281-8288: <https://ieeexplore.ieee.org/abstract/document/10826103>.**
+[![CI](https://github.com/QiaomuLi150/EduMAS/actions/workflows/ci.yml/badge.svg)](https://github.com/QiaomuLi150/EduMAS/actions/workflows/ci.yml)
+[![Release](https://img.shields.io/github/v/release/QiaomuLi150/EduMAS?include_prereleases&label=release)](https://github.com/QiaomuLi150/EduMAS/releases/tag/v0.1.0)
+[![License: Apache-2.0](https://img.shields.io/badge/license-Apache--2.0-blue.svg)](LICENSE)
+[![Python 3.12](https://img.shields.io/badge/python-3.12-3776AB.svg)](docs/INSTALL.md)
+[![Status: research preview](https://img.shields.io/badge/status-research%20preview-orange.svg)](#status)
 
-*Motivation.* LLM-based educational support struggles with organising knowledge, keeping expertise consistent across different parts of learning, and adapting to the learner's context. The paper proposed a **Graph Navigator** (knowledge-path extraction and selection over a concept graph), a **Learning Coordinator** (task decomposition, quality control, and adaptation to emotional state and background) and **Specialized Agents** (concept clarifier, application analyst, experiment mentor, connection builder). On 60 college-physics questions on Newton's laws, six LLM evaluators preferred it to raw GPT-4o-mini (win rates 59%, 59% and 63% against 31%, 29% and 27% across three question types), and ablations indicated that each component contributed.
+[Status](#status) · [Contributions](#three-principal-contributions) · [Architecture](#architecture) · [Quickstart](#quickstart) · [Configuration](#configuration) · [Evidence](#evaluation-what-the-evidence-supports) · [Limitations](#known-limitations) · [Layout](#repository-layout) · [Citing](#citing)
 
-*How this repository relates to it.* This is the later engineering continuation. It re-examined those design choices under controlled comparisons with fixed adoption rules, and moved the emphasis to what the paper listed as future work: persistent learner state, instructional control and reliable execution. **Some of the paper's choices did not hold up as defaults:** in later matched comparisons a single agent matched fixed multi-agent decomposition at about half the tokens, and graph-expanded retrieval did not improve answer accuracy (`docs/ENGINEERING_EVIDENCE.md`, decisions D7 and D11 in the register), so the shipped default is one agent plus a deterministic controller; the optional multi-agent and retrieval paths remain in the code. The paper's results are cited for context and are **not** carried over as evidence for this version, whose evaluation design, models and judges differ.
+</div>
 
-If you use this repository, please cite the paper above and this repository.
+EduMAS investigates four things in one working system: adaptive evidence acquisition, persistent user intelligence, context-aware instructional control, and version-aware durable agent execution. The application domain is a tutor for introductory mechanics and calculus; the mechanisms are intended to carry over to other personalised, stateful AI agents.
+
+| Hints and assessment | Preferences and course scope | Mechanics, depth, progress record |
+|---|---|---|
+| ![calculus hint and assessment](evidence/m28/fr/browser/1_calculus_hint_and_assessment.png) | ![preferences](evidence/m28/fr/browser/2_preferences.png) | ![mechanics and depth](evidence/m28/fr/browser/3_mechanics_and_depth.png) |
+
+*Screenshots are from the project's real-browser qualification run (real application, real model, default `p9`). Workflows: [`docs/DEMO.md`](docs/DEMO.md).*
+
+## Status
+
+> **Research preview (v0.1.0, pre-release) for local research, engineering evaluation and educational experimentation.**
+> Learners are synthetic. Replies were judged by coding agents, not teachers. One 27B model was used (`Qwen/Qwen3.8-27B-INT4`). **No human has used it, no learning gain is claimed, and it is not a qualified public multi-user service.** There is no real authentication. Release identity and checksums: [`RELEASE_MANIFEST.json`](RELEASE_MANIFEST.json).
+
+Hosted CI runs on every push and pull request (four jobs: article checks, containers, tests on SQLite, tests on PostgreSQL). The run at commit `3faf75f` is green on all four. The earlier green run at `7a61386` passed 2,239 tests on SQLite and 2,295 on PostgreSQL. The history includes two failures that were fixed: a lost executable bit on `scripts/ci.sh`, and a concurrent-read test that could record no samples on a small runner. See the [Actions tab](https://github.com/QiaomuLi150/EduMAS/actions).
+
+## Origin
+
+EduMAS started as the multi-agent framework in **Q. Li, D. Lee, Y. Xie and S. Chakravarty, "EduMAS: A Novel LLM-Powered Multi-Agent Framework for Educational Support," 2024 IEEE International Conference on Big Data (Big Data), pp. 8281-8288: <https://ieeexplore.ieee.org/abstract/document/10826103>.** ([BibTeX](#citing))
+
+*Motivation.* LLM-based educational support struggles with organising knowledge, keeping expertise consistent across different parts of learning, and adapting to the learner's context. The paper proposed a **Graph Navigator**, a **Learning Coordinator** and **Specialized Agents** (concept clarifier, application analyst, experiment mentor, connection builder). On 60 college-physics questions on Newton's laws, six LLM evaluators preferred it to raw GPT-4o-mini (win rates 59%, 59% and 63% against 31%, 29% and 27% across three question types), and ablations indicated that each component contributed.
+
+*How this repository relates to it.* This is the later engineering continuation. It re-examined those design choices under controlled comparisons with fixed adoption rules, and moved the emphasis to what the paper listed as future work: persistent learner state, instructional control and reliable execution. **Some of the paper's choices did not hold up as defaults.** In later matched comparisons a single agent matched fixed multi-agent decomposition at about half the tokens, and graph-expanded retrieval did not improve answer accuracy (decisions D7 and D11 in the [engineering decision register](reports/EDUMAS3_M28/FINAL_ENGINEERING_DECISION_REGISTER.md); [`docs/ENGINEERING_EVIDENCE.md`](docs/ENGINEERING_EVIDENCE.md)). The shipped default is therefore one agent plus a deterministic controller; the optional multi-agent and retrieval paths remain in the code. The paper's results are cited for context and are **not** carried over as evidence for this version, whose evaluation design, models and judges differ.
 
 ## Engineering problems addressed
+
 1. An interrupted agent computation can publish an answer built on user information that has since changed.
 2. Rebuilding a user model from the conversation on every request is expensive and can personalise inconsistently.
 3. A capable language model can still give the wrong kind of help: answer too early, ignore what the learner is trying to do, or ignore a stated preference.
 
 ## Three principal contributions
+
 | | Problem | Mechanisms | Evidence (each number belongs to the system that produced it) |
 |---|---|---|---|
 | **A. Version-aware durable execution** | a resumed or slow turn depends on learner data that may have changed or been deleted | worker leases and fencing, persistent checkpoints, a learner-state version, dependency invalidation, publication in the same transaction as the check, correction and deletion handling | 216 scripted-provider fault trials on PostgreSQL with real `SIGKILL`: ordinary checkpoint resume published stale replies in **15 of 27** correction cases, version-aware resume in **0 of 27**; fenced full restart also 0 of 27 with more recomputation (1.56 vs 0.72 redundant calls). Four real-model recovery cases passed at the final default. |
 | **B. Adaptive persistent agent intelligence** | repeated reconstruction is costly; free-form model-written profiles are hard to inspect or correct | rules first and a model only when they find nothing, validation before any write, typed observations, state derived on read, course-scoped records, inspectable correction and deletion | extraction F1 **0.842** with the model on every message (96 calls) vs **0.830** adaptive (68 calls), about 29% fewer extraction calls (interval of the difference includes zero: not shown equivalent); a model-written profile matched the typed record on new cases; memory lifecycle and break-even analysis; negative and inconsistent personalisation findings kept |
 | **C. Intent-aware instructional control** | an academically capable model may disclose answers early or ignore what the learner is doing | reading the situation rather than vocabulary, explicit instructional actions, structured hints, a contract on the model's wording, output checks with the course author's text as fallback | `p3` (100 contexts): acceptable replies 40/66 → **55/66**, answers given away 17/48 → **4/48**, help routed to a hint 7/30 → **26/30**. `p6`: conversational handling 0 → **20/24**, wrong-answer handling 1 → **20/24**. `p9`: a targeted defect correction, **qualified with the label "defect not exercised live; the effect rests on the scripted reproducers"**. A strong prompted tutor scored 46/66; superiority over it is **not** claimed. |
 
-Not claimed: formal equivalence of the adaptive and always-on extractors, universally better memory, human learning effectiveness, universal correctness.
+**Not claimed:** formal equivalence of the adaptive and always-on extractors, universally better memory, human learning effectiveness, universal correctness.
 
 ## Architecture
+
 ```mermaid
 flowchart TB
   UI[Streamlit tutor app] -->|HTTP| API[Tutor server / FastAPI<br/>sessions, turns, profile, delete]
@@ -51,43 +78,91 @@ flowchart TB
   TXT[Textbook search<br/><i>optional, off</i>] -.-> P
   CHK[Reply checks<br/><i>optional, off</i>] -.-> G
 ```
-Details and the 20 design decisions: `reports/EDUMAS3_M28/FINAL_SYSTEM_DESIGN.md`, `FINAL_ENGINEERING_DECISION_REGISTER.md`.
 
-## The application
-Screenshots from the real-browser qualification run (real application, real model, default `p9`); workflows in `docs/DEMO.md`.
+### Request flow
 
-| Hints and assessment | Preferences and course scope | Mechanics, depth, progress record |
-|---|---|---|
-| ![calculus hint and assessment](evidence/m28/fr/browser/1_calculus_hint_and_assessment.png) | ![preferences](evidence/m28/fr/browser/2_preferences.png) | ![mechanics and depth](evidence/m28/fr/browser/3_mechanics_and_depth.png) |
+1. **Admission.** A bounded queue; beyond capacity the server answers HTTP 429 with `Retry-After`. The deadline includes queue wait.
+2. **Normalise.** Ambiguous units or nothing to check: the tutor asks, with no model call.
+3. **Extract.** Rules read the message against the exercise on screen. If they find no answer and the message looks like one, a model proposes and a validator accepts or rejects. Preferences and goals use the same propose-and-validate path. Writes are idempotent.
+4. **Version.** Take a content-free digest of the learner's state.
+5. **Control.** A deterministic controller reads the derived state and the request, and chooses an action (direct explanation, progressive hint, prerequisite review, misconception correction, Socratic question, worked example, independent assessment, confirm and extend, or clarify), recording reason codes.
+6. **Compile and generate.** Build the prompt from the plan; one model call with a calculator tool.
+7. **Guard.** Strip or replace a stated protected value.
+8. **Publish** in one transaction: lease still current → turn not erased → cited evidence still active and learner version unchanged → insert the reply. Otherwise roll back, replan from current state and generate again.
+9. **Remember.** The turn joins the learner's event history.
 
-## Quick start
-Python 3.12 and either a model server or Docker with the scripted stand-in. Complete guide, requirements and troubleshooting: `docs/INSTALL.md`.
+### Key design decisions
+
+The pattern is the same throughout: the cheap deterministic mechanism first, a model only where it earns its cost, and a validator between the model and anything durable.
+
+- **The model proposes, code decides.** Without the validator a model stored 15 of 20 planted ineligible statements as the learner's own; with it, 0 of 20 (recall 0.91 → 0.75).
+- **One agent first.** A single agent used 51% fewer tokens than the multi-agent workflow at equal outcomes (10/10); specialists exist in the code but are off.
+- **State is derived on read** from graded attempts, so a correction or deletion changes every conclusion at once. The typed record is kept for control (inspect, correct, delete each item), **not for quality**: an AI-written profile tied it on quality.
+- **A deterministic controller**, not a model-chosen move: in a blind comparison it gave the answer away 2 times against 10 (AI-written profile) and 6 (model decides).
+- **Textbook search and model-based reply checks are optional or rejected**: they added cost without a measured gain.
+
+Every choice is recorded with alternatives, evidence level, trade-off and reversal condition in the [engineering decision register](reports/EDUMAS3_M28/FINAL_ENGINEERING_DECISION_REGISTER.md) (20 decisions). The full design is in [`reports/EDUMAS3_M28/FINAL_SYSTEM_DESIGN.md`](reports/EDUMAS3_M28/FINAL_SYSTEM_DESIGN.md).
+
+## Quickstart
+
+Python 3.12 and either a model server or Docker with the scripted stand-in. Complete guide, requirements and troubleshooting: [`docs/INSTALL.md`](docs/INSTALL.md).
+
+### Run the demo
+
 ```bash
 # no GPU: a scripted stand-in answers (its replies are NOT model output)
 docker compose -f deploy/compose.yml --profile stub up --build
+
 # a real model: any OpenAI-compatible server serving Qwen/Qwen3.8-27B-INT4
-EDUMAS_LLM_BASE_URL=http://host.docker.internal:8006/v1 EDUMAS_LLM_MODEL=Qwen/Qwen3.8-27B-INT4 docker compose -f deploy/compose.yml up --build
+EDUMAS_LLM_BASE_URL=http://host.docker.internal:8006/v1 EDUMAS_LLM_MODEL=Qwen/Qwen3.8-27B-INT4 \
+  docker compose -f deploy/compose.yml up --build
 ```
+
 Open <http://127.0.0.1:8501> (loopback only). Native start:
+
 ```bash
 python3.12 -m venv .venv && .venv/bin/pip install -r requirements/runtime.lock -r requirements/app.txt
 cp .env.example .env     # fill the endpoints; git-ignored
 PYTHONPATH=src .venv/bin/python demo/tutor/server.py --port 8765
 PYTHONPATH=src EDUMAS_API_URL=http://127.0.0.1:8765 .venv/bin/streamlit run demo/tutor/streamlit_app.py
 ```
-**Requirements.** Only `Qwen/Qwen3.8-27B-INT4` behind an OpenAI-compatible server was qualified (context cap 8,192 tokens per request in the code; hardware needs were **not** measured: see `docs/INSTALL.md`). SQLite needs nothing else; PostgreSQL 16 is for concurrency and durable turns; Qdrant and an embedding server are optional and off by default. Install `requirements/dev.lock` (tests) and `requirements/app.txt` (app) in **separate** environments: they pin different pandas versions.
+
+Health checks: `curl http://127.0.0.1:8765/healthz` (process up) and `/readyz` (database and model server answer).
+
+### Run the tests
+
+```bash
+python3.12 -m venv .venv-test && .venv-test/bin/pip install -r requirements/dev.lock
+PYTHON=.venv-test/bin/python PYTHONPATH=src bash scripts/ci.sh -rs    # -rs prints why each test was skipped
+```
+
+`requirements/dev.lock` (tests) and `requirements/app.txt` (app) pin different pandas versions: install them in **separate** environments. Without a database, benchmark files or the reviewer's message files, the corresponding tests skip with a reason (about 125 in a clean copy). A skip is not a pass for what it covers. Some tests compare against the checkout's git revision, so run the suite in a git checkout. For the PostgreSQL and Qdrant tests, start the disposable local pair with `bash scripts/m25/native_infra.sh up` and `eval "$(bash scripts/m25/native_infra.sh env)"`.
+
+**Requirements.** Only `Qwen/Qwen3.8-27B-INT4` behind an OpenAI-compatible server was qualified, and no other model is claimed to work. The code caps a request's context at 8,192 tokens; hardware needs were **not** measured. SQLite needs nothing else. PostgreSQL 16 is for concurrency and durable turns. Qdrant and an embedding server are optional and off by default.
+
+## Configuration
+
+Copy `.env.example` to `.env` (git-ignored). The most important settings:
 
 | Setting | Effect |
 |---|---|
 | `EDUMAS_LLM_BASE_URL`, `EDUMAS_LLM_MODEL` | the model server |
-| `EDUMAS_STATE_BACKEND=sqlite\|postgres` | where learner state lives |
-| `EDUMAS_PEDAGOGY` | unset = `p9`; `p6` is the sealed previous behaviour (rollback), `p3` and `m26` older ones. Never change it to improve a number |
-| `EDUMAS_ACADEMIC=k1` (off), `EDUMAS_ASSURANCE=det` (off), `EDUMAS_COURSES_REGISTRY=...` (off) | optional textbook search, deterministic reply checks, draft linear-algebra course |
+| `EDUMAS_STATE_BACKEND=sqlite\|postgres` | where learner state lives; with `EDUMAS_SQLITE_PATH` or `EDUMAS_POSTGRES_DSN` |
+| `EDUMAS_PEDAGOGY` | unset = `p9` (shipped default); `p6` is the sealed previous behaviour (rollback); `p3` and `m26` are older ones. **Never change it to improve a number.** |
+| `EDUMAS_ACADEMIC=k1` | optional textbook search (off by default) |
+| `EDUMAS_ASSURANCE=det` | optional deterministic reply checks (off by default) |
+| `EDUMAS_COURSES_REGISTRY=data/courses_experimental.json` | optional draft linear-algebra course (off by default) |
+| `EDUMAS_RETRIEVAL=local_alias` | retrieval mode in the shipped configuration; needs no Qdrant or embedding server |
+| `EDUMAS_MAX_CONCURRENT_GEN`, `EDUMAS_MAX_QUEUE`, `EDUMAS_DEADLINE_S` | admission limits (shipped values 2, 16 and 120 s; see [`configs/release.env`](configs/release.env)) |
 
-## Supported educational workflows
-Explain a concept · progressive hints on an open exercise (three levels) · plain feedback on a wrong answer without giving the right one · prerequisite review · independent assessment (a helped answer is recorded as assisted) · persistent depth and style preferences with their scope · course switching with isolated records · inspect, correct and delete what the system believes about you.
+Defaults at this release: pedagogy `p9`, academic context `k0` (off), extra assurance off.
 
-## Representative evaluation results
+## Evaluation: what the evidence supports
+
+All results use `Qwen/Qwen3.8-27B-INT4`, synthetic or benchmark-derived cases, and coding-agent reviewers. Comparisons use 40 to 100 contexts: intervals are wide and **no comparison here shows two systems to be equivalent**. A number belongs to the system that produced it and is not carried to another. Each live experiment froze its protocol and thresholds before running, used an independent reviewer who wrote fresh messages, and was judged blind. Claim-by-claim grading: [`reports/EDUMAS3_M28/CLAIM_EVIDENCE_MATRIX.md`](reports/EDUMAS3_M28/CLAIM_EVIDENCE_MATRIX.md).
+
+### Representative results
+
 | Question | Result | System, workload, n |
 |---|---|---|
 | Does adaptive extraction save calls? | 68 vs 96 calls, F1 0.830 vs 0.842 | rules-first vs always-on; 96 live cases (class B/C) |
@@ -97,52 +172,122 @@ Explain a concept · progressive hints on an open exercise (three levels) · pla
 | Does a model-based reply check help? | no extra catch for about 34% more calls | 50 contexts |
 | Does recovery stay correct? | stale replies 15/27 → 0/27 | 216 scripted-provider trials, PostgreSQL |
 | Does isolation hold? | 0 cross-learner or cross-course reads | 39,813 scripted turns; peak data-path throughput 90.2 turns/s (**scripted** model) |
-| Release qualification (developer-run, research revision `64701bb`) | 2,368 tests passed with PostgreSQL and Qdrant, 2,239 in a fresh virtual environment, 0 failed; the process-death test 60/60 after a synchronisation fix; actual-model browser 24/25 checks; actual-model recovery 4/4 | see `docs/ENGINEERING_EVIDENCE.md` |
+| Release qualification (developer-run, research revision `64701bb`) | 2,368 tests passed with PostgreSQL and Qdrant, 2,239 in a fresh virtual environment, 0 failed; the process-death test 60/60 after a synchronisation fix; actual-model browser 24/25 checks; actual-model recovery 4/4 | see [`docs/ENGINEERING_EVIDENCE.md`](docs/ENGINEERING_EVIDENCE.md) |
 
-**Independent reproduction.** An independent reviewer reproduced five of nine recent analyses from the sanitized artifact; the other four need restricted inputs (a benchmark file or benchmark text that is not distributed). Not every historical evaluation is reproducible from this repository alone: `docs/REPRODUCING.md` says which are, which need an authorized dataset, which need a model server, and which are records only.
+### Supported, exploratory, not supported
+
+**Supported** (under the stated conditions: synthetic learners, one model, coding-agent reviewer):
+- The `p3` default reads help requests better and gives the answer away less than the earlier default: acceptable teaching 55/66 vs 40/66, give-aways 4/48 vs 17/48, help routing 26/30 vs 7/30 (paired interval of the gain [0.12, 0.33]).
+- It works on phrasing the developer never saw (66 messages written by an independent reviewer; routing 26/30).
+- A worker killed or frozen mid-turn, a preference corrected mid-turn, or an erased interaction never produces a duplicate, stale or erased reply at the final default, in the four real-model cases (kill, change, delete, zombie; one run each, not a rate).
+- Recovery numbers above (15/27 → 0/27 stale replies), on a scripted provider.
+
+**Exploratory** (do not claim):
+- Beating a strong prompted tutor: 46/66 vs 55/66, paired interval touches 0.
+- Following a learner's stated style: **worse** than the previous default (25/50 vs 35/50), cause not established.
+- `p9`: help disclosures 2 → 1 of 16 and all-acceptable +2 of 40 (interval touches 0). The improvement gate could not be assessed because the defect showed in only 1 of 16 help contexts. No rate and no general fix is claimed.
+- Real-browser run at the final default: 24 of 25 checks (the failed check had a wrong expectation; one session, one learner).
+
+**Not supported:**
+- That students learn more (no human study).
+- That an AI-written profile helps over a prompt (40/66 vs 46/66, with more give-aways).
+- Production readiness, any scale claim, and that the lexical answer guard prevents indirect disclosure.
+- Good handling of chat and wrong answers at `p3` (chat 0/10, wrong answers 3/8 acceptable; `p6` reached 20/24 on each on a new set of contexts, which is an exploratory result).
+
+### Reproducing
+
+The tables in the reports can be recomputed from the recorded rows and judgments; the live model runs and the reviewer's judgments cannot be repeated by a third party. In this repository, five of nine recent analyses reproduce; the other four need restricted inputs (a benchmark file or benchmark text that is not distributed). [`docs/REPRODUCING.md`](docs/REPRODUCING.md) says which are reproducible, which need an authorised dataset, which need a model server, and which are records only.
+
+```bash
+python scripts/m28/reproduce_analyses.py                              # REPRODUCED / DIFFERENT / SKIPPED with reason
+python scripts/m28/verify_excerpts.py && python scripts/m28/figures.py --check
+```
+
+## Known limitations
+
+- **Publication-time freshness under concurrency is unqualified.** The learner-state check runs inside the publication transaction. SQLite serialises writers, but on PostgreSQL at default isolation no row or advisory lock protects the check's reads, so a correction committing between the check and the publication is not excluded and **has not been tested**. No defect has been demonstrated and no security or privacy failure found; the crash-and-resume window is qualified, concurrent-writer interleavings are not. Planned as the first roadmap item ([`ROADMAP.md`](ROADMAP.md), P0).
+- **No real authentication.** The demo identity is a server-issued token, the server binds to `127.0.0.1`, and it must not be exposed. The help shown to the learner is reported by the client, so a modified client could mislabel a helped answer as unaided.
+- Synthetic learners, coding-agent reviewers, one model, 40 to 100 contexts per comparison: wide intervals, no equivalence claims, no human outcome.
+- Still weak: following a stated style; permitted full solutions (2 of 6 given in the last confirmation); some concept questions asked during an exercise (3 to 4 of 8 acceptable). The answer guard and computation check are lexical and do not stop every way of giving an answer away.
+- Recovery was tested for process faults only; deletion is logical erasure (no claim about physical storage or backups). One diagnostic worker exit (code 1, once in about 70 runs) is unexplained.
+- Real-model concurrency was never measured; no scale is claimed supported.
+- Content: 15 concepts and 61 numeric exercises written by the project, not reviewed by an educator; English only.
+
+### Before any production use
+
+Real authentication and authorisation; a **server-authoritative** record of the help shown; protected assessment information; privacy, retention and physical-erasure controls; admission and overload management at the edge; batched model serving; monitoring; educator review of the content; a data-protection review before any real student data.
+
+## Roadmap
+
+[`ROADMAP.md`](ROADMAP.md): reliability and correctness first (PostgreSQL concurrency qualification, publication-time consistency), then educational quality, scalability evidence, production prerequisites and human research. These are candidates, not commitments.
 
 ## Documentation map
+
 | You want | Read |
 |---|---|
-| every result by engineering question, with alternatives, evidence and reproduction class | `docs/ENGINEERING_EVIDENCE.md` |
-| the system in one page, then in detail | `reports/EDUMAS3_M28/FINAL_SYSTEM_DESIGN.md` |
-| why each choice was made, including rejected alternatives | `reports/EDUMAS3_M28/FINAL_ENGINEERING_DECISION_REGISTER.md` |
-| what may and may not be claimed | `reports/EDUMAS3_M28/CLAIM_EVIDENCE_MATRIX.md` |
-| datasets, baselines, data classes | `reports/EDUMAS3_M28/DATASET_AND_BASELINE_REGISTRY.md` |
-| capacity, and what production would need | `reports/EDUMAS3_M28/PRODUCTION_CAPACITY_AND_SCALABILITY.md` |
-| installing, running the demo, reproducing | `docs/INSTALL.md`, `docs/DEMO.md`, `docs/REPRODUCING.md` |
+| every result by engineering question, with alternatives, evidence and reproduction class | [`docs/ENGINEERING_EVIDENCE.md`](docs/ENGINEERING_EVIDENCE.md) |
+| the system in one page, then in detail | [`reports/EDUMAS3_M28/FINAL_SYSTEM_DESIGN.md`](reports/EDUMAS3_M28/FINAL_SYSTEM_DESIGN.md) |
+| why each choice was made, including rejected alternatives | [`reports/EDUMAS3_M28/FINAL_ENGINEERING_DECISION_REGISTER.md`](reports/EDUMAS3_M28/FINAL_ENGINEERING_DECISION_REGISTER.md) |
+| what may and may not be claimed | [`reports/EDUMAS3_M28/CLAIM_EVIDENCE_MATRIX.md`](reports/EDUMAS3_M28/CLAIM_EVIDENCE_MATRIX.md) |
+| datasets, baselines, data classes | [`reports/EDUMAS3_M28/DATASET_AND_BASELINE_REGISTRY.md`](reports/EDUMAS3_M28/DATASET_AND_BASELINE_REGISTRY.md) |
+| capacity, and what production would need | [`reports/EDUMAS3_M28/PRODUCTION_CAPACITY_AND_SCALABILITY.md`](reports/EDUMAS3_M28/PRODUCTION_CAPACITY_AND_SCALABILITY.md) |
+| installing, running the demo, reproducing | [`docs/INSTALL.md`](docs/INSTALL.md), [`docs/DEMO.md`](docs/DEMO.md), [`docs/REPRODUCING.md`](docs/REPRODUCING.md) |
 | evaluation protocols and results of each round | `reports/EDUMAS3_M28/` (`PROTOCOL_*.md`, `*_RESULT*.md`) and earlier `reports/EDUMAS3_M2*/` |
-| licence and third-party material | `docs/LICENSE_DECISION.md`, `docs/LICENSE_INVENTORY.md`, `reports/EDUMAS3_M27/THIRD_PARTY_NOTICES.md` |
-| what is planned | `ROADMAP.md`; what changed: `CHANGELOG.md` |
+| licence and third-party material | [`docs/LICENSE_DECISION.md`](docs/LICENSE_DECISION.md), [`docs/LICENSE_INVENTORY.md`](docs/LICENSE_INVENTORY.md), [`reports/EDUMAS3_M27/THIRD_PARTY_NOTICES.md`](reports/EDUMAS3_M27/THIRD_PARTY_NOTICES.md) |
+| what changed | [`CHANGELOG.md`](CHANGELOG.md), [`docs/RELEASE_NOTES_v0.1.0.md`](docs/RELEASE_NOTES_v0.1.0.md) |
 
-## The three engineering articles (`reports/EDUMAS3_M28/articles/`, draft technical reports)
+### The three engineering articles
+
+Draft technical reports in [`reports/EDUMAS3_M28/articles/`](reports/EDUMAS3_M28/articles/); standalone publication awaits further editorial review.
+
 - **A. When agent checkpoints go stale**: exactly-once execution is not "still true when delivered".
 - **B. The economics of persistent agent intelligence**: when explicit user state beats reconstruction, and when it does not.
 - **C. Why correct answers do not make good AI tutors**: a failure-driven account of the teaching defects and fixes.
 
-`reports/EDUMAS3_M28/articles/ARTICLE_EVIDENCE_INDEX.md` links every major claim to its evidence. Code excerpts and figures are checked by `python scripts/m28/verify_excerpts.py` and `python scripts/m28/figures.py --check`. Standalone publication awaits further editorial review.
+[`ARTICLE_EVIDENCE_INDEX.md`](reports/EDUMAS3_M28/articles/ARTICLE_EVIDENCE_INDEX.md) links every major claim to its evidence.
 
-## Reproduce
-```bash
-PYTHON=.venv/bin/python PYTHONPATH=src bash scripts/ci.sh -rs          # tests (skips say why)
-python scripts/m28/reproduce_analyses.py                              # nine analyses: REPRODUCED / DIFFERENT / SKIPPED with reason
-python scripts/m28/verify_excerpts.py && python scripts/m28/figures.py --check
+## Supported educational workflows
+
+Explain a concept · progressive hints on an open exercise (three levels) · plain feedback on a wrong answer without giving the right one · prerequisite review · independent assessment (a helped answer is recorded as assisted) · persistent depth and style preferences with their scope · course switching with isolated records · inspect, correct and delete what the system believes about you.
+
+## Repository layout
+
+| Path | Contents |
+|---|---|
+| `src/edumas/` | runtime: service, durable execution (`durable.py`, `edu/accept.py`), storage, admission and serving, the educational layer (`edu/`: extraction, learner state, curriculum, controller, guard) |
+| `demo/tutor/` | tutor server and Streamlit app |
+| `deploy/` | container files (`compose.yml`, `Dockerfile`) |
+| `data/` | course packages (mechanics, calculus; an experimental linear-algebra draft) |
+| `tests/` | the test suite |
+| `scripts/` | CI script, evaluation and reproduction tooling (`scripts/m28/` for the final analyses) |
+| `evidence/` | the evidence that may be redistributed |
+| `reports/` | design, registers, protocols, results and the three articles |
+| `docs/` | install, demo, reproduction, licence and evidence guides |
+
+Exported from a recorded research revision without git history (`RELEASE_MANIFEST.json`, `SOURCE_REVISION`). Benchmark text, reviewer message files, credentials and private learner data are not included.
+
+## Citing
+
+If you use this repository, please cite the paper and this repository.
+
+```bibtex
+@inproceedings{li2024edumas,
+  author    = {Li, Q. and Lee, D. and Xie, Y. and Chakravarty, S.},
+  title     = {{EduMAS}: A Novel {LLM}-Powered Multi-Agent Framework for Educational Support},
+  booktitle = {2024 IEEE International Conference on Big Data (Big Data)},
+  year      = {2024},
+  pages     = {8281--8288},
+  url       = {https://ieeexplore.ieee.org/abstract/document/10826103}
+}
+
+@software{edumas_v010,
+  title   = {{EduMAS}: persistent, personalised {AI} agents for educational support},
+  year    = {2026},
+  version = {0.1.0},
+  url     = {https://github.com/QiaomuLi150/EduMAS}
+}
 ```
-A history-free copy has no git: `scripts/ci.sh` and the test configuration use `SOURCE_REVISION` (the research revision this copy came from) when `git` is unavailable, or set `EDUMAS_SOURCE_REVISION` yourself.
 
-## Known limitations
-- Synthetic learners, coding-agent reviewers, one model, 40 to 100 contexts per comparison: wide intervals, no equivalence claims, no human outcome.
-- **Publication-time freshness under concurrency is unqualified.** The learner-state check runs inside the publication transaction; SQLite serializes writers, but on PostgreSQL at default isolation a correction committing between the check and the publication is not excluded by any lock and has not been tested (planned: `ROADMAP.md`, P0).
-- Still weak: following a stated style; permitted full solutions (2 of 6 given in the last confirmation); some concept questions asked during an exercise (3 to 4 of 8 acceptable); the answer guard and computation check are lexical and do not stop every way of giving an answer away.
-- Recovery was tested for process faults only; deletion is logical erasure. One diagnostic worker exit (code 1, once in about 70 runs) is unexplained.
-- Real-model concurrency was never measured; no scale is claimed supported. Hosted CI has not yet been run for this repository.
-- Content: 15 concepts, 61 numeric exercises written by the project, not reviewed by an educator; English only.
+## Licence
 
-## Before any production use
-Real authentication and authorisation; a **server-authoritative** record of the help shown (today the client reports it); protected assessment information; privacy, retention and physical-erasure controls; admission and overload management at the edge; batched model serving; monitoring; educator review of the content; a data-protection review before any real student data.
-
-## Roadmap
-`ROADMAP.md`: reliability and correctness first (PostgreSQL concurrency qualification, publication-time consistency), then educational quality, scalability evidence, production prerequisites and human research. These are candidates, not commitments.
-
-## Layout, provenance, licence
-`src/edumas/` runtime · `demo/tutor/` server and app · `deploy/` containers · `data/` courses · `tests/` · `scripts/` · `evidence/` permitted evidence · `reports/` design, registers, protocols, articles. Exported from a recorded research revision without git history (`RELEASE_MANIFEST.json`, `SOURCE_REVISION`). Benchmark text, reviewer message files, credentials and private learner data are not included. Licensed under the **Apache License 2.0** (`LICENSE`, `NOTICE`); third-party material keeps its own terms (`docs/LICENSE_INVENTORY.md`, `reports/EDUMAS3_M27/THIRD_PARTY_NOTICES.md`); how the choice was made: `docs/LICENSE_DECISION.md`.
+Licensed under the **Apache License 2.0** ([`LICENSE`](LICENSE), [`NOTICE`](NOTICE)). Third-party material keeps its own terms ([`docs/LICENSE_INVENTORY.md`](docs/LICENSE_INVENTORY.md), [`reports/EDUMAS3_M27/THIRD_PARTY_NOTICES.md`](reports/EDUMAS3_M27/THIRD_PARTY_NOTICES.md)); how the choice was made: [`docs/LICENSE_DECISION.md`](docs/LICENSE_DECISION.md).
