@@ -22,7 +22,7 @@ jobs:
       - uses: actions/setup-python@v5
         with: {python-version: "3.12"}
       - run: pip install -r requirements/dev.lock
-      - run: scripts/ci.sh -rs      # -rs prints why each test was skipped
+      - run: bash scripts/ci.sh -rs      # -rs prints why each test was skipped
         env:
           EDUMAS_TEST_PG_DSN: ${{ matrix.backend == 'postgres' && 'postgresql://postgres:ci-only@127.0.0.1:5432/edumas' || '' }}
   article-checks:      # the code excerpts and figures of the articles, and the recomputed analyses (rounds that need withheld data report SKIPPED with the reason)
