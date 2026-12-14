@@ -1,6 +1,6 @@
 """M23 native-PostgreSQL concurrency for the learner state: separate connections (one per thread), authoritative constraints, no process-local lock as the correctness mechanism.
 Skipped without EDUMAS_TEST_PG_DSN; also runs on SQLite (serialised by BEGIN IMMEDIATE) for the logical invariants."""
-import os, threading, uuid, random
+import os, threading, time, uuid, random
 import pytest
 from edumas.edu.curriculum import Curriculum
 from edumas.edu.learner_state import EduStore, derive_state
@@ -99,6 +99,9 @@ def test_reads_during_concurrent_writes_are_consistent(w):
         while not stop.is_set():
             st = e.estimate("L", "phy.newton", 9999.0); assert st["n_eligible"] >= last; last = st["n_eligible"]; seen.append(last)
     rt = [threading.Thread(target=reader, args=(i,)) for i in range(2)]; [t.start() for t in rt]
+    deadline = time.time() + 30
+    while len(seen) < 2 and time.time() < deadline: time.sleep(0.01)      # both readers have sampled BEFORE the writers start: on a small host the writers could otherwise finish before a reader ran once, and 'reads during writes' would assert nothing
+    assert len(seen) >= 2, 'the readers never started'
     try:
         def go(i):
             _, e, _ = w.stores(w.conn()); [attempt(e, "I-N2", 4, 1000.0 + 20 * i + j, f"r{i}-{j}") for j in range(10)]
