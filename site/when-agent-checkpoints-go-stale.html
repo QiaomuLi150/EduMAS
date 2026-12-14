@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>When agent checkpoints go stale · EduMAS</title>
+<meta name="description" content="How we reuse an agent&#x27;s finished work without publishing answers based on things the user has since changed.">
+<meta property="og:title" content="When agent checkpoints go stale · EduMAS">
+<meta property="og:description" content="How we reuse an agent&#x27;s finished work without publishing answers based on things the user has since changed.">
+<meta property="og:type" content="article">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%233b4fd8'/%3E%3Ctext x='16' y='23' font-size='19' font-family='sans-serif' font-weight='700' text-anchor='middle' fill='white'%3EE%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="assets/style.css">
+<link rel="stylesheet" href="assets/pygments.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="bar">
+    <a class="brand" href="index.html"><span class="mark">E</span> EduMAS <span class="muted">engineering articles</span></a>
+    <nav aria-label="Primary"><a href="index.html">Articles</a><a href="when-agent-checkpoints-go-stale.html" aria-current="page">Article A</a><a href="economics-of-persistent-agent-intelligence.html">Article B</a><a href="why-correct-answers-do-not-make-good-tutors.html">Article C</a><a href="evidence-index.html">Evidence index</a><a class="gh" href="https://github.com/QiaomuLi150/EduMAS" rel="noopener">GitHub</a></nav>
+  </div>
+</header>
+<div class="layout">
+  <aside class="toc" aria-label="On this page"><p>On this page</p><ul><li><a href="#the-failure">The failure</a></li><li><a href="#the-setup-briefly">The setup, briefly</a></li><li><a href="#four-recovery-policies">Four recovery policies</a></li><li><a href="#the-experiment">The experiment</a></li><li><a href="#the-fix-version-what-the-plan-read">The fix: version what the plan read</a></li><li><a href="#the-second-bug-no-crash-required">The second bug: no crash required</a></li><li><a href="#with-a-real-model">With a real model</a></li><li><a href="#deletion-is-the-hard-case">Deletion is the hard case</a></li><li><a href="#a-crash-test-that-measured-its-host">A crash test that measured its host</a></li><li><a href="#what-it-costs">What it costs</a></li><li><a href="#what-to-take-to-your-own-system">What to take to your own system</a></li><li><a href="#where-the-faults-came-from">Where the faults came from</a></li><li><a href="#limits">Limits</a></li><li><a href="#reproduce">Reproduce</a></li></ul></aside>
+  <main id="main" class="article">
+    <header class="article-head"><p class="eyebrow">Article A</p><h1>When agent checkpoints go stale</h1><p class="subtitle">How we reuse an agent&#x27;s finished work without publishing answers based on things the user has since changed.</p><p class="meta"><span class="tag">Draft technical report</span><span>Released with v0.1.0 · 14 December 2026</span><span>15 min read</span></p><p class="links"><a href="https://github.com/QiaomuLi150/EduMAS/blob/main/reports/EDUMAS3_M28/articles/A_WHEN_AGENT_CHECKPOINTS_GO_STALE.md" rel="noopener">Markdown source</a> · <a href="index.html">All articles</a></p>
+    <details class="toc-m"><summary>On this page</summary><ul><li><a href="#the-failure">The failure</a></li><li><a href="#the-setup-briefly">The setup, briefly</a></li><li><a href="#four-recovery-policies">Four recovery policies</a></li><li><a href="#the-experiment">The experiment</a></li><li><a href="#the-fix-version-what-the-plan-read">The fix: version what the plan read</a></li><li><a href="#the-second-bug-no-crash-required">The second bug: no crash required</a></li><li><a href="#with-a-real-model">With a real model</a></li><li><a href="#deletion-is-the-hard-case">Deletion is the hard case</a></li><li><a href="#a-crash-test-that-measured-its-host">A crash test that measured its host</a></li><li><a href="#what-it-costs">What it costs</a></li><li><a href="#what-to-take-to-your-own-system">What to take to your own system</a></li><li><a href="#where-the-faults-came-from">Where the faults came from</a></li><li><a href="#limits">Limits</a></li><li><a href="#reproduce">Reproduce</a></li></ul></details></header>
+    <div class="prose">
+<p>Our tutoring agent keeps a record of each student: what they answered, how they like things explained, what they have asked us to delete. A turn takes about ten seconds, almost all of it model inference, so when a worker dies mid-turn we would rather resume than start again.</p>
+<p>We built the usual machinery: idempotent submission, leases with fencing tokens, hash-checked checkpoints, publication in a single transaction. Under fault injection it did exactly what it promised. In every fault-injection run it published one reply per request. And in 15 of 27 crashes where the student had corrected their data during the outage, that one reply was built on the data they had just corrected.</p>
+<p>This article is about the gap between <em>"executed exactly once"</em> and <em>"still true when delivered"</em>, and the 30 lines that closed it.</p>
+<h2 id="the-failure">The failure</h2>
+<pre class="mermaid">sequenceDiagram
+    participant S as Student
+    participant W1 as Worker 1
+    participant DB as Database
+    participant W2 as Worker 2
+    S-&gt;&gt;DB: &quot;I&#x27;m stuck, can I get a hint?&quot;
+    W1-&gt;&gt;DB: acquire lease (epoch 1)
+    W1-&gt;&gt;DB: read profile: prefers worked examples
+    W1-&gt;&gt;DB: checkpoint: diagnosis, teaching plan
+    Note over W1: process dies
+    S-&gt;&gt;DB: correction: &quot;use analogies instead&quot;
+    W2-&gt;&gt;DB: lease expired, acquire (epoch 2)
+    W2-&gt;&gt;DB: load checkpoints, hashes verify ✓
+    W2-&gt;&gt;DB: publish once, under epoch 2 ✓
+    DB--&gt;&gt;S: a worked example</pre>
+<p>Every check passes. The checkpoint is intact: nobody tampered with it. The lease is current: worker 1 cannot come back and publish. The reply is published once. All of these protect the <strong>workflow's agreement with itself</strong>. None of them asks whether the world the workflow read is still there.</p>
+<h2 id="the-setup-briefly">The setup, briefly</h2>
+<p><strong>Idempotent submission.</strong> The client sends a key; resubmitting returns the same run. This is the pattern in Amazon's Builders' Library article on <a href="https://aws.amazon.com/builders-library/making-retries-safe-with-idempotent-APIs/" rel="noopener">idempotent APIs</a>, including its requirement that recording the key and applying the change be atomic. We cannot get one transaction across all our stores, so each step of accepting a turn is separately keyed and a final row is the commit point:</p>
+<div class="highlight"><pre><span></span><code>1  turn event          keyed by run id + content hash
+2  observations        UNIQUE(learner, idempotency key)
+3  planned strategy    status = &#39;planned&#39;
+4  accept row          ← commit point
+</code></pre></div>
+
+<p>A crash before step 4 leaves evidence the student really sent (kept, never duplicated) and no workflow. Resubmitting replays 1–4 as no-ops.</p>
+<p><strong>Leases with fencing.</strong> Each grant of a workflow increments an epoch, and every write checks it inside the writing transaction. This is the <a href="https://martin.kleppmann.com/2016/02/08/how-to-do-distributed-locking.html" rel="noopener">fencing token</a> Kleppmann describes: a paused process cannot be trusted to notice its own lease expired, so storage has to refuse it.</p>
+<p><code>Durable.fence</code> in <code>src/edumas/durable.py</code>:</p>
+<!-- excerpt: src/edumas/durable.py#177-183 -->
+
+<div class="highlight"><pre><span></span><code>    <span class="k">def</span> <span class="nf">fence</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">lease</span><span class="p">:</span> <span class="n">Lease</span><span class="p">):</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">lock_timeout</span><span class="p">()</span>
+        <span class="n">rows</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">repo</span><span class="o">.</span><span class="n">q</span><span class="p">(</span><span class="s2">&quot;SELECT epoch,owner,status,lease_until,run_id FROM wf_workflows WHERE wf_id=?&quot;</span> <span class="o">+</span> <span class="bp">self</span><span class="o">.</span><span class="n">_fu</span><span class="p">(),</span>
+                           <span class="p">(</span><span class="n">lease</span><span class="o">.</span><span class="n">wf_id</span><span class="p">,))</span>
+        <span class="k">if</span> <span class="p">(</span><span class="ow">not</span> <span class="n">rows</span> <span class="ow">or</span> <span class="n">rows</span><span class="p">[</span><span class="mi">0</span><span class="p">][:</span><span class="mi">3</span><span class="p">]</span> <span class="o">!=</span> <span class="p">(</span><span class="n">lease</span><span class="o">.</span><span class="n">epoch</span><span class="p">,</span> <span class="n">lease</span><span class="o">.</span><span class="n">owner</span><span class="p">,</span> <span class="s2">&quot;running&quot;</span><span class="p">)</span>
+                <span class="ow">or</span> <span class="n">rows</span><span class="p">[</span><span class="mi">0</span><span class="p">][</span><span class="mi">3</span><span class="p">]</span> <span class="o">&lt;=</span> <span class="bp">self</span><span class="o">.</span><span class="n">now</span><span class="p">()</span> <span class="ow">or</span> <span class="n">rows</span><span class="p">[</span><span class="mi">0</span><span class="p">][</span><span class="mi">4</span><span class="p">]</span> <span class="o">!=</span> <span class="n">lease</span><span class="o">.</span><span class="n">run_id</span><span class="p">):</span>
+            <span class="k">raise</span> <span class="n">FencedOut</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;</span><span class="si">{</span><span class="n">lease</span><span class="o">.</span><span class="n">wf_id</span><span class="si">}</span><span class="s2">: epoch </span><span class="si">{</span><span class="n">lease</span><span class="o">.</span><span class="n">epoch</span><span class="si">}</span><span class="s2"> is no longer current&quot;</span><span class="p">)</span>
+</code></pre></div>
+
+<p><strong>Checkpoints.</strong> After each step the output and scheduler state are committed in the same transaction as the fence check.</p>
+<p>Inference is at-least-once. A recovered worker may call the model again, and we count that call; we do not claim exactly-once inference or billing.</p>
+<h2 id="four-recovery-policies">Four recovery policies</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th></th>
+<th>On recovery</th>
+<th>Intuition</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>R0</strong> naive retry</td>
+<td>submit again as a new run</td>
+<td>simplest</td>
+</tr>
+<tr>
+<td><strong>R1</strong> fenced full restart</td>
+<td>same run, new epoch, redo every step</td>
+<td>safe, wasteful</td>
+</tr>
+<tr>
+<td><strong>R2</strong> checkpoint resume</td>
+<td>reuse finished steps</td>
+<td>cheap</td>
+</tr>
+<tr>
+<td><strong>R3</strong> checkpoint resume + state version</td>
+<td>reuse finished steps <strong>unless what they read has changed</strong></td>
+<td>what we wanted</td>
+</tr>
+</tbody>
+</table></div>
+<p>Replay-based engines such as <a href="https://docs.temporal.io/workflows" rel="noopener">Temporal</a> reconstruct a workflow from its recorded history and do not re-execute completed activities. That is the right behaviour for the engine, and it is exactly R2's property: if an activity's result depended on a database row that later changed, the history will faithfully hand you the old result. Detecting that is the application's job.</p>
+<h2 id="the-experiment">The experiment</h2>
+<p>216 trials: 9 kill points × 4 policies × (with or without a correction during the outage) × 3 repetitions. Real PostgreSQL 16, real processes killed with <code>SIGKILL</code>, a scripted model provider (so the numbers measure the recovery protocol, not a model). A three-call multi-step workflow: the earlier multi-agent design, not the single-agent path the product ships now (see Limits). The shipped path is covered by the real-model runs below and by the regression tests.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Policy</th>
+<th>Exactly one reply</th>
+<th>Duplicate replies</th>
+<th>Stale reply after a correction</th>
+<th>Redundant model calls (mean)</th>
+<th>Recovery P50 / P95</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>R0 naive retry</td>
+<td>48/54</td>
+<td><strong>6</strong></td>
+<td>0/27</td>
+<td>1.89</td>
+<td>0.62 / 0.66 s</td>
+</tr>
+<tr>
+<td>R1 full restart</td>
+<td>54/54</td>
+<td>0</td>
+<td>0/27</td>
+<td>1.56</td>
+<td>1.82 / 1.85 s</td>
+</tr>
+<tr>
+<td>R2 checkpoint</td>
+<td>54/54</td>
+<td>0</td>
+<td><strong>15/27</strong></td>
+<td>0.33</td>
+<td>1.77 / 1.85 s</td>
+</tr>
+<tr>
+<td>R3 checkpoint + version</td>
+<td>54/54</td>
+<td>0</td>
+<td>0/27</td>
+<td>0.72</td>
+<td>1.79 / 1.84 s</td>
+</tr>
+</tbody>
+</table></div>
+<figure><img src="assets/figures/r_stale.svg" alt="Stale replies by policy" loading="lazy"><figcaption>Stale replies by policy</figcaption></figure>
+<figure><img src="assets/figures/r_calls.svg" alt="Redundant model calls by policy" loading="lazy"><figcaption>Redundant model calls by policy</figcaption></figure>
+<p>(R0 recovers faster, plausibly because it does not wait for the 1-second lease to expire; we did not test that explanation separately.)</p>
+<p>The kill point tells the story:</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Killed…</th>
+<th>R1 redundant calls</th>
+<th>R2</th>
+<th>R3</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>during the first model call</td>
+<td>1.0</td>
+<td>1.0</td>
+<td>1.0</td>
+</tr>
+<tr>
+<td>after the diagnosis was checkpointed</td>
+<td>2.0</td>
+<td>0.0, <strong>stale</strong></td>
+<td>0.5</td>
+</tr>
+<tr>
+<td>after the teaching step was checkpointed</td>
+<td>3.0</td>
+<td>0.0, <strong>stale</strong></td>
+<td>1.0</td>
+</tr>
+<tr>
+<td>just before publishing</td>
+<td>3.0</td>
+<td>0.0, <strong>stale</strong></td>
+<td>1.0</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>The more work a checkpoint saves, the more likely it is to be wrong.</strong> R2's savings and its staleness come from the same place.</p>
+<p>15/27 is not a production probability. It depends on where we chose to kill and on injecting a correction in half the trials. What it shows is that the failure is deterministic whenever the timing lines up.</p>
+<h2 id="the-fix-version-what-the-plan-read">The fix: version what the plan read</h2>
+<p>Each step declares whether it reads learner state. On resume, if the learner's version has moved, those checkpoints and everything downstream are dropped; steps that never read learner data (solving the problem) are kept.</p>
+<p>The resume rule in <code>Executor._resume</code> (<code>src/edumas/executor.py</code>):</p>
+<!-- excerpt: src/edumas/executor.py#658-659 -->
+
+<div class="highlight"><pre><span></span><code>            <span class="k">elif</span> <span class="n">learner_changed</span> <span class="ow">and</span> <span class="p">(</span><span class="n">name</span> <span class="ow">in</span> <span class="bp">self</span><span class="o">.</span><span class="n">learner_dependent_nodes</span> <span class="ow">or</span> <span class="nb">any</span><span class="p">(</span><span class="n">p</span> <span class="ow">in</span> <span class="n">dropped</span> <span class="k">for</span> <span class="n">p</span> <span class="ow">in</span> <span class="n">S</span><span class="o">.</span><span class="n">wf</span><span class="o">.</span><span class="n">by_name</span><span class="p">()[</span><span class="n">name</span><span class="p">]</span><span class="o">.</span><span class="n">deps</span><span class="p">)):</span>
+                <span class="n">reason</span> <span class="o">=</span> <span class="s2">&quot;learner_state_changed&quot;</span>      <span class="c1"># M25: this output (or an input of it) was derived from learner state that has since been corrected or deleted</span>
+</code></pre></div>
+
+<p>That is R3: 0.84 fewer redundant calls than restarting, 0.39 more than resuming blindly.</p>
+<p><strong>What the check does and does not guarantee.</strong> The learner-version comparison runs inside the publication transaction (<code>edu/accept.py: publish_check</code>, called from <code>baselines.py</code> in the same transaction that finishes the run), and the workflow fence is checked in that transaction too. With SQLite, writers are serialized, so the check and the publication cannot interleave with a correction. With PostgreSQL at its default isolation level the check reads the learner's rows without locking them, and we take no advisory lock around it: a correction that commits after the check's reads and before the publication commits is <strong>not excluded by anything we do, and we have not tested that interleaving</strong>. What we measured is the much larger window of a worker that died and was replaced; we make no claim that every PostgreSQL interleaving is safe. This is listed under Limits and in the project roadmap as a targeted qualification item.</p>
+<h2 id="the-second-bug-no-crash-required">The second bug: no crash required</h2>
+<p>R3 checks at resume. Wiring this into the product, we found the same staleness with no failure at all: a student changes a preference while their turn waits in a queue or while the model is generating.</p>
+<p>Our first publication check re-read <strong>the evidence the plan cited</strong> and refused to publish if any of it had been corrected or deleted. It missed this, reproducibly:</p>
+<blockquote>
+<p>A preference <strong>added</strong> after the plan was made is cited by nothing.</p>
+</blockquote>
+<p>You cannot detect new information by checking the information you used. The version has to cover everything that <em>could</em> have affected the plan:</p>
+<p><code>learner_version</code> in <code>src/edumas/edu/accept.py</code>:</p>
+<!-- excerpt: src/edumas/edu/accept.py#65-75 -->
+
+<div class="highlight"><pre><span></span><code><span class="k">def</span> <span class="nf">learner_version</span><span class="p">(</span><span class="n">repo</span><span class="p">,</span> <span class="n">learner_id</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">run_id</span><span class="p">:</span> <span class="nb">str</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">&quot;&quot;&quot;Content-free digest of every learner row that can change this run&#39;s plan: observations and profile rows (id and status). A turn-scoped row of ANOTHER run never applies, so it does not count.&quot;&quot;&quot;</span>
+    <span class="kn">from</span> <span class="nn">.learner_state</span> <span class="kn">import</span> <span class="n">table_exists</span>
+    <span class="n">h</span> <span class="o">=</span> <span class="n">hashlib</span><span class="o">.</span><span class="n">sha256</span><span class="p">()</span>
+    <span class="k">if</span> <span class="n">table_exists</span><span class="p">(</span><span class="n">repo</span><span class="p">,</span> <span class="s2">&quot;edu_observations&quot;</span><span class="p">):</span>
+        <span class="k">for</span> <span class="n">oid</span><span class="p">,</span> <span class="n">status</span> <span class="ow">in</span> <span class="n">repo</span><span class="o">.</span><span class="n">q</span><span class="p">(</span><span class="s2">&quot;SELECT obs_id, status FROM edu_observations WHERE learner_id=? ORDER BY obs_id&quot;</span><span class="p">,</span> <span class="p">(</span><span class="n">learner_id</span><span class="p">,)):</span> <span class="n">h</span><span class="o">.</span><span class="n">update</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;o|</span><span class="si">{</span><span class="n">oid</span><span class="si">}</span><span class="s2">|</span><span class="si">{</span><span class="n">status</span><span class="si">}</span><span class="se">\n</span><span class="s2">&quot;</span><span class="o">.</span><span class="n">encode</span><span class="p">())</span>
+    <span class="k">if</span> <span class="n">table_exists</span><span class="p">(</span><span class="n">repo</span><span class="p">,</span> <span class="s2">&quot;edu_profile_obs&quot;</span><span class="p">):</span>
+        <span class="k">for</span> <span class="n">oid</span><span class="p">,</span> <span class="n">status</span><span class="p">,</span> <span class="n">scope</span><span class="p">,</span> <span class="n">rid</span> <span class="ow">in</span> <span class="n">repo</span><span class="o">.</span><span class="n">q</span><span class="p">(</span><span class="s2">&quot;SELECT obs_id, status, scope, run_id FROM edu_profile_obs WHERE learner_id=? ORDER BY obs_id&quot;</span><span class="p">,</span> <span class="p">(</span><span class="n">learner_id</span><span class="p">,)):</span>
+            <span class="k">if</span> <span class="n">scope</span> <span class="o">==</span> <span class="s2">&quot;turn&quot;</span> <span class="ow">and</span> <span class="n">rid</span> <span class="o">!=</span> <span class="n">run_id</span><span class="p">:</span> <span class="k">continue</span>
+            <span class="n">h</span><span class="o">.</span><span class="n">update</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;p|</span><span class="si">{</span><span class="n">oid</span><span class="si">}</span><span class="s2">|</span><span class="si">{</span><span class="n">status</span><span class="si">}</span><span class="se">\n</span><span class="s2">&quot;</span><span class="o">.</span><span class="n">encode</span><span class="p">())</span>
+    <span class="k">return</span> <span class="n">h</span><span class="o">.</span><span class="n">hexdigest</span><span class="p">()[:</span><span class="mi">16</span><span class="p">]</span>
+</code></pre></div>
+
+<p>Two details matter:</p>
+<ul>
+<li>It is taken <strong>after</strong> the turn's own writes and <strong>before</strong> the first read the plan depends on. A concurrent change then shows up as a mismatch, never as a silent miss. (The reverse order would hide a change made between reading and hashing.)</li>
+<li>It is compared <strong>inside the publication transaction</strong>, after the fence:</li>
+</ul>
+<p><code>publish_check</code> in <code>src/edumas/edu/accept.py</code>:</p>
+<!-- excerpt: src/edumas/edu/accept.py#84-87 -->
+
+<div class="highlight"><pre><span></span><code>    <span class="n">bad</span> <span class="o">=</span> <span class="p">{</span><span class="n">k</span><span class="p">:</span> <span class="n">v</span> <span class="k">for</span> <span class="n">k</span><span class="p">,</span> <span class="n">v</span> <span class="ow">in</span> <span class="n">evidence_status</span><span class="p">(</span><span class="n">repo</span><span class="p">,</span> <span class="n">learner_id</span><span class="p">,</span> <span class="n">json</span><span class="o">.</span><span class="n">loads</span><span class="p">(</span><span class="n">evj</span> <span class="ow">or</span> <span class="s2">&quot;[]&quot;</span><span class="p">))</span><span class="o">.</span><span class="n">items</span><span class="p">()</span> <span class="k">if</span> <span class="n">v</span> <span class="o">!=</span> <span class="s2">&quot;active&quot;</span><span class="p">}</span>
+    <span class="k">if</span> <span class="n">bad</span><span class="p">:</span> <span class="k">raise</span> <span class="n">StaleEduState</span><span class="p">(</span><span class="n">json</span><span class="o">.</span><span class="n">dumps</span><span class="p">(</span><span class="n">bad</span><span class="p">,</span> <span class="n">sort_keys</span><span class="o">=</span><span class="kc">True</span><span class="p">))</span>
+    <span class="n">planned</span> <span class="o">=</span> <span class="p">((</span><span class="n">json</span><span class="o">.</span><span class="n">loads</span><span class="p">(</span><span class="n">payload</span><span class="p">)</span> <span class="k">if</span> <span class="n">payload</span> <span class="k">else</span> <span class="p">{})</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="s2">&quot;edu&quot;</span><span class="p">)</span> <span class="ow">or</span> <span class="p">{})</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="s2">&quot;learner_version&quot;</span><span class="p">)</span>      <span class="c1"># rows accepted before M26 carry none</span>
+    <span class="k">if</span> <span class="n">planned</span> <span class="ow">and</span> <span class="n">planned</span> <span class="o">!=</span> <span class="n">learner_version</span><span class="p">(</span><span class="n">repo</span><span class="p">,</span> <span class="n">learner_id</span><span class="p">,</span> <span class="n">run_id</span><span class="p">):</span> <span class="k">raise</span> <span class="n">StaleEduState</span><span class="p">(</span><span class="s1">&#39;{&quot;learner_state&quot;: &quot;changed&quot;}&#39;</span><span class="p">)</span>
+</code></pre></div>
+
+<p><code>StaleEduState</code> rolls everything back. The worker replans from current state and generates again.</p>
+<pre class="mermaid">flowchart TD
+    A[accept turn: keyed writes] --&gt; V[take learner version]
+    V --&gt; P[plan] --&gt; G[generate ~10 s]
+    G --&gt; T{{publication transaction}}
+    T --&gt; F{lease epoch current?}
+    F -- no --&gt; X[fenced: nothing happens]
+    F -- yes --&gt; E{turn erased?}
+    E -- yes --&gt; Y[fail, publish nothing]
+    E -- no --&gt; C{cited evidence active&lt;br/&gt;and version unchanged?}
+    C -- no --&gt; R[roll back, replan] --&gt; V
+    C -- yes --&gt; D[publish reply, mark delivered]</pre>
+<h2 id="with-a-real-model">With a real model</h2>
+<p>Four faults during a real generation (Qwen 3.8 27B), pass criteria fixed beforehand, one run each:</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Fault while generating</th>
+<th>Replies published</th>
+<th>Model calls</th>
+<th>Outcome</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>worker killed</td>
+<td>1</td>
+<td>2</td>
+<td>second worker finished</td>
+</tr>
+<tr>
+<td>student changed their explanation preference</td>
+<td>1</td>
+<td>3</td>
+<td>replanned once; reply uses the new style</td>
+</tr>
+<tr>
+<td>student deleted the interaction</td>
+<td><strong>0</strong></td>
+<td>1</td>
+<td>nothing published</td>
+</tr>
+<tr>
+<td>worker frozen past its lease, successor finished, then woken</td>
+<td>1</td>
+<td>2</td>
+<td>the woken worker was fenced</td>
+</tr>
+</tbody>
+</table></div>
+<p>Four runs demonstrate the path works end to end. They are not a reliability rate. They were first run at the M26 behaviour (<code>evidence/m26f/d/recovery.json</code>) and repeated once at the later M28 default (<code>evidence/m28/d/recovery.json</code>): 4 of 4 again, with the same outcomes (one reply, replanned once after the preference change, nothing published after the deletion, still one reply after the frozen worker woke). The model-call counts differ in three of the four runs: the killed and the frozen worker took 3 calls there against 2 in the table, and the preference change took 2 against 3. They were not repeated at the still later <code>p6</code> default, where the scripted reliability tests do run. They were repeated a third time at the final default of the last milestone, <code>p9</code> (<code>evidence/m28/fr/recovery.json</code>): 4 of 4 again with the same outcomes, using 7 generation starts in all. The model-call counts were 2, 2, 1 and 2 for the kill, the preference change, the deletion and the frozen worker, so the preference change took 2 calls against 3 in the table: call counts vary from run to run, and this is still one run of each, not a rate.</p>
+<h2 id="deletion-is-the-hard-case">Deletion is the hard case</h2>
+<p>A correction means "regenerate". A deletion means "this must not appear, and the copies must go": the accepted payload and queued request bodies are overwritten with an erased marker in the same operation.</p>
+<p>The search index is outside the database, so it cannot join that transaction. A writer can send a vector, die before confirming, and the write can land <em>after</em> the deletion. We tested exactly that against a real vector store: the point <strong>was</strong> visible until a late acknowledgement removed it. So the system does not report a deletion complete while any write for that learner might still be in flight. If the writer died, that can mean never, until an operator resolves it. We chose a deletion that is honestly unfinished over one that is falsely finished.</p>
+<p>This is logical erasure. We make no claim about disk blocks or backups.</p>
+<h2 id="a-crash-test-that-measured-its-host">A crash test that measured its host</h2>
+<p>One test in our suite starts a worker process, lets the scripted model provider <code>SIGKILL</code> it at the third request, waits for the lease to lapse and starts a second worker. It had a lease of one second so that the test would be quick. In a full run on a shared machine (load average about 180) it failed once: the assertion that the first worker had been killed found that it had exited normally, reporting <code>fenced</code>.</p>
+<p>We did not lengthen a timeout. We instrumented the first worker alone and ran it 24 times: 16 were killed at the third request as intended, and 8 were fenced after zero, one or two requests. The pattern fits CPU starvation delaying the heartbeat past the one-second lease: storage then refused the worker's next write and the worker stopped (we did not trace the scheduler itself). That is the fencing doing its job, and it also meant the test sometimes never reached the fault it was written to inject. It was measuring the scheduler. (One earlier batch had a single first worker exit with code 1; we could not reproduce it in 24 further runs and do not know the cause.)</p>
+<p>The cause was a coupling between wall-clock time and the fault, and it raised a fair question about the system: does recovery stay correct when a worker is fenced early instead of killed? In 20 runs that let the second worker recover whatever the first worker did, 19 satisfied every invariant (one reply, receipts written, no reserved attempts left, charges equal to logged provider requests); the twentieth charged four attempts for three logged requests, because an interrupted dispatch is charged whether or not the request reached the provider. That errs toward over-counting, never under-counting.</p>
+<p>The fix was to make time an input. The first worker now holds a 60-second lease, so no scheduling delay can fence it before the kill; the process is still really killed in the middle of a provider request. The second worker is started with a clock advanced past the dead worker's lease and ticket, so expiry no longer needs a sleep. No assertion was weakened and nothing was skipped. Re-run 30 times on both backends at the same load, the test passed 60 of 60 times; the old version failed once in eight.</p>
+<p>Two lessons transfer. A test that races a lease against the scheduler measures the host, so inject the clock. And a lease must be long relative to the worst scheduling delay your hosts can produce, or you will fence healthy workers: our early-fenced runs recovered correctly, but each handed the second worker work the first had already started (we did not count the redundant calls). (<code>tests/test_m14c_process.py</code>, <code>tests/m14c_worker.py</code>; the raw tallies are in <code>evidence/m28/m28r_reliability/</code>.)</p>
+<h2 id="what-it-costs">What it costs</h2>
+<ul>
+<li>A change during generation costs one extra model call, about ten seconds of the student's time at our measured turn latency. An unchanged learner costs nothing extra: there is a test asserting zero replans.</li>
+<li>The digest reads all of the learner's rows: 3 ms at 100 interactions, 33 ms at 10,000. Against a 10-second generation we did not optimise it.</li>
+<li>Digest equality is coarse. A change to an unrelated course also forces a replan. Finer dependency tracking would save calls and add a place to be wrong; at our rate of mid-turn changes it is not worth it.</li>
+<li>A student who edits continuously could keep a turn replanning; the attempt limit ends it as a failure rather than publishing something stale.</li>
+</ul>
+<h2 id="what-to-take-to-your-own-system">What to take to your own system</h2>
+<p>If your agent reads mutable user data, takes long enough for that data to change, and publishes a result:</p>
+<ol>
+<li><strong>Exactly-once publication is not freshness.</strong> Fencing and idempotency protect the workflow from itself.</li>
+<li><strong>Version the inputs, not just the outputs.</strong> Checking the records you cited cannot see new ones.</li>
+<li><strong>Check inside the publishing transaction, and know what isolation that gives you.</strong> Checking only at resume leaves the uninterrupted race; checking inside the transaction closes it only if the check's reads are protected from concurrent writers (a lock, a serializable transaction or a version column compared in the final write). Ours is qualified for SQLite and for the crash-and-resume window, not for concurrent writers on PostgreSQL.</li>
+<li><strong>Declare which steps read user state,</strong> so a change invalidates those and keeps the rest.</li>
+<li><strong>Treat external indexes as a separate, slower truth</strong> for deletion, and do not report completion you cannot verify.</li>
+</ol>
+<p>It does not apply, or not in this form, if your inputs are immutable snapshots, if your outputs are drafts a human reviews against current data, or if staleness of a few seconds is harmless.</p>
+<h2 id="where-the-faults-came-from">Where the faults came from</h2>
+<p>No learner data of any kind was used. Every fault was injected: the 216 trials (9 kill points, 4 recovery policies, a correction during the outage or not, 3 repetitions) are generated by <code>scripts/m25/native_faults.py</code> against PostgreSQL 16 with a scripted model provider; the four real-model cases (worker kill, correction, deletion, frozen worker) are generated by <code>scripts/m28/recovery_real.py</code> and <code>scripts/m28/recovery_final.py</code> against the local Qwen 3.8 27B model and a calculus turn we wrote. No human has used the system.</p>
+<h2 id="limits">Limits</h2>
+<p>Process faults only (kill, freeze, paused container). No host or disk failure, network partition, database failover or multi-host test. The 216-trial experiment used a scripted model and a multi-step workflow that differs from the product's single-agent path; the product path is covered by the real-model runs and regression tests above. This is a research prototype, not a deployed service. The learner-version check at publication is qualified for SQLite and for the crash-and-resume window; concurrent writers on PostgreSQL at default isolation are untested (see above).</p>
+<p><strong>Related.</strong> Article B (<code>B_THE_ECONOMICS_OF_PERSISTENT_AGENT_INTELLIGENCE.md</code>) explains why the agent keeps an explicit record at all, which is what a stale checkpoint can contradict; Article C (<code>C_WHY_CORRECT_ANSWERS_DO_NOT_MAKE_GOOD_TUTORS.md</code>) is about teaching quality above this layer.</p>
+<h2 id="reproduce">Reproduce</h2>
+<div class="highlight"><pre><span></span><code>scripts/m25/native_infra.sh<span class="w"> </span>up<span class="w"> </span><span class="o">&amp;&amp;</span><span class="w"> </span><span class="nb">eval</span><span class="w"> </span><span class="s2">&quot;</span><span class="k">$(</span>scripts/m25/native_infra.sh<span class="w"> </span>env<span class="k">)</span><span class="s2">&quot;</span>
+<span class="nv">EDUMAS_SOURCE_REVISION</span><span class="o">=</span><span class="k">$(</span>git<span class="w"> </span>rev-parse<span class="w"> </span>HEAD<span class="k">)</span><span class="w"> </span>python<span class="w"> </span>scripts/m25/native_faults.py<span class="w"> </span>--part<span class="w"> </span>all<span class="w"> </span>--reps<span class="w"> </span><span class="m">3</span><span class="w">   </span><span class="c1"># 216 trials, about 9 minutes</span>
+python<span class="w"> </span>scripts/m25/reliability_report.py
+<span class="nv">PYTHONPATH</span><span class="o">=</span>src:tests<span class="w"> </span>python<span class="w"> </span>-m<span class="w"> </span>pytest<span class="w"> </span>-q<span class="w"> </span>tests/test_m26_stale_learner_state.py<span class="w"> </span>tests/test_m26f_reliability.py<span class="w"> </span>tests/test_m23_durable.py
+<span class="nv">PYTHONPATH</span><span class="o">=</span>src<span class="w"> </span>python<span class="w"> </span>scripts/m26/d_check_recovery.py<span class="w"> </span>--rehearse<span class="w">                                      </span><span class="c1"># the four faults, scripted model</span>
+scripts/m25/native_infra.sh<span class="w"> </span>down
+</code></pre></div>
+
+<p>Evidence: <code>evidence/m25/reliability/</code>, <code>evidence/m26f/d/recovery.json</code>, <code>evidence/m28/d/recovery.json</code>.</p>
+    </div>
+    <nav class="pager" aria-label="Article navigation"><a class="next" href="economics-of-persistent-agent-intelligence.html"><span>Next</span>The economics of persistent agent intelligence</a></nav>
+  </main>
+</div>
+<footer class="site-footer">
+  <div class="wrap">
+    <p>EduMAS v0.1.0 is a <strong>research preview</strong>: synthetic learners, coding-agent reviewers, one model, no human outcome. These are draft technical reports; standalone publication awaits further editorial review.</p>
+    <p><a href="https://github.com/QiaomuLi150/EduMAS" rel="noopener">Repository</a> · <a href="https://github.com/QiaomuLi150/EduMAS/releases/tag/v0.1.0" rel="noopener">v0.1.0 release</a> · <a href="https://github.com/QiaomuLi150/EduMAS/blob/main/LICENSE" rel="noopener">Apache-2.0</a></p>
+  </div>
+</footer>
+<script type="module">
+  const dark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+  try {
+    const { default: mermaid } = await import('https://cdn.jsdelivr.net/npm/mermaid@11.4.1/dist/mermaid.esm.min.mjs');
+    mermaid.initialize({ startOnLoad: false, theme: dark ? 'dark' : 'neutral', securityLevel: 'strict' });
+    await mermaid.run({ querySelector: 'pre.mermaid' });
+  } catch (e) { /* the diagram source stays visible */ }
+</script>
+</body>
+</html>

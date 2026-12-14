@@ -1,0 +1,42 @@
+name: pages
+# Builds the engineering-articles site (site/) from reports/EDUMAS3_M28/articles/ and deploys it to GitHub Pages.
+# Needs Settings > Pages > Build and deployment > Source = "GitHub Actions" (a repository setting this workflow does not change).
+on:
+  push:
+    branches: [main]
+    paths: ["site/**", "reports/EDUMAS3_M28/articles/**", "reports/EDUMAS3_M25/figures/**", "scripts/site/**", ".github/workflows/pages.yml"]
+  pull_request:
+    paths: ["site/**", "reports/EDUMAS3_M28/articles/**", "reports/EDUMAS3_M25/figures/**", "scripts/site/**", ".github/workflows/pages.yml"]
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: pages
+  cancel-in-progress: false
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install markdown==3.5.2 Pygments==2.17.2
+      - run: python scripts/site/build_site.py
+      - name: The committed site/ matches what the articles produce
+        run: git diff --exit-code -- site
+      - uses: actions/upload-pages-artifact@v3
+        with: {path: site}
+  deploy:
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

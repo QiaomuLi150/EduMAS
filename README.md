@@ -10,7 +10,7 @@
 [![Python 3.12](https://img.shields.io/badge/python-3.12-3776AB.svg)](docs/INSTALL.md)
 [![Status: research preview](https://img.shields.io/badge/status-research%20preview-orange.svg)](#status)
 
-[Status](#status) · [Contributions](#three-principal-contributions) · [Architecture](#architecture) · [Quickstart](#quickstart) · [Configuration](#configuration) · [Evidence](#evaluation-what-the-evidence-supports) · [Limitations](#known-limitations) · [Layout](#repository-layout) · [Citing](#citing)
+[Status](#status) · [Contributions](#three-principal-contributions) · [Architecture](#architecture) · [Quickstart](#quickstart) · [Configuration](#configuration) · [Evidence](#evaluation-what-the-evidence-supports) · [Limitations](#known-limitations) · [Articles](#engineering-articles) · [Layout](#repository-layout) · [Citing](#citing)
 
 </div>
 
@@ -217,6 +217,18 @@ python scripts/m28/verify_excerpts.py && python scripts/m28/figures.py --check
 
 Real authentication and authorisation; a **server-authoritative** record of the help shown; protected assessment information; privacy, retention and physical-erasure controls; admission and overload management at the edge; batched model serving; monitoring; educator review of the content; a data-protection review before any real student data.
 
+## Engineering articles
+
+Three draft technical reports on the engineering questions behind the three contributions. They are published as web pages at **<https://qiaomuli150.github.io/EduMAS/>** and live in the repository as Markdown. Standalone publication awaits further editorial review. Everything in them is synthetic learners, a coding-agent reviewer and one local model; none of it shows that students learn more.
+
+| Article | Summary | Read | Source |
+|---|---|---|---|
+| **A. When agent checkpoints go stale** (contribution A) | How we reuse an agent's finished work without publishing answers based on things the user has since changed. | [Web page](https://qiaomuli150.github.io/EduMAS/when-agent-checkpoints-go-stale.html) | [`A_WHEN_AGENT_CHECKPOINTS_GO_STALE.md`](reports/EDUMAS3_M28/articles/A_WHEN_AGENT_CHECKPOINTS_GO_STALE.md) |
+| **B. The economics of persistent agent intelligence** (contribution B) | When is it worth keeping an explicit record of a user, rather than rebuilding your picture of them with the model each time? We built both, measured both, and our first answer turned out to be wrong twice. | [Web page](https://qiaomuli150.github.io/EduMAS/economics-of-persistent-agent-intelligence.html) | [`B_THE_ECONOMICS_OF_PERSISTENT_AGENT_INTELLIGENCE.md`](reports/EDUMAS3_M28/articles/B_THE_ECONOMICS_OF_PERSISTENT_AGENT_INTELLIGENCE.md) |
+| **C. Why correct answers don't make good AI tutors** (contribution C) | We gave our tutor textbooks and a curriculum graph, and its answers stayed correct. Its teaching still failed in a way neither could touch, and the last failure we found was one our own safeguards were built to prevent. | [Web page](https://qiaomuli150.github.io/EduMAS/why-correct-answers-do-not-make-good-tutors.html) | [`C_WHY_CORRECT_ANSWERS_DO_NOT_MAKE_GOOD_TUTORS.md`](reports/EDUMAS3_M28/articles/C_WHY_CORRECT_ANSWERS_DO_NOT_MAKE_GOOD_TUTORS.md) |
+
+The [article-to-evidence index](https://qiaomuli150.github.io/EduMAS/evidence-index.html) ([Markdown](reports/EDUMAS3_M28/articles/ARTICLE_EVIDENCE_INDEX.md)) links every major claim of the three articles to its evidence. The site is built from the Markdown by `scripts/site/build_site.py` into `site/` and deployed by `.github/workflows/pages.yml`; the article text is rendered as written.
+
 ## Roadmap
 
 [`ROADMAP.md`](ROADMAP.md): reliability and correctness first (PostgreSQL concurrency qualification, publication-time consistency), then educational quality, scalability evidence, production prerequisites and human research. These are candidates, not commitments.
@@ -236,16 +248,6 @@ Real authentication and authorisation; a **server-authoritative** record of the 
 | licence and third-party material | [`docs/LICENSE_DECISION.md`](docs/LICENSE_DECISION.md), [`docs/LICENSE_INVENTORY.md`](docs/LICENSE_INVENTORY.md), [`reports/EDUMAS3_M27/THIRD_PARTY_NOTICES.md`](reports/EDUMAS3_M27/THIRD_PARTY_NOTICES.md) |
 | what changed | [`CHANGELOG.md`](CHANGELOG.md), [`docs/RELEASE_NOTES_v0.1.0.md`](docs/RELEASE_NOTES_v0.1.0.md) |
 
-### The three engineering articles
-
-Draft technical reports in [`reports/EDUMAS3_M28/articles/`](reports/EDUMAS3_M28/articles/); standalone publication awaits further editorial review.
-
-- **A. When agent checkpoints go stale**: exactly-once execution is not "still true when delivered".
-- **B. The economics of persistent agent intelligence**: when explicit user state beats reconstruction, and when it does not.
-- **C. Why correct answers do not make good AI tutors**: a failure-driven account of the teaching defects and fixes.
-
-[`ARTICLE_EVIDENCE_INDEX.md`](reports/EDUMAS3_M28/articles/ARTICLE_EVIDENCE_INDEX.md) links every major claim to its evidence.
-
 ## Supported educational workflows
 
 Explain a concept · progressive hints on an open exercise (three levels) · plain feedback on a wrong answer without giving the right one · prerequisite review · independent assessment (a helped answer is recorded as assisted) · persistent depth and style preferences with their scope · course switching with isolated records · inspect, correct and delete what the system believes about you.
@@ -263,6 +265,7 @@ Explain a concept · progressive hints on an open exercise (three levels) · pla
 | `evidence/` | the evidence that may be redistributed |
 | `reports/` | design, registers, protocols, results and the three articles |
 | `docs/` | install, demo, reproduction, licence and evidence guides |
+| `site/` | the engineering-articles web site (generated from `reports/EDUMAS3_M28/articles/` by `scripts/site/build_site.py`) |
 
 Exported from a recorded research revision without git history (`RELEASE_MANIFEST.json`, `SOURCE_REVISION`). Benchmark text, reviewer message files, credentials and private learner data are not included.
 
