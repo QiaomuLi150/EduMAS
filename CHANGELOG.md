@@ -24,4 +24,4 @@ Apache-2.0 (code and authored material; third-party material keeps its own terms
 - Articles: transaction semantics stated precisely, measured observations in place of absolute scheduling claims, tokens distinguished from money, similar scores not described as equivalence, the memory comparison table completed.
 
 ### Known limitations
-See the README. Notably: no human or educator evaluation; no real authentication; publication-time freshness under concurrent PostgreSQL writers is unqualified; real-model concurrency unmeasured; hosted CI not yet run.
+See the README. Notably: no human or educator evaluation; no real authentication; publication-time freshness under concurrent PostgreSQL writers is unqualified; real-model concurrency unmeasured.

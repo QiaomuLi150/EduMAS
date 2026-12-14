@@ -65,4 +65,4 @@ Without a database, benchmark files or the reviewer's message files, the corresp
 | answers labelled "hinted" instead of "independent" | correct: a value submitted after a hint on that exercise is recorded as assisted |
 
 ## 6. Not supported or not verified
-Other models or tokenizers; concurrent real-model load; any multi-host deployment; real authentication (the demo identity is a server-issued token); hosted CI (`.github/workflows/ci.yml` has never run).
+Other models or tokenizers; concurrent real-model load; any multi-host deployment; real authentication (the demo identity is a server-issued token).

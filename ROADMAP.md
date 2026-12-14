@@ -35,4 +35,4 @@ These are **candidates for later versions, not commitments and not part of v0.1.
 - Other models and other courses.
 
 ## Housekeeping after publication
-Hosted CI results for the public repository; a licence decision recorded in `LICENSE`; the three articles after editorial review.
+The three articles after editorial review.
