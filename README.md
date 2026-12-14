@@ -4,6 +4,15 @@
 
 > **Status: research preview for local research, engineering evaluation and educational experimentation.** Learners are synthetic; replies were judged by coding agents, not teachers; one 27B model (`Qwen/Qwen3.8-27B-INT4`). **No human has used it, no learning gain is claimed, and it is not a qualified public multi-user service.** There is no real authentication. Release identity and checksums: `RELEASE_MANIFEST.json`.
 
+## Origin: the original EduMAS paper
+EduMAS started as the multi-agent framework in **Q. Li, D. Lee, Y. Xie and S. Chakravarty, "EduMAS: A Novel LLM-Powered Multi-Agent Framework for Educational Support," 2024 IEEE International Conference on Big Data (Big Data), pp. 8281-8288: <https://ieeexplore.ieee.org/abstract/document/10826103>.**
+
+*Motivation.* LLM-based educational support struggles with organising knowledge, keeping expertise consistent across different parts of learning, and adapting to the learner's context. The paper proposed a **Graph Navigator** (knowledge-path extraction and selection over a concept graph), a **Learning Coordinator** (task decomposition, quality control, and adaptation to emotional state and background) and **Specialized Agents** (concept clarifier, application analyst, experiment mentor, connection builder). On 60 college-physics questions on Newton's laws, six LLM evaluators preferred it to raw GPT-4o-mini (win rates 59%, 59% and 63% against 31%, 29% and 27% across three question types), and ablations indicated that each component contributed.
+
+*How this repository relates to it.* This is the later engineering continuation. It re-examined those design choices under controlled comparisons with fixed adoption rules, and moved the emphasis to what the paper listed as future work: persistent learner state, instructional control and reliable execution. **Some of the paper's choices did not hold up as defaults:** in later matched comparisons a single agent matched fixed multi-agent decomposition at about half the tokens, and graph-expanded retrieval did not improve answer accuracy (`docs/ENGINEERING_EVIDENCE.md`, decisions D7 and D11 in the register), so the shipped default is one agent plus a deterministic controller; the optional multi-agent and retrieval paths remain in the code. The paper's results are cited for context and are **not** carried over as evidence for this version, whose evaluation design, models and judges differ.
+
+If you use this repository, please cite the paper above and this repository.
+
 ## Engineering problems addressed
 1. An interrupted agent computation can publish an answer built on user information that has since changed.
 2. Rebuilding a user model from the conversation on every request is expensive and can personalise inconsistently.
