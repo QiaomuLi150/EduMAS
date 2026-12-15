@@ -222,7 +222,7 @@ All results use `Qwen/Qwen3.8-27B-INT4`, synthetic or benchmark-derived cases, a
 > [!TIP]
 > **Supported** (under the stated conditions: synthetic learners, one model, coding-agent reviewer):
 > - The `p3` default reads help requests better and gives the answer away less than the earlier default: acceptable teaching 55/66 vs 40/66, give-aways 4/48 vs 17/48, help routing 26/30 vs 7/30 (paired interval of the gain [0.12, 0.33]).
-> - It works on phrasing the developer never saw (66 messages written by an independent reviewer; routing 26/30).
+> - It works on phrasing the developer never saw (66 messages written by the reviewing coding agent, which also graded the replies; routing 26/30).
 > - A worker killed or frozen mid-turn, a preference corrected mid-turn, or an erased interaction never produces a duplicate, stale or erased reply at the final default, in the four real-model cases (kill, change, delete, zombie; one run each, not a rate).
 > - Recovery numbers above (15/27 → 0/27 stale replies), on a scripted provider.
 
@@ -348,7 +348,7 @@ Exported from a recorded research revision without git history (`RELEASE_MANIFES
 
 ## Citing
 
-If you use this repository, please cite the paper and this repository.
+If you use this repository, please cite the paper and this repository. GitHub's **Cite this repository** button reads [`CITATION.cff`](CITATION.cff). To report a problem or contribute, see [`CONTRIBUTING.md`](CONTRIBUTING.md) and [`SECURITY.md`](SECURITY.md).
 
 ```bibtex
 @inproceedings{li2024edumas,
