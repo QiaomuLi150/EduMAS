@@ -141,7 +141,7 @@ At READ COMMITTED each statement sees a fresh snapshot. So a writer that committ
 
 **Test.** Two PostgreSQL connections, one publishing and one changing the learner, with each interleaving forced by holding one side inside its open transaction, for four writes: adding a preference, correcting it, removing it, and deleting a graded attempt. All 9 tests pass: in every case the publication either waits and is rejected, or the write waits until the reply is committed. As controls, removing only the publisher's lock publishes the stale reply, and removing the writers' lock makes all 8 interleaving cases fail.
 
-Two limits remain. The publication check, and therefore this lock, applies to durable turns; the ordinary non-durable path does not re-check before replying. And the protection holds only for writers that take the lock, so any new path that changes learner state has to take it too.
+Two limits remain. The publication check, and therefore this lock, applies to durable turns (the path that records each step so another worker can finish it); the ordinary path does not re-check before replying. And the protection holds only for writers that take the lock, so any new path that changes learner state has to take it too.
 
 ## The second bug: no crash required
 
@@ -228,7 +228,7 @@ One test in our suite starts a worker process, lets the scripted model provider 
 
 We did not lengthen a timeout. We ran the first worker alone 24 times: 16 were killed at the third request as intended, and 8 were fenced after zero, one or two requests. The pattern fits CPU starvation delaying the heartbeat past the one-second lease, so storage refused the worker's next write and the worker stopped. That is fencing doing its job, and it meant the test sometimes never reached the fault it was written to inject. It was measuring the scheduler. (One earlier batch had a single first worker exit abnormally; we could not reproduce it in 24 further runs and do not know the cause.)
 
-It raised a fair question about the system: does recovery stay correct when a worker is fenced early instead of killed? In 20 runs that let the second worker recover whatever the first worker did, 19 satisfied every invariant (one reply, receipts written, no reserved attempts left, charges equal to logged provider requests). The twentieth charged four attempts for three logged requests, because an interrupted dispatch is charged whether or not the request reached the provider. That errs toward over-counting, never under-counting.
+It raised a fair question about the system: does recovery stay correct when a worker is fenced early instead of killed? In 20 runs that let the second worker recover whatever the first worker did, 19 satisfied every invariant (one reply, audit records written, no reserved budget left, charges equal to logged provider requests). The twentieth charged four attempts for three logged requests, because an interrupted dispatch is charged whether or not the request reached the provider. That errs toward over-counting, never under-counting.
 
 The fix was to make time an input. The first worker now holds a 60-second lease, so no scheduling delay can fence it before the kill; the process is still really killed in the middle of a provider request. The second worker starts with a clock advanced past the dead worker's lease, so expiry needs no sleep. No assertion was weakened and nothing was skipped. Re-run 30 times on both backends at the same load, the test passed 60 of 60 times; the old version failed once in eight.
 
@@ -261,7 +261,7 @@ No learner data of any kind was used, and no human has used the system. Every fa
 
 Process faults only (kill, freeze, paused container). No host or disk failure, network partition, database failover or multi-host test. The 216-trial experiment used a scripted model and a multi-step workflow that differs from the product's single-agent path; the product path is covered by the real-model runs and regression tests above. This is a research prototype, not a deployed service. The learner-version check at publication covers durable turns only. Its PostgreSQL interleavings are forced in a test against one server, not under load or across hosts.
 
-**Related.** Article B (`B_THE_ECONOMICS_OF_PERSISTENT_AGENT_INTELLIGENCE.md`) explains why the agent keeps an explicit record at all, which is what a stale checkpoint can contradict; Article C (`C_WHY_CORRECT_ANSWERS_DO_NOT_MAKE_GOOD_TUTORS.md`) is about teaching quality above this layer.
+**Related.** *The economics of persistent agent intelligence* explains why the agent keeps an explicit record at all, which is what a stale checkpoint can contradict; *Why correct answers don't make good AI tutors* is about teaching quality above this layer.
 
 ## Appendix: version codes, run records and reproduction
 

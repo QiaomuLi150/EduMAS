@@ -4,6 +4,13 @@ Format follows Keep a Changelog; versions follow Semantic Versioning. The projec
 
 ## [Unreleased]
 
+### Added
+- A no-memory tutor run afterwards on Experiment 4's 60 cases, reported in Article B as post hoc and only for the 28 program-scored cases (`evidence/m27/i/no_memory_arm.json`, counts only).
+- `scripts/m28/human_agreement.py`: once a blind grading sheet is filled in, it opens the sealed answer key with a passphrase given at run time and reports human-against-agent agreement. Articles B and C have pending sections for its output. No human grades exist yet.
+
+### Changed
+- The three engineering articles: plainer wording, internal codes removed from the text.
+
 ### Fixed
 - On PostgreSQL, a learner-state write committing between the publication-time freshness check and the publication was not excluded (the check locked nothing). Every learner-state write now takes the per-learner row lock that erasure already took, and the publication takes it first. `tests/test_publication_freshness_pg.py` forces both interleavings.
 
