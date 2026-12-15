@@ -5,8 +5,8 @@ These are **candidates for later versions, not commitments and not part of v0.1.
 ## Potential v0.2.0 priorities
 
 ### P0: reliability and correctness
-- **Deterministic PostgreSQL concurrency qualification.** Force the interleavings of a learner-state change (correction, deletion) with the publication transaction and with worker takeover, and show what is excluded. Today the version check at publication is qualified for SQLite and for the crash-and-resume window only (`articles/A_*`, Limits).
-- **Publication-time learner-state consistency.** Decide and test the mechanism that makes the check meaningful on PostgreSQL (row or advisory locks, a stricter isolation level, or a version compared in the final write).
+- **PostgreSQL concurrency beyond publication.** The interleavings of a learner-state write with the publication transaction are now forced and tested (`tests/test_publication_freshness_pg.py`). Still open: the same with worker takeover, and behaviour under load.
+- **Freshness on the non-durable path.** The publication check runs on durable turns only; decide whether ordinary turns should re-check before replying.
 - **The remaining diagnostic worker anomaly.** One worker exited with code 1 once in about 70 diagnostic runs; capture stderr and find the cause.
 - **More targeted end-to-end regression tests** where a stored fact must reach the prompt or the record.
 

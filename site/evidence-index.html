@@ -83,10 +83,10 @@
 <td>P3</td>
 </tr>
 <tr>
-<td>the version check runs inside the publication transaction; SQLite serializes writers; PostgreSQL interleavings with a concurrent correction are <strong>untested</strong> (stated limitation)</td>
-<td>The fix (including the row-lock design note, which is not built or tested); What to take; Limits</td>
-<td><code>src/edumas/edu/accept.py</code> (<code>publish_check</code>), <code>src/edumas/baselines.py</code>, <code>ROADMAP.md</code> P0</td>
-<td>P1 for the code reading; the interleaving is an open question</td>
+<td>on PostgreSQL the publication and every learner-state write take one per-learner row lock; forced interleavings show a stale reply cannot publish (durable turns only)</td>
+<td>The fix; What to take; Limits</td>
+<td><code>src/edumas/edu/accept.py</code> (<code>publication_hook</code>), <code>tests/test_publication_freshness_pg.py</code></td>
+<td>P3</td>
 </tr>
 <tr>
 <td>the intermittent crash test was a wall-clock coupling, fixed with a long lease and an injected clock; 60 of 60 runs pass</td>

@@ -70,6 +70,6 @@ The rows for the confirmation on a fresh cohort (campaign FQ) are below; the row
 ## v0.1.0 additions
 | Claim | Strength | Evidence | Limit |
 |---|---|---|---|
-| The learner-state check at publication is qualified for SQLite and for the crash-and-resume window | S / E | `tests/test_m26_stale_learner_state.py`, 216 scripted-provider trials | **PostgreSQL interleavings of a concurrent correction with the publication transaction are untested**: by code reading no lock or stricter isolation protects the check's reads; listed as a P0 roadmap item; no claim that all interleavings are safe |
+| A durable turn cannot publish a reply planned on learner state that a concurrent write is changing (SQLite, and PostgreSQL at READ COMMITTED) | S / E | `tests/test_publication_freshness_pg.py` (four writes, both orderings, with controls), `tests/test_m26_stale_learner_state.py`, 216 scripted-provider trials | durable turns only; writes that take the learner lock; one server, not under load; the non-durable path does not re-check |
 | Extraction: 68 vs 96 calls at F1 0.830 vs 0.842 | E | register D1, D2 | the interval of the difference includes zero: no equivalence claim |
 | Articles: cost is model tokens and calls, not money | documentation | Article B | |
