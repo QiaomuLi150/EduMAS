@@ -82,7 +82,7 @@ EduMAS started as the multi-agent framework in **Q. Li, D. Lee, Y. Xie and S. Ch
 | Contribution | Evidence (each number belongs to the system that produced it) |
 |---|---|
 | **A** | 216 scripted-provider fault trials on PostgreSQL with real `SIGKILL`: ordinary checkpoint resume published stale replies in **15 of 27** correction cases, version-aware resume in **0 of 27**; fenced full restart also 0 of 27 with more recomputation (1.56 vs 0.72 redundant calls). Four real-model recovery cases passed at the final default. |
-| **B** | extraction F1 **0.842** with the model on every message (96 calls) vs **0.830** adaptive (68 calls), about 29% fewer extraction calls (interval of the difference includes zero: not shown equivalent); a model-written profile matched the typed record on new cases; memory lifecycle and break-even analysis; negative and inconsistent personalisation findings kept |
+| **B** | extraction F1 **0.842** with the model on every message (96 calls) vs **0.833** adaptive (68 calls), about 29% fewer extraction calls (interval of the difference includes zero: not shown equivalent); a model-written profile matched the typed record on new cases; memory lifecycle and break-even analysis; negative and inconsistent personalisation findings kept |
 | **C** | `p3` (100 contexts): acceptable replies 40/66 → **55/66**, answers given away 17/48 → **4/48**, help routed to a hint 7/30 → **26/30**. `p6`: conversational handling 0 → **20/24**, wrong-answer handling 1 → **20/24**. `p9`: a targeted defect correction, **qualified with the label "defect not exercised live; the effect rests on the scripted reproducers"**. A strong prompted tutor scored 46/66; superiority over it is **not** claimed. |
 
 **Not claimed:** formal equivalence of the adaptive and always-on extractors, universally better memory, human learning effectiveness, universal correctness.
@@ -208,7 +208,7 @@ All results use `Qwen/Qwen3.8-27B-INT4`, synthetic or benchmark-derived cases, a
 
 | Question | Result | System, workload, n |
 |---|---|---|
-| Does adaptive extraction save calls? | 68 vs 96 calls, F1 0.830 vs 0.842 | rules-first vs always-on; 96 live cases (class B/C) |
+| Does adaptive extraction save calls? | 68 vs 96 calls, F1 0.833 vs 0.842 | rules-first vs always-on; 96 live cases (class B/C) |
 | Is the typed record better than a model-written profile? | no demonstrated difference on fresh cases (40/66 vs 40/66) | M28-I, 100 contexts |
 | Did the instructional control help? | 55/66 vs 40/66 (`p3`); 20/24 and 20/24 (`p6`) | reviewer-written messages; each level separately |
 | Did textbook retrieval or graph expansion help? | no: correct 54 / 54 / 53 of 60 | 60 questions |

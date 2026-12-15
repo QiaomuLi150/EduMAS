@@ -8,7 +8,7 @@ Our tutoring agent keeps a record of each student: what they answered, how they 
 
 We built the usual machinery: idempotent submission, leases with fencing tokens, hash-checked checkpoints, publication in a single transaction. Under fault injection it did what it promised and published one reply per request. That one reply was sometimes built on data the student had just corrected.
 
-This article is about the gap between *"executed exactly once"* and *"still true when delivered"*, and the 30 lines that closed it. Version codes, run records and reproduction commands are in the appendix at the end.
+This article is about the gap between *"executed exactly once"* and *"still true when delivered"*, and the version check that closed it. Version codes, run records and reproduction commands are in the appendix at the end.
 
 ## The failure
 
@@ -116,7 +116,7 @@ The resume rule in `Executor._resume` (`src/edumas/executor.py`):
                 reason = "learner_state_changed"      # M25: this output (or an input of it) was derived from learner state that has since been corrected or deleted
 ```
 
-That is version-aware resume: 0.84 fewer redundant calls than restarting, 0.39 more than resuming blindly.
+That is version-aware resume: 0.83 fewer redundant calls than restarting, 0.39 more than resuming blindly.
 
 **What the check does and does not guarantee.** The learner-version comparison runs inside the publication transaction (`edu/accept.py: publish_check`, in the same transaction that finishes the run), after the workflow fence. With SQLite, writers are serialized, so a correction cannot slip between the check and the publication. With PostgreSQL at its default isolation level, the check's reads used to lock nothing: a correction on another connection that committed after those reads and before the publication committed was not excluded. That was a real race, and we have now closed it.
 
