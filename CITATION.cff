@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite the software and the original paper."
+title: "EduMAS: persistent, personalised AI agents for educational support"
+version: 0.1.0
+date-released: "2026-12-14"
+license: Apache-2.0
+repository-code: "https://github.com/QiaomuLi150/EduMAS"
+url: "https://qiaomuli150.github.io/EduMAS/"
+abstract: "A research-engineering tutor for introductory mechanics and calculus: version-aware durable agent execution, an inspectable typed learner record, and a deterministic instructional controller. Research preview with synthetic learners only."
+keywords: [education, tutoring, llm-agents, durable-execution, learner-model, research-preview]
+authors:
+  - alias: QiaomuLi150
+references:
+  - type: conference-paper
+    title: "EduMAS: A Novel LLM-Powered Multi-Agent Framework for Educational Support"
+    authors:
+      - {family-names: Li, given-names: "Q."}
+      - {family-names: Lee, given-names: "D."}
+      - {family-names: Xie, given-names: "Y."}
+      - {family-names: Chakravarty, given-names: "S."}
+    collection-title: "2024 IEEE International Conference on Big Data (Big Data)"
+    year: 2024
+    start: 8281
+    end: 8288
+    url: "https://ieeexplore.ieee.org/abstract/document/10826103"

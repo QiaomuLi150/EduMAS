@@ -40,7 +40,7 @@ A licence on the code does **not** automatically license anything else in the re
 | MRBench V2 and SciBench text, MathDial material | benchmark licences (MRBench V2 MathDial part: CC BY-SA 4.0; SciBench: textbook origin unclear); read locally, never redistributed. The scanner drops the files that quote them |
 | EdNet | CC BY-NC 4.0, non-commercial research use |
 | Textbook passages (897) | CC BY-SA text is not stored in the repository; OpenStax forbids ingestion into generative AI and is excluded everywhere |
-| The independent reviewer's held-out message files and the blind keys of live rounds that contain benchmark text | restricted evaluation material (hashes are recorded; the export scan checks for their wording) |
+| The reviewing coding agent's held-out message files and the blind keys of live rounds that contain benchmark text | restricted evaluation material (hashes are recorded; the export scan checks for their wording) |
 | Model weights (`Qwen/Qwen3.8-27B-INT4`, `Qwen/Qwen3-VL-Embedding-2B`) | each model's own licence; not distributed; check before deployment |
 | The development repository history | holds benchmark files and a committed virtual environment; **never push it**: publish only the revision-pinned sanitized export |
 

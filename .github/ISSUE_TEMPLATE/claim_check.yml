@@ -1,0 +1,12 @@
+name: A number or claim looks wrong
+description: An article, README or report statement that does not match its evidence
+labels: [documentation, evidence]
+body:
+  - type: input
+    id: where
+    attributes: {label: Where, description: "File or page and the sentence."}
+    validations: {required: true}
+  - type: textarea
+    id: why
+    attributes: {label: What the evidence says instead, description: "The evidence file and value you found."}
+    validations: {required: true}

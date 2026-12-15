@@ -91,7 +91,7 @@ Used unmodified, as installed libraries: certifi (MPL-2.0), psycopg (LGPL-3.0-on
 | EdNet KT1 | CC BY-NC 4.0, non-commercial research; accepted by the owner | no |
 | OpenStax | forbids ingestion into generative AI | excluded from every experiment |
 | Licensed textbook passages (897) | see `reports/EDUMAS3_M27/THIRD_PARTY_NOTICES.md` | the corpus manifest only |
-| ATG's reviewer-written message files | project-authored by the independent reviewer | no (hashes recorded) |
+| ATG's reviewer-written message files | project-authored by the reviewing coding agent | no (hashes recorded) |
 | Model weights (`Qwen/Qwen3.8-27B-INT4`) | the model's own licence; not distributed | no |
 
 Open items for the owner: choose a licence for the code and the authored content; confirm that every dependency licence above is compatible with that choice; decide whether the course content may be published.

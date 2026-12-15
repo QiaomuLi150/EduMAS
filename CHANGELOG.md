@@ -5,6 +5,7 @@ Format follows Keep a Changelog; versions follow Semantic Versioning. The projec
 ## [Unreleased]
 
 ### Added
+- Repository page files: `CITATION.cff` (GitHub's "Cite this repository"), `CONTRIBUTING.md`, `SECURITY.md`, issue and pull-request templates, and a social preview image (`docs/assets/social-preview.png`, source `.html`; uploaded by the owner in the repository settings).
 - A no-memory tutor run afterwards on Experiment 4's 60 cases, reported in Article B as post hoc and only for the 28 program-scored cases (`evidence/m27/i/no_memory_arm.json`, counts only).
 - `scripts/m28/human_agreement.py`: once a blind grading sheet is filled in, it opens the sealed answer key with a passphrase given at run time and reports human-against-agent agreement. Articles B and C have pending sections for its output. No human grades exist yet.
 
