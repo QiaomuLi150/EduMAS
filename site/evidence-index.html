@@ -83,10 +83,10 @@
 <td>P3</td>
 </tr>
 <tr>
-<td>the version check runs inside the publication transaction; SQLite serializes writers; PostgreSQL interleavings with a concurrent correction are <strong>untested</strong> (stated limitation)</td>
-<td>The fix (including the row-lock design note, which is not built or tested); What to take; Limits</td>
-<td><code>src/edumas/edu/accept.py</code> (<code>publish_check</code>), <code>src/edumas/baselines.py</code>, <code>ROADMAP.md</code> P0</td>
-<td>P1 for the code reading; the interleaving is an open question</td>
+<td>on PostgreSQL the publication and every learner-state write take one per-learner row lock; forced interleavings show a stale reply cannot publish (durable turns only)</td>
+<td>The fix; What to take; Limits</td>
+<td><code>src/edumas/edu/accept.py</code> (<code>publication_hook</code>), <code>tests/test_publication_freshness_pg.py</code></td>
+<td>P3</td>
 </tr>
 <tr>
 <td>the intermittent crash test was a wall-clock coupling, fixed with a long lease and an injected clock; 60 of 60 runs pass</td>
@@ -141,6 +141,12 @@
 <td>the previous typed record (no textbooks; arm B0 of that campaign, <strong>not</strong> a no-memory tutor) led the run: 34/36 subject, 10/24 teaching, 13 give-aways, 113k prompt tokens; paired intervals include zero; the new system failed its adoption rule and the earlier defaults were kept</td>
 <td>Experiment 4</td>
 <td><code>evidence/m27/i/analysis_final.json</code>, <code>reports/EDUMAS3_M27/PROTOCOL_M27I.md</code>, <code>reports/EDUMAS3_M27/FINAL_INTEGRATED_EDUCATIONAL_EVALUATION.md</code></td>
+<td>P5 (rows not distributed)</td>
+</tr>
+<tr>
+<td>a no-memory tutor added after that run, program-scored cases only (28 of 60): 20 against AI profile 23, new typed record 22, previous typed record 27; not preregistered, other cases ungraded</td>
+<td>Experiment 4 (added afterwards)</td>
+<td><code>evidence/m27/i/no_memory_arm.json</code></td>
 <td>P5 (rows not distributed)</td>
 </tr>
 <tr>

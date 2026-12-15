@@ -118,16 +118,30 @@ The resume rule in `Executor._resume` (`src/edumas/executor.py`):
 
 That is version-aware resume: 0.84 fewer redundant calls than restarting, 0.39 more than resuming blindly.
 
-**What the check does and does not guarantee.** The learner-version comparison runs inside the publication transaction (`edu/accept.py: publish_check`, called from `baselines.py` in the same transaction that finishes the run), and the workflow fence is checked in that transaction too. With SQLite, writers are serialized, so the check and the publication cannot interleave with a correction. With PostgreSQL at its default isolation level the check reads the learner's rows without locking them, and we take no advisory lock around it: a correction that commits after the check's reads and before the publication commits is **not excluded by anything we do, and we have not tested that interleaving**. What we measured is the much larger window of a worker that died and was replaced; we make no claim that every PostgreSQL interleaving is safe. This is listed under Limits and in the project roadmap as a targeted qualification item.
+**What the check does and does not guarantee.** The learner-version comparison runs inside the publication transaction (`edu/accept.py: publish_check`, in the same transaction that finishes the run), after the workflow fence. With SQLite, writers are serialized, so a correction cannot slip between the check and the publication. With PostgreSQL at its default isolation level, the check's reads used to lock nothing: a correction on another connection that committed after those reads and before the publication committed was not excluded. That was a real race, and we have now closed it.
 
-**How we would close the PostgreSQL race (a design, not built or tested).** Make the check and every learner-state write exclude each other with one lock, taken inside the publication transaction before the digest is recomputed:
+**Closing the PostgreSQL race.** Every write to a learner's graded attempts or preferences now takes one row lock for that learner, the same lock erasure already took, and the publication takes it first, before the fence and before the version is recomputed:
 
 ```sql
--- in the publication transaction, before learner_version() is recomputed
-SELECT 1 FROM edu_learners WHERE learner_id = :learner FOR UPDATE;     -- or: SELECT pg_advisory_xact_lock(hashtext(:learner));
+SELECT learner_id FROM mem_index_owners WHERE learner_id = :learner FOR UPDATE;
 ```
 
-Two details decide whether it works. First, lock one per-learner row (or take an advisory lock), not the observation rows the digest reads: a row lock on those rows blocks a concurrent correction or deletion but not an *insert*, and an inserted preference is exactly the case the digest exists to catch. Second, the lock only excludes writers that also take it, so every path that adds, corrects or deletes learner state must lock the same row first. At PostgreSQL's default isolation each statement sees a fresh snapshot, so reading the digest after the lock is granted sees everything committed before it. Serializable isolation or a version column compared in the final write would also work; the row lock is the smallest change. Until the interleavings are forced against a real PostgreSQL and shown to be excluded, we claim none of this.
+The publication hook, in `src/edumas/edu/accept.py`:
+
+<!-- excerpt: src/edumas/edu/accept.py#102-106 -->
+```python
+    def hook(status):
+        if status in PUBLISHABLE: memory.lock_index_owner(learner_id)
+        fence(status)
+        if status in PUBLISHABLE: publish_check(memory.r, run_id, learner_id)
+    return hook
+```
+
+At READ COMMITTED each statement sees a fresh snapshot. So a writer that committed before the lock was granted is visible to the check, and a writer that arrives later waits until the reply is committed. We locked one row per learner rather than the rows the digest reads, because locking those would block a correction or deletion but not an insert, and an inserted preference is exactly what the digest exists to catch. We chose it over a version column because it needs no schema change: only the writers had to take a lock that already existed. The order (learner first, then workflow row) matches erasure, so the two cannot deadlock each other.
+
+**Test.** Two PostgreSQL connections, one publishing and one changing the learner, with each interleaving forced by holding one side inside its open transaction, for four writes: adding a preference, correcting it, removing it, and deleting a graded attempt. All 9 tests pass: in every case the publication either waits and is rejected, or the write waits until the reply is committed. As controls, removing only the publisher's lock publishes the stale reply, and removing the writers' lock makes all 8 interleaving cases fail.
+
+Two limits remain. The publication check, and therefore this lock, applies to durable turns (the path that records each step so another worker can finish it); the ordinary path does not re-check before replying. And the protection holds only for writers that take the lock, so any new path that changes learner state has to take it too.
 
 ## The second bug: no crash required
 
@@ -214,7 +228,7 @@ One test in our suite starts a worker process, lets the scripted model provider 
 
 We did not lengthen a timeout. We ran the first worker alone 24 times: 16 were killed at the third request as intended, and 8 were fenced after zero, one or two requests. The pattern fits CPU starvation delaying the heartbeat past the one-second lease, so storage refused the worker's next write and the worker stopped. That is fencing doing its job, and it meant the test sometimes never reached the fault it was written to inject. It was measuring the scheduler. (One earlier batch had a single first worker exit abnormally; we could not reproduce it in 24 further runs and do not know the cause.)
 
-It raised a fair question about the system: does recovery stay correct when a worker is fenced early instead of killed? In 20 runs that let the second worker recover whatever the first worker did, 19 satisfied every invariant (one reply, receipts written, no reserved attempts left, charges equal to logged provider requests). The twentieth charged four attempts for three logged requests, because an interrupted dispatch is charged whether or not the request reached the provider. That errs toward over-counting, never under-counting.
+It raised a fair question about the system: does recovery stay correct when a worker is fenced early instead of killed? In 20 runs that let the second worker recover whatever the first worker did, 19 satisfied every invariant (one reply, audit records written, no reserved budget left, charges equal to logged provider requests). The twentieth charged four attempts for three logged requests, because an interrupted dispatch is charged whether or not the request reached the provider. That errs toward over-counting, never under-counting.
 
 The fix was to make time an input. The first worker now holds a 60-second lease, so no scheduling delay can fence it before the kill; the process is still really killed in the middle of a provider request. The second worker starts with a clock advanced past the dead worker's lease, so expiry needs no sleep. No assertion was weakened and nothing was skipped. Re-run 30 times on both backends at the same load, the test passed 60 of 60 times; the old version failed once in eight.
 
@@ -233,7 +247,7 @@ If your agent reads mutable user data, takes long enough for that data to change
 
 1. **Exactly-once publication is not freshness.** Fencing and idempotency protect the workflow from itself.
 2. **Version the inputs, not just the outputs.** Checking the records you cited cannot see new ones.
-3. **Check inside the publishing transaction, and know what isolation that gives you.** Checking only at resume leaves the uninterrupted race; checking inside the transaction closes it only if the check's reads are protected from concurrent writers (a lock, a serializable transaction or a version column compared in the final write). Ours is qualified for SQLite and for the crash-and-resume window, not for concurrent writers on PostgreSQL.
+3. **Check inside the publishing transaction, and know what isolation that gives you.** Checking only at resume leaves the uninterrupted race. Checking inside the transaction closes it only if the check's reads are protected from concurrent writers. At PostgreSQL's default isolation that took one lock per user, held by every writer and by the publication, and a test that forces both orderings.
 4. **Declare which steps read user state,** so a change invalidates those and keeps the rest.
 5. **Treat external indexes as a separate, slower truth** for deletion, and do not report completion you cannot verify.
 
@@ -245,9 +259,9 @@ No learner data of any kind was used, and no human has used the system. Every fa
 
 ## Limits
 
-Process faults only (kill, freeze, paused container). No host or disk failure, network partition, database failover or multi-host test. The 216-trial experiment used a scripted model and a multi-step workflow that differs from the product's single-agent path; the product path is covered by the real-model runs and regression tests above. This is a research prototype, not a deployed service. The learner-version check at publication is qualified for SQLite and for the crash-and-resume window; concurrent writers on PostgreSQL at default isolation are untested (see above).
+Process faults only (kill, freeze, paused container). No host or disk failure, network partition, database failover or multi-host test. The 216-trial experiment used a scripted model and a multi-step workflow that differs from the product's single-agent path; the product path is covered by the real-model runs and regression tests above. This is a research prototype, not a deployed service. The learner-version check at publication covers durable turns only. Its PostgreSQL interleavings are forced in a test against one server, not under load or across hosts.
 
-**Related.** Article B (`B_THE_ECONOMICS_OF_PERSISTENT_AGENT_INTELLIGENCE.md`) explains why the agent keeps an explicit record at all, which is what a stale checkpoint can contradict; Article C (`C_WHY_CORRECT_ANSWERS_DO_NOT_MAKE_GOOD_TUTORS.md`) is about teaching quality above this layer.
+**Related.** *The economics of persistent agent intelligence* explains why the agent keeps an explicit record at all, which is what a stale checkpoint can contradict; *Why correct answers don't make good AI tutors* is about teaching quality above this layer.
 
 ## Appendix: version codes, run records and reproduction
 
@@ -264,6 +278,8 @@ Process faults only (kill, freeze, paused container). No host or disk failure, n
 
 **Real-model repeats.** The four-fault run was first made at the M26 behaviour (`evidence/m26f/d/recovery.json`) and repeated at the M28 default (`evidence/m28/d/recovery.json`): 4 of 4 again, with the same outcomes (one reply, replanned once after the preference change, nothing published after the deletion, still one reply after the frozen worker woke). The model-call counts differed in three of the four runs: the killed and the frozen worker took 3 calls there against 2 in the table, and the preference change took 2 against 3. It was not repeated at the `p6` default, where the scripted reliability tests run instead. It was repeated a third time at the final default `p9` (`evidence/m28/fr/recovery.json`): 4 of 4 again with the same outcomes, using 7 generation starts in all, with call counts of 2, 2, 1 and 2 for the kill, the preference change, the deletion and the frozen worker. Each is one run, not a rate.
 
+**Publication race.** `tests/test_publication_freshness_pg.py` (PostgreSQL only; skipped on SQLite).
+
 **Run records.** `evidence/m25/reliability/` (the 216 trials; report `reports/EDUMAS3_M25/NATIVE_RELIABILITY_REPORT.md`); `evidence/m28/m28r_reliability/` (the crash-test diagnosis and the 60 passing runs); the crash test is `tests/test_m14c_process.py` with `tests/m14c_worker.py`. The trials are generated by `scripts/m25/native_faults.py`; the real-model cases by `scripts/m28/recovery_real.py` and `scripts/m28/recovery_final.py`.
 
 **Reproduce.**
@@ -272,6 +288,7 @@ Process faults only (kill, freeze, paused container). No host or disk failure, n
 scripts/m25/native_infra.sh up && eval "$(scripts/m25/native_infra.sh env)"
 EDUMAS_SOURCE_REVISION=$(git rev-parse HEAD) python scripts/m25/native_faults.py --part all --reps 3   # 216 trials, about 9 minutes
 python scripts/m25/reliability_report.py
+PYTHONPATH=src python -m pytest -q tests/test_publication_freshness_pg.py                               # needs the PostgreSQL from native_infra.sh
 PYTHONPATH=src:tests python -m pytest -q tests/test_m26_stale_learner_state.py tests/test_m26f_reliability.py tests/test_m23_durable.py
 PYTHONPATH=src python scripts/m26/d_check_recovery.py --rehearse                                      # the four faults, scripted model
 scripts/m25/native_infra.sh down

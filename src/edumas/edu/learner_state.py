@@ -108,6 +108,7 @@ class EduStore:
             if not ev or ev[0][0] != learner_id: raise OwnershipError("source event not owned by learner")
         if kind == "self_report": outcome = None      # recorded as a claim, never as evidence
         with self.r.tx():
+            self.m.lock_index_owner(learner_id)      # the publication check holds the same row lock: a write is either seen by that check or waits until the reply is committed
             old = self.r.q("SELECT obs_id, status FROM edu_observations WHERE learner_id=? AND idem_key=?", (learner_id, idem_key))
             if old: return {"action": "duplicate", "obs_id": old[0][0], "status": old[0][1]}
             if supersedes:
@@ -126,6 +127,7 @@ class EduStore:
     def delete_observation(self, learner_id: str, obs_id: str, actor=None) -> bool:
         self.m._auth(actor, learner_id, "erase_item")
         with self.r.tx():
+            self.m.lock_index_owner(learner_id)
             n = self.r.x("UPDATE edu_observations SET status='deleted', answer=NULL, outcome=NULL, misconception_id=NULL, error_type=NULL WHERE obs_id=? AND learner_id=? AND status<>'deleted'", (obs_id, learner_id)).rowcount
         return bool(n)
 

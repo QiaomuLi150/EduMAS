@@ -90,6 +90,22 @@ def publish_check(repo, run_id: str, learner_id: str, in_tx: bool = True) -> dic
     return {"run_id": run_id, "published": True}
 
 
+PUBLISHABLE = ("completed", "clarification_required", "abstained")
+
+
+def publication_hook(memory, run_id: str, learner_id: str, fence):
+    """What a durable educational turn does inside its publication transaction, in lock order.
+
+    1. Lock the learner's row (`mem_index_owners`, the lock every learner-state write and erasure already takes), 2. run `fence` (worker lease and terminal marker), 3. re-check what the plan read.
+    On PostgreSQL (READ COMMITTED) a concurrent writer of this learner has then either committed before the lock was granted, so the check, a new statement, sees it, or waits until this reply has
+    committed. Lock order learner -> workflow row is the same as erasure, which updates workflow rows while it holds the learner lock. SQLite already serialises writers (BEGIN IMMEDIATE)."""
+    def hook(status):
+        if status in PUBLISHABLE: memory.lock_index_owner(learner_id)
+        fence(status)
+        if status in PUBLISHABLE: publish_check(memory.r, run_id, learner_id)
+    return hook
+
+
 def erase_for_events(repo, learner_id: str, event_ids) -> int:
     """Lifecycle hook (called with the other educational tombstones): the accepted turn payload and the durable request copies of an erased turn are replaced by an erased marker."""
     from .learner_state import table_exists

@@ -15,6 +15,7 @@
 | 9 | A worker killed or frozen mid-turn, a preference corrected mid-turn, or an erased interaction never produces a duplicate, stale or erased reply at the new default | S for the four real-model cases | `evidence/m28/d/recovery.json` 4/4 (kill, change, delete, zombie); the reliability tests run at both pedagogy levels | one calculus exercise, one run per case |
 | 10 | Students learn more | **N** | no human study | |
 | 11 | Production-ready | **N** | no authentication; load not tested with the real model on a quiet host | |
+| 12 | On the program-scored cases of experiment 4, the AI profile's lead over a tutor with no memory came only from move-on decisions | W (post hoc) | `evidence/m27/i/no_memory_arm.json`: 23 vs 20 of 28; all 3 are move-on cases | added after the frozen run; 32 of 60 cases not graded; paired interval reaches zero |
 
 **Changes to earlier matrices.** M27 claim 2 ("the tutor teaches well", N) is partly superseded: acceptable teaching replies rose from 40/66 to 55/66 in M28's fresh test, which is still not a claim of good teaching in general.
 
@@ -70,6 +71,6 @@ The rows for the confirmation on a fresh cohort (campaign FQ) are below; the row
 ## v0.1.0 additions
 | Claim | Strength | Evidence | Limit |
 |---|---|---|---|
-| The learner-state check at publication is qualified for SQLite and for the crash-and-resume window | S / E | `tests/test_m26_stale_learner_state.py`, 216 scripted-provider trials | **PostgreSQL interleavings of a concurrent correction with the publication transaction are untested**: by code reading no lock or stricter isolation protects the check's reads; listed as a P0 roadmap item; no claim that all interleavings are safe |
+| A durable turn cannot publish a reply planned on learner state that a concurrent write is changing (SQLite, and PostgreSQL at READ COMMITTED) | S / E | `tests/test_publication_freshness_pg.py` (four writes, both orderings, with controls), `tests/test_m26_stale_learner_state.py`, 216 scripted-provider trials | durable turns only; writes that take the learner lock; one server, not under load; the non-durable path does not re-check |
 | Extraction: 68 vs 96 calls at F1 0.830 vs 0.842 | E | register D1, D2 | the interval of the difference includes zero: no equivalence claim |
 | Articles: cost is model tokens and calls, not money | documentation | Article B | |

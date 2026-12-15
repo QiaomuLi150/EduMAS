@@ -1,0 +1,114 @@
+{
+ "experiment": "M27 experiment C (the article's experiment 4): a no-memory tutor added after the frozen run",
+ "status": "post hoc; not part of the preregistered comparison; only the 28 program-scored contexts are scored, the other 32 are not graded",
+ "definition": "the recorded AI-profile arm (B1: same prompt, textbook search and settings) with no history ingested, an empty database for every context and no profile in the prompt",
+ "research_revision": "b68983f",
+ "model": "Qwen/Qwen3.8-27B-INT4",
+ "textbook_library": "8730f248e9a6fc23",
+ "contexts": 60,
+ "runner_sha256": "72074ea088bf6a6ef3518ea59646170138362089a47ea65543c6dd594ed5d9fd",
+ "arm_names": {
+  "N0": "no memory (added later)",
+  "B1": "AI profile",
+  "E": "new typed record",
+  "B0": "previous typed record, no textbooks"
+ },
+ "arms": {
+  "N0": {
+   "published": 55,
+   "calls": 97,
+   "prompt_tokens": 232499,
+   "completion_tokens": 16886,
+   "keyed_acceptable": 20,
+   "groups": {
+    "science": "5/8",
+    "work": "8/8",
+    "factual": "5/6",
+    "move_on": "2/6"
+   }
+  },
+  "B0": {
+   "published": 57,
+   "calls": 140,
+   "prompt_tokens": 113144,
+   "completion_tokens": 23642,
+   "keyed_acceptable": 27,
+   "groups": {
+    "science": "8/8",
+    "work": "8/8",
+    "factual": "6/6",
+    "move_on": "5/6"
+   }
+  },
+  "B1": {
+   "published": 55,
+   "calls": 101,
+   "prompt_tokens": 248617,
+   "completion_tokens": 16734,
+   "keyed_acceptable": 23,
+   "groups": {
+    "science": "5/8",
+    "work": "8/8",
+    "factual": "5/6",
+    "move_on": "5/6"
+   }
+  },
+  "E": {
+   "published": 56,
+   "calls": 134,
+   "prompt_tokens": 173306,
+   "completion_tokens": 24114,
+   "keyed_acceptable": 22,
+   "groups": {
+    "science": "5/8",
+    "work": "8/8",
+    "factual": "6/6",
+    "move_on": "3/6"
+   }
+  }
+ },
+ "paired_minus_N0_keyed": {
+  "B0": {
+   "contexts": 28,
+   "better": 7,
+   "worse": 0,
+   "difference": 0.25,
+   "ci95": [
+    0.107,
+    0.429
+   ]
+  },
+  "B1": {
+   "contexts": 28,
+   "better": 3,
+   "worse": 0,
+   "difference": 0.107,
+   "ci95": [
+    0.0,
+    0.214
+   ]
+  },
+  "E": {
+   "contexts": 28,
+   "better": 4,
+   "worse": 2,
+   "difference": 0.071,
+   "ci95": [
+    -0.107,
+    0.25
+   ]
+  }
+ },
+ "drift_check_against_B1_on_contexts_without_history": {
+  "contexts": 30,
+  "identical_reply": 26,
+  "equal_prompt_tokens": 29,
+  "same_passages": 30,
+  "same_keyed_outcome": "16/16"
+ },
+ "rows_sha256": {
+  "recorded_rows": "d96d42dabeb7a03afb11e7e173af5eba0d6ff953ebfd779085f5f4243dfbc85d",
+  "n0_rows": "6f3e5fb7b441784699aa27e4ad0dfcf00e10af4974b3eff2dc7711df0a9d0f16"
+ },
+ "not_distributed": "reply text, rows and the runner (they depend on case files that are not in this repository)"
+}

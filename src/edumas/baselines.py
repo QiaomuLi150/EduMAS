@@ -277,11 +277,9 @@ async def run_single(svc, req: dict, session_id: str, review: bool, run_id=None,
     dhook = durable[0].publish_hook(durable[1]) if durable is not None else None      # lease fence + terminal workflow marker (M10)
     _edu = req.get("_edu") or {}
     if dhook is not None and _edu.get("durable"):
-        from .edu.accept import publish_check
-        _learner = svc.memory.learner_of(session_id)
-        def hook(status, _d=dhook):
-            _d(status)
-            if status in ("completed", "clarification_required", "abstained"): publish_check(repo, run_id, _learner)      # SAME transaction: evidence the plan cited is still active, then strategy -> delivered
+        from .edu.accept import publication_hook
+        assert svc.memory.r is repo, "the publication check and its learner lock must run on the publishing connection"
+        hook = publication_hook(svc.memory, run_id, svc.memory.learner_of(session_id), dhook)      # SAME transaction: learner lock, fence, then the freshness check; strategy -> delivered
     else: hook = dhook
     from .edu.accept import StaleEduState, EduErased
     try:

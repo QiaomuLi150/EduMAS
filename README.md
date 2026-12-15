@@ -257,7 +257,7 @@ python scripts/m28/verify_excerpts.py && python scripts/m28/figures.py --check
 ## Known limitations
 
 > [!WARNING]
-> - **Publication-time freshness under concurrency is unqualified.** The learner-state check runs inside the publication transaction. SQLite serialises writers, but on PostgreSQL at default isolation no row or advisory lock protects the check's reads, so a correction committing between the check and the publication is not excluded and **has not been tested**. No defect has been demonstrated and no security or privacy failure found; the crash-and-resume window is qualified, concurrent-writer interleavings are not. Planned as the first roadmap item ([`ROADMAP.md`](ROADMAP.md), P0).
+> - **Publication-time freshness is checked on durable turns only.** A durable turn takes the learner's row lock (the one every learner-state write and erasure takes), then re-checks what its plan read, inside the publication transaction; on PostgreSQL the interleavings with a concurrent add, correction, removal or deletion are forced in `tests/test_publication_freshness_pg.py`. The ordinary non-durable path does not re-check before replying. Not tested under load or across hosts.
 > - **No real authentication.** The demo identity is a server-issued token, the server binds to `127.0.0.1`, and it must not be exposed. The help shown to the learner is reported by the client, so a modified client could mislabel a helped answer as unaided.
 
 <details>

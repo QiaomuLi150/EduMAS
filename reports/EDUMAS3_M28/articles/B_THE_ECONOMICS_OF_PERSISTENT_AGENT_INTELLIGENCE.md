@@ -2,7 +2,7 @@
 
 *When is it worth keeping an explicit record of a user, rather than rebuilding your picture of them with the model each time? We built both, measured both, and our first answer turned out to be wrong twice.*
 
-**The claim.** Keep an explicit, typed record of a user for control, not for cost or quality. At equal quality (18 of 32 acceptable replies each) our typed record used 129,657 tokens against 106,927 for a model-written profile, and in the last comparison a plain prompted tutor with no memory (46 of 66 acceptable teaching replies) beat both the profile tutor and our typed record with its old controller (40 of 66 each).
+**The claim.** Keep an explicit, typed record of a user for control, not for cost or quality. At equal quality (18 of 32 acceptable replies each) our typed record used 129,657 tokens against 106,927 for a model-written profile, and in the last comparison a plain prompted tutor with no memory (46 of 66 acceptable teaching replies) scored higher than both the profile tutor and our typed record with its old controller (40 of 66 each).
 
 Every stateful assistant faces one design question: what should the agent *know* about this person when it answers, and who pays to know it? We build a tutor for college physics and calculus. Each student has a history of answers, hints, corrections and stated wishes ("show me a solved example first"). We tried five ways to carry that history into a reply. This article is the cost-and-quality ledger, including the rows that went against us. Experiment codes, run records and commands are in the appendix.
 
@@ -101,7 +101,7 @@ Reading with a model costs a call on about half the messages; the profile update
 | **Profile** | **19/24** | **22/24** | 163,992 | 8,631 |
 | **Typed record** | 16/24 | 17/24 | **11,144** | **696** |
 
-The two grades are both shown because the blind reviewer overturned some automatic failures to passes (and, in this table, no pass to a failure). The per-reply column uses the automatic grade. On the blind-adjusted counts the figures are 2,382 / 2,832 / 7,699 / 7,454 / 656 tokens (window to typed record): the typed record stays cheapest by a wide margin, and summary and profile change places.
+The two grades are both shown because the agent grader's blind review overturned some automatic failures to passes (and, in this table, no pass to a failure). The per-reply column uses the automatic grade. On the blind-adjusted counts the figures are 2,382 / 2,832 / 7,699 / 7,454 / 656 tokens (window to typed record): the typed record stays cheapest by a wide margin, and summary and profile change places.
 
 ![Lifecycle tokens](../../EDUMAS3_M25/figures/l_tokens.svg)
 
@@ -131,7 +131,7 @@ Three lessons.
     if it.speaker != "self": return "not_own_statement"
 ```
 
-   A verbatim-span check alone is insufficient: a reviewer showed "The problem gives 12." passes it, so restated problem data is also rejected. The validator costs recall (0.91 → 0.75 for the model-on-every-message reader), and we accept that.
+   A verbatim-span check alone is insufficient: a reviewing coding agent showed that "The problem gives 12." passes it, so restated problem data is also rejected. The validator costs recall (0.91 → 0.75 for the model-on-every-message reader), and we accept that.
 2. **Adaptive extraction made about a third fewer calls** (68 vs 96) at a similar F1 (0.830 vs 0.842; the 95% interval of the difference, −0.01 [−0.13, +0.09], includes zero, which does not establish equivalence). The saving comes from an honest rule: let the cheap path handle what it is sure of.
 3. Its precision is lower (0.89 vs 0.96) because the cheap path's results are not re-checked by the validator. If false updates matter more than calls, the model-on-every-message reader is better.
 
@@ -149,19 +149,19 @@ Now the bill, at the same quality, against the profile (16 histories, 8–56 tur
 
 ### Experiment 3: the whole system against two strong baselines
 
-45 contexts through the shipped backend; baselines were a well-instructed tutor and the same plus an AI-written profile filtered to the course.
+45 contexts through the product's own backend; baselines were a well-instructed tutor and the same plus an AI-written profile filtered to the course.
 
 | | Instructed tutor | Instructed tutor + AI profile | Typed record (EduMAS) |
 |---|---|---|---|
 | Controlled personalisation cases (acceptable) | 12/29 | 16/29 | **24/29** |
-| External benchmark content | level | level | level |
+| External benchmark content (acceptable) | 12/16 | 13/16 | 13/16 |
 | Total tokens including upkeep | 149,060 | 164,523 | **131,150** |
 
-Here the typed record won clearly (typed record minus profile baseline = +0.28, CI [+0.10, +0.45]), and used fewer tokens, mostly because the controller sends only the selected exercise while the baselines send the whole pool. The blind review agreed on quality and **disagreed on safety**: the typed record gave away answers in 4 replies to the profile baseline's 2, always while explaining in the preferred style. We shipped with that documented rather than editing the architecture after seeing the result.
+Here the typed record won clearly (typed record minus profile baseline = +0.28, CI [+0.10, +0.45]), and used fewer tokens, mostly because the controller sends only the selected exercise while the baselines send the whole pool. The agent grader's blind review agreed on quality and **disagreed on safety**: the typed record gave away answers in 4 replies to the profile baseline's 2, always while explaining in the preferred style. We shipped with that documented rather than editing the architecture after seeing the result.
 
 ### Experiment 4: the result does not travel
 
-For the next comparison we wrote 60 new cases and fixed the claim rule in advance. Three tutors answered all 60. The new typed-record system and the AI-profile tutor got the same textbook search. The third tutor is the previous version of our system (the typed record and controller exactly as in experiment 3, no textbook search). It is **not** a no-memory tutor: the repository has no no-memory arm in this experiment (the one we have is in the data point below).
+For the next comparison we wrote 60 new cases and fixed the claim rule in advance. Three tutors answered all 60. The new typed-record system and the AI-profile tutor got the same textbook search. The third tutor is the previous version of our system (the typed record and controller exactly as in experiment 3, no textbook search). It is **not** a tutor without memory. The planned experiment did not include one; we added one afterwards (below).
 
 | | Previous typed record (no textbooks) | New typed record + controller (textbooks) | AI profile + strong prompt (textbooks) |
 |---|---|---|---|
@@ -177,6 +177,22 @@ Against the AI-profile tutor the pre-registered reading was **no demonstrated di
 
 We do not know why with certainty. The changes between experiments (new cases, new phrasing, stricter disclosure standard, textbook search) mean this is not a controlled replication, and with 24 teaching cases we could not have detected a gap of this size either way. Our best account is that the earlier advantage was partly specific to how the cases were phrased: the controller recognised "I'm stuck" and not "I can't see how to do this one". That is a hypothesis about our own detector, which we then tested (next article), not a conclusion about typed records in general.
 
+**Added afterwards: a tutor with no memory.** We later ran the same 60 cases with a fourth tutor: the AI-profile tutor's prompt and textbook search, with no history and no profile. It was not part of the fixed plan. Only the 28 cases a program can score against an answer key are scored here; the 32 that need a grader are not.
+
+| Acceptable, program-scored cases only | Previous typed record (no textbooks) | New typed record + controller | AI profile | No memory (added later) |
+|---|---|---|---|---|
+| Science questions (of 8); no learner history | 8 | 5 | 5 | 5 |
+| Checking a student's work (of 8); no learner history | 8 | 8 | 8 | 8 |
+| Plain facts (of 6) | 6 | 6 | 5 | 5 |
+| Ready to move on? (of 6) | 5 | 3 | 5 | 2 |
+| All 28 | 27 | 22 | 23 | 20 |
+
+- **Against the AI profile, memory showed up in one place.** Its lead over no memory, 3 cases, is entirely in the decisions about moving on, which depend on what the learner has already shown. The paired difference is 0.11 with a 95% interval from 0.00 to 0.21, which reaches zero.
+- **The science lead was not memory.** No tutor had any history for those questions, so the previous system's 8 against 5 comes from something else. It had no textbook search and a different prompt, and this run cannot separate the two.
+- **It says nothing about teaching quality.** The help, prerequisite and course-context cases, where memory could matter most, are among those not graded.
+
+The added run used the original code revision, cases, textbook index and model server. On the 30 cases without history it is set up exactly like the AI-profile tutor: 26 replies came out word for word the same, and the program score matched on all 16 of those it could score.
+
 **A later data point.** The final comparison in the next article put the designs against each other once more: 100 fresh contexts, blind review, wording written by the same coding agent that did the reviewing. The AI-profile tutor and the typed record with the old controller tied on acceptable teaching replies, 40 of 66 each; the strong prompted tutor **with no memory** scored 46, and the typed record with the corrected reading of help requests scored 55. The profile tutor gave the answer away in 11 of 48 help cases against 6 for the prompted tutor. The conclusion stands: what moved quality was reading the request correctly, not the choice between a typed record and a profile.
 
 ### Scoping and long histories
@@ -191,7 +207,7 @@ Two structural costs are worth knowing even though they are not quality results.
 
 A record is worth what reaches the prompt.
 
-**Problem.** A learner can say "keep it short" or "more detail". The extractor validates it, the typed record stores it, the controller copies it into the plan, and the context builder turns it into a prompt line and a 70- or 180-word cap. While adding an experimental teaching level we added a field only that level uses, and in the same edit the line that copies the preference into the plan ended up under the level's gate. At every lower level, including the shipped default, the preference stopped reaching the prompt. Extraction still worked, the record still held the preference, the profile panel still showed it. The model was simply never told.
+**Problem.** A learner can say "keep it short" or "more detail". The extractor validates it, the typed record stores it, the controller copies it into the plan, and the context builder turns it into a prompt line and a 70- or 180-word cap. While adding an experimental teaching level we added a field only that level uses, and in the same edit the line that copies the preference into the plan ended up under the level's gate. At every lower setting, including the default that users got, the preference stopped reaching the prompt. Extraction still worked, the record still held the preference, the profile panel still showed it. The model was simply never told.
 
 ```mermaid
 flowchart LR
@@ -202,9 +218,9 @@ flowchart LR
   style C fill:#fde8e8,stroke:#c0392b
 ```
 
-Every stage had tests, 2,271 passing in all. None followed one preference through all four stages. They asserted what each stage does, not the contract between them: *a preference the learner can see is a preference the next prompt carries.* We found it by diffing the product code against the sealed release candidate while preparing a report, not by a test.
+Every stage had tests, 2,271 passing in all. None followed one preference through all four stages. They asserted what each stage does, not the contract between them: *a preference the learner can see is a preference the next prompt carries.* We found it by comparing the product code with the frozen release candidate while preparing a report, not by a test.
 
-**Fix.** We wrote the missing test at the boundary: set a depth preference, plan, build the prompt, and require the preference line and the word cap at every level (24 cases). Putting the original mistake back makes 14 of the 16 depth cases fail, one per lower level and depth. We also built a differential check that runs the same scripted scenarios through the sealed source and the current source and compares what the system decides and what it sends the model.
+**Fix.** We wrote the missing test at the boundary: set a depth preference, plan, build the prompt, and require the preference line and the word cap at every level (24 cases). Putting the original mistake back makes 14 of the 16 depth cases fail, one per lower level and depth. We also built a differential check that runs the same scripted scenarios through the frozen release and the current source and compares what the system decides and what it sends the model.
 
 **Result.** The differential check found the 110 scenario-and-level pairs identical apart from one added null field, and found 42 differences (25 plans, 17 prompts) on the regressed commit, so it can see this class of error. The bug could only have touched two earlier comparisons: one ran before it existed; the other ran on it, but none of its 56 history turns or 64 test messages states a depth preference (we rebuilt the histories and ran the reader over every one), so that result stands. The check uses a scripted model, so it shows the decisions and prompts are the same on these inputs, not that replies read the same.
 
@@ -222,9 +238,15 @@ Three rules we took from it: **test the contract, not the stage** (start at the 
 
 ## Part 4. Limits
 
-Synthetic learners throughout; short histories; one model; tokens not money; one frozen run per comparison; blind review by a coding agent, which also wrote the wording in the last comparison, not by an educator; nothing here measures human learning. The comparisons differ in cases, reviewers and standards, so they are separate data points, not a time series. We make no claim of universal superiority for either design. No human has used the system, and no record of a student who used it exists; the only real students' words in this article are the tutoring-speech turns of experiment 2, which tested reading, not teaching. No human has graded any reply yet; a blind-grading packet for experiment 1 (40 replies, sealed answer key) is in `reports/EDUMAS3_M28/blind_packets/`.
+Synthetic learners throughout; short histories; one model; costs in tokens, not money; one frozen run per comparison; blind review by a coding agent, which also wrote the wording in the last comparison, not by an educator; nothing here measures human learning. The comparisons differ in cases, reviewers and standards, so they are separate data points, not a time series. We make no claim of universal superiority for either design. No human has used the system, and no record of a student who used it exists; the only real students' words in this article are the tutoring-speech turns of experiment 2, which tested reading, not teaching. No human has graded any reply yet; a blind-grading packet for experiment 1 (40 replies, sealed answer key) is in `reports/EDUMAS3_M28/blind_packets/`.
 
-**Related.** Article A (`A_WHEN_AGENT_CHECKPOINTS_GO_STALE.md`) covers what happens when the record changes while a turn is still running; Article C (`C_WHY_CORRECT_ANSWERS_DO_NOT_MAKE_GOOD_TUTORS.md`) shows what correct memory and correct answers did and did not buy in teaching.
+### Agreement with human graders (pending)
+
+<!-- human-agreement:start -->
+*Pending: no human grades have come in. When a filled grading sheet does, `scripts/m28/human_agreement.py` fills this section with raw agreement, Cohen's kappa and confusion tables, comparing the human with the agent grader.*
+<!-- human-agreement:end -->
+
+**Related.** *When agent checkpoints go stale* covers what happens when the record changes while a turn is still running; *Why correct answers don't make good AI tutors* shows what correct memory and correct answers did and did not buy in teaching.
 
 ## Appendix: codes, data, run records and reproduction
 
@@ -236,6 +258,7 @@ Synthetic learners throughout; short histories; one model; tokens not money; one
 | rules only / model on every message + validator / rules first + validator / model, no validator | X0 / X1 / X2 / X3 |
 | experiment 3: instructed tutor / + AI profile / typed record | B0 / B1 / EduMAS |
 | experiment 4: previous typed record / new typed record / AI profile | B0 / E / B1 (campaign M27-I) |
+| experiment 4: the no-memory tutor added afterwards | N0 |
 | the later data point: prompted tutor with no memory / AI profile / old controller / corrected reading | B0 / B1 / B2 / E (`p3`) (campaign M28-I) |
 
 `M25`–`M28` are the project's build rounds; `p3` and `p8` are teaching levels of the product (`p8` is the experimental one of the preference bug). The arm codes are reused between campaigns: **B0 in experiment 4 is the previous typed record; B0 in the later data point is the prompted tutor with no memory.** That is why the article uses plain names.
@@ -252,7 +275,7 @@ Synthetic learners throughout; short histories; one model; tokens not money; one
 | the later data point | 100 fresh contexts | synthetic learner histories; 66 learner messages written by the reviewing coding agent, 18 written by us, 8 MRBench items and 8 SciBench items |
 | scoping and scale | 39,813 scripted turns; histories up to 10,000 interactions | generated |
 
-**Experiment 4 record.** `evidence/m27/i/analysis_final.json` (arms B0, B1, E: published 57 / 55 / 56 of 60; calls 140 / 101 / 134; prompt tokens 113,144 / 248,617 / 173,306; critical errors 13 / 9 / 17) and `evidence/m27/i/judgments.json`; the written result is `reports/EDUMAS3_M27/FINAL_INTEGRATED_EDUCATIONAL_EVALUATION.md`, decision "keep the earlier defaults". The arm definitions are in `reports/EDUMAS3_M27/PROTOCOL_M27I.md`: B0 is the frozen M26 behaviour, a typed record with the deterministic controller and no textbooks.
+**Experiment 4 record.** `evidence/m27/i/analysis_final.json` (arms B0, B1, E: published 57 / 55 / 56 of 60; calls 140 / 101 / 134; prompt tokens 113,144 / 248,617 / 173,306; critical errors 13 / 9 / 17) and `evidence/m27/i/judgments.json`; the written result is `reports/EDUMAS3_M27/FINAL_INTEGRATED_EDUCATIONAL_EVALUATION.md`, decision "keep the earlier defaults". The arm definitions are in `reports/EDUMAS3_M27/PROTOCOL_M27I.md`: B0 is the frozen M26 behaviour, a typed record with the deterministic controller and no textbooks. The no-memory tutor added afterwards is recorded in `evidence/m27/i/no_memory_arm.json` (counts only; published 55 of 60; 97 calls; 232,499 prompt and 16,886 completion tokens).
 
 **Experiment 1 and the preference bug.** `evidence/m25/l/`; the contract test is `tests/test_depth_preference_reaches_the_prompt.py` and the report is `reports/EDUMAS3_M28/M28_2B_RESULT.md`; the differential check is `scripts/m28/sealed_diff.py`; the regressed-commit run is `evidence/m28/f/ci_189dc31.txt`. The first full run after the fix passed 2,306 tests and failed one, an unrelated timing assumption in a durability test on a host with a load average near 200; we recorded it as a failure, not as a pass.
 
@@ -273,4 +296,4 @@ python scripts/m26/analyze_p.py evidence/m26f/p /tmp/p.json test
 cp -r evidence/m26f/i /tmp/m26i && cp /tmp/m26i/rows_redacted.jsonl /tmp/m26i/rows.jsonl && python scripts/m26/analyze_i.py /tmp/m26i /tmp/i.json
 ```
 
-Not reproducible from this repository, by design: the experiment 2 reader (96 live cases) needs the local case file built from the two public corpora (`scripts/m25/e_sample.py`; the committed record is `evidence/m25/e/analysis.json`); experiment 4 needs its recorded rows, which are not distributed (the committed record is `evidence/m27/i/analysis_final.json` with the blind judgments). The long-history timings are a re-measurement, not a reproduction: `python scripts/m27/profile_state.py` needs PostgreSQL (`scripts/m25/native_infra.sh`) and **overwrites `evidence/m27/state_profile.json`**, so run it in a copy; its numbers vary with the host (at 10,000 interactions we measured 239 ms in the recorded run and 510 ms for the snapshot on a heavily loaded host). Evidence directories: `evidence/m25/{l,e}`, `evidence/m26f/{p,i}`, `evidence/m27/i`, `evidence/m28/i`. The decision register classifies every result by reproduction class: `docs/ENGINEERING_EVIDENCE.md`.
+Not reproducible from this repository, by design: the experiment 2 reader (96 live cases) needs the local case file built from the two public corpora (`scripts/m25/e_sample.py`; the committed record is `evidence/m25/e/analysis.json`); experiment 4 needs its recorded rows, which are not distributed (the committed record is `evidence/m27/i/analysis_final.json` with the blind judgments, and `no_memory_arm.json` for the added tutor). The long-history timings are a re-measurement, not a reproduction: `python scripts/m27/profile_state.py` needs PostgreSQL (`scripts/m25/native_infra.sh`) and **overwrites `evidence/m27/state_profile.json`**, so run it in a copy; its numbers vary with the host (at 10,000 interactions we measured 239 ms in the recorded run and 510 ms for the snapshot on a heavily loaded host). Evidence directories: `evidence/m25/{l,e}`, `evidence/m26f/{p,i}`, `evidence/m27/i`, `evidence/m28/i`. The decision register classifies every result by reproduction class: `docs/ENGINEERING_EVIDENCE.md`.

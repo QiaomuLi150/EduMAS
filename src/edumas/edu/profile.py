@@ -76,6 +76,7 @@ class ProfileStore:
             ev = self.r.q("SELECT learner_id FROM mem_events WHERE event_id=?", (source_event_id,))
             if not ev or ev[0][0] != learner_id: raise OwnershipError("source event not owned by learner")
         with self.r.tx():
+            self.m.lock_index_owner(learner_id)      # same lock, same order (learner first) as publication and erasure
             old = self.r.q("SELECT obs_id, status FROM edu_profile_obs WHERE learner_id=? AND idem_key=?", (learner_id, idem_key))
             if old: return {"action": "duplicate", "obs_id": old[0][0], "status": old[0][1]}
             sup = None
@@ -93,6 +94,7 @@ class ProfileStore:
         """Learner-initiated removal of a profile row; if it superseded an older persistent row, that older row becomes the active one again (the learner removed the correction, not the history)."""
         self.m._auth(actor, learner_id, "erase_item")
         with self.r.tx():
+            self.m.lock_index_owner(learner_id)
             row = self.r.q("SELECT supersedes, status, dim, key, scope FROM edu_profile_obs WHERE obs_id=? AND learner_id=?", (obs_id, learner_id))
             if not row or row[0][1] == "deleted": return False
             self.r.x("UPDATE edu_profile_obs SET status='deleted', value_json='null', span=NULL WHERE obs_id=? AND learner_id=?", (obs_id, learner_id))
