@@ -5,7 +5,7 @@ Human grading packets for the engineering articles, so the agent-graded results 
 | Packet | Article | Contents | Status |
 |---|---|---|---|
 | `B_experiment1/` | B, experiment 1 (five memory designs) | 40 replies, 8 per design, 4 hint + 3 skip + 1 factual per design | ready to grade |
-| (not here) | C, the 100-context comparison | 40 replies, 10 per system | prepared by the owner, not distributed; not graded |
+| (not here) | C, the 100-context comparison | 40 replies, 10 per system | prepared locally, not distributed; not graded |
 
 **Why the Article C packet is not here.** It is built from the replies of the 100-context comparison, which are committed only in redacted form (`evidence/m28/i/rows_redacted.jsonl`), so it cannot be rebuilt from this repository. Releasing that text is the owner's decision. Some replies from later rounds are committed (`evidence/m28/{k,n,o,q}/rows.jsonl`); they are not what this packet samples.
 
