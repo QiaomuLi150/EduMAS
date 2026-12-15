@@ -77,6 +77,22 @@ def env(tmp_path):
         repo.conn.rollback(); repo.conn.execute(f'DROP SCHEMA "{sch}" CASCADE'); repo.conn.commit(); repo.conn.close()
 
 
+def pg_test_dsn() -> str:
+    """The PostgreSQL the integration tests run against: the test setting, else the app's own. Empty means skip."""
+    if _os.environ.get("EDUMAS_SKIP_PG"): return ""
+    return _os.environ.get("EDUMAS_TEST_PG_DSN") or Config.load().postgres_dsn
+
+
+@pytest.fixture
+def edumas_pg(monkeypatch):
+    """That database with the `edumas` schema, which db/init creates in a deployment and CI's bare service does not have."""
+    import psycopg
+    dsn = pg_test_dsn()
+    with psycopg.connect(dsn, autocommit=True) as c: c.execute("CREATE SCHEMA IF NOT EXISTS edumas")
+    monkeypatch.setenv("EDUMAS_PG_SCHEMA", "edumas")      # an earlier test may have left its own schema name behind
+    return dsn
+
+
 REQ = {"text": "A ball is dropped from rest from 45 m. How long to fall? g=9.81", "student_attempt": "t = 45/9.81", "intent": "hint", "constraint": "hint_only"}
 
 
