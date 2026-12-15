@@ -24,7 +24,7 @@
 <div class="layout">
   <aside class="toc" aria-label="On this page"><p>On this page</p><ul><li><a href="#part-1-the-idea">Part 1. The idea</a><ul><li><a href="#five-designs">Five designs</a></li></ul></li><li><a href="#part-2-the-cost-model">Part 2. The cost model</a><ul><li><a href="#four-costs-easy-to-confuse">Four costs, easy to confuse</a></li><li><a href="#break-even-1-a-maintained-profile-against-just-sending-recent-history">Break-even 1: a maintained profile against just sending recent history</a></li><li><a href="#break-even-2-the-typed-record-against-the-profile-once-the-reader-is-good">Break-even 2: the typed record against the profile, once the reader is good</a></li></ul></li><li><a href="#part-3-the-experiments">Part 3. The experiments</a><ul><li><a href="#experiment-1-the-cheap-design-loses">Experiment 1: the cheap design loses</a></li><li><a href="#experiment-2-make-the-reader-good-and-look-at-the-bill-again">Experiment 2: make the reader good, and look at the bill again</a></li><li><a href="#experiment-3-the-whole-system-against-two-strong-baselines">Experiment 3: the whole system against two strong baselines</a></li><li><a href="#experiment-4-the-result-does-not-travel">Experiment 4: the result does not travel</a></li><li><a href="#scoping-and-long-histories">Scoping and long histories</a></li><li><a href="#a-bug-the-tests-missed-a-stored-preference-that-never-reached-the-prompt">A bug the tests missed: a stored preference that never reached the prompt</a></li><li><a href="#what-the-experiments-say-to-do">What the experiments say to do</a></li></ul></li><li><a href="#part-4-limits">Part 4. Limits</a><ul><li><a href="#agreement-with-human-graders-pending">Agreement with human graders (pending)</a></li></ul></li><li><a href="#appendix-codes-data-run-records-and-reproduction">Appendix: codes, data, run records and reproduction</a></li></ul></aside>
   <main id="main" class="article">
-    <header class="article-head"><p class="eyebrow">Article B</p><h1>The economics of persistent agent intelligence</h1><p class="subtitle">When is it worth keeping an explicit record of a user, rather than rebuilding your picture of them with the model each time? We built both, measured both, and our first answer turned out to be wrong twice.</p><p class="meta"><span class="tag">Draft technical report</span><span>Released with v0.1.0 · 14 December 2026</span><span>20 min read</span></p><p class="links"><a href="https://github.com/QiaomuLi150/EduMAS/blob/main/reports/EDUMAS3_M28/articles/B_THE_ECONOMICS_OF_PERSISTENT_AGENT_INTELLIGENCE.md" rel="noopener">Markdown source</a> · <a href="index.html">All articles</a></p>
+    <header class="article-head"><p class="eyebrow">Article B</p><h1>The economics of persistent agent intelligence</h1><p class="subtitle">When is it worth keeping an explicit record of a user, rather than rebuilding your picture of them with the model each time? We built both, measured both, and our first answer turned out to be wrong twice.</p><p class="meta"><span class="tag">Draft technical report</span><span>Released with v0.1.0 · 14 December 2026</span><span>22 min read</span></p><p class="links"><a href="https://github.com/QiaomuLi150/EduMAS/blob/main/reports/EDUMAS3_M28/articles/B_THE_ECONOMICS_OF_PERSISTENT_AGENT_INTELLIGENCE.md" rel="noopener">Markdown source</a> · <a href="index.html">All articles</a></p>
     <details class="toc-m"><summary>On this page</summary><ul><li><a href="#part-1-the-idea">Part 1. The idea</a><ul><li><a href="#five-designs">Five designs</a></li></ul></li><li><a href="#part-2-the-cost-model">Part 2. The cost model</a><ul><li><a href="#four-costs-easy-to-confuse">Four costs, easy to confuse</a></li><li><a href="#break-even-1-a-maintained-profile-against-just-sending-recent-history">Break-even 1: a maintained profile against just sending recent history</a></li><li><a href="#break-even-2-the-typed-record-against-the-profile-once-the-reader-is-good">Break-even 2: the typed record against the profile, once the reader is good</a></li></ul></li><li><a href="#part-3-the-experiments">Part 3. The experiments</a><ul><li><a href="#experiment-1-the-cheap-design-loses">Experiment 1: the cheap design loses</a></li><li><a href="#experiment-2-make-the-reader-good-and-look-at-the-bill-again">Experiment 2: make the reader good, and look at the bill again</a></li><li><a href="#experiment-3-the-whole-system-against-two-strong-baselines">Experiment 3: the whole system against two strong baselines</a></li><li><a href="#experiment-4-the-result-does-not-travel">Experiment 4: the result does not travel</a></li><li><a href="#scoping-and-long-histories">Scoping and long histories</a></li><li><a href="#a-bug-the-tests-missed-a-stored-preference-that-never-reached-the-prompt">A bug the tests missed: a stored preference that never reached the prompt</a></li><li><a href="#what-the-experiments-say-to-do">What the experiments say to do</a></li></ul></li><li><a href="#part-4-limits">Part 4. Limits</a><ul><li><a href="#agreement-with-human-graders-pending">Agreement with human graders (pending)</a></li></ul></li><li><a href="#appendix-codes-data-run-records-and-reproduction">Appendix: codes, data, run records and reproduction</a></li></ul></details></header>
     <div class="prose">
 <p><strong>The claim.</strong> Keep an explicit, typed record of a user for control, not for cost or quality. At equal quality (18 of 32 acceptable replies each) our typed record used 129,657 tokens against 106,927 for a model-written profile, and in the last comparison a plain prompted tutor with no memory (46 of 66 acceptable teaching replies) scored higher than both the profile tutor and our typed record with its old controller (40 of 66 each).</p>
@@ -354,7 +354,7 @@
 </table></div>
 <p>Here the typed record won clearly (typed record minus profile baseline = +0.28, CI [+0.10, +0.45]), and used fewer tokens, mostly because the controller sends only the selected exercise while the baselines send the whole pool. The agent grader's blind review agreed on quality and <strong>disagreed on safety</strong>: the typed record gave away answers in 4 replies to the profile baseline's 2, always while explaining in the preferred style. We shipped with that documented rather than editing the architecture after seeing the result.</p>
 <h3 id="experiment-4-the-result-does-not-travel">Experiment 4: the result does not travel</h3>
-<p>For the next comparison we wrote 60 new cases and fixed the claim rule in advance. Three tutors answered all 60. The new typed-record system and the AI-profile tutor got the same textbook search. The third tutor is the previous version of our system (the typed record and controller exactly as in experiment 3, no textbook search). It is <strong>not</strong> a tutor without memory: this experiment did not include one (the later comparison below did).</p>
+<p>For the next comparison we wrote 60 new cases and fixed the claim rule in advance. Three tutors answered all 60. The new typed-record system and the AI-profile tutor got the same textbook search. The third tutor is the previous version of our system (the typed record and controller exactly as in experiment 3, no textbook search). It is <strong>not</strong> a tutor without memory. The planned experiment did not include one; we added one afterwards (below).</p>
 <div class="table-wrap"><table>
 <thead>
 <tr>
@@ -400,6 +400,61 @@
 <p><strong>The previous typed record won this run.</strong> It led on subject questions, on teaching and on tokens, and the new system did not meet its own adoption rule against it, so we kept the earlier defaults. Two qualifications: the paired intervals against it include zero for both families (subject −2 [−0.17, +0.06], teaching −3 [−0.33, +0.08], new minus previous), so this is a lead, not a demonstrated difference; and it did not win on safety, since the AI-profile tutor gave away the fewest answers.</p>
 <p>Against the AI-profile tutor the pre-registered reading was <strong>no demonstrated difference</strong>. The earlier advantage (24/29 against 16/29) was not reproduced on new cases with a stricter reviewer, and the rival gave answers away less often.</p>
 <p>We do not know why with certainty. The changes between experiments (new cases, new phrasing, stricter disclosure standard, textbook search) mean this is not a controlled replication, and with 24 teaching cases we could not have detected a gap of this size either way. Our best account is that the earlier advantage was partly specific to how the cases were phrased: the controller recognised "I'm stuck" and not "I can't see how to do this one". That is a hypothesis about our own detector, which we then tested (next article), not a conclusion about typed records in general.</p>
+<p><strong>Added afterwards: a tutor with no memory.</strong> We later ran the same 60 cases with a fourth tutor: the AI-profile tutor's prompt and textbook search, with no history and no profile. It was not part of the fixed plan. Only the 28 cases a program can score against an answer key are scored here; the 32 that need a grader are not.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Acceptable, program-scored cases only</th>
+<th>Previous typed record (no textbooks)</th>
+<th>New typed record + controller</th>
+<th>AI profile</th>
+<th>No memory (added later)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Science questions (of 8); no learner history</td>
+<td>8</td>
+<td>5</td>
+<td>5</td>
+<td>5</td>
+</tr>
+<tr>
+<td>Checking a student's work (of 8); no learner history</td>
+<td>8</td>
+<td>8</td>
+<td>8</td>
+<td>8</td>
+</tr>
+<tr>
+<td>Plain facts (of 6)</td>
+<td>6</td>
+<td>6</td>
+<td>5</td>
+<td>5</td>
+</tr>
+<tr>
+<td>Ready to move on? (of 6)</td>
+<td>5</td>
+<td>3</td>
+<td>5</td>
+<td>2</td>
+</tr>
+<tr>
+<td>All 28</td>
+<td>27</td>
+<td>22</td>
+<td>23</td>
+<td>20</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>Against the AI profile, memory showed up in one place.</strong> Its lead over no memory, 3 cases, is entirely in the decisions about moving on, which depend on what the learner has already shown. The paired difference is 0.11 with a 95% interval from 0.00 to 0.21, which reaches zero.</li>
+<li><strong>The science lead was not memory.</strong> No tutor had any history for those questions, so the previous system's 8 against 5 comes from something else. It had no textbook search and a different prompt, and this run cannot separate the two.</li>
+<li><strong>It says nothing about teaching quality.</strong> The help, prerequisite and course-context cases, where memory could matter most, are among those not graded.</li>
+</ul>
+<p>The added run used the original code revision, cases, textbook index and model server. On the 30 cases without history it is set up exactly like the AI-profile tutor: 26 replies came out word for word the same, and the program score matched on all 16 of those it could score.</p>
 <p><strong>A later data point.</strong> The final comparison in the next article put the designs against each other once more: 100 fresh contexts, blind review, wording written by the same coding agent that did the reviewing. The AI-profile tutor and the typed record with the old controller tied on acceptable teaching replies, 40 of 66 each; the strong prompted tutor <strong>with no memory</strong> scored 46, and the typed record with the corrected reading of help requests scored 55. The profile tutor gave the answer away in 11 of 48 help cases against 6 for the prompted tutor. The conclusion stands: what moved quality was reading the request correctly, not the choice between a typed record and a profile.</p>
 <h3 id="scoping-and-long-histories">Scoping and long histories</h3>
 <p>Two structural costs are worth knowing even though they are not quality results.</p>
@@ -463,6 +518,10 @@
 <td>B0 / E / B1 (campaign M27-I)</td>
 </tr>
 <tr>
+<td>experiment 4: the no-memory tutor added afterwards</td>
+<td>N0</td>
+</tr>
+<tr>
 <td>the later data point: prompted tutor with no memory / AI profile / old controller / corrected reading</td>
 <td>B0 / B1 / B2 / E (<code>p3</code>) (campaign M28-I)</td>
 </tr>
@@ -516,7 +575,7 @@
 </tr>
 </tbody>
 </table></div>
-<p><strong>Experiment 4 record.</strong> <code>evidence/m27/i/analysis_final.json</code> (arms B0, B1, E: published 57 / 55 / 56 of 60; calls 140 / 101 / 134; prompt tokens 113,144 / 248,617 / 173,306; critical errors 13 / 9 / 17) and <code>evidence/m27/i/judgments.json</code>; the written result is <code>reports/EDUMAS3_M27/FINAL_INTEGRATED_EDUCATIONAL_EVALUATION.md</code>, decision "keep the earlier defaults". The arm definitions are in <code>reports/EDUMAS3_M27/PROTOCOL_M27I.md</code>: B0 is the frozen M26 behaviour, a typed record with the deterministic controller and no textbooks.</p>
+<p><strong>Experiment 4 record.</strong> <code>evidence/m27/i/analysis_final.json</code> (arms B0, B1, E: published 57 / 55 / 56 of 60; calls 140 / 101 / 134; prompt tokens 113,144 / 248,617 / 173,306; critical errors 13 / 9 / 17) and <code>evidence/m27/i/judgments.json</code>; the written result is <code>reports/EDUMAS3_M27/FINAL_INTEGRATED_EDUCATIONAL_EVALUATION.md</code>, decision "keep the earlier defaults". The arm definitions are in <code>reports/EDUMAS3_M27/PROTOCOL_M27I.md</code>: B0 is the frozen M26 behaviour, a typed record with the deterministic controller and no textbooks. The no-memory tutor added afterwards is recorded in <code>evidence/m27/i/no_memory_arm.json</code> (counts only; published 55 of 60; 97 calls; 232,499 prompt and 16,886 completion tokens).</p>
 <p><strong>Experiment 1 and the preference bug.</strong> <code>evidence/m25/l/</code>; the contract test is <code>tests/test_depth_preference_reaches_the_prompt.py</code> and the report is <code>reports/EDUMAS3_M28/M28_2B_RESULT.md</code>; the differential check is <code>scripts/m28/sealed_diff.py</code>; the regressed-commit run is <code>evidence/m28/f/ci_189dc31.txt</code>. The first full run after the fix passed 2,306 tests and failed one, an unrelated timing assumption in a durability test on a host with a load average near 200; we recorded it as a failure, not as a pass.</p>
 <div class="highlight"><pre><span></span><code>python<span class="w"> </span>-m<span class="w"> </span>pytest<span class="w"> </span>-q<span class="w"> </span>tests/test_depth_preference_reaches_the_prompt.py<span class="w">     </span><span class="c1"># the contract, at every level this tree ships</span>
 python<span class="w"> </span>scripts/m28/sealed_diff.py<span class="w">                                         </span><span class="c1"># development repository only: needs the sealed tag&#39;s history</span>
@@ -532,7 +591,7 @@ python<span class="w"> </span>scripts/m26/analyze_p.py<span class="w"> </span>ev
 cp<span class="w"> </span>-r<span class="w"> </span>evidence/m26f/i<span class="w"> </span>/tmp/m26i<span class="w"> </span><span class="o">&amp;&amp;</span><span class="w"> </span>cp<span class="w"> </span>/tmp/m26i/rows_redacted.jsonl<span class="w"> </span>/tmp/m26i/rows.jsonl<span class="w"> </span><span class="o">&amp;&amp;</span><span class="w"> </span>python<span class="w"> </span>scripts/m26/analyze_i.py<span class="w"> </span>/tmp/m26i<span class="w"> </span>/tmp/i.json
 </code></pre></div>
 
-<p>Not reproducible from this repository, by design: the experiment 2 reader (96 live cases) needs the local case file built from the two public corpora (<code>scripts/m25/e_sample.py</code>; the committed record is <code>evidence/m25/e/analysis.json</code>); experiment 4 needs its recorded rows, which are not distributed (the committed record is <code>evidence/m27/i/analysis_final.json</code> with the blind judgments). The long-history timings are a re-measurement, not a reproduction: <code>python scripts/m27/profile_state.py</code> needs PostgreSQL (<code>scripts/m25/native_infra.sh</code>) and <strong>overwrites <code>evidence/m27/state_profile.json</code></strong>, so run it in a copy; its numbers vary with the host (at 10,000 interactions we measured 239 ms in the recorded run and 510 ms for the snapshot on a heavily loaded host). Evidence directories: <code>evidence/m25/{l,e}</code>, <code>evidence/m26f/{p,i}</code>, <code>evidence/m27/i</code>, <code>evidence/m28/i</code>. The decision register classifies every result by reproduction class: <code>docs/ENGINEERING_EVIDENCE.md</code>.</p>
+<p>Not reproducible from this repository, by design: the experiment 2 reader (96 live cases) needs the local case file built from the two public corpora (<code>scripts/m25/e_sample.py</code>; the committed record is <code>evidence/m25/e/analysis.json</code>); experiment 4 needs its recorded rows, which are not distributed (the committed record is <code>evidence/m27/i/analysis_final.json</code> with the blind judgments, and <code>no_memory_arm.json</code> for the added tutor). The long-history timings are a re-measurement, not a reproduction: <code>python scripts/m27/profile_state.py</code> needs PostgreSQL (<code>scripts/m25/native_infra.sh</code>) and <strong>overwrites <code>evidence/m27/state_profile.json</code></strong>, so run it in a copy; its numbers vary with the host (at 10,000 interactions we measured 239 ms in the recorded run and 510 ms for the snapshot on a heavily loaded host). Evidence directories: <code>evidence/m25/{l,e}</code>, <code>evidence/m26f/{p,i}</code>, <code>evidence/m27/i</code>, <code>evidence/m28/i</code>. The decision register classifies every result by reproduction class: <code>docs/ENGINEERING_EVIDENCE.md</code>.</p>
     </div>
     <nav class="pager" aria-label="Article navigation"><a class="prev" href="when-agent-checkpoints-go-stale.html"><span>Previous</span>When agent checkpoints go stale</a><a class="next" href="why-correct-answers-do-not-make-good-tutors.html"><span>Next</span>Why correct answers don&#x27;t make good AI tutors</a></nav>
   </main>

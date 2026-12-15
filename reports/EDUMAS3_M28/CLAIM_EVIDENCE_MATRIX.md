@@ -15,6 +15,7 @@
 | 9 | A worker killed or frozen mid-turn, a preference corrected mid-turn, or an erased interaction never produces a duplicate, stale or erased reply at the new default | S for the four real-model cases | `evidence/m28/d/recovery.json` 4/4 (kill, change, delete, zombie); the reliability tests run at both pedagogy levels | one calculus exercise, one run per case |
 | 10 | Students learn more | **N** | no human study | |
 | 11 | Production-ready | **N** | no authentication; load not tested with the real model on a quiet host | |
+| 12 | On the program-scored cases of experiment 4, the AI profile's lead over a tutor with no memory came only from move-on decisions | W (post hoc) | `evidence/m27/i/no_memory_arm.json`: 23 vs 20 of 28; all 3 are move-on cases | added after the frozen run; 32 of 60 cases not graded; paired interval reaches zero |
 
 **Changes to earlier matrices.** M27 claim 2 ("the tutor teaches well", N) is partly superseded: acceptable teaching replies rose from 40/66 to 55/66 in M28's fresh test, which is still not a claim of good teaching in general.
 
