@@ -1,14 +1,13 @@
 """PostgreSQL integration (dedicated `edumas` schema only). Skipped if no DSN. Cleans only its own rows."""
-import os, pytest
-from edumas.config import Config
+import pytest
+from conftest import pg_test_dsn
 from edumas.storage import Repo, StaleVersion
 
-cfg = Config.load()
-pytestmark = pytest.mark.skipif(not cfg.postgres_dsn or os.environ.get("EDUMAS_SKIP_PG"), reason="no PostgreSQL DSN")
+pytestmark = pytest.mark.skipif(not pg_test_dsn(), reason="needs PostgreSQL (EDUMAS_TEST_PG_DSN)")
 
 
-def test_pg_roundtrip_cas_idempotency():
-    r = Repo("postgres", dsn=cfg.postgres_dsn)
+def test_pg_roundtrip_cas_idempotency(edumas_pg):
+    r = Repo("postgres", dsn=edumas_pg)
     s = r.create_session(); tag = s[-8:]
     assert r.start_run("pgr_" + tag, s, "D", "p", "key_" + tag)[0] == "new"
     assert r.start_run("pgr2_" + tag, s, "D", "p", "key_" + tag) == ("duplicate", "pgr_" + tag)

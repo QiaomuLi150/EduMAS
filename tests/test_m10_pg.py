@@ -1,20 +1,20 @@
 """M10 on PostgreSQL (isolated throw-away schema): exclusive acquisition under contention, fenced publication, resume. Skipped without a DSN."""
-import asyncio, json, os, threading, uuid
+import asyncio, json, threading, uuid
 import pytest
-from conftest import REQ
+from conftest import REQ, pg_test_dsn
 from edumas.config import Config
 from edumas.durable import Durable, FencedOut
 from edumas.storage import Repo
 from edumas.workflows import build
 from test_m10_durable import Crash, CrashAfter, Clock
 
-cfg0 = Config.load()
-pytestmark = pytest.mark.skipif(not cfg0.postgres_dsn or os.environ.get("EDUMAS_SKIP_PG"), reason="no PostgreSQL DSN")
+DSN = pg_test_dsn()
+pytestmark = pytest.mark.skipif(not DSN, reason="needs PostgreSQL (EDUMAS_TEST_PG_DSN)")
 
 
 @pytest.fixture
 def pg(monkeypatch):
-    sch = "edumas_m10_" + uuid.uuid4().hex[:8]; monkeypatch.setenv("EDUMAS_PG_SCHEMA", sch); r = Repo("postgres", dsn=cfg0.postgres_dsn)
+    sch = "edumas_m10_" + uuid.uuid4().hex[:8]; monkeypatch.setenv("EDUMAS_PG_SCHEMA", sch); r = Repo("postgres", dsn=DSN)
     yield sch, r
     r.conn.rollback(); r.conn.execute(f"DROP SCHEMA {sch} CASCADE"); r.conn.commit()
 
@@ -23,7 +23,7 @@ def test_pg_exclusive_acquisition_under_contention(pg):
     sch, r0 = pg; d0 = Durable(r0, lease_s=30); sid = r0.create_session(); ids = [d0.submit("TUTOR", REQ, sid + str(i), "selective", "compiled") for i in range(3)]
     won = []; lock = threading.Lock()
     def go(i):
-        r = Repo("postgres", dsn=cfg0.postgres_dsn); d = Durable(r, lease_s=30)
+        r = Repo("postgres", dsn=DSN); d = Durable(r, lease_s=30)
         for _ in range(4):
             l = d.acquire(f"w{i}")
             if l:

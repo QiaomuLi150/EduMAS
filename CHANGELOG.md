@@ -12,6 +12,7 @@ Format follows Keep a Changelog; versions follow Semantic Versioning. The projec
 - The three engineering articles: plainer wording, internal codes removed from the text.
 
 ### Fixed
+- Four PostgreSQL integration tests (`tests/test_pg.py`, `tests/test_pg_memory.py`, `tests/test_m10_pg.py`) were skipped in CI because they read the application's connection setting instead of `EDUMAS_TEST_PG_DSN`.
 - On PostgreSQL, a learner-state write committing between the publication-time freshness check and the publication was not excluded (the check locked nothing). Every learner-state write now takes the per-learner row lock that erasure already took, and the publication takes it first. `tests/test_publication_freshness_pg.py` forces both interleavings.
 
 ## [0.1.0], research preview
