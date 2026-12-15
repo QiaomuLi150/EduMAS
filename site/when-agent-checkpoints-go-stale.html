@@ -22,14 +22,15 @@
   </div>
 </header>
 <div class="layout">
-  <aside class="toc" aria-label="On this page"><p>On this page</p><ul><li><a href="#the-failure">The failure</a></li><li><a href="#the-setup-briefly">The setup, briefly</a></li><li><a href="#four-recovery-policies">Four recovery policies</a></li><li><a href="#the-experiment">The experiment</a></li><li><a href="#the-fix-version-what-the-plan-read">The fix: version what the plan read</a></li><li><a href="#the-second-bug-no-crash-required">The second bug: no crash required</a></li><li><a href="#with-a-real-model">With a real model</a></li><li><a href="#deletion-is-the-hard-case">Deletion is the hard case</a></li><li><a href="#a-crash-test-that-measured-its-host">A crash test that measured its host</a></li><li><a href="#what-it-costs">What it costs</a></li><li><a href="#what-to-take-to-your-own-system">What to take to your own system</a></li><li><a href="#where-the-faults-came-from">Where the faults came from</a></li><li><a href="#limits">Limits</a></li><li><a href="#reproduce">Reproduce</a></li></ul></aside>
+  <aside class="toc" aria-label="On this page"><p>On this page</p><ul><li><a href="#the-failure">The failure</a></li><li><a href="#the-setup-briefly">The setup, briefly</a></li><li><a href="#four-recovery-policies">Four recovery policies</a></li><li><a href="#the-experiment">The experiment</a></li><li><a href="#the-fix-version-what-the-plan-read">The fix: version what the plan read</a></li><li><a href="#the-second-bug-no-crash-required">The second bug: no crash required</a></li><li><a href="#with-a-real-model">With a real model</a></li><li><a href="#deletion-is-the-hard-case">Deletion is the hard case</a></li><li><a href="#a-crash-test-that-measured-its-host">A crash test that measured its host</a></li><li><a href="#what-it-costs">What it costs</a></li><li><a href="#what-to-take-to-your-own-system">What to take to your own system</a></li><li><a href="#where-the-faults-came-from">Where the faults came from</a></li><li><a href="#limits">Limits</a></li><li><a href="#appendix-version-codes-run-records-and-reproduction">Appendix: version codes, run records and reproduction</a></li></ul></aside>
   <main id="main" class="article">
-    <header class="article-head"><p class="eyebrow">Article A</p><h1>When agent checkpoints go stale</h1><p class="subtitle">How we reuse an agent&#x27;s finished work without publishing answers based on things the user has since changed.</p><p class="meta"><span class="tag">Draft technical report</span><span>Released with v0.1.0 · 14 December 2026</span><span>15 min read</span></p><p class="links"><a href="https://github.com/QiaomuLi150/EduMAS/blob/main/reports/EDUMAS3_M28/articles/A_WHEN_AGENT_CHECKPOINTS_GO_STALE.md" rel="noopener">Markdown source</a> · <a href="index.html">All articles</a></p>
-    <details class="toc-m"><summary>On this page</summary><ul><li><a href="#the-failure">The failure</a></li><li><a href="#the-setup-briefly">The setup, briefly</a></li><li><a href="#four-recovery-policies">Four recovery policies</a></li><li><a href="#the-experiment">The experiment</a></li><li><a href="#the-fix-version-what-the-plan-read">The fix: version what the plan read</a></li><li><a href="#the-second-bug-no-crash-required">The second bug: no crash required</a></li><li><a href="#with-a-real-model">With a real model</a></li><li><a href="#deletion-is-the-hard-case">Deletion is the hard case</a></li><li><a href="#a-crash-test-that-measured-its-host">A crash test that measured its host</a></li><li><a href="#what-it-costs">What it costs</a></li><li><a href="#what-to-take-to-your-own-system">What to take to your own system</a></li><li><a href="#where-the-faults-came-from">Where the faults came from</a></li><li><a href="#limits">Limits</a></li><li><a href="#reproduce">Reproduce</a></li></ul></details></header>
+    <header class="article-head"><p class="eyebrow">Article A</p><h1>When agent checkpoints go stale</h1><p class="subtitle">How we reuse an agent&#x27;s finished work without publishing answers based on things the user has since changed.</p><p class="meta"><span class="tag">Draft technical report</span><span>Released with v0.1.0 · 14 December 2026</span><span>17 min read</span></p><p class="links"><a href="https://github.com/QiaomuLi150/EduMAS/blob/main/reports/EDUMAS3_M28/articles/A_WHEN_AGENT_CHECKPOINTS_GO_STALE.md" rel="noopener">Markdown source</a> · <a href="index.html">All articles</a></p>
+    <details class="toc-m"><summary>On this page</summary><ul><li><a href="#the-failure">The failure</a></li><li><a href="#the-setup-briefly">The setup, briefly</a></li><li><a href="#four-recovery-policies">Four recovery policies</a></li><li><a href="#the-experiment">The experiment</a></li><li><a href="#the-fix-version-what-the-plan-read">The fix: version what the plan read</a></li><li><a href="#the-second-bug-no-crash-required">The second bug: no crash required</a></li><li><a href="#with-a-real-model">With a real model</a></li><li><a href="#deletion-is-the-hard-case">Deletion is the hard case</a></li><li><a href="#a-crash-test-that-measured-its-host">A crash test that measured its host</a></li><li><a href="#what-it-costs">What it costs</a></li><li><a href="#what-to-take-to-your-own-system">What to take to your own system</a></li><li><a href="#where-the-faults-came-from">Where the faults came from</a></li><li><a href="#limits">Limits</a></li><li><a href="#appendix-version-codes-run-records-and-reproduction">Appendix: version codes, run records and reproduction</a></li></ul></details></header>
     <div class="prose">
+<p><strong>The claim.</strong> A resumed agent turn can be published exactly once and still be wrong. In 15 of 27 simulated crashes where the student corrected their data during the outage, checkpoint resume published a reply built on the data they had just corrected. Versioning what the plan read brought that to 0 of 27, for 0.39 more redundant model calls on average than resuming blindly.</p>
 <p>Our tutoring agent keeps a record of each student: what they answered, how they like things explained, what they have asked us to delete. A turn takes about ten seconds, almost all of it model inference, so when a worker dies mid-turn we would rather resume than start again.</p>
-<p>We built the usual machinery: idempotent submission, leases with fencing tokens, hash-checked checkpoints, publication in a single transaction. Under fault injection it did exactly what it promised. In every fault-injection run it published one reply per request. And in 15 of 27 crashes where the student had corrected their data during the outage, that one reply was built on the data they had just corrected.</p>
-<p>This article is about the gap between <em>"executed exactly once"</em> and <em>"still true when delivered"</em>, and the 30 lines that closed it.</p>
+<p>We built the usual machinery: idempotent submission, leases with fencing tokens, hash-checked checkpoints, publication in a single transaction. Under fault injection it did what it promised and published one reply per request. That one reply was sometimes built on data the student had just corrected.</p>
+<p>This article is about the gap between <em>"executed exactly once"</em> and <em>"still true when delivered"</em>, and the 30 lines that closed it. Version codes, run records and reproduction commands are in the appendix at the end.</p>
 <h2 id="the-failure">The failure</h2>
 <pre class="mermaid">sequenceDiagram
     participant S as Student
@@ -82,30 +83,30 @@
 </thead>
 <tbody>
 <tr>
-<td><strong>R0</strong> naive retry</td>
+<td><strong>Naive retry</strong></td>
 <td>submit again as a new run</td>
 <td>simplest</td>
 </tr>
 <tr>
-<td><strong>R1</strong> fenced full restart</td>
+<td><strong>Full restart</strong> (fenced)</td>
 <td>same run, new epoch, redo every step</td>
 <td>safe, wasteful</td>
 </tr>
 <tr>
-<td><strong>R2</strong> checkpoint resume</td>
+<td><strong>Checkpoint resume</strong></td>
 <td>reuse finished steps</td>
 <td>cheap</td>
 </tr>
 <tr>
-<td><strong>R3</strong> checkpoint resume + state version</td>
+<td><strong>Version-aware resume</strong></td>
 <td>reuse finished steps <strong>unless what they read has changed</strong></td>
 <td>what we wanted</td>
 </tr>
 </tbody>
 </table></div>
-<p>Replay-based engines such as <a href="https://docs.temporal.io/workflows" rel="noopener">Temporal</a> reconstruct a workflow from its recorded history and do not re-execute completed activities. That is the right behaviour for the engine, and it is exactly R2's property: if an activity's result depended on a database row that later changed, the history will faithfully hand you the old result. Detecting that is the application's job.</p>
+<p>Replay-based engines such as <a href="https://docs.temporal.io/workflows" rel="noopener">Temporal</a> reconstruct a workflow from its recorded history and do not re-execute completed activities. That is the right behaviour for the engine, and it is exactly checkpoint resume's property: if an activity's result depended on a database row that later changed, the history will faithfully hand you the old result. Detecting that is the application's job.</p>
 <h2 id="the-experiment">The experiment</h2>
-<p>216 trials: 9 kill points × 4 policies × (with or without a correction during the outage) × 3 repetitions. Real PostgreSQL 16, real processes killed with <code>SIGKILL</code>, a scripted model provider (so the numbers measure the recovery protocol, not a model). A three-call multi-step workflow: the earlier multi-agent design, not the single-agent path the product ships now (see Limits). The shipped path is covered by the real-model runs below and by the regression tests.</p>
+<p>216 trials: 9 kill points × 4 policies × (with or without a correction during the outage) × 3 repetitions. Real PostgreSQL 16, real processes killed with <code>SIGKILL</code>, a scripted model provider (so the numbers measure the recovery protocol, not a model). The workflow has three model calls and comes from the earlier multi-agent design, not the single-agent path the product ships now (see Limits). The shipped path is covered by the real-model runs below and by the regression tests.</p>
 <div class="table-wrap"><table>
 <thead>
 <tr>
@@ -119,7 +120,7 @@
 </thead>
 <tbody>
 <tr>
-<td>R0 naive retry</td>
+<td>Naive retry</td>
 <td>48/54</td>
 <td><strong>6</strong></td>
 <td>0/27</td>
@@ -127,7 +128,7 @@
 <td>0.62 / 0.66 s</td>
 </tr>
 <tr>
-<td>R1 full restart</td>
+<td>Full restart</td>
 <td>54/54</td>
 <td>0</td>
 <td>0/27</td>
@@ -135,7 +136,7 @@
 <td>1.82 / 1.85 s</td>
 </tr>
 <tr>
-<td>R2 checkpoint</td>
+<td>Checkpoint resume</td>
 <td>54/54</td>
 <td>0</td>
 <td><strong>15/27</strong></td>
@@ -143,7 +144,7 @@
 <td>1.77 / 1.85 s</td>
 </tr>
 <tr>
-<td>R3 checkpoint + version</td>
+<td>Version-aware resume</td>
 <td>54/54</td>
 <td>0</td>
 <td>0/27</td>
@@ -154,15 +155,15 @@
 </table></div>
 <figure><img src="assets/figures/r_stale.svg" alt="Stale replies by policy" loading="lazy"><figcaption>Stale replies by policy</figcaption></figure>
 <figure><img src="assets/figures/r_calls.svg" alt="Redundant model calls by policy" loading="lazy"><figcaption>Redundant model calls by policy</figcaption></figure>
-<p>(R0 recovers faster, plausibly because it does not wait for the 1-second lease to expire; we did not test that explanation separately.)</p>
+<p>(Naive retry recovers faster, plausibly because it does not wait for the 1-second lease to expire; we did not test that explanation separately.)</p>
 <p>The kill point tells the story:</p>
 <div class="table-wrap"><table>
 <thead>
 <tr>
 <th>Killed…</th>
-<th>R1 redundant calls</th>
-<th>R2</th>
-<th>R3</th>
+<th>Full restart: redundant calls</th>
+<th>Checkpoint resume</th>
+<th>Version-aware resume</th>
 </tr>
 </thead>
 <tbody>
@@ -192,7 +193,7 @@
 </tr>
 </tbody>
 </table></div>
-<p><strong>The more work a checkpoint saves, the more likely it is to be wrong.</strong> R2's savings and its staleness come from the same place.</p>
+<p><strong>The more work a checkpoint saves, the more likely it is to be wrong.</strong> Checkpoint resume's savings and its staleness come from the same place.</p>
 <p>15/27 is not a production probability. It depends on where we chose to kill and on injecting a correction in half the trials. What it shows is that the failure is deterministic whenever the timing lines up.</p>
 <h2 id="the-fix-version-what-the-plan-read">The fix: version what the plan read</h2>
 <p>Each step declares whether it reads learner state. On resume, if the learner's version has moved, those checkpoints and everything downstream are dropped; steps that never read learner data (solving the problem) are kept.</p>
@@ -203,10 +204,16 @@
                 <span class="n">reason</span> <span class="o">=</span> <span class="s2">&quot;learner_state_changed&quot;</span>      <span class="c1"># M25: this output (or an input of it) was derived from learner state that has since been corrected or deleted</span>
 </code></pre></div>
 
-<p>That is R3: 0.84 fewer redundant calls than restarting, 0.39 more than resuming blindly.</p>
+<p>That is version-aware resume: 0.84 fewer redundant calls than restarting, 0.39 more than resuming blindly.</p>
 <p><strong>What the check does and does not guarantee.</strong> The learner-version comparison runs inside the publication transaction (<code>edu/accept.py: publish_check</code>, called from <code>baselines.py</code> in the same transaction that finishes the run), and the workflow fence is checked in that transaction too. With SQLite, writers are serialized, so the check and the publication cannot interleave with a correction. With PostgreSQL at its default isolation level the check reads the learner's rows without locking them, and we take no advisory lock around it: a correction that commits after the check's reads and before the publication commits is <strong>not excluded by anything we do, and we have not tested that interleaving</strong>. What we measured is the much larger window of a worker that died and was replaced; we make no claim that every PostgreSQL interleaving is safe. This is listed under Limits and in the project roadmap as a targeted qualification item.</p>
+<p><strong>How we would close the PostgreSQL race (a design, not built or tested).</strong> Make the check and every learner-state write exclude each other with one lock, taken inside the publication transaction before the digest is recomputed:</p>
+<div class="highlight"><pre><span></span><code><span class="c1">-- in the publication transaction, before learner_version() is recomputed</span>
+<span class="k">SELECT</span><span class="w"> </span><span class="mi">1</span><span class="w"> </span><span class="k">FROM</span><span class="w"> </span><span class="n">edu_learners</span><span class="w"> </span><span class="k">WHERE</span><span class="w"> </span><span class="n">learner_id</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">:</span><span class="n">learner</span><span class="w"> </span><span class="k">FOR</span><span class="w"> </span><span class="k">UPDATE</span><span class="p">;</span><span class="w">     </span><span class="c1">-- or: SELECT pg_advisory_xact_lock(hashtext(:learner));</span>
+</code></pre></div>
+
+<p>Two details decide whether it works. First, lock one per-learner row (or take an advisory lock), not the observation rows the digest reads: a row lock on those rows blocks a concurrent correction or deletion but not an <em>insert</em>, and an inserted preference is exactly the case the digest exists to catch. Second, the lock only excludes writers that also take it, so every path that adds, corrects or deletes learner state must lock the same row first. At PostgreSQL's default isolation each statement sees a fresh snapshot, so reading the digest after the lock is granted sees everything committed before it. Serializable isolation or a version column compared in the final write would also work; the row lock is the smallest change. Until the interleavings are forced against a real PostgreSQL and shown to be excluded, we claim none of this.</p>
 <h2 id="the-second-bug-no-crash-required">The second bug: no crash required</h2>
-<p>R3 checks at resume. Wiring this into the product, we found the same staleness with no failure at all: a student changes a preference while their turn waits in a queue or while the model is generating.</p>
+<p>Version-aware resume checks at resume. Wiring this into the product, we found the same staleness with no failure at all: a student changes a preference while their turn waits in a queue or while the model is generating.</p>
 <p>Our first publication check re-read <strong>the evidence the plan cited</strong> and refused to publish if any of it had been corrected or deleted. It missed this, reproducibly:</p>
 <blockquote>
 <p>A preference <strong>added</strong> after the plan was made is cited by nothing.</p>
@@ -292,17 +299,17 @@
 </tr>
 </tbody>
 </table></div>
-<p>Four runs demonstrate the path works end to end. They are not a reliability rate. They were first run at the M26 behaviour (<code>evidence/m26f/d/recovery.json</code>) and repeated once at the later M28 default (<code>evidence/m28/d/recovery.json</code>): 4 of 4 again, with the same outcomes (one reply, replanned once after the preference change, nothing published after the deletion, still one reply after the frozen worker woke). The model-call counts differ in three of the four runs: the killed and the frozen worker took 3 calls there against 2 in the table, and the preference change took 2 against 3. They were not repeated at the still later <code>p6</code> default, where the scripted reliability tests do run. They were repeated a third time at the final default of the last milestone, <code>p9</code> (<code>evidence/m28/fr/recovery.json</code>): 4 of 4 again with the same outcomes, using 7 generation starts in all. The model-call counts were 2, 2, 1 and 2 for the kill, the preference change, the deletion and the frozen worker, so the preference change took 2 calls against 3 in the table: call counts vary from run to run, and this is still one run of each, not a rate.</p>
+<p>Four runs demonstrate the path works end to end. They are not a reliability rate. We repeated them at two later versions of the system and got 4 of 4 with the same outcomes each time; the model-call counts changed from run to run (for example, the preference change took 3 calls in the table and 2 in a repeat), which is one more reason to read them as single runs. The versions, call counts and run records are in the appendix.</p>
 <h2 id="deletion-is-the-hard-case">Deletion is the hard case</h2>
 <p>A correction means "regenerate". A deletion means "this must not appear, and the copies must go": the accepted payload and queued request bodies are overwritten with an erased marker in the same operation.</p>
 <p>The search index is outside the database, so it cannot join that transaction. A writer can send a vector, die before confirming, and the write can land <em>after</em> the deletion. We tested exactly that against a real vector store: the point <strong>was</strong> visible until a late acknowledgement removed it. So the system does not report a deletion complete while any write for that learner might still be in flight. If the writer died, that can mean never, until an operator resolves it. We chose a deletion that is honestly unfinished over one that is falsely finished.</p>
 <p>This is logical erasure. We make no claim about disk blocks or backups.</p>
 <h2 id="a-crash-test-that-measured-its-host">A crash test that measured its host</h2>
-<p>One test in our suite starts a worker process, lets the scripted model provider <code>SIGKILL</code> it at the third request, waits for the lease to lapse and starts a second worker. It had a lease of one second so that the test would be quick. In a full run on a shared machine (load average about 180) it failed once: the assertion that the first worker had been killed found that it had exited normally, reporting <code>fenced</code>.</p>
-<p>We did not lengthen a timeout. We instrumented the first worker alone and ran it 24 times: 16 were killed at the third request as intended, and 8 were fenced after zero, one or two requests. The pattern fits CPU starvation delaying the heartbeat past the one-second lease: storage then refused the worker's next write and the worker stopped (we did not trace the scheduler itself). That is the fencing doing its job, and it also meant the test sometimes never reached the fault it was written to inject. It was measuring the scheduler. (One earlier batch had a single first worker exit with code 1; we could not reproduce it in 24 further runs and do not know the cause.)</p>
-<p>The cause was a coupling between wall-clock time and the fault, and it raised a fair question about the system: does recovery stay correct when a worker is fenced early instead of killed? In 20 runs that let the second worker recover whatever the first worker did, 19 satisfied every invariant (one reply, receipts written, no reserved attempts left, charges equal to logged provider requests); the twentieth charged four attempts for three logged requests, because an interrupted dispatch is charged whether or not the request reached the provider. That errs toward over-counting, never under-counting.</p>
-<p>The fix was to make time an input. The first worker now holds a 60-second lease, so no scheduling delay can fence it before the kill; the process is still really killed in the middle of a provider request. The second worker is started with a clock advanced past the dead worker's lease and ticket, so expiry no longer needs a sleep. No assertion was weakened and nothing was skipped. Re-run 30 times on both backends at the same load, the test passed 60 of 60 times; the old version failed once in eight.</p>
-<p>Two lessons transfer. A test that races a lease against the scheduler measures the host, so inject the clock. And a lease must be long relative to the worst scheduling delay your hosts can produce, or you will fence healthy workers: our early-fenced runs recovered correctly, but each handed the second worker work the first had already started (we did not count the redundant calls). (<code>tests/test_m14c_process.py</code>, <code>tests/m14c_worker.py</code>; the raw tallies are in <code>evidence/m28/m28r_reliability/</code>.)</p>
+<p>One test in our suite starts a worker process, lets the scripted model provider <code>SIGKILL</code> it at the third request, waits for the lease to lapse and starts a second worker. It used a one-second lease so the test would be quick. In a full run on a heavily loaded shared machine it failed once: the first worker had not been killed. It had exited normally, reporting that it was fenced.</p>
+<p>We did not lengthen a timeout. We ran the first worker alone 24 times: 16 were killed at the third request as intended, and 8 were fenced after zero, one or two requests. The pattern fits CPU starvation delaying the heartbeat past the one-second lease, so storage refused the worker's next write and the worker stopped. That is fencing doing its job, and it meant the test sometimes never reached the fault it was written to inject. It was measuring the scheduler. (One earlier batch had a single first worker exit abnormally; we could not reproduce it in 24 further runs and do not know the cause.)</p>
+<p>It raised a fair question about the system: does recovery stay correct when a worker is fenced early instead of killed? In 20 runs that let the second worker recover whatever the first worker did, 19 satisfied every invariant (one reply, receipts written, no reserved attempts left, charges equal to logged provider requests). The twentieth charged four attempts for three logged requests, because an interrupted dispatch is charged whether or not the request reached the provider. That errs toward over-counting, never under-counting.</p>
+<p>The fix was to make time an input. The first worker now holds a 60-second lease, so no scheduling delay can fence it before the kill; the process is still really killed in the middle of a provider request. The second worker starts with a clock advanced past the dead worker's lease, so expiry needs no sleep. No assertion was weakened and nothing was skipped. Re-run 30 times on both backends at the same load, the test passed 60 of 60 times; the old version failed once in eight.</p>
+<p>Two lessons transfer. A test that races a lease against the scheduler measures the host, so inject the clock. And a lease must be long relative to the worst scheduling delay your hosts can produce, or you will fence healthy workers: our early-fenced runs recovered correctly, but each handed the second worker work the first had already started (we did not count the redundant calls).</p>
 <h2 id="what-it-costs">What it costs</h2>
 <ul>
 <li>A change during generation costs one extra model call, about ten seconds of the student's time at our measured turn latency. An unchanged learner costs nothing extra: there is a test asserting zero replans.</li>
@@ -321,11 +328,42 @@
 </ol>
 <p>It does not apply, or not in this form, if your inputs are immutable snapshots, if your outputs are drafts a human reviews against current data, or if staleness of a few seconds is harmless.</p>
 <h2 id="where-the-faults-came-from">Where the faults came from</h2>
-<p>No learner data of any kind was used. Every fault was injected: the 216 trials (9 kill points, 4 recovery policies, a correction during the outage or not, 3 repetitions) are generated by <code>scripts/m25/native_faults.py</code> against PostgreSQL 16 with a scripted model provider; the four real-model cases (worker kill, correction, deletion, frozen worker) are generated by <code>scripts/m28/recovery_real.py</code> and <code>scripts/m28/recovery_final.py</code> against the local Qwen 3.8 27B model and a calculus turn we wrote. No human has used the system.</p>
+<p>No learner data of any kind was used, and no human has used the system. Every fault was injected: 216 scripted trials (9 kill points, 4 recovery policies, a correction during the outage or not, 3 repetitions) against PostgreSQL 16, and four real-model cases against a local Qwen 3.8 27B model on a calculus turn we wrote. The scripts are named in the appendix.</p>
 <h2 id="limits">Limits</h2>
 <p>Process faults only (kill, freeze, paused container). No host or disk failure, network partition, database failover or multi-host test. The 216-trial experiment used a scripted model and a multi-step workflow that differs from the product's single-agent path; the product path is covered by the real-model runs and regression tests above. This is a research prototype, not a deployed service. The learner-version check at publication is qualified for SQLite and for the crash-and-resume window; concurrent writers on PostgreSQL at default isolation are untested (see above).</p>
 <p><strong>Related.</strong> Article B (<code>B_THE_ECONOMICS_OF_PERSISTENT_AGENT_INTELLIGENCE.md</code>) explains why the agent keeps an explicit record at all, which is what a stale checkpoint can contradict; Article C (<code>C_WHY_CORRECT_ANSWERS_DO_NOT_MAKE_GOOD_TUTORS.md</code>) is about teaching quality above this layer.</p>
-<h2 id="reproduce">Reproduce</h2>
+<h2 id="appendix-version-codes-run-records-and-reproduction">Appendix: version codes, run records and reproduction</h2>
+<p><strong>Policy names.</strong> The experiment tables use plain names; the project's scripts and evidence files use these codes.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>In this article</th>
+<th>Code in scripts and evidence</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>naive retry</td>
+<td>R0</td>
+</tr>
+<tr>
+<td>full restart (fenced)</td>
+<td>R1</td>
+</tr>
+<tr>
+<td>checkpoint resume</td>
+<td>R2</td>
+</tr>
+<tr>
+<td>version-aware resume</td>
+<td>R3</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Milestone tags.</strong> <code>M25</code>, <code>M26</code>, <code>M28</code> name successive build rounds of the project. They appear in comments inside the code excerpts above, which are exact slices of the source and so keep them. The 216-trial experiment is the M25 campaign; the learner-version check was added in M26; M28 is the last round. <code>p6</code> and <code>p9</code> are tutoring-behaviour settings of the product (Article C); they matter here only as the versions at which the real-model faults were, or were not, repeated.</p>
+<p><strong>Real-model repeats.</strong> The four-fault run was first made at the M26 behaviour (<code>evidence/m26f/d/recovery.json</code>) and repeated at the M28 default (<code>evidence/m28/d/recovery.json</code>): 4 of 4 again, with the same outcomes (one reply, replanned once after the preference change, nothing published after the deletion, still one reply after the frozen worker woke). The model-call counts differed in three of the four runs: the killed and the frozen worker took 3 calls there against 2 in the table, and the preference change took 2 against 3. It was not repeated at the <code>p6</code> default, where the scripted reliability tests run instead. It was repeated a third time at the final default <code>p9</code> (<code>evidence/m28/fr/recovery.json</code>): 4 of 4 again with the same outcomes, using 7 generation starts in all, with call counts of 2, 2, 1 and 2 for the kill, the preference change, the deletion and the frozen worker. Each is one run, not a rate.</p>
+<p><strong>Run records.</strong> <code>evidence/m25/reliability/</code> (the 216 trials; report <code>reports/EDUMAS3_M25/NATIVE_RELIABILITY_REPORT.md</code>); <code>evidence/m28/m28r_reliability/</code> (the crash-test diagnosis and the 60 passing runs); the crash test is <code>tests/test_m14c_process.py</code> with <code>tests/m14c_worker.py</code>. The trials are generated by <code>scripts/m25/native_faults.py</code>; the real-model cases by <code>scripts/m28/recovery_real.py</code> and <code>scripts/m28/recovery_final.py</code>.</p>
+<p><strong>Reproduce.</strong></p>
 <div class="highlight"><pre><span></span><code>scripts/m25/native_infra.sh<span class="w"> </span>up<span class="w"> </span><span class="o">&amp;&amp;</span><span class="w"> </span><span class="nb">eval</span><span class="w"> </span><span class="s2">&quot;</span><span class="k">$(</span>scripts/m25/native_infra.sh<span class="w"> </span>env<span class="k">)</span><span class="s2">&quot;</span>
 <span class="nv">EDUMAS_SOURCE_REVISION</span><span class="o">=</span><span class="k">$(</span>git<span class="w"> </span>rev-parse<span class="w"> </span>HEAD<span class="k">)</span><span class="w"> </span>python<span class="w"> </span>scripts/m25/native_faults.py<span class="w"> </span>--part<span class="w"> </span>all<span class="w"> </span>--reps<span class="w"> </span><span class="m">3</span><span class="w">   </span><span class="c1"># 216 trials, about 9 minutes</span>
 python<span class="w"> </span>scripts/m25/reliability_report.py
