@@ -1,0 +1,5 @@
+SHA-256 of the plaintext answer key (JSON, indent=1, sorted keys): 819b4a6818e4ca49699bfd367957608ed8343bc2c8ad53587550cbc444eea1ac
+
+Sampling: seed 28; per design {'hint': 4, 'skip': 3, 'factual': 1} (hint, skip, factual), drawn without replacement from the 24 test-stage replies of each of the five designs in evidence/m25/l/rows.jsonl; item order shuffled with the same seed; 40 items.
+To open the key after grading is finished: openssl enc -d -aes-256-cbc -pbkdf2 -in ANSWER_KEY.sealed -out answer_key.json   (asks for the passphrase), then sha256sum answer_key.json and compare with the line above.
+If the passphrase is lost the key can be rebuilt: rerun scripts/m28/build_blind_packet_b.py with the same seed; the plaintext digest will match.
