@@ -85,7 +85,7 @@ def pg_test_dsn() -> str:
 
 @pytest.fixture
 def edumas_pg(monkeypatch):
-    """That database with the `edumas` schema, which db/init creates in a deployment and CI's bare service does not have."""
+    """That database with the `edumas` schema selected (the application creates the schema itself; creating it here as well is harmless)."""
     import psycopg
     dsn = pg_test_dsn()
     with psycopg.connect(dsn, autocommit=True) as c: c.execute("CREATE SCHEMA IF NOT EXISTS edumas")

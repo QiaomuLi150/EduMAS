@@ -346,7 +346,6 @@ class Service:
         from .edu import context as ec, natural, utility
         from .edu.assess import normalize_attempt
         from .edu.policy import decide, Plan
-        from .edu.leak import pattern as _lp
         t0 = _t.time(); arm = _c.pedagogy; e = req.get("edu") or {}; text = req.get("text") or ""; course = e.get("course"); cur, edu, prof = self._edu_for(course)
         item = e.get("item_id") if e.get("item_id") in cur.items else None
         exp = {"hints_used": int((e.get("exposure") or {}).get("hints_used", 0) or 0), "solution_shown": bool((e.get("exposure") or {}).get("solution_shown", False))} if item else {}
@@ -498,7 +497,7 @@ class Service:
         """M21 accounted history ingestion: an ordinary JOINABLE offer (reservation, scheduler ticket, offer ledger, pre- and terminal receipts) that calls NO model. Each history item goes through Service.remember,
         the same write path a completed turn takes (event, deterministic extraction, episodic/raw index writes with their encoder requests, which the ticket accounts). Experiment-only: off unless
         EDUMAS_EXPERIMENTAL_INGEST=1; operator principal; learner-bound session; an item's own observation time is honoured only under the operator-time flag."""
-        import os, time
+        import os
         from .contracts import new_id as _nid
         from .receipts import write_pre, write_terminal
         from .request_norm import normalize
@@ -615,76 +614,6 @@ class Service:
         """Memory representation in force for the current turn (M15-B arm/controls override the service default)."""
         from . import armctl
         c = armctl.current(); return ("m0" if c.memory == "none" else c.memory) if c is not None else self.memory_mode
-
-    def _trace_injection(self, learner, session_id, run_id, req, mem):
-        """Pre-run trace: eligible retrieval, actual injection (ids, versions, evidence), current constraints, structural validation. Failures never affect the turn."""
-        try:
-            from .memory.trace import injection_report, block_hash
-            from .context import build_context
-            v = self.repo.session_version(session_id); probe = {**req, "_mem": mem["blocks"]}
-            ctx = {role: build_context("compiled", role, probe, v, [], {})[0] for role in mem["blocks"]}
-            if self._eff_mm() in ("m1", "m2", "m2plus"):
-                ok = [u for u in mem["used"] if self.memory.r.q("SELECT 1 FROM mem_events WHERE event_id=? AND learner_id=?", (u["item_id"], learner))]
-                rep = {"ok": len(ok) == len(mem["used"]), "violations": [{"item_id": u["item_id"], "check": "owner_ok"} for u in mem["used"] if u not in ok], "checks_are": "structural",
-                       "items": [{**u, "subtype": "raw_turn"} for u in mem["used"]], "mandatory_requirements": {}}
-            else:
-                eps = [u for u in mem["used"] if u.get("episode") or u.get("fact")]      # M4/M4.1 (experimental): episodes / facts are validated against their tables; typed items by the unchanged report
-                rep = injection_report(self.memory, learner, session_id, ({**mem, "used": [u for u in mem["used"] if not (u.get("episode") or u.get("fact"))]} if eps else mem), req, ctx)
-                if eps:
-                    bad = [u for u in eps if not (self.memory.r.q("SELECT 1 FROM mem_episodes WHERE episode_id=? AND learner_id=? AND status='active'", (u["item_id"], learner)) if u.get("episode")
-                                                  else self.memory.r.q("SELECT 1 FROM mem_facts WHERE fact_id=? AND learner_id=? AND status IN ('active','uncertain','superseded')", (u["item_id"], learner)))]
-                    rep = {**rep, "ok": rep["ok"] and not bad, "violations": list(rep["violations"]) + [{"item_id": u["item_id"], "check": "episode_owner_active" if u.get("episode") else "fact_owner_live"} for u in bad],
-                           "items": list(rep["items"]) + [{**u, "subtype": "episode" if u.get("episode") else "fact"} for u in eps]}
-            self.repo.event(run_id, "memory_retrieval", {"eligible": mem.get("eligible", []), "dropped": mem["dropped"], "stats": mem["stats"], "semantic_index": self.mem_index is not None})
-            self.repo.event(run_id, "memory_injection", {"items": rep["items"], "block_sha256": block_hash(mem["blocks"]), "current_constraint": req.get("constraint"),
-                                                         "current_explicit_overrides": mem.get("current_overrides", [])})
-            self.repo.event(run_id, "memory_validation", {"ok": rep["ok"], "violations": rep["violations"], "checks_are": rep["checks_are"], "mandatory_requirements": rep["mandatory_requirements"]})
-            req["_mem_inj"] = rep["items"]
-            if not rep["ok"]:   # a structural violation withholds memory from agents rather than injecting it
-                mem["blocks"].clear(); mem["used"].clear()
-        except Exception as e:
-            self.repo.event(run_id, "memory_trace_error", {"error": type(e).__name__})
-
-    def _close_orphan(self, run_id, status, why):
-        """Close the run this turn started if (and only if) it is still 'running'. Durable (leased) workflows are owned by their lease and are not touched here."""
-        if not run_id: return
-        try:
-            row = self.repo.get_run(run_id)
-            leased = False
-            if self.repo.q("SELECT 1 FROM schema_migrations_app WHERE version='010_durable'"):      # the durable tables exist only when the durable scheduler was enabled
-                leased = bool(self.repo.q("SELECT 1 FROM wf_workflows WHERE run_id=? AND status='running'", (run_id,)))
-            if row and row["status"] == "running" and not leased:
-                self.repo.abort_run(run_id, status, {"status": "failed", "answer": "", "detail": why}); self.repo.event(run_id, "run_closed_by_service_invariant", {"status": status, "why": why})
-        except Exception:
-            pass
-
-    def _trace_delivery(self, run_id, req):
-        """Selected vs rendered vs ACTUALLY SENT (from outbound-request evidence) per role; skipped / zero-inference roles are recorded as not delivered."""
-        try:
-            rows = self.repo.q("SELECT node, role, memory_refs_json FROM outbound_evidence WHERE run_id=?", (run_id,))
-            sent: dict[str, set] = {}
-            for node, role, refs in rows:
-                for r in json.loads(refs or "[]"): sent.setdefault(role or node, set()).add(r["id"])
-            selected: dict[str, set] = {}
-            for u in req["_mem_used"]:
-                for role in u["roles"]: selected.setdefault(role, set()).add(u["item_id"])
-            self.repo.event(run_id, "memory_delivery", {"selected": {r: sorted(v) for r, v in selected.items()}, "rendered_roles": sorted(req.get("_mem") or {}), "sent": {r: sorted(v) for r, v in sent.items()},
-                            "selected_not_sent": {r: sorted(v - sent.get(r, set())) for r, v in selected.items() if v - sent.get(r, set())}, "roles_without_any_outbound_request": sorted(set(selected) - set(sent))})
-        except Exception as e:
-            self.repo.event(run_id, "memory_delivery_error", {"error": type(e).__name__})
-
-    async def _m2plus_retrieve(self, learner, session_id, req, principal) -> dict:
-        """M2+ baseline: raw snippets only; same authorisation, same block placement; no structured items."""
-        import time
-        from .memory.baselines import render_snippets
-        self.memory._auth(principal, learner, "retrieve_raw")
-        if self.memory.learner_of(session_id) != learner: raise PermissionError("session does not belong to learner")
-        if self.raw_index is None: return {"blocks": {}, "used": [], "dropped": [], "eligible": [], "stats": {"candidates": 0}, "current_overrides": []}
-        t0 = time.time(); sn = await self.raw_index.retrieve_plus(learner, (req.get("text") or "") + " " + (req.get("student_attempt") or ""), k=6)
-        block = render_snippets(sn) if sn else ""
-        blocks = {r: block for r in ("teaching", "diagnostic")} if block else {}
-        return {"blocks": blocks, "used": [{"item_id": x["event_id"], "version": 1, "roles": ["teaching", "diagnostic"], "raw": True} for x in sn], "dropped": [], "eligible": [],
-                "stats": {"candidates": len(sn), "chosen": len(sn), "retrieval_s": round(time.time() - t0, 3), "approx_tokens": len(block) // 4, "mode": "m2plus"}, "current_overrides": []}
 
     def _trace_injection(self, learner, session_id, run_id, req, mem):
         """Pre-run trace: eligible retrieval, actual injection (ids, versions, evidence), current constraints, structural validation. Failures never affect the turn."""

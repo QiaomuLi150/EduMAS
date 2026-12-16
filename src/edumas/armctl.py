@@ -10,7 +10,7 @@ Controls (each ablates exactly one mechanism; `resolve(arm, **override)` validat
 """
 from __future__ import annotations
 import contextlib, contextvars, hashlib, json
-from dataclasses import dataclass, field, asdict, replace
+from dataclasses import dataclass, asdict, replace
 
 # Common outer constraints (M15-A): identical for every arm; enforced by the adapter and verified in the receipts.
 COMMON_LIMITS = {"max_generation_starts": 8, "max_generation_tokens": 12000, "context_window": 16384, "context_cap": 8192, "turn_deadline_s": 120.0, "offer_deadline_s": 150.0,

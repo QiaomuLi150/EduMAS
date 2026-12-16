@@ -17,7 +17,7 @@ Resolution policy (M4.2):
 """
 from __future__ import annotations
 import json, re, time
-from .facts import (FactStore, extract_facts, CUE, GROUP, GROUP_WORDS, _fid, _same_value, _day, MARK_SUP, MARK_UNC, MARK_CONF, _SUBJ_STOP)
+from .facts import (FactStore, extract_facts, CUE, GROUP, GROUP_WORDS, _fid, _same_value, _day, MARK_SUP, MARK_UNC, _SUBJ_STOP)
 
 ROLES = ["lab partner", "study partner", "project partner", "tutor", "teacher", "advisor", "adviser", "coach", "mentor", "supervisor", "instructor"]
 _ROLE_RX = "|".join(re.escape(r) for r in ROLES)

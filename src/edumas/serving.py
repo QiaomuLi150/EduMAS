@@ -92,7 +92,7 @@ class TurnScheduler:
             if gv:
                 def _chk(): gv.assert_active(tk.resv_id)
                 acct.on_check = _chk
-        t0 = time.monotonic(); outcome = "completed"; res = None
+        outcome = "completed"; res = None
 
         async def runner():
             TURN_ACCOUNT.set(acct)

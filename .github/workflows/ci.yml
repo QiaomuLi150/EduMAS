@@ -25,6 +25,24 @@ jobs:
       - run: bash scripts/ci.sh -rs      # -rs prints why each test was skipped
         env:
           EDUMAS_TEST_PG_DSN: ${{ matrix.backend == 'postgres' && 'postgresql://postgres:ci-only@127.0.0.1:5432/edumas' || '' }}
+  lint:      # the ruff rules in pyproject.toml, on the application and demo code
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install ruff==0.17.6      # the version pinned in requirements/dev.lock
+      - run: ruff check src demo
+  app-tests:      # the Streamlit app's AppTest tests need requirements/app.txt, which cannot share an environment with dev.lock (different pandas pins)
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install -r requirements/runtime.lock -r requirements/app.txt pytest==9.2.0      # pytest as pinned in dev.lock
+      - run: PYTHONPATH=src python -m pytest -q -p no:cacheprovider -rs tests/test_m23_streamlit_app.py
   article-checks:      # the code excerpts and figures of the articles, and the recomputed analyses (rounds that need withheld data report SKIPPED with the reason)
     runs-on: ubuntu-latest
     timeout-minutes: 20

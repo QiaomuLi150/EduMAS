@@ -77,7 +77,6 @@ def extract_equation(text: str) -> tuple[Optional[str], str]:
     ok, bad = leftover_ok(text, [pieces[0]])
     if not ok: return None, f"extra_content_words:{bad}"
     rest = text.replace(pieces[0], " ")
-    fmt_digits = re.findall(r"(?i)(?:round(?:ed)?|to)\s+(?:to\s+)?(\d+)\s+decimal", rest)
     rest = re.sub(r"(?i)(?:round(?:ed)?|to)\s+(?:to\s+)?\d+\s+decimal\w*(?:\s+place)?", " ", rest)
     if re.search(r"\d", rest): return None, "extra_numbers_outside_equation"
     return eq, ""

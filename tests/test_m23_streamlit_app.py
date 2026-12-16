@@ -1,13 +1,13 @@
-"""Streamlit front end driven by streamlit's AppTest with a scripted model (no live inference). Skipped when the isolated Streamlit install (.deps-streamlit) is absent."""
+"""Streamlit front end driven by streamlit's AppTest with a scripted model (no live inference). Skipped when Streamlit cannot be imported (CI's app job installs it; a local isolated install in .deps-streamlit also works)."""
 import importlib.util, sys
 from pathlib import Path
 import pytest
 ROOT = Path(__file__).resolve().parents[1]; DEPS = ROOT / ".deps-streamlit"
-pytestmark = pytest.mark.skipif(not DEPS.exists(), reason="isolated Streamlit install absent")
+if DEPS.exists(): sys.path.insert(0, str(DEPS))
+pytestmark = pytest.mark.skipif(importlib.util.find_spec("streamlit") is None, reason="Streamlit is not installed (requirements/app.txt)")
 
 
 def test_streamlit_app_runs_a_natural_turn_and_shows_profile_and_removal(monkeypatch, tmp_path):
-    sys.path.insert(0, str(DEPS))
     from streamlit.testing.v1 import AppTest
     from test_m22_pedagogy_pipeline import EduLLM
     from test_m12_memory_budget_receipt import make
@@ -23,7 +23,6 @@ def test_streamlit_app_runs_a_natural_turn_and_shows_profile_and_removal(monkeyp
 
 
 def test_streamlit_switching_course_keeps_conversations_and_progress_apart(monkeypatch, tmp_path):
-    sys.path.insert(0, str(DEPS))
     from streamlit.testing.v1 import AppTest
     from test_m22_pedagogy_pipeline import EduLLM
     from test_m12_memory_budget_receipt import make

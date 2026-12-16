@@ -8,11 +8,11 @@ Differences from M4.1 (temporal41.TemporalEpisodic), each attributable:
   reads        one batched authoritative query validates candidates (status, version, owner, fact status) instead of N+1
 No model call; one encoder request per turn at sync time and one per episodic query, as M4/M4.1."""
 from __future__ import annotations
-import hashlib, os, re, time
+import hashlib, re, time
 from .episodic import norm, _jacc
 from .temporal41 import TemporalEpisodic, split41, _cut, _content_words
 from .facts42 import FactStore42, ROLE
-from .episodic_index import EpisodicIndex, pid
+from .episodic_index import EpisodicIndex
 
 _SIG = re.compile(r"\b(?:\d+(?:[.,:]\d+)*(?:st|nd|rd|th)?|(?:mon|tues|wednes|thurs|fri|satur|sun)day|(?:jan|feb|mar|apr|may|jun|jul|aug|sep|sept|oct|nov|dec)[a-z]*|today|tomorrow|yesterday)\b", re.I)
 

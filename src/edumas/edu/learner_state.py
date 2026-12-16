@@ -19,7 +19,6 @@ contradictions on distinct items. A wrong answer that matches no known distracto
 """
 from __future__ import annotations
 import hashlib, json, time
-from typing import Optional
 from ..contracts import new_id
 from ..memory.store import OwnershipError
 

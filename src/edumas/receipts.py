@@ -192,7 +192,7 @@ def build_pre(svc, run_id: str, session_id: str, *, requested_policy: str, effec
     """Receipt written BEFORE any model call: inputs, effective budgets, configuration and identities."""
     cfg = svc.cfg; env = os.environ; base = build_receipt(svc, run_id, session_id, {"policy_mode": effective_policy, "normalization": notes or {}}); src = base["source"]; mdl = base["model"]
     clean = lambda r: {k: v for k, v in r.items() if not k.startswith("_") and k != "idempotency_key"}
-    dsn = cfg.postgres_dsn or ""; qhost = (cfg.qdrant_url or "").split("//")[-1]
+    qhost = (cfg.qdrant_url or "").split("//")[-1]
     coll = getattr(getattr(svc, "mem_index", None), "col", None); macct = memory_account(svc, request); rl = resource_limits(svc, max_calls)
     from . import armctl; _arm = armctl.current()
     cfg_eff = {**({"arm": _arm.record()} if _arm is not None else {}), "limits": base["config"]["limits"], "flags": {**{k: base["config"][k] for k in ("skills_enabled", "memory_enabled", "memory_mode", "extract_mode", "memory_header", "skill_routing")}, "memory_budget_tokens_requested": env.get("EDUMAS_MEMORY_BUDGET_TOKENS", "600")}, "prompt_version": base["config"]["prompt_version"], "normalization_version": (notes or {}).get("version")}

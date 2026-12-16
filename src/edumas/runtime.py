@@ -44,7 +44,7 @@ class DurableRuntime:
         import contextlib
         from . import armctl
         from .request_norm import normalize
-        from .service import MODES, POLICY_ALIASES
+        from .service import MODES
         if mode not in MODES: raise NotDurable("unknown_mode")
         c = armctl.resolve(arm, **(controls or {})) if (arm or controls) else None      # M23: educational single-agent arms have a durable form (accept-then-generate; see edu/accept.py)
         edu_arm = c is not None and getattr(c, "pedagogy", "none") in ("p0p", "p1p", "p3")
@@ -131,7 +131,7 @@ class DurableRuntime:
         if isinstance(payload, dict) and payload.get("erased"):      # the turn was erased while the workflow waited: no provider call, a content-free terminal failure
             self._fail(adm, lease, "source_erased"); self.gov.settle(tk.resv_id, 0, 0, False, "failed"); return {"wf_id": lease.wf_id, "run_id": lease.run_id, "epoch": lease.epoch, "status": "failed", "detail": "source_erased", "resv_id": tk.resv_id}
         if isinstance(payload, dict) and payload.get("__envelope__"):      # the worker acts with the SUBMITTING principal, scoped to this one learner (never admin, never another learner)
-            from .auth import Principal, AuthError
+            from .auth import Principal
             raw, arm, controls = payload["req"], payload.get("arm"), payload.get("controls")
             if self.svc.memory is not None and self.svc.memory.enforce:
                 if self.svc.memory.session_principal(adm["session_id"]) != payload.get("principal_id"): self._fail(adm, lease, "principal_no_longer_bound"); self.gov.settle(tk.resv_id, 0, 0, False, "failed"); return {"wf_id": lease.wf_id, "status": "failed", "detail": "principal_no_longer_bound"}

@@ -56,7 +56,7 @@ class EpisodicIndex:
         r = self.s.r; st = {"done": 0, "skipped_stale": 0, "failed": 0, "deleted": 0, "encoder_requests": 0}
         rows = r.q("SELECT outbox_id,learner_id,item_id,version,op,attempts FROM mem_index_outbox WHERE status='pending' AND op IN ('ep_upsert','ep_delete') ORDER BY created_at, item_id LIMIT ?", (max_batch,))
         if fail_once and rows:      # test hook: the next external dispatch fails once
-            def _f(stage, eid, _state={"n": 0}):
+            def _f(stage, eid, _state={"n": 0}):      # noqa: B006 (the shared default is the once-only counter)
                 if stage == "during_dispatch" and _state["n"] == 0: _state["n"] += 1; raise RuntimeError("scripted external write failure")
             self.fault = _f
         groups: dict = {}
