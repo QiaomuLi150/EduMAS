@@ -1,6 +1,5 @@
 """Shared local chat/embedding clients with a single attempt ledger and atomic reservations."""
 from __future__ import annotations
-import re
 import asyncio, json, time
 from dataclasses import dataclass, field
 from pathlib import Path

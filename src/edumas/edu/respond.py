@@ -1,11 +1,9 @@
 """P1/P2 response mechanics (M22): the answer-withholding guard shared by P1 and P2, the deterministic expert-text fallback, and the P2 specialist path (selective diagnostic + teaching specialists).
 Mandatory constraints never depend on an optional specialist: a leaking or failed draft is retried once with explicit feedback, then replaced by expert-authored text from the curriculum."""
 from __future__ import annotations
-import json, re
-from .. import validators as V
+import re
 from ..agents import run_agent, AgentResult
 from ..context import mandatory_block
-from . import context as ec
 
 
 from .leak import leaks, drop_leaking_sentences      # one definition shared with the evaluation scorer

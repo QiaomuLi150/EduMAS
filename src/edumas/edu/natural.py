@@ -102,7 +102,7 @@ class Extraction:
 
 
 def _sentences(text: str) -> list[tuple[int, str]]:
-    out, pos = [], 0
+    out = []
     for m in re.finditer(r"[^.!?;\n]+(?:[.!?;]+|\n|$)", text):
         seg = m.group(0)
         # keep decimals together: re-merge when the split fell inside a number like 3.5

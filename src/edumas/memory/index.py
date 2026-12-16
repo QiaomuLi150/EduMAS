@@ -3,7 +3,7 @@
 from __future__ import annotations
 import hashlib, os, time, uuid
 from .store import MemoryStore, clean, new_id
-from .extract import explicit_preferences_ex, problem_hash
+from .extract import problem_hash
 from .index_intents import IndexIntents
 
 import os as _os

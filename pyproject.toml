@@ -13,3 +13,8 @@ asyncio_mode = "auto"
 line-length = 130
 [tool.ruff.lint]
 select = ["E9", "F", "B006", "B008"]
+[tool.ruff.lint.per-file-ignores]
+# Evaluation and benchmark code that produced recorded results: kept as it ran, so unused names there are not cleaned up.
+"src/edumas/bench/*" = ["F401", "F841"]
+"src/edumas/eval*.py" = ["F401", "F841"]
+"src/edumas/memlab*.py" = ["F401", "F841"]

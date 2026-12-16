@@ -7,6 +7,7 @@ EduMAS is a research preview; issues and small pull requests are welcome. Please
 ```bash
 python3.12 -m venv .venv-test && .venv-test/bin/pip install -r requirements/dev.lock
 PYTHON=.venv-test/bin/python PYTHONPATH=src bash scripts/ci.sh -rs      # the test suite; PostgreSQL tests run when EDUMAS_TEST_PG_DSN is set
+ruff check src demo                                                       # lint (the rules in pyproject.toml)
 PYTHONPATH=src python scripts/m28/verify_excerpts.py                      # article code excerpts must be exact slices of the source
 PYTHONPATH=src python scripts/m28/figures.py --check
 python scripts/site/build_site.py && git diff --exit-code -- site        # the committed site must match the articles (needs: pip install markdown==3.5.2 Pygments==2.17.2)

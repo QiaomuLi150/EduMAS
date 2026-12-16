@@ -110,7 +110,7 @@ def _applicable(u: Unit, plan) -> bool:
 
 def classify(units: list[Unit], plan, cur, now: float | None) -> None:
     """Mandatory flags and optional scores (interpretable; see module docstring)."""
-    cs = closure(cur, plan.concept); pre = set(cur.prerequisites(plan.concept, 2)) if plan.concept else set()
+    pre = set(cur.prerequisites(plan.concept, 2)) if plan.concept else set()
     active_mc = {plan.misconception} if plan.misconception else set()
     for u in units:
         if u.kind == "episode": continue      # scored by episode_units (concept match alone is relevance, not utility)

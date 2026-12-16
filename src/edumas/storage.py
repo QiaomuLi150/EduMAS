@@ -37,6 +37,17 @@ class StaleVersion(Exception):
     pass
 
 
+def _refuse_split_schema(conn):
+    """Versions before this fix kept the default schema's tables in `public` whenever the `edumas` schema did not exist (no db/init).
+    Opening such a database with `edumas` would start a second, empty set of tables and hide the learner data, so refuse instead."""
+    def has(schema): return conn.execute("SELECT to_regclass(%s)", (f"{schema}.schema_migrations_app",)).fetchone()[0] is not None
+    legacy = has("public") and not has("edumas")
+    conn.rollback()
+    if legacy:
+        raise RuntimeError("This database keeps the EduMAS tables in schema 'public' (created by an earlier version without db/init). "
+                           "Set EDUMAS_PG_SCHEMA=public to keep using them, or move them into schema 'edumas' (ALTER TABLE ... SET SCHEMA edumas).")
+
+
 class Repo:
     def __init__(self, backend: str = "sqlite", sqlite_path: str = ":memory:", dsn: str = ""):
         self.backend = backend
@@ -48,7 +59,10 @@ class Repo:
             import os, re
             sch = os.environ.get("EDUMAS_PG_SCHEMA", "edumas")
             if not re.fullmatch(r"[a-z][a-z0-9_]{0,40}", sch): raise ValueError("bad EDUMAS_PG_SCHEMA")
-            if sch != "edumas": self.conn.execute(f"CREATE SCHEMA IF NOT EXISTS {sch}")   # isolated namespace for evaluation campaigns
+            if sch == "edumas": _refuse_split_schema(self.conn)
+            # Always create the schema, the default one included: without it PostgreSQL put the tables in `public` (the first schema
+            # on the search path that exists), and a later db/init or upgrade that created `edumas` hid them behind a new, empty set.
+            self.conn.execute(f"CREATE SCHEMA IF NOT EXISTS {sch}")
             self.conn.execute(f"SET search_path TO {sch}, public")
             self.schema = sch
             self.conn.commit()

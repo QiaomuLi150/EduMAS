@@ -122,7 +122,7 @@ async def arm_context(arm: str, store: MemoryStore, mem_index, raw_index: RawInd
     if arm == "m4": return await _m4(store, mem_index, episodic, tok, learner_id, session_id, req, concept_ids, run_id, actor, budget_tokens, k, require_exact, roles, t0)
     if arm == "m3":
         out = await retrieve(store, mem_index, learner_id, session_id, req, concept_ids, run_id, actor=actor, **({"extra_overrides": _extra} if (_extra := req.get("_m41_overrides")) else {}))
-        counter = _Counter(tok); planned = dict(out["blocks"])
+        counter = _Counter(tok)
         blocks, trims = _fit_blocks(out["blocks"], tok, budget_tokens, counter)
         if not counter.all_exact and require_exact:
             # M12.2: a heuristic estimate is NOT a token count. Exact enforcement is mandatory => withhold the affected memory context, keep the allocation evidence, certify nothing.
@@ -209,7 +209,7 @@ async def _m4(store, mem_index, episodic, tok, learner_id, session_id, req, conc
     """EXPERIMENTAL hybrid: authoritative structured memory (the unchanged M3 path, fitted first) + episodic statements in the REMAINING budget of the same
     exactly-measured rendered context (complete text of every role block). Episodes are delivered to the same recipient roles as raw memory."""
     import os as _os
-    from .episodic import EPISODE_HEADER, render_episodes
+    from .episodic import render_episodes
     if _os.environ.get("EDUMAS_M4") != "1": raise PermissionError("memory arm m4 is experimental and disabled (set EDUMAS_M4=1)")
     if episodic is None: raise RuntimeError("m4 requires an episodic memory")
     s = await arm_context("m3", store, mem_index, None, tok, learner_id, session_id, req, concept_ids, run_id, actor, budget_tokens=budget_tokens, k=k, require_exact=require_exact)
@@ -268,8 +268,8 @@ async def _m41(store, mem_index, episodic, tok, learner_id, session_id, req, con
     explicitly marked) -> episodic statements (minus superseded/deleted-fact episodes and present-turn-overridden dimensions)."""
     import os as _os
     from .directives import overrides as _ov
-    from .episodic import EPISODE_HEADER, render_episodes
-    from .facts import FACT_HEADER, render_facts
+    from .episodic import render_episodes
+    from .facts import render_facts
     if _os.environ.get("EDUMAS_M41") != "1": raise PermissionError("memory arm m41 is experimental and disabled (set EDUMAS_M41=1)")
     if episodic is None or not hasattr(episodic, "facts"): raise RuntimeError("m41 requires a TemporalEpisodic memory")
     text = req.get("text") or ""; constraint = req.get("constraint"); eff = _ov(text, constraint) if _os.environ.get("EDUMAS_M41_ABLATE") != "directives" else {}      # ablation switch (evaluation only)
@@ -313,8 +313,7 @@ async def _m42(store, mem_index, episodic, tok, learner_id, session_id, req, con
     components: typed directives, facts v2, outbox-backed episodes, signature-guarded de-duplication, one batched authoritative episode validation."""
     import os as _os
     from . import directives2 as D2
-    from .episodic import EPISODE_HEADER, render_episodes
-    from .facts import FACT_HEADER
+    from .episodic import render_episodes
     from .facts42 import render_facts42
     if _arm == "m42" and _os.environ.get("EDUMAS_M42") != "1": raise PermissionError("memory arm m42 is experimental and disabled (set EDUMAS_M42=1)")
     if episodic is None or not hasattr(episodic, "index"): raise RuntimeError("m42 requires a TemporalEpisodic42 memory")
@@ -360,7 +359,7 @@ async def _ma(store, mem_index, raw_index, tok, learner_id, session_id, req, con
     adds facts and semantic episodes through ONE encoder query) only when the request asks about, or depends on, the learner's own history. A self-contained request therefore costs no encoder request.
     Mandatory state is never skipped: typed preferences/overrides come from the same retrieval the hybrid uses."""
     from .select import cues, standing_episodes
-    from .episodic import EPISODE_HEADER, render_episodes
+    from .episodic import render_episodes
     t0 = time.time(); c = cues(req.get("text") or "", req.get("student_attempt") or ""); dec_ms = round((time.time() - t0) * 1000, 3)
     if c["remote"]:
         out = await arm_context("m43", store, mem_index, raw_index, tok, learner_id, session_id, req, concept_ids, run_id, actor, budget_tokens=budget_tokens, k=k, require_exact=require_exact, roles=roles, episodic=episodic)

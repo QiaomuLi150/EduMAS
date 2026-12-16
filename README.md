@@ -48,7 +48,7 @@ EduMAS investigates four things in one working system: adaptive evidence acquisi
 
 <br>
 
-Hosted CI runs on every push and pull request (four jobs: article checks, containers, tests on SQLite, tests on PostgreSQL). The run at commit `3faf75f` is green on all four. The earlier green run at `7a61386` passed 2,239 tests on SQLite and 2,295 on PostgreSQL. The history includes two failures that were fixed: a lost executable bit on `scripts/ci.sh`, and a concurrent-read test that could record no samples on a small runner. See the [Actions tab](https://github.com/QiaomuLi150/EduMAS/actions).
+Hosted CI runs on every push and pull request (six jobs: lint, Streamlit app tests, article checks, containers, tests on SQLite, tests on PostgreSQL). The run at commit `3faf75f` was green on the four jobs CI had then. The earlier green run at `7a61386` passed 2,239 tests on SQLite and 2,295 on PostgreSQL. The history includes two failures that were fixed: a lost executable bit on `scripts/ci.sh`, and a concurrent-read test that could record no samples on a small runner. See the [Actions tab](https://github.com/QiaomuLi150/EduMAS/actions).
 
 </details>
 
