@@ -103,7 +103,7 @@ Reading with a model costs a call on about half the messages; the profile update
 
 The two grades are both shown because the agent grader's blind review overturned some automatic failures to passes (and, in this table, no pass to a failure). The per-reply column uses the automatic grade. On the blind-adjusted counts the figures are 2,382 / 2,832 / 7,699 / 7,454 / 656 tokens (window to typed record): the typed record stays cheapest by a wide margin, and summary and profile change places.
 
-![Figure 2. Lifecycle tokens (upkeep plus replies) for the same 24 replies, by way of keeping the learner.](../../EDUMAS3_M25/figures/l_tokens.svg)
+![Figure 2. Lifecycle tokens (upkeep plus replies) for the same replies, by way of keeping the learner. EduMAS uses about 74% fewer than the cheapest alternative.](../../EDUMAS3_M25/figures/l_tokens.svg)
 
 The typed record used 15× fewer tokens and gave worse replies. The post-mortem was specific. Pattern rules did not read paraphrase: its state held the right current preference in 5 of 12 histories against 10 of 12 for the profile. "Show me one done and I can copy the method" is a preference to a reader and noise to a regular expression. And the controller *amplified* bad state: it turned a "developing" label (applied to 18 of 19 correct attempts) into "ask for more practice".
 
@@ -118,7 +118,7 @@ Extraction was the root cause, so we isolated it. 96 live cases: 76 messages fro
 | **Rules first, model when triggered + validator** | 0.89 | 0.78 | 0.83 | 0 | **68** | **1,364** |
 | Model, no validator | 0.63 | 0.91 | 0.74 | **15** | – | – |
 
-![Figure 3. F1 for finding the learner's answers in 96 messages. The adopted rules-first hybrid (X2) is within 0.01 of a model on every message with 28 fewer calls.](../../EDUMAS3_M25/figures/e_f1.svg)
+![Figure 3. F1 for finding the learner's answers in live messages. The adopted rules-first hybrid (X2) is within 0.01 of a model on every message with about 29% fewer calls.](../../EDUMAS3_M25/figures/e_f1.svg)
 
 Three lessons.
 
