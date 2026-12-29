@@ -1,27 +1,116 @@
-<!doctype html><meta charset="utf-8"><title>EduMAS tutor demo (local, synthetic)</title>
-<style>body{font:14px system-ui;margin:0;display:grid;grid-template-columns:1.2fr 1fr;height:100vh}section{padding:12px;overflow:auto;border-right:1px solid #ccc}h3{margin:.4em 0}#chat{height:55vh;overflow:auto;border:1px solid #ddd;padding:8px}.u{color:#036}.t{color:#060}.ex{background:#ffd;padding:6px;margin:6px 0}table{border-collapse:collapse}td,th{border:1px solid #ddd;padding:2px 6px}pre{background:#f6f6f6;padding:6px;white-space:pre-wrap;font-size:12px}button{margin:2px}.warn{color:#900;font-size:12px}</style>
-<section><h3>Tutor</h3><div class="warn">Local demo with synthetic learners only. Not production authentication.</div>
-<div>Profile: <select id="seed"><option value="fresh">new learner</option><option value="struggling_fbd">struggles with free-body diagrams</option><option value="misconception">"motion needs force" misconception</option></select>
- <button onclick="start()">Start / restart session</button> arm: <select id="arm"><option>p1p</option><option>p3</option></select></div>
-<div class="ex" id="ex">No exercise pending. Ask a question or say "give me a question".</div><div id="chat"></div>
-<input id="msg" size="70" placeholder="e.g. I got 4 m/s^2 / Please give me a hint, not the answer / I prefer maths over analogies"><button onclick="send()">Send</button>
-<h3>Engineering inspector</h3><pre id="insp">(send a message)</pre></section>
-<section><h3>Learner profile <button onclick="prof()">refresh</button></h3><div id="prof"></div><h3>Why this action?</h3><pre id="why"></pre></section>
-<script>
-let T=null,last=null,pending=null;const H=()=>({'Content-Type':'application/json','X-Demo-Token':T});
-async function start(){const r=await (await fetch('/api/session/new',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({seed:seed.value})})).json();T=r.token;chat.innerHTML='';pending=null;ex.textContent='No exercise pending.';prof()}
-async function send(){if(!T)await start();const m=msg.value;if(!m)return;msg.value='';chat.innerHTML+=`<div class=u>You: ${esc(m)}</div>`;
- const body={message:m,arm:arm.value};if(pending){body.exercise=pending.item_id;body.exposure={hints_used:pending.hints_used,solution_shown:pending.solution_shown}}
- const r=await fetch('/api/turn',{method:'POST',headers:H(),body:JSON.stringify(body)});if(!r.ok){chat.innerHTML+=`<div class=warn>${r.status}</div>`;return}
- const j=await r.json();last=j.run_id;pending=j.pending_exercise;chat.innerHTML+=`<div class=t>Tutor: ${esc(j.reply)}</div>`;chat.scrollTop=1e9;
- ex.innerHTML=pending?`<b>Current exercise (${pending.item_id}):</b> ${esc(pending.prompt)} <i>(help shown: ${pending.hints_used} hint(s))</i>`:'No exercise pending.';
- insp.textContent=JSON.stringify(j.inspect,null,1);prof();why()}
-async function why(){if(!last)return;const r=await fetch('/api/explain/'+last,{headers:H()});window.why_.textContent=r.ok?JSON.stringify(await r.json(),null,1):'(none)'}
-async function prof(){if(!T)return;const p=await (await fetch('/api/profile',{headers:H()})).json();let h='<table><tr><th>concept</th><th>state</th><th>conf.</th><th>evidence</th></tr>';
- for(const c of p.concepts)h+=`<tr><td>${c.name}</td><td>${c.state}</td><td>${c.confidence}</td><td>${c.evidence.map(e=>`${e.item} ${e.assistance[0]}/${e.outcome[0]} <a href="#" onclick="del('${e.obs_id}')">x</a>`).join(', ')}</td></tr>`;h+='</table>';
- h+='<h4>Misconceptions</h4>'+(p.misconceptions.map(m=>`${m.name}: ${m.status} (${m.distinct_supporting_items} item(s))`).join('<br>')||'none')+'<h4>Preferences</h4>'+(Object.entries(p.preferences.effective).map(([k,v])=>`${k}: ${v.value||'-'} avoid ${v.avoid} [${v.scope}]`).join('<br>')||'none')+'<h4>Goals</h4>'+(p.goals.map(g=>g.key+' '+JSON.stringify(g.value)).join('<br>')||'none');
- window.prof_.innerHTML=h}
-async function del(id){await fetch('/api/observation/'+id,{method:'DELETE',headers:H()});prof()}
-const esc=s=>s.replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));window.prof_=document.getElementById('prof');window.why_=document.getElementById('why');
-document.getElementById('msg').addEventListener('keydown',e=>{if(e.key==='Enter')send()});
-</script>
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>EduMAS tutor demo (local, synthetic)</title>
+<meta name="description" content="EduMAS tutor console: a stateful LLM tutoring agent with an inspectable learner record, decision trace and output checks.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%234f46e5'/%3E%3Cpath d='M9 10h14M9 16h10M9 22h14' stroke='white' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="/static/app.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">
+    <svg class="logo" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8"/><path d="M9 10h14M9 16h10M9 22h14"/></svg>
+    <div>
+      <div class="brand-name">EduMAS <span class="brand-sub">Tutor console</span></div>
+      <div class="brand-tag">Stateful LLM tutoring agent · inspectable memory, decisions and checks</div>
+    </div>
+  </div>
+  <div class="env" id="env" aria-label="Environment">
+    <span class="pill" id="env-db" title="The database answers a query"><i class="dot"></i>Database</span>
+    <span class="pill" id="env-model-server" title="The model server lists its models"><i class="dot"></i>Model server</span>
+    <span class="pill" id="env-model">Model</span>
+    <span class="pill muted" id="env-backend" hidden></span>
+    <span class="pill muted mono" id="env-rev" title="Source revision" hidden></span>
+  </div>
+</header>
+
+<div class="banner" id="standin-banner" hidden>
+  <strong>Scripted stand-in model.</strong> The tutor's wording is canned text, not model output. Plans, learner records, checks and traces come from the real application.
+</div>
+
+<main class="layout">
+  <aside class="sidebar" aria-label="Session">
+    <section class="card">
+      <h2 class="card-title">Session</h2>
+      <label class="field"><span>Synthetic learner</span>
+        <select id="seed">
+          <option value="fresh">New learner</option>
+          <option value="struggling_fbd">Struggles with free-body diagrams</option>
+          <option value="misconception">"Motion needs force" misconception</option>
+        </select>
+      </label>
+      <p class="hint" id="seed-hint"></p>
+      <label class="field"><span>Learner context given to the model</span>
+        <select id="arm">
+          <option value="p1p">Full learner record (tested)</option>
+          <option value="p3">Selected evidence only (experimental)</option>
+        </select>
+      </label>
+      <button class="btn primary block" id="start" type="button">Start new session</button>
+      <details class="resume" id="resume-box">
+        <summary>Resume a session</summary>
+        <p class="hint">The session code brings your progress back after a restart. Anyone who has it can see that progress.</p>
+        <div class="code-row" id="code-row" hidden>
+          <code id="session-code" class="mono"></code>
+          <button class="btn ghost sm" id="copy-code" type="button">Copy</button>
+        </div>
+        <div class="input-row">
+          <input id="resume-code" type="password" placeholder="Paste a session code" autocomplete="off" aria-label="Session code">
+          <button class="btn sm" id="resume" type="button">Resume</button>
+        </div>
+      </details>
+    </section>
+
+    <section class="card">
+      <h2 class="card-title">Course</h2>
+      <div class="segmented" id="courses" role="tablist" aria-label="Course"></div>
+      <h3 class="label">Topic</h3>
+      <div class="topics" id="topics" role="listbox" aria-label="Topic"></div>
+      <p class="hint" id="course-about"></p>
+    </section>
+
+    <p class="fineprint">Local demo with synthetic learners only. Identity is a server-issued token; there is no production authentication, and the server binds to 127.0.0.1.</p>
+  </aside>
+
+  <section class="chat" aria-label="Conversation">
+    <div class="exercise" id="exercise" hidden>
+      <div class="exercise-head">
+        <span class="eyebrow">Current exercise</span>
+        <span class="tag mono" id="ex-id"></span>
+        <span class="tag" id="ex-assist"></span>
+        <span class="tag" id="ex-hints"></span>
+      </div>
+      <div class="exercise-prompt" id="ex-prompt"></div>
+    </div>
+
+    <div class="messages" id="messages" aria-live="polite"></div>
+
+    <div class="composer">
+      <div class="suggestions" id="suggestions"></div>
+      <form id="form" class="composer-box">
+        <textarea id="msg" rows="1" placeholder="Message the tutor, e.g. I got 192 · Please give me a hint, not the answer" aria-label="Message"></textarea>
+        <button class="btn primary" id="send" type="submit">Send</button>
+      </form>
+    </div>
+  </section>
+
+  <aside class="inspector" aria-label="Inspector">
+    <nav class="tabs" role="tablist">
+      <button class="tab active" data-tab="record" role="tab" type="button">Learner record</button>
+      <button class="tab" data-tab="decision" role="tab" type="button">Decision</button>
+      <button class="tab" data-tab="checks" role="tab" type="button">Checks</button>
+      <button class="tab" data-tab="trace" role="tab" type="button">Trace</button>
+    </nav>
+    <div class="panel" id="panel-record"></div>
+    <div class="panel" id="panel-decision" hidden></div>
+    <div class="panel" id="panel-checks" hidden></div>
+    <div class="panel" id="panel-trace" hidden></div>
+  </aside>
+</main>
+
+<div class="toast" id="toast" role="status" hidden></div>
+<script src="/static/app.js"></script>
+</body>
+</html>

@@ -43,3 +43,26 @@ def test_identity_is_a_server_issued_token_never_a_browser_supplied_learner(clie
 
 def test_page_and_unknown_profile(client):
     assert "EduMAS tutor demo" in client.get("/").text and client.post("/api/session/new", json={"seed": "nope"}).status_code == 422
+
+
+def test_console_assets_and_meta(client):
+    page = client.get("/").text
+    assert "Tutor console" in page and "/static/app.js" in page and "/static/app.css" in page
+    js = client.get("/static/app.js"); css = client.get("/static/app.css")
+    assert js.status_code == 200 and "X-Demo-Token" in js.text and css.status_code == 200
+    assert "innerHTML = highlight(" in js.text and js.text.count("innerHTML") == 1      # the only HTML insertion is the escaped JSON trace
+    m = client.get("/api/meta").json()
+    assert m["synthetic_learners_only"] is True and set(m) >= {"model", "stand_in", "backend", "revision"}
+    assert not any("http" in str(v) for v in m.values())      # no addresses
+
+
+@pytest.mark.parametrize("path,method,body", [
+    ("/api/turn", "post", {"message": 123}), ("/api/turn", "post", {"message": "hi", "course": ["x"]}), ("/api/turn", "post", {"message": "hi", "topic": ["x"]}),
+    ("/api/turn", "post", {"message": "hi", "arm": ["p3"]}), ("/api/turn", "post", {"message": "hi", "exercise": "P-N2", "exposure": "x"}),
+    ("/api/preference", "put", {"key": ["a"]}), ("/api/preference", "put", {"key": "pref.style", "value": "visual", "course": ["x"]}),
+    ("/api/correct/OBS", "post", {}), ("/api/correct/OBS", "post", {"answer": "abc"}), ("/api/correct/OBS", "post", {"answer": None}), ("/api/correct/OBS", "post", {"answer": True}),
+])
+def test_malformed_input_is_a_client_error_not_a_crash(client, path, method, body):
+    tok = client.post("/api/session/new", json={"seed": "fresh"}).json()["token"]
+    assert getattr(client, method)(path, headers=H(tok), json=body).status_code == 422
+    assert client.post("/api/session/new", json={"seed": ["fresh"]}).status_code == 422

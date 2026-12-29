@@ -1,0 +1,14 @@
+# Theme for the Streamlit version of the tutor demo, matching the tutor console (demo/tutor/static/app.css).
+[theme]
+base = "light"
+primaryColor = "#4f46e5"
+backgroundColor = "#ffffff"
+secondaryBackgroundColor = "#f6f7f9"
+textColor = "#101828"
+font = "sans serif"
+
+[client]
+toolbarMode = "minimal"
+
+[browser]
+gatherUsageStats = false

@@ -34,6 +34,8 @@ def call(fn, *a, **k):
 
 
 st.set_page_config(page_title="EduMAS tutor (local, synthetic)", layout="wide")
+st.title("EduMAS tutor")
+st.caption("Stateful LLM tutoring agent with an inspectable learner record. The full tutor console, with the decision trace, is served by the API at http://127.0.0.1:8765.")
 st.warning("Local demo with synthetic learners only. Identity is a server-side token; there is no production authentication.")
 S = st.session_state
 S.setdefault("token", None); S.setdefault("rooms", {}); S.setdefault("course", None)
