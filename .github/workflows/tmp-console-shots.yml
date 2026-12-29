@@ -1,0 +1,24 @@
+name: tmp-console-shots
+# TEMPORARY (not part of the PR): renders the console screenshots in a real browser and pushes them to branch tmp/console-shots-out.
+on:
+  push:
+    branches: [tmp/console-shots]
+permissions:
+  contents: write
+jobs:
+  shots:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq fonts-inter
+      - run: pip install -r requirements/runtime.lock playwright==1.66.1
+      - run: python -m playwright install --with-deps chromium
+      - run: PYTHONPATH=src python scripts/ui/console_tour.py --out /tmp/shots
+      - name: push screenshots
+        if: always()
+        run: |
+          cd /tmp/shots && git init -q -b out && git add -A && git -c user.name=ci -c user.email=ci@localhost commit -q -m "console screenshots ${GITHUB_SHA}"
+          git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" out:refs/heads/tmp/console-shots-out
