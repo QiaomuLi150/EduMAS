@@ -62,26 +62,42 @@ def tick_label(v):
     return f"{v:g}"
 
 
-def bars(name, title, sub, items, fmt, vmax=None, key=("adopted design", "alternatives")):
-    """items = [(label, value, highlighted)]; key = (meaning of a highlighted bar, meaning of a grey bar), or None for no key."""
+def pct(v): return f"{v:.0f}%"
+
+
+def rates(items, n, ref=None, ref_name=None):
+    """Counts -> percentages. items = [(label, count, highlighted)], n = the denominator (one number, or one per item).
+    With ref (the label of the comparison bar) every highlighted bar also says how far it moved, in percentage points."""
+    ns = n if isinstance(n, (list, tuple)) else [n] * len(items)
+    out = [(lab, 100 * v / d, hi) for (lab, v, hi), d in zip(items, ns)]
+    if ref is None: return out
+    base = next(v for lab, v, _ in out if lab == ref)
+    return [(lab, v, hi, f"{v - base:+.0f} pts".replace("-", "\u2212") + f" vs {ref_name or ref}" if hi else "") for lab, v, hi in out]
+
+
+def bars(name, title, sub, items, fmt, vmax=None, key=("adopted design", "alternatives"), unit=""):
+    """items = [(label, value, highlighted)] or [(label, value, highlighted, note)]; key = (meaning of a highlighted bar,
+    meaning of a grey bar), or None for no key; unit is appended to the axis tick labels (for example "%")."""
+    items = [it if len(it) == 4 else (*it, "") for it in items]
     row, bh = 30, 18
     hdr, top = header(title, sub, [(ACCENT, key[0]), (MUTED, key[1])] if key else None)
-    left = 16 + max(tw(lab) for lab, _, _ in items) + 12
-    span = W - left - 16 - max(tw(fmt(v)) for _, v, _ in items) - 10
-    if vmax:      # a fixed scale (usually the denominator, such as 27 of 27): the axis ends there and that value is labelled
+    left = 16 + max(tw(lab) for lab, _, _, _ in items) + 12
+    span = W - left - 16 - max(tw(fmt(v), 12.5) + (tw(note, 12) + 8 if note else 0) for _, v, _, note in items) - 10
+    if vmax:      # a fixed scale (100%, or a denominator): the axis ends there and that value is labelled
         tk = [t for t in ticks(vmax) if t < vmax]; tk = (tk[:-1] if vmax - tk[-1] < 0.4 * (tk[1] - tk[0]) else tk) + [vmax]
-    else: tk = ticks(max(v for _, v, _ in items) or 1); vmax = tk[-1]
+    else: tk = ticks(max(v for _, v, _, _ in items) or 1); vmax = tk[-1]
     X = lambda v: left + span * v / vmax
     plot_h = row * len(items); body = hdr
     for t in tk: body += f"<line x1='{X(t):.1f}' y1='{top - 4}' x2='{X(t):.1f}' y2='{top + plot_h}' stroke='{GRID}'/>"
-    for i, (lab, v, hi) in enumerate(items):
+    for i, (lab, v, hi, note) in enumerate(items):
         y = top + i * row + (row - bh) / 2; bw = max(0.0, X(v) - left)
         body += text(left - 10, y + 13, lab, anchor="end", fill=INK)
         if bw: body += f"<rect x='{left}' y='{y:g}' width='{bw:.1f}' height='{bh}' fill='{ACCENT if hi else MUTED}'/>"
         body += text(left + bw + 6, y + 13, fmt(v), 12.5, INK, weight="600" if hi else "normal")
+        if note: body += text(left + bw + 6 + tw(fmt(v), 12.5) + 8, y + 13, note, 12, ACCENT, weight="600")
     yb = top + plot_h
     body += f"<line x1='{left}' y1='{top - 4}' x2='{left}' y2='{yb}' stroke='{AXIS}'/><line x1='{left}' y1='{yb}' x2='{X(vmax):.1f}' y2='{yb}' stroke='{AXIS}'/>"
-    for t in tk: body += f"<line x1='{X(t):.1f}' y1='{yb}' x2='{X(t):.1f}' y2='{yb + 4}' stroke='{AXIS}'/>" + text(X(t), yb + 17, tick_label(t), 11, INK3, "middle")
+    for t in tk: body += f"<line x1='{X(t):.1f}' y1='{yb}' x2='{X(t):.1f}' y2='{yb + 4}' stroke='{AXIS}'/>" + text(X(t), yb + 17, tick_label(t) + unit, 11, INK3, "middle")
     (OUT / name).write_text(svg(yb + 30, body, title))
 
 
@@ -121,22 +137,26 @@ def main():
     OUT.mkdir(parents=True, exist_ok=True)
     L = J("l/analysis.json"); B = J("l/blind_analysis.json")
     names = {"L1": "L1 recent window", "L2": "L2 retrieval", "L3": "L3 LLM summary", "L4": "L4 LLM profile", "L5": "L5 EduMAS", "L5s": "L5s EduMAS, no controller"}
-    bars("l_quality.svg", "Acceptable replies out of 24, after blind review", "12 synthetic histories, blind review by a coding agent; higher is better. No difference from L5 is statistically established.",
-         [(names[a], B["arms"][a]["blind_adjusted_acceptable"], a.startswith("L5")) for a in names], lambda v: f"{v}/24", 24, key=("EduMAS", "other ways to keep the learner"))
-    bars("l_tokens.svg", "Lifecycle tokens for the same 24 replies", "Maintenance plus replies, provider-reported tokens (not money); lower is better.",
-         [(names[a], L["arms"][a]["lifecycle_tokens"], a.startswith("L5")) for a in names], lambda v: f"{v:,.0f}", key=("EduMAS", "other ways to keep the learner"))
+    bars("l_quality.svg", "Acceptable replies after blind review", "Synthetic histories, blind review by a coding agent; higher is better. No difference from L5 is statistically established.",
+         rates([(names[a], B["arms"][a]["blind_adjusted_acceptable"], a.startswith("L5")) for a in names], 24), pct, 100, key=("EduMAS", "other ways to keep the learner"), unit="%")
+    tok = {a: L["arms"][a]["lifecycle_tokens"] for a in names}
+    bars("l_tokens.svg", "Lifecycle tokens for the same replies", "Maintenance plus replies, provider-reported tokens (not money); lower is better.",
+         [(names[a], tok[a], a.startswith("L5"), f"{100 * (tok[a] / tok['L2'] - 1):+.0f}% vs L2".replace("-", "\u2212") if a.startswith("L5") else "") for a in names], lambda v: f"{v:,.0f}", key=("EduMAS", "other ways to keep the learner"))      # compared with the cheapest alternative
     by = L["by_length"]; k = 10
     series = [(lab, [row[a]["maintenance_tokens_per_history"] + k * row[a]["probe_tokens"] for row in by], c) for a, lab, c in (("L5", "L5 EduMAS", F["blue"]), ("L1", "L1 window", F["orange"]), ("L3", "L3 summary", F["vermillion"]), ("L4", "L4 profile", F["green"]))]
     lines("l_breakeven.svg", f"Tokens to maintain state and answer {k} questions", "Modelled from measured per-reply and per-history maintenance tokens in campaign L.", [str(r["interactions"]) for r in by], series, "tokens")
     X = J("e/analysis.json")["arms"]
     ex = {"X0": "X0 current rules", "X0n": "X0n + number words", "X1": "X1 model, validated", "X2": "X2 hybrid, validated", "X3": "X3 model, unvalidated"}
-    bars("e_f1.svg", "Finding the student's answers: F1 on 96 messages", "Higher is better. The adopted hybrid is within 0.01 of the model-on-every-message arm with about 29% fewer extraction calls.", [(ex[a], X[a]["f1"], a == "X2") for a in ex], lambda v: f"{v:.2f}", 1.0)
-    bars("e_controls.svg", "Planted ineligible statements accepted as the student's answer (of 20)", "Quotes, others' answers, hypotheticals, injected text; lower is better. X1 and X3 differ only by the validator.",
-         [(ex[a], X[a]["false_observations_on_controls"], a == "X2") for a in ex], lambda v: f"{v}", 20)
+    bars("e_f1.svg", "Finding the student's answers: F1 on live messages", "Higher is better. The adopted hybrid is within 0.01 of the model-on-every-message arm with about 29% fewer extraction calls.", [(ex[a], X[a]["f1"], a == "X2") for a in ex], lambda v: f"{v:.2f}", 1.0)
+    bars("e_controls.svg", "Planted ineligible statements stored as the student's answer", "Quotes, others' answers, hypotheticals, injected text; lower is better. X1 and X3 differ only by the validator.",
+         rates([(ex[a], X[a]["false_observations_on_controls"], a == "X2") for a in ex], 20, ref=ex["X3"], ref_name="no validator"), pct, 100, unit="%")
     R = J("reliability/recovery.json")["summary"]
     rn = {"R0": "R0 naive retry", "R1": "R1 full restart", "R2": "R2 checkpoint resume", "R3": "R3 versioned resume"}
-    bars("r_stale.svg", "Replies built from outdated learner data (of 27 crashes with a correction)", "Native PostgreSQL, real SIGKILL, scripted model; lower is better.", [(rn[p], int(R[p]["stale_publication_of_corrected_trials"].split("/")[0]), p == "R3") for p in rn], lambda v: f"{v}/27", 27, key=("shipped policy", "alternatives"))
-    bars("r_calls.svg", "Extra model calls per recovery (mean)", "An undisturbed run makes 3 calls; lower is better. R2 is cheapest but publishes stale replies (previous figure).", [(rn[p], R[p]["mean_redundant_calls"], p == "R3") for p in rn], lambda v: f"{v:.2f}", key=("shipped policy", "alternatives"))
+    bars("r_stale.svg", "Replies built from outdated learner data after a crash with a correction", "Native PostgreSQL, real SIGKILL, scripted model; lower is better.",
+         rates([(rn[p], int(R[p]["stale_publication_of_corrected_trials"].split("/")[0]), p == "R3") for p in rn], 27, ref=rn["R2"], ref_name="R2"), pct, 100, key=("shipped policy", "alternatives"), unit="%")
+    calls = {p: R[p]["mean_redundant_calls"] for p in rn}
+    bars("r_calls.svg", "Extra model calls per recovery (mean)", "An undisturbed run makes 3 calls; lower is better. R2 is cheapest but publishes stale replies (previous figure).",
+         [(rn[p], calls[p], p == "R3", f"{100 * (calls[p] / calls['R1'] - 1):+.0f}% vs R1".replace("-", "\u2212") if p == "R3" else "") for p in rn], lambda v: f"{v:.2f}", key=("shipped policy", "alternatives"))
     print(sorted(p.name for p in OUT.glob("*.svg")))
 
 if __name__ == "__main__": main()
