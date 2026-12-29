@@ -25,6 +25,16 @@ def wait(url: str, timeout: float = 60):
     raise SystemExit(f"timed out waiting for {url}")
 
 
+def save(png: bytes, path: Path):
+    """Write a screenshot; with Pillow installed, as a 256-colour PNG (about a third of the size, no visible loss on a UI)."""
+    try:
+        import io
+        from PIL import Image
+    except ImportError:
+        path.write_bytes(png); return
+    Image.open(io.BytesIO(png)).convert("RGB").quantize(colors=256, method=Image.Quantize.MEDIANCUT, dither=Image.Dither.NONE).save(path, optimize=True)
+
+
 def main():
     ap = argparse.ArgumentParser(); ap.add_argument("--out", default=str(ROOT / "docs" / "assets" / "console")); ap.add_argument("--no-shots", action="store_true")
     a = ap.parse_args(); out = Path(a.out); out.mkdir(parents=True, exist_ok=True)
@@ -44,7 +54,7 @@ def main():
             b = p.chromium.launch(); pg = b.new_page(viewport={"width": 1440, "height": 900}, device_scale_factor=2, color_scheme="light")
             pg.on("pageerror", lambda e: errors.append(str(e)))
             pg.on("console", lambda m: errors.append(m.text) if m.type == "error" else None)
-            shot = lambda name: None if a.no_shots else pg.screenshot(path=str(out / name))
+            shot = lambda name: None if a.no_shots else save(pg.screenshot(), out / name)
             try: tour(pg, api_port, shot, checks)
             except Exception:
                 pg.screenshot(path=str(out / "failure.png")); raise
