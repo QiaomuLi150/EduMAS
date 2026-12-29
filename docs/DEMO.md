@@ -62,5 +62,8 @@ Screenshots of the real application from that run: `evidence/m28/fr/browser/1_ca
 
 `python -m pytest -q tests/test_m28r_assistance_records.py tests/test_m28f_p9.py tests/test_m23_streamlit_app.py` exercises the progress record, the hint and direct-explanation routes and the Streamlit app with a scripted model.
 
+## Real-model console screenshots
+The same tour with a real model instead of the stand-in is in [`docs/assets/console/real/`](assets/console/real/): the conversation and learner record, the decision behind a reply, the record after evidence was removed, the trace and the dark theme. They come from Qwen3.8-27B (BF16 build, served as `edumas-qwen38-bf16`) with synthetic learners; the wording is the model's own and varies from run to run. [`RUN.md`](assets/console/real/RUN.md) has the date, source revision and the tour's output. Reproduce with `PYTHONPATH=src python scripts/ui/console_tour.py --model-url http://HOST:PORT/v1 --model NAME` (the stand-in default and the CI job are unchanged).
+
 ## Limits
 One session, one model, synthetic learners. The tutor's wording varies, and some behaviours are known to be weak (full solutions on request, some concept questions during an exercise; see the README). Do not present a demo as evidence of learning.

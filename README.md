@@ -32,6 +32,8 @@
 <img src="docs/assets/console/03_record_changed.png" width="100%" alt="EduMAS tutor console: conversation, pinned exercise, and the decision panel showing that evidence the decision read was later removed">
 <br>
 <sub><b>The tutor console.</b> Each reply shows the teaching move chosen before the model was called; the decision panel shows its reason codes, the evidence it read and, here, that this evidence was removed from the learner record afterwards. Screenshot from <a href="scripts/ui/console_tour.py"><code>scripts/ui/console_tour.py</code></a> with the scripted stand-in: the wording is canned, the plans, records and checks are the real application's. More: <a href="docs/assets/console/01_conversation_and_record.png">learner record</a> &nbsp;·&nbsp; <a href="docs/assets/console/02_decision.png">decision</a> &nbsp;·&nbsp; <a href="docs/assets/console/04_trace.png">engineering trace</a> &nbsp;·&nbsp; <a href="docs/assets/console/05_dark.png">dark theme</a></sub>
+<br>
+<sub>The same tour with the real model (Qwen3.8-27B BF16, synthetic learners, wording varies per run): <a href="docs/assets/console/real/01_conversation_and_record.png">conversation and record</a>, <a href="docs/assets/console/real/02_decision.png">decision</a>, <a href="docs/assets/console/real/03_record_changed.png">record changed</a>, <a href="docs/assets/console/real/04_trace.png">trace</a>, <a href="docs/assets/console/real/05_dark.png">dark theme</a>; <a href="docs/assets/console/real/RUN.md">how it was run</a>.</sub>
 </p>
 
 ## Highlights
