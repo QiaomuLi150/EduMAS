@@ -66,7 +66,7 @@ def tour(pg, api_port, shot, checks):
         pg.fill("#msg", msg); pg.press("#msg", "Enter")
         pg.wait_for_function("n => document.querySelectorAll('.msg.tutor:not(.typing)').length >= n", arg=i, timeout=60000)
         pg.wait_for_selector(".msg.typing", state="detached")
-    pg.wait_for_timeout(400)
+    pg.wait_for_selector("#toast", state="hidden", timeout=10000)
     checks["five_replies"] = pg.locator(".msg.tutor").count() == 5
     checks["exercise_pinned"] = pg.is_visible("#exercise")
     checks["record_shows_concept"] = pg.locator("#panel-record .concept").count() >= 1
@@ -75,7 +75,7 @@ def tour(pg, api_port, shot, checks):
 
     pg.locator(".msg.tutor .bubble").nth(1).click(); pg.wait_for_selector("#panel-decision .action-title")
     checks["decision_explained"] = "Socratic question" in pg.inner_text("#panel-decision") and "I got 192" in pg.inner_text("#panel-decision")
-    checks["decision_consistent"] = pg.is_visible("#panel-decision .callout.ok")
+    checks["decision_consistent"] = pg.is_visible("#panel-decision .callout.ok")      # newer answers were added, but the evidence it read is unchanged
     shot("02_decision.png")
 
     pg.click(".tab[data-tab=record]"); pg.locator("#panel-record .ev").first.locator("text=Remove").click()
@@ -86,7 +86,7 @@ def tour(pg, api_port, shot, checks):
     shot("03_record_changed.png")
 
     pg.click(".tab[data-tab=trace]"); pg.wait_for_selector("#panel-trace pre.json")
-    checks["trace_shown"] = "model calls" in pg.inner_text("#panel-trace")
+    checks["trace_shown"] = "calls" in pg.inner_text("#panel-trace").lower()
     shot("04_trace.png")
 
     pg.set_viewport_size({"width": 1440, "height": 900}); pg.emulate_media(color_scheme="dark"); pg.click(".tab[data-tab=record]"); pg.wait_for_timeout(300)

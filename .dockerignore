@@ -1,6 +1,7 @@
 *
 !src/**
 !demo/**
+!.streamlit/**
 !requirements/**
 !configs/**
 !data/concept_graph_v1.json
