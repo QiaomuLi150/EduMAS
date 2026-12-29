@@ -2,43 +2,63 @@
 
 # EduMAS
 
-### Stateful LLM agents that stay correct when the user's data changes mid-turn
+### Stateful LLM agents engineered for production failure modes: crash-safe, memory-aware, controllable
 
-A tutoring agent for mechanics and calculus, built as a testbed for three problems every production agent with memory runs into:<br>
-**crash-safe execution that refuses to publish a reply built on stale or deleted user data**, **typed long-term memory a user can inspect and correct**, and **deterministic control over how the model helps**.
-
-<br>
+**LLM agents** · **durable execution** · **crash recovery** · **idempotency** · **long-term agent memory** · **guardrails** · **RAG ablation** · **multi-agent vs single-agent** · **LLM evaluation**
 
 [![CI](https://img.shields.io/github/actions/workflow/status/QiaomuLi150/EduMAS/ci.yml?branch=main&style=flat-square&label=CI)](https://github.com/QiaomuLi150/EduMAS/actions/workflows/ci.yml)
 [![Release](https://img.shields.io/github/v/release/QiaomuLi150/EduMAS?include_prereleases&style=flat-square&label=release)](https://github.com/QiaomuLi150/EduMAS/releases/tag/v0.1.0)
 [![License: Apache-2.0](https://img.shields.io/badge/license-Apache--2.0-blue?style=flat-square)](LICENSE)
-[![Python 3.12](https://img.shields.io/badge/python-3.12-3776AB?style=flat-square&logo=python&logoColor=white)](docs/INSTALL.md)
-[![PostgreSQL 16](https://img.shields.io/badge/PostgreSQL-16-4169E1?style=flat-square&logo=postgresql&logoColor=white)](docs/INSTALL.md)
 [![Paper: IEEE BigData 2024](https://img.shields.io/badge/paper-IEEE%20BigData%202024-00629B?style=flat-square)](https://ieeexplore.ieee.org/abstract/document/10826103)
+<br>
+[![Python 3.12](https://img.shields.io/badge/Python-3.12-3776AB?style=flat-square&logo=python&logoColor=white)](docs/INSTALL.md)
+[![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)](docs/INSTALL.md)
+[![PostgreSQL 16](https://img.shields.io/badge/PostgreSQL-16-4169E1?style=flat-square&logo=postgresql&logoColor=white)](docs/INSTALL.md)
+[![Docker Compose](https://img.shields.io/badge/Docker-Compose-2496ED?style=flat-square&logo=docker&logoColor=white)](deploy/compose.yml)
+[![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)](demo/tutor/streamlit_app.py)
+[![Qdrant](https://img.shields.io/badge/Qdrant-optional-DC244C?style=flat-square)](docs/INSTALL.md)
+[![OpenAI-compatible API](https://img.shields.io/badge/LLM-OpenAI--compatible%20API-412991?style=flat-square)](docs/INSTALL.md)
 
 **[Paper](https://ieeexplore.ieee.org/abstract/document/10826103)** &nbsp;·&nbsp; **[Engineering articles](https://qiaomuli150.github.io/EduMAS/)** &nbsp;·&nbsp; **[Quickstart](#quickstart)** &nbsp;·&nbsp; **[Results](#results)** &nbsp;·&nbsp; **[Architecture](#architecture)** &nbsp;·&nbsp; **[Code tour](#where-to-look-in-the-code)** &nbsp;·&nbsp; **[Docs](docs/)**
 
-<br>
-
-<img src="evidence/m28/fr/browser/1_calculus_hint_and_assessment.png" width="32%" alt="Calculus hint and assessment"> <img src="evidence/m28/fr/browser/2_preferences.png" width="32%" alt="Preferences and course scope"> <img src="evidence/m28/fr/browser/3_mechanics_and_depth.png" width="32%" alt="Mechanics, depth and progress record">
-
-<sub>Progressive hints and an assessment &nbsp;·&nbsp; stated preferences and course scope &nbsp;·&nbsp; depth control and the learner's progress record.<br>Real application and real model (Qwen3.8-27B) in a browser; workflows in <a href="docs/DEMO.md"><code>docs/DEMO.md</code></a>.</sub>
-
 </div>
+
+> **EduMAS in 30 seconds.** An LLM tutoring agent (FastAPI + PostgreSQL, Qwen3.8-27B) built to solve three problems every production agent with user memory hits:
+> 1. **Crash-safe, consistent replies.** Durable execution with worker leases, fencing tokens and idempotency keys; each durable turn's reply is re-validated against the user's latest data **in the same database transaction** that publishes it. Stale replies after a crash: **56% → 0%**.
+> 2. **Cheap, auditable long-term memory.** Typed per-user records instead of LLM-written profiles; rules first, an LLM only when needed, and a validator before every write. **74% fewer tokens** than the cheapest alternative, and memory-poisoning writes **75% → 0%**.
+> 3. **Controllable LLM behaviour.** A deterministic policy layer decides *how* the model helps before it is called, with guardrails on its output. Answers given away **35% → 8%**, acceptable replies **61% → 83%**.
+
+<p align="center">
+<img src="evidence/m28/fr/browser/1_calculus_hint_and_assessment.png" width="32%" alt="Calculus hint and assessment"> <img src="evidence/m28/fr/browser/2_preferences.png" width="32%" alt="Preferences and course scope"> <img src="evidence/m28/fr/browser/3_mechanics_and_depth.png" width="32%" alt="Mechanics, depth and progress record">
+<br>
+<sub>Progressive hints and an assessment &nbsp;·&nbsp; stated preferences and course scope &nbsp;·&nbsp; depth control and the learner's progress record. Real application and real model in a browser; workflows in <a href="docs/DEMO.md"><code>docs/DEMO.md</code></a>.</sub>
+</p>
 
 ## Highlights
 
-| | Result | Setup |
+| Area | Result | How it was measured |
 |---|---|---|
-| **Crash-safe agent execution** | stale replies after a crash **15 of 27 → 0 of 27** with version-aware resume, at 0.72 extra model calls per recovery (full restart: 1.56) | 216 fault trials, real `SIGKILL`, PostgreSQL 16 |
-| **Cheap, inspectable memory** | **3.8× to 14.7× fewer lifecycle tokens** than a recent window, retrieval, an LLM summary or an LLM profile on the same 24 replies, with no quality difference established | 12 synthetic histories, blind review |
-| **Adaptive extraction** | F1 **0.833** with **29% fewer** extraction calls than a model on every message (F1 0.842) | 96 live messages |
-| **Memory-write safety** | a validator between the model and storage: planted false statements stored **15 of 20 → 0 of 20** | 20 adversarial controls |
-| **Teaching control** | answers given away when help was wanted **17 of 48 → 4 of 48**; acceptable replies **40 of 66 → 55 of 66** | 100 fresh contexts, blind review |
-| **Isolation** | **0** cross-learner or cross-course reads | 39,813 scripted turns |
-| **Engineering** | 2,247 tests pass on SQLite with no GPU; CI also runs them on PostgreSQL 16; one-command Docker demo; a 20-entry decision register | [CI](https://github.com/QiaomuLi150/EduMAS/actions) |
+| **Crash recovery** | stale replies after a crash **56% → 0%** (−56 pts); recovery cost **−54%** model calls vs a full restart | fault injection with real `SIGKILL` on PostgreSQL 16 |
+| **Agent memory cost** | **74% to 93% fewer** lifecycle tokens than a recent-window, RAG, LLM-summary or LLM-profile memory, with no quality difference established | same replies, blind review |
+| **Adaptive extraction** | **29% fewer** LLM extraction calls at nearly the same F1 (0.833 vs 0.842) | live tutoring messages |
+| **Memory-poisoning defence** | planted false facts stored **75% → 0%** with a validator between the LLM and storage | adversarial controls (quotes, hypotheticals, prompt injection) |
+| **LLM behaviour control** | answers given away **35% → 8%** (−27 pts); acceptable teaching replies **61% → 83%** (+23 pts) | fresh contexts, blind A/B review |
+| **Multi-tenant isolation** | **0** cross-user or cross-course reads; **90 turns/s** peak data-path throughput | ~40k scripted turns |
+| **Engineering quality** | **2,200+ tests**; CI on SQLite and PostgreSQL, lint, container smoke test; one-command Docker demo; a 20-entry design-decision register | [GitHub Actions](https://github.com/QiaomuLi150/EduMAS/actions) |
 
-<sub>One model (`Qwen/Qwen3.8-27B-INT4`), synthetic learners and blind coding-agent review; every number belongs to the system revision that produced it. Scope and caveats: [Limitations](#limitations). Claim-by-claim grading: <a href="reports/EDUMAS3_M28/CLAIM_EVIDENCE_MATRIX.md"><code>CLAIM_EVIDENCE_MATRIX.md</code></a>.</sub>
+<sub>One model (`Qwen/Qwen3.8-27B-INT4`), synthetic learners and blind coding-agent review; each result belongs to the system revision that produced it, and the scripted-model rows measure the data path, not the model. Scope and caveats: [Limitations](#limitations). Claim-by-claim grading: <a href="reports/EDUMAS3_M28/CLAIM_EVIDENCE_MATRIX.md"><code>CLAIM_EVIDENCE_MATRIX.md</code></a>.</sub>
+
+## Techniques at a glance
+
+| Area | What is in this repository |
+|---|---|
+| **LLM agents and orchestration** | single-agent and multi-agent workflows (multi-agent ablated: the single agent matched it with 51% fewer tokens); tool calling (calculator); prompt contracts compiled from a plan |
+| **Reliability and distributed-systems patterns** | durable workflows with checkpoints, worker leases, monotonic fencing tokens, idempotency keys, transactional publish with optimistic version checks, replan-and-retry |
+| **Agent memory and personalisation** | typed per-user observations, state derived on read, rules-first extraction with LLM fallback, validation before every write, user-visible correction and deletion |
+| **Guardrails and safety** | deterministic policy layer with reason codes, answer-leak guard, output checks with author-written fallback, prompt-injection controls in the evaluation |
+| **Retrieval (RAG)** | optional Qdrant vector search and graph-expanded retrieval, evaluated and shipped **off** because they added cost without an accuracy gain |
+| **Serving and infrastructure** | FastAPI with admission control and backpressure (HTTP 429 + `Retry-After`), health and readiness probes, OpenAI-compatible model endpoint, Docker Compose, SQLite or PostgreSQL |
+| **LLM evaluation** | blind A/B review, protocols and pass thresholds fixed before each run, ablations, paired confidence intervals, fault-injection benchmarks, reproducible analysis scripts |
 
 ## Why this matters beyond tutoring
 
@@ -49,8 +69,6 @@ Any agent that keeps state about its user (a support bot, a coding assistant, a 
 | **A slow or resumed turn publishes an answer built on data the user has since corrected or deleted.** Checkpointing makes this worse: it reuses work computed before the change. | Every turn records a content-free version of the state it read. Publication re-checks lease, erasure, cited evidence and version **in the same transaction** as the insert; on a mismatch it rolls back, replans and generates again. Worker leases and fencing stop a zombie worker from publishing. |
 | **Rebuilding a user model from the conversation on every request is expensive and personalises inconsistently.** Free-form model-written profiles are hard to inspect, correct or delete. | A typed, per-course record of observations. Rules extract first and a model is called only when they find nothing; **the model proposes, a validator decides** what is stored. All state is derived on read, so a correction or deletion changes every conclusion at once. |
 | **A capable model still gives the wrong kind of help**: it answers too early, ignores what the user is trying to do, or ignores a stated preference. | A deterministic controller chooses the action (hint, worked example, Socratic question, assessment, …) with recorded reason codes before the model is called, and output checks enforce it, falling back to author-written text. |
-
-**Stack:** Python 3.12 · FastAPI · Streamlit · PostgreSQL 16 or SQLite · any OpenAI-compatible model server (Qwen3.8-27B in the experiments) · optional Qdrant · Docker Compose · GitHub Actions.
 
 <details>
 <summary><b>Origin: the EduMAS paper (IEEE BigData 2024)</b></summary>
