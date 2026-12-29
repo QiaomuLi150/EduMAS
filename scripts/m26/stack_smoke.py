@@ -16,6 +16,8 @@ r = c.post("/api/turn", json={"message": "Please give me a hint, not the answer.
 checks["turn_completes"] = r.status_code == 200 and bool(body.get("reply")); notes["turn"] = {k: body.get(k) for k in ("status", "reply")} or r.text[:300]
 checks["profile"] = c.get("/api/profile", headers=h).status_code == 200
 checks["forged_token_rejected"] = c.get("/api/profile", headers={"X-Demo-Token": "forged"}).status_code == 401
+checks["console_page"] = "Tutor console" in c.get("/").text and c.get("/static/app.js").status_code == 200 and c.get("/static/app.css").status_code == 200
+checks["console_meta"] = c.get("/api/meta").status_code == 200
 
 try:
     from playwright.sync_api import sync_playwright

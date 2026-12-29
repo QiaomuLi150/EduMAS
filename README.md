@@ -157,7 +157,7 @@ EDUMAS_LLM_BASE_URL=http://host.docker.internal:8006/v1 EDUMAS_LLM_MODEL=Qwen/Qw
   docker compose -f deploy/compose.yml up --build
 ```
 
-Open <http://127.0.0.1:8501> (loopback only).
+Open the **tutor console** at <http://127.0.0.1:8765> (loopback only): conversation, learner record with fix and remove, the decision behind each reply, output checks and the engineering trace. The Streamlit version of the same demo is at <http://127.0.0.1:8501>.
 
 <details>
 <summary><b>Native start (without Docker)</b></summary>
@@ -167,7 +167,7 @@ Open <http://127.0.0.1:8501> (loopback only).
 ```bash
 python3.12 -m venv .venv && .venv/bin/pip install -r requirements/runtime.lock -r requirements/app.txt
 cp .env.example .env     # fill the endpoints; git-ignored
-PYTHONPATH=src .venv/bin/python demo/tutor/server.py --port 8765
+PYTHONPATH=src .venv/bin/python demo/tutor/server.py --port 8765      # tutor console: http://127.0.0.1:8765
 PYTHONPATH=src EDUMAS_API_URL=http://127.0.0.1:8765 .venv/bin/streamlit run demo/tutor/streamlit_app.py
 ```
 
@@ -346,7 +346,7 @@ Explain a concept · progressive hints on an open exercise (three levels) · pla
 | Path | Contents |
 |---|---|
 | `src/edumas/` | runtime: service, durable execution (`durable.py`, `edu/accept.py`), storage, admission and serving, the educational layer (`edu/`: extraction, learner state, curriculum, controller, guard) |
-| `demo/tutor/` | tutor server and Streamlit app |
+| `demo/tutor/` | tutor server, tutor console (`index.html`, `static/`) and Streamlit app |
 | `deploy/` | container files (`compose.yml`, `Dockerfile`) |
 | `data/` | course packages (mechanics, calculus; an experimental linear-algebra draft) |
 | `tests/` | the test suite |
