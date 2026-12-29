@@ -2,29 +2,24 @@
 
 # EduMAS
 
-### Stateful LLM agents engineered for production: crash-safe, memory-aware and controllable
+### Production patterns for stateful LLM agents: crash-safe, memory-aware and controllable
 
-**LLM agents** · **durable execution** · **crash recovery** · **idempotency** · **long-term agent memory** · **guardrails** · **RAG ablation** · **multi-agent vs single-agent** · **LLM evaluation**
+Built and measured end to end on an AI tutoring agent · FastAPI · PostgreSQL · Qwen3.8-27B
+
+**LLM agents** · **durable execution** · **long-term agent memory** · **guardrails** · **RAG ablation** · **LLM evaluation**
 
 [![CI](https://img.shields.io/github/actions/workflow/status/QiaomuLi150/EduMAS/ci.yml?branch=main&style=flat-square&label=CI)](https://github.com/QiaomuLi150/EduMAS/actions/workflows/ci.yml)
-[![Release](https://img.shields.io/github/v/release/QiaomuLi150/EduMAS?include_prereleases&style=flat-square&label=release)](https://github.com/QiaomuLi150/EduMAS/releases/tag/v0.1.0)
-[![License: Apache-2.0](https://img.shields.io/badge/license-Apache--2.0-blue?style=flat-square)](LICENSE)
 [![Paper: IEEE BigData 2024](https://img.shields.io/badge/paper-IEEE%20BigData%202024-00629B?style=flat-square)](https://ieeexplore.ieee.org/abstract/document/10826103)
 [![Engineering articles](https://img.shields.io/badge/engineering%20articles-3-4054e0?style=flat-square)](https://qiaomuli150.github.io/EduMAS/)
-<br>
 [![Python 3.12](https://img.shields.io/badge/Python-3.12-3776AB?style=flat-square&logo=python&logoColor=white)](docs/INSTALL.md)
-[![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)](docs/INSTALL.md)
 [![PostgreSQL 16](https://img.shields.io/badge/PostgreSQL-16-4169E1?style=flat-square&logo=postgresql&logoColor=white)](docs/INSTALL.md)
-[![Docker Compose](https://img.shields.io/badge/Docker-Compose-2496ED?style=flat-square&logo=docker&logoColor=white)](deploy/compose.yml)
-[![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)](demo/tutor/streamlit_app.py)
-[![Qdrant](https://img.shields.io/badge/Qdrant-optional-DC244C?style=flat-square)](docs/INSTALL.md)
-[![OpenAI-compatible API](https://img.shields.io/badge/LLM-OpenAI--compatible%20API-412991?style=flat-square)](docs/INSTALL.md)
+[![License: Apache-2.0](https://img.shields.io/badge/license-Apache--2.0-blue?style=flat-square)](LICENSE)
 
-**[Engineering articles](#engineering-articles)** &nbsp;·&nbsp; **[Highlights](#highlights)** &nbsp;·&nbsp; **[Architecture](#architecture)** &nbsp;·&nbsp; **[Code tour](#where-to-look-in-the-code)** &nbsp;·&nbsp; **[Quickstart](#quickstart)** &nbsp;·&nbsp; **[Results](#results)** &nbsp;·&nbsp; **[Paper](https://ieeexplore.ieee.org/abstract/document/10826103)**
+**[Engineering articles](#engineering-articles)** &nbsp;·&nbsp; **[Highlights](#highlights)** &nbsp;·&nbsp; **[Architecture](#architecture)** &nbsp;·&nbsp; **[Where it fits](#where-edumas-fits)** &nbsp;·&nbsp; **[Code tour](#where-to-look-in-the-code)** &nbsp;·&nbsp; **[Quickstart](#quickstart)** &nbsp;·&nbsp; **[Results](#results)** &nbsp;·&nbsp; **[Paper](https://ieeexplore.ieee.org/abstract/document/10826103)**
 
 </div>
 
-> **EduMAS in 30 seconds.** An LLM tutoring agent (FastAPI + PostgreSQL, Qwen3.8-27B) that solves three problems every production agent with user memory meets:
+> **EduMAS in 30 seconds.** Three production patterns for any LLM agent that remembers its users, built into a working tutoring agent (FastAPI + PostgreSQL + Qwen3.8-27B) and measured with ablations and blind review:
 > 1. **Crash-safe, consistent replies.** Durable execution with worker leases, fencing tokens and idempotency keys; each durable turn's reply is re-validated against the user's latest data **in the same database transaction** that publishes it. Stale replies after a crash: **56% → 0%**.
 > 2. **Cheap, auditable long-term memory.** Typed per-user records instead of LLM-written profiles; rules first, an LLM only when needed, and a validator before every write. **74% fewer tokens** than the cheapest alternative, and memory-poisoning writes **75% → 0%**.
 > 3. **Controllable LLM behaviour.** A deterministic policy layer decides *how* the model helps before it is called, with guardrails on its output. Answers given away **35% → 8%**, acceptable replies **61% → 83%**.
@@ -96,15 +91,16 @@ Three deep dives into the engineering behind EduMAS, one per contribution. Each 
 | **Serving and infrastructure** | FastAPI with admission control and backpressure (HTTP 429 + `Retry-After`), health and readiness probes, OpenAI-compatible model endpoint, Docker Compose, SQLite or PostgreSQL |
 | **LLM evaluation** | blind A/B review, protocols and pass thresholds fixed before each run, ablations, paired confidence intervals, fault-injection benchmarks, reproducible analysis scripts |
 
-## Why this matters beyond tutoring
+## Where EduMAS fits
 
-Any agent that keeps state about its user (a support bot, a coding assistant, a personal agent) hits the same three failures. EduMAS treats each as an engineering problem with a measured fix:
+Any agent that keeps state about its user (a support bot, a coding assistant, a personal agent) meets the same three failures: answers built on data the user has since changed, memory that is costly and hard to correct, and a capable model giving the wrong kind of help. Durable engines and graph checkpointers such as [Temporal](https://docs.temporal.io/workflows) and the LangGraph checkpointer resume a workflow from its recorded results. Checking that those results still match what the user has since changed is left to the application ([Article A](https://qiaomuli150.github.io/EduMAS/when-agent-checkpoints-go-stale.html)). EduMAS is that application layer, built and measured:
 
-| Problem in production | What EduMAS does |
-|---|---|
-| **A slow or resumed turn publishes an answer built on data the user has since corrected or deleted.** Checkpointing makes this worse: it reuses work computed before the change. | Every turn records a content-free version of the state it read. Publication re-checks lease, erasure, cited evidence and version **in the same transaction** as the insert; on a mismatch it rolls back, replans and generates again. Worker leases and fencing stop a zombie worker from publishing. |
-| **Rebuilding a user model from the conversation on every request is expensive and personalises inconsistently.** Free-form model-written profiles are hard to inspect, correct or delete. | A typed, per-course record of observations. Rules extract first and a model is called only when they find nothing; **the model proposes, a validator decides** what is stored. All state is derived on read, so a correction or deletion changes every conclusion at once. |
-| **A capable model still gives the wrong kind of help**: it answers too early, ignores what the user is trying to do, or ignores a stated preference. | A deterministic controller chooses the action (hint, worked example, Socratic question, assessment, …) with recorded reason codes before the model is called, and output checks enforce it, falling back to author-written text. |
+| Concern | Common approach | EduMAS | Measured |
+|---|---|---|---|
+| **Resume after a crash** | replay recorded history or reload the last checkpoint | checkpoint resume with worker leases, fencing tokens and idempotency keys | recovery **−54%** model calls vs a full restart |
+| **User data changed mid-turn** | handled by the application | read-set version re-checked in the publishing transaction; replan on a mismatch | stale replies **56% → 0%** |
+| **Long-term memory writes** | LLM-written summaries or profiles | typed observations; the model proposes, a validator decides | planted false facts **75% → 0%** |
+| **How the model helps** | instructions in the prompt | deterministic controller with reason codes, plus output checks | answers given away **35% → 8%** |
 
 <details>
 <summary><b>Origin: the EduMAS paper (IEEE BigData 2024)</b></summary>
@@ -147,22 +143,17 @@ EduMAS started as the multi-agent framework in **Q. Li, D. Lee, Y. Xie and S. Ch
 
 </details>
 
-<details>
-<summary><b>Key design decisions</b></summary>
-
-<br>
+### Design trade-offs
 
 The pattern is the same throughout: the cheap deterministic mechanism first, a model only where it earns its cost, and a validator between the model and anything durable.
 
-- **The model proposes, code decides.** Without the validator a model stored 15 of 20 planted ineligible statements as the learner's own; with it, 0 of 20 (recall 0.91 → 0.75).
-- **One agent first.** A single agent used 51% fewer tokens than the multi-agent workflow at equal outcomes (10/10); specialists exist in the code but are off.
-- **State is derived on read** from graded attempts, so a correction or deletion changes every conclusion at once. The typed record is kept for control (inspect, correct, delete each item) and matches an AI-written profile on quality.
-- **A deterministic controller**, not a model-chosen move: in a blind comparison it gave the answer away 2 times against 10 (AI-written profile) and 6 (model decides).
-- **Textbook search and model-based reply checks are opt-in**: the lean default matched their measured accuracy at lower cost.
+- **The model proposes, code decides.** A validator between the LLM and storage cut planted false facts stored from 75% to 0%, trading extraction recall (0.91 → 0.75) for safe memory.
+- **One agent first.** A single agent matched the multi-agent workflow's outcomes with 51% fewer tokens; the specialists stay in the code as options.
+- **State is derived on read** from graded attempts, so a correction or deletion changes every conclusion at once. The typed record matches an AI-written profile on quality and adds item-level inspect, correct and delete.
+- **A deterministic controller chooses the move.** In a blind comparison it gave the answer away least often (2 times, against 10 for an AI-written profile and 6 when the model decides).
+- **Opt-in extras.** Textbook search and model-based reply checks are available as options; the lean default matched their measured accuracy at lower cost.
 
-Every choice is recorded with alternatives, evidence level, trade-off and reversal condition in the [engineering decision register](reports/EDUMAS3_M28/FINAL_ENGINEERING_DECISION_REGISTER.md) (20 decisions). The full design is in [`reports/EDUMAS3_M28/FINAL_SYSTEM_DESIGN.md`](reports/EDUMAS3_M28/FINAL_SYSTEM_DESIGN.md).
-
-</details>
+<sub>Every choice is recorded with alternatives, evidence level, trade-off and reversal condition in the [engineering decision register](reports/EDUMAS3_M28/FINAL_ENGINEERING_DECISION_REGISTER.md) (20 decisions). Full design: [`FINAL_SYSTEM_DESIGN.md`](reports/EDUMAS3_M28/FINAL_SYSTEM_DESIGN.md).</sub>
 
 ## Where to look in the code
 
@@ -235,7 +226,10 @@ PYTHON=.venv-test/bin/python PYTHONPATH=src bash scripts/ci.sh -rs    # -rs prin
 
 </details>
 
-## Configuration
+<details>
+<summary><b>Configuration</b></summary>
+
+<br>
 
 Copy `.env.example` to `.env` (git-ignored). The most important settings:
 
@@ -252,19 +246,30 @@ Copy `.env.example` to `.env` (git-ignored). The most important settings:
 
 Defaults at this release: pedagogy `p9`, academic context `k0` (off), extra assurance off.
 
+</details>
+
 ## Results
 
 Every live experiment fixed its protocol and pass thresholds before running, used an independent reviewer who wrote fresh messages, and was judged blind. All results use `Qwen/Qwen3.8-27B-INT4` with synthetic or benchmark-derived cases and 40 to 100 contexts per comparison; a number belongs to the system revision that produced it. Claim-by-claim grading: [`reports/EDUMAS3_M28/CLAIM_EVIDENCE_MATRIX.md`](reports/EDUMAS3_M28/CLAIM_EVIDENCE_MATRIX.md).
 
-<sub>**Reading the labels.** `p3`, `p6`, `p9` are successive levels of the instructional controller, each building on the last (`p9` ships). `M25` to `M28` are the project's evaluation rounds, in order. `R0` to `R3` are the crash-recovery policies (naive retry, full restart, checkpoint resume, version-aware resume), `X0` to `X3` the extraction designs, and `L1` to `L5` the ways of keeping the learner (`L5` is EduMAS).</sub>
+Controller versions below: **v1, v2 and v3** are successive levels of the instructional controller, each building on the last; v3 ships.
+
+<details>
+<summary><b>Label key for the reports</b></summary>
+
+<br>
+
+The reports use short codes. Controller v1, v2 and v3 are `p3`, `p6` and `p9` (`EDUMAS_PEDAGOGY`). `M25` to `M28` are the evaluation rounds, in order. `R0` to `R3` are the crash-recovery policies (naive retry, full restart, checkpoint resume, version-aware resume), `X0` to `X3` the extraction designs, and `L1` to `L5` the ways of keeping the learner (`L5` is EduMAS).
+
+</details>
 
 ### Representative results
 
 | Question | Result | Workload |
 |---|---|---|
 | Does adaptive extraction save calls? | **29% fewer** extraction calls (rules-first vs always-on) at F1 0.833 vs 0.842 | 96 live cases (class B/C) |
-| How does the typed record compare with a model-written profile? | **equal quality** (61% acceptable each), plus item-level inspect, correct and delete | M28-I, 100 contexts |
-| Does the instructional controller help? | acceptable replies **61% → 83%** (`p3`); `p6` reaches **83%** on chat and on wrong answers | reviewer-written messages; each level separately |
+| How does the typed record compare with a model-written profile? | **equal quality** (61% acceptable each), plus item-level inspect, correct and delete | fresh-context review, 100 contexts |
+| Does the instructional controller help? | acceptable replies **61% → 83%** (v1); v2 reaches **83%** on chat and on wrong answers | reviewer-written messages; each level separately |
 | Is a lean default as accurate as retrieval? | **yes**: 90% correct vs 90% (textbook search) and 88% (graph-expanded), with ~45% fewer prompt tokens | 60 questions |
 | Do deterministic reply checks suffice? | **yes**: a model-based checker caught nothing extra and cost about 34% more calls | 50 contexts |
 | Does recovery stay correct? | stale replies **56% → 0%** | 216 scripted-provider trials, PostgreSQL |
@@ -275,16 +280,16 @@ Every live experiment fixed its protocol and pass thresholds before running, use
 
 > [!TIP]
 > **Established** (synthetic learners, one model, blind coding-agent review):
-> - The `p3` controller (the shipped `p9` builds on it) reads help requests far better than the earlier default: acceptable teaching **83% vs 61%**, answers given away **8% vs 35%**, help routed to a hint **87% vs 23%** (paired interval of the gain [0.12, 0.33]).
+> - Controller v1 (the shipped v3 builds on it) reads help requests far better than the earlier default: acceptable teaching **83% vs 61%**, answers given away **8% vs 35%**, help routed to a hint **87% vs 23%** (paired interval of the gain [0.12, 0.33]).
 > - It generalises to phrasing the developer never saw: 66 messages written by the reviewing coding agent, help routing 87%.
 > - A worker killed or frozen mid-turn, a preference corrected mid-turn, or an erased interaction never produces a duplicate, stale or erased reply at the final default, in all four real-model scenarios (kill, change, delete, zombie; one run each).
 > - Crash recovery: stale replies **56% → 0%** on a scripted provider.
 
 > [!NOTE]
 > **Promising, next to confirm on larger runs:**
-> - Against a strong prompted tutor with no memory, `p3` scored 83% vs 70% acceptable; the paired interval includes zero, so a larger comparison is the next step.
-> - `p6` lifts chat and wrong-answer handling to 83% each on a new context set (up from 0% and 38% at `p3`).
-> - `p9` halves help disclosures (2 → 1 of 16 help contexts) and adds 2 all-acceptable replies of 40.
+> - Against a strong prompted tutor with no memory, controller v1 scored 83% vs 70% acceptable; the paired interval includes zero, so a larger comparison is the next step.
+> - Controller v2 lifts chat and wrong-answer handling to 83% each on a new context set (up from 0% and 38% at v1).
+> - Controller v3 halves help disclosures (2 → 1 of 16 help contexts) and adds 2 all-acceptable replies of 40.
 > - A real-browser run at the final default passed 24 of 25 checks; the one miss was a wrong expectation in the check itself.
 > - Following a learner's stated style is the next improvement target (50% acceptable vs 70% under the previous default).
 
@@ -308,6 +313,7 @@ EduMAS v0.1.0 is a **research preview** for local research, engineering evaluati
 
 - **Evaluation setting.** Synthetic learners, blind review by coding agents, one qualified 27B model and 40 to 100 contexts per comparison. Learning-outcome claims await a study with real students and educator graders (a roadmap item).
 - **Freshness guarantee.** Publication-time freshness is enforced on durable turns, which take the learner's row lock and re-check what the plan read inside the publication transaction; `tests/test_publication_freshness_pg.py` forces every interleaving with a concurrent add, correction, removal or deletion on PostgreSQL. Freshness on the non-durable path and behaviour under load and across hosts are [roadmap](ROADMAP.md) items.
+- **Roadmap.** [`ROADMAP.md`](ROADMAP.md): reliability and correctness first (PostgreSQL concurrency, publication-time consistency), then educational quality, scalability evidence, production prerequisites and human research.
 - **Demo deployment.** The demo uses a server-issued token, binds to `127.0.0.1` and is meant for local use. The help shown to the learner is reported by the client.
 
 <details>
@@ -331,14 +337,6 @@ Real authentication and authorisation; a **server-authoritative** record of the 
 
 </details>
 
-## Roadmap
-
-[`ROADMAP.md`](ROADMAP.md): reliability and correctness first (PostgreSQL concurrency qualification, publication-time consistency), then educational quality, scalability evidence, production prerequisites and human research.
-
-## Educational workflows
-
-Explain a concept · progressive hints on an open exercise (three levels) · plain feedback on a wrong answer without giving the right one · prerequisite review · independent assessment (a helped answer is recorded as assisted) · persistent depth and style preferences with their scope · course switching with isolated records · inspect, correct and delete what the system believes about you.
-
 ## Documentation and layout
 
 <details>
@@ -355,6 +353,7 @@ Explain a concept · progressive hints on an open exercise (three levels) · pla
 | how each claim is graded against its evidence | [`reports/EDUMAS3_M28/CLAIM_EVIDENCE_MATRIX.md`](reports/EDUMAS3_M28/CLAIM_EVIDENCE_MATRIX.md) |
 | datasets, baselines, data classes | [`reports/EDUMAS3_M28/DATASET_AND_BASELINE_REGISTRY.md`](reports/EDUMAS3_M28/DATASET_AND_BASELINE_REGISTRY.md) |
 | capacity, and what production would need | [`reports/EDUMAS3_M28/PRODUCTION_CAPACITY_AND_SCALABILITY.md`](reports/EDUMAS3_M28/PRODUCTION_CAPACITY_AND_SCALABILITY.md) |
+| the tutoring workflows (concept explanations, three-level hints, feedback on wrong answers, prerequisite review, assisted vs independent assessment, preferences, course switching, inspect / correct / delete) | [`docs/DEMO.md`](docs/DEMO.md) |
 | installing, running the demo, reproducing | [`docs/INSTALL.md`](docs/INSTALL.md), [`docs/DEMO.md`](docs/DEMO.md), [`docs/REPRODUCING.md`](docs/REPRODUCING.md) |
 | evaluation protocols and results of each round | `reports/EDUMAS3_M28/` (`PROTOCOL_*.md`, `*_RESULT*.md`) and earlier `reports/EDUMAS3_M2*/` |
 | licence and third-party material | [`docs/LICENSE_DECISION.md`](docs/LICENSE_DECISION.md), [`docs/LICENSE_INVENTORY.md`](docs/LICENSE_INVENTORY.md), [`reports/EDUMAS3_M27/THIRD_PARTY_NOTICES.md`](reports/EDUMAS3_M27/THIRD_PARTY_NOTICES.md) |
