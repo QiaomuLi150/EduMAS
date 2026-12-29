@@ -15,7 +15,7 @@ Built and measured end to end on an AI tutoring agent · FastAPI · PostgreSQL �
 [![PostgreSQL 16](https://img.shields.io/badge/PostgreSQL-16-4169E1?style=flat-square&logo=postgresql&logoColor=white)](docs/INSTALL.md)
 [![License: Apache-2.0](https://img.shields.io/badge/license-Apache--2.0-blue?style=flat-square)](LICENSE)
 
-**[Engineering articles](#engineering-articles)** &nbsp;·&nbsp; **[Highlights](#highlights)** &nbsp;·&nbsp; **[Architecture](#architecture)** &nbsp;·&nbsp; **[Where it fits](#where-edumas-fits)** &nbsp;·&nbsp; **[Code tour](#where-to-look-in-the-code)** &nbsp;·&nbsp; **[Quickstart](#quickstart)** &nbsp;·&nbsp; **[Results](#results)** &nbsp;·&nbsp; **[Paper](https://ieeexplore.ieee.org/abstract/document/10826103)**
+**[Engineering articles](#engineering-articles)** &nbsp;·&nbsp; **[Highlights](#highlights)** &nbsp;·&nbsp; **[Where it fits](#where-edumas-fits)** &nbsp;·&nbsp; **[Architecture](#architecture)** &nbsp;·&nbsp; **[Code tour](#where-to-look-in-the-code)** &nbsp;·&nbsp; **[Quickstart](#quickstart)** &nbsp;·&nbsp; **[Results](#results)** &nbsp;·&nbsp; **[Paper](https://ieeexplore.ieee.org/abstract/document/10826103)**
 
 </div>
 
@@ -28,8 +28,6 @@ Built and measured end to end on an AI tutoring agent · FastAPI · PostgreSQL �
 <img src="docs/assets/console/real/03_record_changed.png" width="100%" alt="EduMAS tutor console with the real model: the conversation, the pinned exercise, and the decision panel showing that evidence the decision read was later removed">
 <br>
 <sub><b>The tutor console with the real model (Qwen3.8-27B).</b> Each reply shows the teaching move chosen before the model was called. The decision panel lists its reason codes and the evidence it read, and here flags that this evidence was later removed from the learner record. Replies are unedited model output (<a href="docs/assets/console/real/RUN.md">how it was run</a>). More: <a href="docs/assets/console/real/01_conversation_and_record.png">learner record</a> &nbsp;·&nbsp; <a href="docs/assets/console/real/02_decision.png">decision</a> &nbsp;·&nbsp; <a href="docs/assets/console/real/04_trace.png">engineering trace</a> &nbsp;·&nbsp; <a href="docs/assets/console/real/05_dark.png">dark theme</a></sub>
-<br>
-<sub>The same tour with the scripted stand-in that CI runs in a real browser: <a href="docs/assets/console/03_record_changed.png">record changed</a>, <a href="docs/assets/console/01_conversation_and_record.png">learner record</a>, <a href="docs/assets/console/02_decision.png">decision</a>, <a href="docs/assets/console/04_trace.png">trace</a>, <a href="docs/assets/console/05_dark.png">dark theme</a>; made by <a href="scripts/ui/console_tour.py"><code>scripts/ui/console_tour.py</code></a>.</sub>
 </p>
 
 ## Engineering articles
@@ -69,7 +67,7 @@ Three deep dives into the engineering behind EduMAS, one per contribution. Each 
 | Area | Result | How it was measured |
 |---|---|---|
 | **Crash recovery** | stale replies after a crash **56% → 0%** (−56 pts); recovery cost **−54%** model calls vs a full restart | fault injection with real `SIGKILL` on PostgreSQL 16 |
-| **Agent memory cost** | **74% to 93% fewer** lifecycle tokens than a recent-window, RAG, LLM-summary or LLM-profile memory, for the same replies | same replies, blind review |
+| **Agent memory cost** | **74% to 93% fewer** lifecycle tokens than a recent-window, RAG, LLM-summary or LLM-profile memory, for the same replies | token accounting over the same replies |
 | **Adaptive extraction** | **29% fewer** LLM extraction calls at nearly the same F1 (0.833 vs 0.842) | live tutoring messages |
 | **Memory-poisoning defence** | planted false facts stored **75% → 0%** with a validator between the LLM and storage | adversarial controls (quotes, hypotheticals, prompt injection) |
 | **LLM behaviour control** | answers given away **35% → 8%** (−27 pts); acceptable teaching replies **61% → 83%** (+23 pts) | fresh contexts, blind A/B review |
@@ -190,6 +188,8 @@ Open the **tutor console** at <http://127.0.0.1:8765> (loopback only): conversat
 <img src="evidence/m28/fr/browser/1_calculus_hint_and_assessment.png" width="32%" alt="Calculus hint and assessment"> <img src="evidence/m28/fr/browser/2_preferences.png" width="32%" alt="Preferences and course scope"> <img src="evidence/m28/fr/browser/3_mechanics_and_depth.png" width="32%" alt="Mechanics, depth and progress record">
 <br>
 <sub>The Streamlit version with the real model: progressive hints and an assessment &nbsp;·&nbsp; stated preferences and course scope &nbsp;·&nbsp; depth control and the learner's progress record. Real application and real model in a browser; workflows in <a href="docs/DEMO.md"><code>docs/DEMO.md</code></a>.</sub>
+<br>
+<sub>The console tour with the scripted stand-in that CI runs in a real browser: <a href="docs/assets/console/03_record_changed.png">record changed</a>, <a href="docs/assets/console/01_conversation_and_record.png">learner record</a>, <a href="docs/assets/console/02_decision.png">decision</a>, <a href="docs/assets/console/04_trace.png">trace</a>, <a href="docs/assets/console/05_dark.png">dark theme</a>; made by <a href="scripts/ui/console_tour.py"><code>scripts/ui/console_tour.py</code></a>.</sub>
 </p>
 
 <details>
@@ -312,7 +312,7 @@ python scripts/m28/verify_excerpts.py && python scripts/m28/figures.py --check
 EduMAS v0.1.0 is a **research preview** for local research, engineering evaluation and educational experimentation. Release identity and checksums: [`RELEASE_MANIFEST.json`](RELEASE_MANIFEST.json).
 
 - **Evaluation setting.** Synthetic learners, blind review by coding agents, one qualified 27B model and 40 to 100 contexts per comparison. Learning-outcome claims await a study with real students and educator graders (a roadmap item).
-- **Freshness guarantee.** Publication-time freshness is enforced on durable turns, which take the learner's row lock and re-check what the plan read inside the publication transaction; `tests/test_publication_freshness_pg.py` forces every interleaving with a concurrent add, correction, removal or deletion on PostgreSQL. Freshness on the non-durable path and behaviour under load and across hosts are [roadmap](ROADMAP.md) items.
+- **Freshness guarantee.** Publication-time freshness is enforced on durable turns, which take the learner's row lock and re-check what the plan read inside the publication transaction; `tests/test_publication_freshness_pg.py` forces every interleaving with a concurrent add, correction, removal or deletion on PostgreSQL. Freshness on the non-durable path and behaviour under load and across hosts are roadmap items.
 - **Roadmap.** [`ROADMAP.md`](ROADMAP.md): reliability and correctness first (PostgreSQL concurrency, publication-time consistency), then educational quality, scalability evidence, production prerequisites and human research.
 - **Demo deployment.** The demo uses a server-issued token, binds to `127.0.0.1` and is meant for local use. The help shown to the learner is reported by the client.
 
