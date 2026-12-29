@@ -45,45 +45,52 @@ def main():
             pg.on("pageerror", lambda e: errors.append(str(e)))
             pg.on("console", lambda m: errors.append(m.text) if m.type == "error" else None)
             shot = lambda name: None if a.no_shots else pg.screenshot(path=str(out / name))
-            pg.goto(f"http://127.0.0.1:{api_port}/"); pg.wait_for_selector("text=Talk to the tutor in plain words")
-            pg.wait_for_selector("#env-db.ok"); checks["loads_and_ready"] = True
-            checks["stand_in_labelled"] = pg.is_visible("#standin-banner")
-            pg.click("#courses >> text=Calculus I"); pg.click("#start"); pg.wait_for_selector("#code-row:not([hidden])")
-            for i, msg in enumerate(TOUR, 1):
-                pg.fill("#msg", msg); pg.press("#msg", "Enter")
-                pg.wait_for_function("n => document.querySelectorAll('.msg.tutor:not(.typing)').length >= n", arg=i, timeout=60000)
-                pg.wait_for_selector(".msg.typing", state="detached")
-            pg.wait_for_timeout(400)
-            checks["five_replies"] = pg.locator(".msg.tutor").count() == 5
-            checks["exercise_pinned"] = pg.is_visible("#exercise")
-            checks["record_shows_concept"] = pg.locator("#panel-record .concept").count() >= 1
-            checks["preference_recorded"] = "all courses" in pg.inner_text("#panel-record")
-            shot("01_conversation_and_record.png")
-
-            pg.locator(".msg.tutor .bubble").nth(1).click(); pg.wait_for_selector("#panel-decision .action-title")
-            checks["decision_explained"] = "Socratic question" in pg.inner_text("#panel-decision") and "I got 192" in pg.inner_text("#panel-decision")
-            checks["decision_consistent"] = pg.is_visible("#panel-decision .callout.ok")
-            shot("02_decision.png")
-
-            pg.click(".tab[data-tab=record]"); pg.locator("#panel-record .ev").first.locator("text=Remove").click()
-            pg.wait_for_selector("#toast:not([hidden])"); pg.wait_for_timeout(300)
-            pg.click(".tab[data-tab=decision]"); pg.wait_for_selector("#panel-decision .callout.warn")
-            checks["removal_marks_decision_stale"] = "has changed since this decision" in pg.inner_text("#panel-decision")
-            pg.wait_for_selector("#toast", state="hidden", timeout=10000)
-            shot("03_record_changed.png")
-
-            pg.click(".tab[data-tab=trace]"); pg.wait_for_selector("#panel-trace pre.json")
-            checks["trace_shown"] = "model calls" in pg.inner_text("#panel-trace")
-            shot("04_trace.png")
-
-            pg.set_viewport_size({"width": 1440, "height": 900}); pg.emulate_media(color_scheme="dark"); pg.click(".tab[data-tab=record]"); pg.wait_for_timeout(300)
-            shot("05_dark.png")
+            try: tour(pg, api_port, shot, checks)
+            except Exception:
+                pg.screenshot(path=str(out / "failure.png")); raise
             b.close()
         checks["no_page_errors"] = not errors
     finally:
         for pr in procs: pr.terminate()
     print(json.dumps({"checks": checks, "errors": errors[:5], "screenshots": None if a.no_shots else str(out)}, indent=1))
     sys.exit(0 if checks and all(checks.values()) else 1)
+
+
+def tour(pg, api_port, shot, checks):
+    """The scripted visit: five messages, then the decision, a removal from the learner record, the trace and the dark theme."""
+    pg.goto(f"http://127.0.0.1:{api_port}/"); pg.wait_for_selector("text=Talk to the tutor in plain words")
+    pg.wait_for_selector("#env-db.ok"); checks["loads_and_ready"] = True
+    checks["stand_in_labelled"] = pg.is_visible("#standin-banner")
+    pg.click("#courses >> text=Calculus I"); pg.click("#start"); pg.wait_for_selector("#code-row:not([hidden])", state="attached")
+    for i, msg in enumerate(TOUR, 1):
+        pg.fill("#msg", msg); pg.press("#msg", "Enter")
+        pg.wait_for_function("n => document.querySelectorAll('.msg.tutor:not(.typing)').length >= n", arg=i, timeout=60000)
+        pg.wait_for_selector(".msg.typing", state="detached")
+    pg.wait_for_timeout(400)
+    checks["five_replies"] = pg.locator(".msg.tutor").count() == 5
+    checks["exercise_pinned"] = pg.is_visible("#exercise")
+    checks["record_shows_concept"] = pg.locator("#panel-record .concept").count() >= 1
+    checks["preference_recorded"] = "all courses" in pg.inner_text("#panel-record")
+    shot("01_conversation_and_record.png")
+
+    pg.locator(".msg.tutor .bubble").nth(1).click(); pg.wait_for_selector("#panel-decision .action-title")
+    checks["decision_explained"] = "Socratic question" in pg.inner_text("#panel-decision") and "I got 192" in pg.inner_text("#panel-decision")
+    checks["decision_consistent"] = pg.is_visible("#panel-decision .callout.ok")
+    shot("02_decision.png")
+
+    pg.click(".tab[data-tab=record]"); pg.locator("#panel-record .ev").first.locator("text=Remove").click()
+    pg.wait_for_selector("#toast:not([hidden])"); pg.wait_for_timeout(300)
+    pg.click(".tab[data-tab=decision]"); pg.wait_for_selector("#panel-decision .callout.warn")
+    checks["removal_marks_decision_stale"] = "has changed since this decision" in pg.inner_text("#panel-decision")
+    pg.wait_for_selector("#toast", state="hidden", timeout=10000)
+    shot("03_record_changed.png")
+
+    pg.click(".tab[data-tab=trace]"); pg.wait_for_selector("#panel-trace pre.json")
+    checks["trace_shown"] = "model calls" in pg.inner_text("#panel-trace")
+    shot("04_trace.png")
+
+    pg.set_viewport_size({"width": 1440, "height": 900}); pg.emulate_media(color_scheme="dark"); pg.click(".tab[data-tab=record]"); pg.wait_for_timeout(300)
+    shot("05_dark.png")
 
 
 if __name__ == "__main__":
