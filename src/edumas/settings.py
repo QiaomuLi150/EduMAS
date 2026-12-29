@@ -112,6 +112,7 @@ REGISTRY: dict[str, tuple[str, str]] = {
     "EDUMAS_STATE_BACKEND": ("infrastructure", "src/edumas/config.py"),
     "EDUMAS_TEMPORAL_V2": ("experimental_flag", "src/edumas/memory/temporal_state.py"),
     "EDUMAS_TEST_HOOKS": ("harness", "src/edumas/inference.py"),
+    "EDUMAS_TOUR_CHROMIUM": ("harness", "scripts/ui/console_tour.py"),      # path to an installed Chromium for the console tour
     "EDUMAS_UTILITY_BUDGET": ("experimental_flag", "src/edumas/service.py"),
     "EDUMAS_WORKERS": ("serving", "src/edumas/config.py"),
     "EDUMAS_WORKLOAD_MIN_UNIT_CHARS": ("serving", "src/edumas/workload.py")
