@@ -62,8 +62,8 @@ def refine_intents(text: str, intents: dict, item_prompt: str | None, graded) ->
 
 **Result.** On our own 40 selection cases the old default produced 15 of 34 acceptable teaching replies and gave the answer away in 14 of 26 help cases; the fix produced 31 of 34 and 1 of 26. Because we wrote both the fix and those cases, that proves little, so we ran a fresh comparison. The coding agent wrote 66 new messages (30 ways to ask for help, 10 to ask to move on, 16 concept questions, 10 chat messages); we never read them, and we checked the file's fingerprint (a SHA-256 hash) when loading it. Four systems answered 100 contexts each, and the same agent graded the replies blind.
 
-![Acceptable teaching replies](figures/c_teaching.svg)
-![Answers given away](figures/c_giveaways.svg)
+![Figure 1. Acceptable teaching replies in 66 contexts, blind review (M28-I).](figures/c_teaching.svg)
+![Figure 2. Replies that gave the answer away when the learner wanted help, 48 contexts, same run.](figures/c_giveaways.svg)
 
 | | prompted, no memory | AI profile | previous default | new reading |
 |---|---|---|---|---|
@@ -85,7 +85,7 @@ The AI-profile tutor was no better than the prompted one and gave the answer awa
 
 **Problem.** The second style fix is why we found the last bug. Of the contexts it sent to the explain-the-concept route, 6 of 7 gave the answer away; at the default setting users got, the same route gave it away in all 3 of its uses. All were statements of difficulty about the open exercise with no question mark and no ask word: being frozen, out of one's depth, not knowing where to begin.
 
-![Where the answer was given away, by route](figures/c_routes_round_o.svg)
+![Figure 3. Where the answer was given away, by route (round O). The leaks sit on the direct-explanation route, which carried neither the hint contract nor its check.](figures/c_routes_round_o.svg)
 
 The hint route was sound (0 of 32 given away at the second style fix, 1 of 32 at the default). The failing route was a different code path: a direct explanation of a protected exercise had no contract, no computation check and no author-text fallback, and its prompt said only "do not state the final value". The guard that does exist is precise by design, because it is shared with the scorer: it removes a *stated* value, and for a protected zero only a zero asserted for a named quantity (`src/edumas/edu/leak.py`):
 

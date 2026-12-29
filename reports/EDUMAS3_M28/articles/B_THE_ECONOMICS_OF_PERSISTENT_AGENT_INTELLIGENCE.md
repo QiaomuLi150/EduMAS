@@ -72,7 +72,7 @@ Cost here is **model tokens and calls, not money**: price per token differs by p
 
 A model-maintained profile makes each reply small, but it charges on every new turn:
 
-![Break-even](../../EDUMAS3_M25/figures/l_breakeven.svg)
+![Figure 1. Tokens to keep the learner and answer 10 questions as the history grows, modelled from measured per-reply and per-history costs. The typed record (L5) stays flat.](../../EDUMAS3_M25/figures/l_breakeven.svg)
 
 | History | Replies before the profile beats just sending recent history |
 |---|---|
@@ -103,7 +103,7 @@ Reading with a model costs a call on about half the messages; the profile update
 
 The two grades are both shown because the agent grader's blind review overturned some automatic failures to passes (and, in this table, no pass to a failure). The per-reply column uses the automatic grade. On the blind-adjusted counts the figures are 2,382 / 2,832 / 7,699 / 7,454 / 656 tokens (window to typed record): the typed record stays cheapest by a wide margin, and summary and profile change places.
 
-![Lifecycle tokens](../../EDUMAS3_M25/figures/l_tokens.svg)
+![Figure 2. Lifecycle tokens (upkeep plus replies) for the same 24 replies, by way of keeping the learner.](../../EDUMAS3_M25/figures/l_tokens.svg)
 
 The typed record used 15× fewer tokens and gave worse replies. The post-mortem was specific. Pattern rules did not read paraphrase: its state held the right current preference in 5 of 12 histories against 10 of 12 for the profile. "Show me one done and I can copy the method" is a preference to a reader and noise to a regular expression. And the controller *amplified* bad state: it turned a "developing" label (applied to 18 of 19 correct attempts) into "ask for more practice".
 
@@ -118,7 +118,7 @@ Extraction was the root cause, so we isolated it. 96 live cases: 76 messages fro
 | **Rules first, model when triggered + validator** | 0.89 | 0.78 | 0.83 | 0 | **68** | **1,364** |
 | Model, no validator | 0.63 | 0.91 | 0.74 | **15** | – | – |
 
-![Extraction F1](../../EDUMAS3_M25/figures/e_f1.svg)
+![Figure 3. F1 for finding the learner's answers in 96 messages. The adopted rules-first hybrid (X2) is within 0.01 of a model on every message with 28 fewer calls.](../../EDUMAS3_M25/figures/e_f1.svg)
 
 Three lessons.
 
