@@ -10,7 +10,7 @@ from pathlib import Path
 
 OUT = Path(__file__).resolve().parent
 W, H = 960, 802
-FONT = '-apple-system, "Segoe UI", "Helvetica Neue", Arial, sans-serif'
+FONT = 'Inter, "Helvetica Neue", Helvetica, Arial, sans-serif'      # the same stack as the evidence figures (scripts/m25/figures.py)
 
 PALETTES = {
     "light": dict(ink="#1f2328", muted="#59636e", line="#8c959f", group="#f6f8fa", group_line="#d1d9e0",
@@ -89,7 +89,8 @@ def render(name: str) -> str:
     text(lx + 34, 102, "optional, off by default", 12.5, 400, p["ink"])
 
     # --- lane 2: one turn
-    group(146, 406, "ONE TURN  (Service.turn)")
+    group(146, 406, "ONE TURN")      # a short label, so the entry arrow from the server does not cross it
+    text(916, 171, "src/edumas/service.py · Service.turn()", 11.5, 400, p["muted"], "end")
     r1, r2, r3 = 184, 318, 450
     h1, h2, h3 = 100, 116, 84
     # row 1: 1 -> 4, left to right

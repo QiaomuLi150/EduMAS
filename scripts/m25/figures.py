@@ -4,63 +4,139 @@ from html import escape
 from pathlib import Path
 ROOT = Path(__file__).resolve().parents[2]; E = ROOT / "evidence/m25"; OUT = ROOT / "reports/EDUMAS3_M25/figures"
 J = lambda p: json.loads((E / p).read_text())
-INK, INK2, GRID, ACCENT, MUTED, SURF = "#191919", "#666666", "#e6e6e6", "#257de0", "#b6b6b6", "#ffffff"
-FONT = "font-family='system-ui, sans-serif'"
+# One visual system for every figure in the repository (M25, M26-F and the M28 articles reuse these helpers):
+# a single typeface stack, an Okabe-Ito accent that survives colour-blindness and greyscale print, round axis ticks with light
+# gridlines, a label column sized to its longest label (nothing is clipped), wrapped subtitles, and a key that says what the
+# highlighted bars are. Plain SVG, no plotting library, so `--check` can compare files byte for byte.
+INK, INK2, INK3, GRID, AXIS, ACCENT, MUTED, SURF = "#1a1a1a", "#4d4d4d", "#767676", "#e8e8e8", "#8a8a8a", "#0072b2", "#c4c4c4", "#ffffff"
+SERIES = {"blue": "#0072b2", "vermillion": "#d55e00", "green": "#009e73", "orange": "#e69f00", "grey": "#7a7a7a"}
+FONT = "font-family='Inter, &quot;Helvetica Neue&quot;, Helvetica, Arial, sans-serif'"
+W = 720
+
+
+def tw(s, size=13):
+    """Approximate rendered width of s (Inter metrics, rounded up so labels never touch an edge)."""
+    narrow, wide = set("fijlrtI.,:;'|!() "), set("mwMW@%")
+    return size * sum(0.34 if c in narrow else 0.86 if c in wide else 0.62 if c.isupper() or c.isdigit() else 0.56 for c in str(s))
+
+
+def wrap(s, width, size=12):
+    lines, cur = [], ""
+    for word in str(s).split():
+        nxt = f"{cur} {word}".strip()
+        if cur and tw(nxt, size) > width: lines.append(cur); cur = word
+        else: cur = nxt
+    return lines + ([cur] if cur else [])
+
 
 def text(x, y, s, size=13, fill=INK, anchor="start", weight="normal"):
-    return f"<text x='{x}' y='{y}' font-size='{size}' fill='{fill}' text-anchor='{anchor}' font-weight='{weight}' {FONT}>{escape(str(s))}</text>"
+    return f"<text x='{x:g}' y='{y:g}' font-size='{size}' fill='{fill}' text-anchor='{anchor}' font-weight='{weight}' {FONT}>{escape(str(s))}</text>"
 
-def svg(w, h, body, title, sub):
-    return (f"<svg xmlns='http://www.w3.org/2000/svg' width='{w}' height='{h}' viewBox='0 0 {w} {h}' role='img' aria-label='{escape(title)}'><rect width='{w}' height='{h}' fill='{SURF}'/>"
-            + text(16, 26, title, 15, weight="600") + text(16, 45, sub, 12, INK2) + body + "</svg>\n")
 
-def bars(name, title, sub, items, fmt, vmax=None):
-    """items = [(label, value, highlighted)]"""
-    w, left, top, row = 720, 230, 62, 30; vmax = vmax or max(v for _, v, _ in items) or 1; span = w - left - 90; body = ""
+def header(title, sub, key=None):
+    """Title, wrapped subtitle and an optional key; returns (svg, y where the plot may start)."""
+    body = text(16, 28, title, 15, weight="600"); y = 28
+    for line in wrap(sub, W - 32): y += 17; body += text(16, y, line, 12, INK2)
+    if key:
+        y += 22; x = 16
+        for colour, label in key:
+            body += f"<rect x='{x}' y='{y - 9}' width='11' height='11' rx='2' fill='{colour}'/>" + text(x + 17, y + 1, label, 12, INK2); x += 17 + tw(label, 12) + 22
+    return body, y + 18
+
+
+def svg(h, body, title):
+    return (f"<svg xmlns='http://www.w3.org/2000/svg' width='{W}' height='{h:g}' viewBox='0 0 {W} {h:g}' role='img' aria-label='{escape(title)}'>"
+            f"<rect width='{W}' height='{h:g}' fill='{SURF}'/>" + body + "</svg>\n")
+
+
+def ticks(vmax, n=5):
+    """Round tick values from 0 to at least vmax (steps of 1, 2, 2.5 or 5 times a power of ten)."""
+    import math
+    raw = vmax / n; mag = 10 ** math.floor(math.log10(raw)) if raw > 0 else 1
+    step = next(m * mag for m in (1, 2, 2.5, 5, 10) if m * mag >= raw)
+    k = math.ceil(vmax / step - 1e-9); return [round(i * step, 10) for i in range(k + 1)]
+
+
+def tick_label(v):
+    if v >= 1000: return f"{v / 1000:g}k"
+    return f"{v:g}"
+
+
+def bars(name, title, sub, items, fmt, vmax=None, key=("adopted design", "alternatives")):
+    """items = [(label, value, highlighted)]; key = (meaning of a highlighted bar, meaning of a grey bar), or None for no key."""
+    row, bh = 30, 18
+    hdr, top = header(title, sub, [(ACCENT, key[0]), (MUTED, key[1])] if key else None)
+    left = 16 + max(tw(lab) for lab, _, _ in items) + 12
+    span = W - left - 16 - max(tw(fmt(v)) for _, v, _ in items) - 10
+    if vmax:      # a fixed scale (usually the denominator, such as 27 of 27): the axis ends there and that value is labelled
+        tk = [t for t in ticks(vmax) if t < vmax]; tk = (tk[:-1] if vmax - tk[-1] < 0.4 * (tk[1] - tk[0]) else tk) + [vmax]
+    else: tk = ticks(max(v for _, v, _ in items) or 1); vmax = tk[-1]
+    X = lambda v: left + span * v / vmax
+    plot_h = row * len(items); body = hdr
+    for t in tk: body += f"<line x1='{X(t):.1f}' y1='{top - 4}' x2='{X(t):.1f}' y2='{top + plot_h}' stroke='{GRID}'/>"
     for i, (lab, v, hi) in enumerate(items):
-        y = top + i * row; bw = max(0, span * v / vmax); r = min(4, bw)
-        body += text(left - 10, y + 15, lab, anchor="end")
-        if bw: body += f"<path d='M{left},{y + 3} h{bw - r} q{r},0 {r},{r} v{16 - 2 * r} q0,{r} -{r},{r} h-{bw - r} z' fill='{ACCENT if hi else MUTED}'/>"
-        body += text(left + bw + 8, y + 15, fmt(v))
-    body += f"<line x1='{left}' y1='{top}' x2='{left}' y2='{top + row * len(items)}' stroke='{INK2}'/>"
-    (OUT / name).write_text(svg(w, top + row * len(items) + 16, body, title, sub))
+        y = top + i * row + (row - bh) / 2; bw = max(0.0, X(v) - left)
+        body += text(left - 10, y + 13, lab, anchor="end", fill=INK)
+        if bw: body += f"<rect x='{left}' y='{y:g}' width='{bw:.1f}' height='{bh}' fill='{ACCENT if hi else MUTED}'/>"
+        body += text(left + bw + 6, y + 13, fmt(v), 12.5, INK, weight="600" if hi else "normal")
+    yb = top + plot_h
+    body += f"<line x1='{left}' y1='{top - 4}' x2='{left}' y2='{yb}' stroke='{AXIS}'/><line x1='{left}' y1='{yb}' x2='{X(vmax):.1f}' y2='{yb}' stroke='{AXIS}'/>"
+    for t in tk: body += f"<line x1='{X(t):.1f}' y1='{yb}' x2='{X(t):.1f}' y2='{yb + 4}' stroke='{AXIS}'/>" + text(X(t), yb + 17, tick_label(t), 11, INK3, "middle")
+    (OUT / name).write_text(svg(yb + 30, body, title))
 
-def lines(name, title, sub, xs, series, ylab):
-    w, h, l, t, r, b = 720, 400, 70, 70, 130, 50; ymax = max(max(v) for _, v, _ in series) * 1.05; pw, ph = w - l - r, h - t - b
-    X = lambda i: l + pw * i / (len(xs) - 1); Y = lambda v: t + ph * (1 - v / ymax); body = ""
-    for k in range(5):
-        v = ymax * k / 4; body += f"<line x1='{l}' y1='{Y(v)}' x2='{l + pw}' y2='{Y(v)}' stroke='{GRID}'/>" + text(l - 8, Y(v) + 4, f"{v / 1000:.0f}k", 11, INK2, "end")
-    for i, x in enumerate(xs): body += text(X(i), t + ph + 18, x, 11, INK2, "middle")
-    body += text(l + pw / 2, h - 10, "interactions in the learner's history", 12, INK2, "middle") + text(16, t - 8, ylab, 11, INK2)
-    ends = sorted(((Y(v[-1]), n, c) for n, v, c in series)); placed = []
-    for n, v, c in series:
-        body += f"<polyline fill='none' stroke='{c}' stroke-width='2' points='" + " ".join(f"{X(i)},{Y(y)}" for i, y in enumerate(v)) + "'/>"
-        body += "".join(f"<circle cx='{X(i)}' cy='{Y(y)}' r='4' fill='{c}' stroke='{SURF}' stroke-width='2'><title>{escape(n)}: {y:,.0f} tokens at {xs[i]} interactions</title></circle>" for i, y in enumerate(v))
-    for y, n, c in ends:
-        while any(abs(y - p) < 15 for p in placed): y -= 15
-        placed.append(y); body += f"<rect x='{l + pw + 10}' y='{y - 5}' width='10' height='10' rx='2' fill='{c}'/>" + text(l + pw + 26, y + 4, n, 12)
-    (OUT / name).write_text(svg(w, h, body, title, sub))
+
+MARKERS = ("circle", "square", "triangle", "diamond")
+
+
+def marker(kind, x, y, c, tip):
+    t = f"<title>{escape(tip)}</title>"
+    if kind == "circle": return f"<circle cx='{x:.1f}' cy='{y:.1f}' r='4' fill='{c}' stroke='{SURF}' stroke-width='1.5'>{t}</circle>"
+    if kind == "square": return f"<rect x='{x - 3.6:.1f}' y='{y - 3.6:.1f}' width='7.2' height='7.2' fill='{c}' stroke='{SURF}' stroke-width='1.5'>{t}</rect>"
+    pts = ((0, -5), (4.6, 3.4), (-4.6, 3.4)) if kind == "triangle" else ((0, -5), (5, 0), (0, 5), (-5, 0))
+    return f"<polygon points='" + " ".join(f"{x + a:.1f},{y + b:.1f}" for a, b in pts) + f"' fill='{c}' stroke='{SURF}' stroke-width='1.5'>{t}</polygon>"
+
+
+def lines(name, title, sub, xs, series, ylab, xlab="interactions in the learner's history"):
+    """series = [(name, values, colour)]; categorical x, evenly spaced; each line has its own marker shape and a direct label."""
+    hdr, t = header(title, sub); t += 14
+    h, l, r, b = 420, 64, 140, 52; pw, ph = W - l - r, h - t - b
+    tk = ticks(max(max(v) for _, v, _ in series)); ymax = tk[-1]
+    X = lambda i: l + pw * i / (len(xs) - 1); Y = lambda v: t + ph * (1 - v / ymax); body = hdr
+    for v in tk: body += f"<line x1='{l}' y1='{Y(v):.1f}' x2='{l + pw}' y2='{Y(v):.1f}' stroke='{GRID}'/>" + text(l - 8, Y(v) + 4, tick_label(v), 11, INK3, "end")
+    body += f"<line x1='{l}' y1='{t}' x2='{l}' y2='{t + ph}' stroke='{AXIS}'/><line x1='{l}' y1='{t + ph}' x2='{l + pw}' y2='{t + ph}' stroke='{AXIS}'/>"
+    for i, x in enumerate(xs): body += f"<line x1='{X(i):.1f}' y1='{t + ph}' x2='{X(i):.1f}' y2='{t + ph + 4}' stroke='{AXIS}'/>" + text(X(i), t + ph + 18, x, 11, INK3, "middle")
+    body += text(l + pw / 2, h - 12, xlab, 12, INK2, "middle") + text(l - 8, t - 12, ylab, 11, INK2, "end")
+    placed = []
+    for k, (n, v, c) in enumerate(series):
+        body += f"<polyline fill='none' stroke='{c}' stroke-width='2' stroke-linejoin='round' points='" + " ".join(f"{X(i):.1f},{Y(y):.1f}" for i, y in enumerate(v)) + "'/>"
+        body += "".join(marker(MARKERS[k % 4], X(i), Y(y), c, f"{n}: {y:,.0f} {ylab} at {xs[i]} interactions") for i, y in enumerate(v))
+    for y, k, n, c in sorted((Y(v[-1]), k, n, c) for k, (n, v, c) in enumerate(series)):
+        while any(abs(y - p) < 16 for p in placed): y += 16
+        placed.append(y); body += marker(MARKERS[k % 4], l + pw + 16, y, c, n) + text(l + pw + 26, y + 4, n, 12, INK)
+    (OUT / name).write_text(svg(h, body, title))
+
 
 def main():
+    F = SERIES
     OUT.mkdir(parents=True, exist_ok=True)
     L = J("l/analysis.json"); B = J("l/blind_analysis.json")
     names = {"L1": "L1 recent window", "L2": "L2 retrieval", "L3": "L3 LLM summary", "L4": "L4 LLM profile", "L5": "L5 EduMAS", "L5s": "L5s EduMAS, no controller"}
-    bars("l_quality.svg", "Acceptable replies out of 24, after blind review", "12 synthetic histories. EduMAS highlighted. No difference from L5 is statistically established.",
-         [(names[a], B["arms"][a]["blind_adjusted_acceptable"], a.startswith("L5")) for a in names], lambda v: f"{v}/24", 24)
-    bars("l_tokens.svg", "Lifecycle tokens for the same 24 replies", "Maintenance plus replies, provider-reported tokens (not money).",
-         [(names[a], L["arms"][a]["lifecycle_tokens"], a.startswith("L5")) for a in names], lambda v: f"{v:,.0f}")
+    bars("l_quality.svg", "Acceptable replies out of 24, after blind review", "12 synthetic histories, blind review by a coding agent; higher is better. No difference from L5 is statistically established.",
+         [(names[a], B["arms"][a]["blind_adjusted_acceptable"], a.startswith("L5")) for a in names], lambda v: f"{v}/24", 24, key=("EduMAS", "other ways to keep the learner"))
+    bars("l_tokens.svg", "Lifecycle tokens for the same 24 replies", "Maintenance plus replies, provider-reported tokens (not money); lower is better.",
+         [(names[a], L["arms"][a]["lifecycle_tokens"], a.startswith("L5")) for a in names], lambda v: f"{v:,.0f}", key=("EduMAS", "other ways to keep the learner"))
     by = L["by_length"]; k = 10
-    series = [(lab, [row[a]["maintenance_tokens_per_history"] + k * row[a]["probe_tokens"] for row in by], c) for a, lab, c in (("L1", "L1 window", "#257de0"), ("L3", "L3 summary", "#f47230"), ("L4", "L4 profile", "#00b894"), ("L5", "L5 EduMAS", "#f2a600"))]
+    series = [(lab, [row[a]["maintenance_tokens_per_history"] + k * row[a]["probe_tokens"] for row in by], c) for a, lab, c in (("L5", "L5 EduMAS", F["blue"]), ("L1", "L1 window", F["orange"]), ("L3", "L3 summary", F["vermillion"]), ("L4", "L4 profile", F["green"]))]
     lines("l_breakeven.svg", f"Tokens to maintain state and answer {k} questions", "Modelled from measured per-reply and per-history maintenance tokens in campaign L.", [str(r["interactions"]) for r in by], series, "tokens")
     X = J("e/analysis.json")["arms"]
     ex = {"X0": "X0 current rules", "X0n": "X0n + number words", "X1": "X1 model, validated", "X2": "X2 hybrid, validated", "X3": "X3 model, unvalidated"}
-    bars("e_f1.svg", "Finding the student's answers: F1 on 96 messages", "Adopted arm highlighted.", [(ex[a], X[a]["f1"], a == "X2") for a in ex], lambda v: f"{v:.2f}", 1.0)
-    bars("e_controls.svg", "Planted ineligible statements accepted as the student's answer (of 20)", "Quotes, others' answers, hypotheticals, injected text. X1 and X3 differ only by the validator.",
-         [(ex[a], X[a]["false_observations_on_controls"], a == "X3") for a in ex], lambda v: f"{v}", 20)
+    bars("e_f1.svg", "Finding the student's answers: F1 on 96 messages", "Higher is better. The adopted hybrid is within 0.01 of the model-on-every-message arm with about 29% fewer extraction calls.", [(ex[a], X[a]["f1"], a == "X2") for a in ex], lambda v: f"{v:.2f}", 1.0)
+    bars("e_controls.svg", "Planted ineligible statements accepted as the student's answer (of 20)", "Quotes, others' answers, hypotheticals, injected text; lower is better. X1 and X3 differ only by the validator.",
+         [(ex[a], X[a]["false_observations_on_controls"], a == "X2") for a in ex], lambda v: f"{v}", 20)
     R = J("reliability/recovery.json")["summary"]
     rn = {"R0": "R0 naive retry", "R1": "R1 full restart", "R2": "R2 checkpoint resume", "R3": "R3 versioned resume"}
-    bars("r_stale.svg", "Replies built from outdated learner data (of 27 crashes with a correction)", "Native PostgreSQL, SIGKILL, scripted model.", [(rn[p], int(R[p]["stale_publication_of_corrected_trials"].split("/")[0]), p == "R2") for p in rn], lambda v: f"{v}/27", 27)
-    bars("r_calls.svg", "Extra model calls per recovery (mean)", "An undisturbed run makes 3 calls.", [(rn[p], R[p]["mean_redundant_calls"], p == "R3") for p in rn], lambda v: f"{v:.2f}")
+    bars("r_stale.svg", "Replies built from outdated learner data (of 27 crashes with a correction)", "Native PostgreSQL, real SIGKILL, scripted model; lower is better.", [(rn[p], int(R[p]["stale_publication_of_corrected_trials"].split("/")[0]), p == "R3") for p in rn], lambda v: f"{v}/27", 27, key=("shipped policy", "alternatives"))
+    bars("r_calls.svg", "Extra model calls per recovery (mean)", "An undisturbed run makes 3 calls; lower is better. R2 is cheapest but publishes stale replies (previous figure).", [(rn[p], R[p]["mean_redundant_calls"], p == "R3") for p in rn], lambda v: f"{v:.2f}", key=("shipped policy", "alternatives"))
     print(sorted(p.name for p in OUT.glob("*.svg")))
 
 if __name__ == "__main__": main()
