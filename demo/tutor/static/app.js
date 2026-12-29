@@ -48,7 +48,7 @@
   // ---------- state ----------
   const S = {
     token: sessionStorage.getItem("edumas.token"), meta: {}, courses: [], course: null, topics: {}, rooms: {},
-    profile: null, tab: "record", busy: false, explained: {},
+    profile: null, tab: "record", busy: false, explained: {}, names: {},
   };
   const room = (c = S.course) => (S.rooms[c] ||= { turns: [], pending: null, selected: null });
   const course = () => S.courses.find((c) => c.id === S.course);
@@ -202,6 +202,7 @@
   async function refreshProfile() {
     if (!S.token) { S.profile = null; renderInspector(); return; }
     S.profile = await attempt(() => api("GET", "/api/profile?course=" + encodeURIComponent(S.course))) || null;
+    for (const m of (S.profile || {}).misconceptions || []) S.names[m.id] = m.name;      // remembered, so a decision can still name one that was later removed
     const t = selectedTurn(); if (t) await loadExplain(t.run_id, true);
     renderInspector();
   }
@@ -296,7 +297,7 @@
     const facts = [];
     if (plan.item_id || plan.assess_item) facts.push(["Exercise", plan.item_id || plan.assess_item]);
     if (plan.hint_level != null) facts.push(["Hint level", String(plan.hint_level)]);
-    if (plan.misconception) { const m = ((S.profile || {}).misconceptions || []).find((x) => x.id === plan.misconception); facts.push(["Misconception", (m ? m.name : human(plan.misconception.split(".").pop())) + " (a hypothesis to probe, not a label)"]); }
+    if (plan.misconception) facts.push(["Misconception", (S.names[plan.misconception] || human(plan.misconception.split(".").pop())) + " (a hypothesis to probe, not a label)"]);
     if (plan.prerequisite) facts.push(["Prerequisite", plan.prerequisite]);
     if (plan.withhold_answer != null) facts.push(["Final answer", plan.withhold_answer ? "withheld from the reply" : "may be shown"]);
     if (plan.style || plan.depth) facts.push(["Applied preferences", [plan.style && "style " + plan.style, plan.depth && "depth " + plan.depth].filter(Boolean).join(", ")]);
