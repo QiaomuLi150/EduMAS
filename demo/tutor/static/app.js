@@ -131,6 +131,12 @@
     if (bits.length) parts.push(h("span", {}, bits.join(" · ")));
     return h("div", { class: "meta" }, parts);
   }
+  function tutorAvatar() {
+    const a = h("div", { class: "avatar tutor-mark", "aria-hidden": "true", title: "Tutor" });
+    const ns = "http://www.w3.org/2000/svg", svg = document.createElementNS(ns, "svg"), path = document.createElementNS(ns, "path");
+    svg.setAttribute("viewBox", "0 0 32 32"); path.setAttribute("d", "M9 10h14M9 16h10M9 22h14"); svg.append(path); a.append(svg);
+    return a;
+  }
   function renderMessages() {
     const r = room(), box = $("messages");
     if (!r.turns.length && !S.busy) {
@@ -146,11 +152,11 @@
     const nodes = r.turns.map((t) => t.role === "user"
       ? h("div", { class: "msg user" }, h("div", { class: "avatar", "aria-hidden": "true" }, "You"), h("div", { class: "msg-body" }, h("div", { class: "bubble" }, t.text)))
       : h("div", { class: "msg tutor" + (t.run_id === r.selected ? " selected" : "") },
-          h("div", { class: "avatar", "aria-hidden": "true" }, "AI"),
+          tutorAvatar(),
           h("div", { class: "msg-body" },
             h("div", { class: "bubble", role: "button", tabindex: "0", title: "Show why this reply was chosen", onclick: () => select(t.run_id), onkeydown: (e) => { if (e.key === "Enter") select(t.run_id); } }, t.text),
             turnMeta(t))));
-    if (S.busy) nodes.push(h("div", { class: "msg tutor typing" }, h("div", { class: "avatar" }, "AI"),
+    if (S.busy) nodes.push(h("div", { class: "msg tutor typing" }, tutorAvatar(),
       h("div", { class: "msg-body" }, h("div", { class: "bubble" }, "Planning, writing and checking ", h("span", { class: "dots" }, h("span", {}, "."), h("span", {}, "."), h("span", {}, "."))))));
     box.replaceChildren(...nodes); box.scrollTop = box.scrollHeight;
   }
@@ -278,24 +284,25 @@
     const nodes = [h("div", { class: "section-head" }, h("h3", {}, "Why this reply"), h("span", { class: "tag code" }, t.run_id)),
       h("div", {}, h("div", { class: "muted-text" }, "Teaching move chosen before the model was called"), h("div", { class: "action-title", title: plan.action }, ACTIONS[plan.action] || human(plan.action) || "No plan recorded"))];
     if (why && S.profile) {
-      const stale = (why.stale_evidence || []).length, changed = why.state_digest_at_decision && S.profile.state_digest && why.state_digest_at_decision !== S.profile.state_digest;
-      nodes.push(stale || changed
+      const stale = (why.stale_evidence || []).length, newer = why.state_digest_at_decision && S.profile.state_digest && why.state_digest_at_decision !== S.profile.state_digest;
+      nodes.push(stale
         ? h("div", { class: "callout warn" }, h("div", {}, h("b", {}, "Your record has changed since this decision"),
-            h("p", {}, (stale ? `${stale} piece${stale === 1 ? "" : "s"} of evidence it used ${stale === 1 ? "was" : "were"} corrected or removed. ` : "") + "The next turn plans from the current record, and a durable turn re-checks it in the same transaction that publishes the reply.")))
-        : h("div", { class: "callout ok" }, h("div", {}, h("b", {}, "Consistent with your current record"), h("p", {}, "The record version this decision read is still the latest."))));
+            h("p", {}, `${stale} piece${stale === 1 ? "" : "s"} of evidence it read ${stale === 1 ? "was" : "were"} corrected or removed. The next turn plans from the current record, and a durable turn re-checks the record in the same transaction that publishes its reply.`)))
+        : h("div", { class: "callout ok" }, h("div", {}, h("b", {}, "Consistent with your current record"),
+            h("p", {}, newer ? "Newer answers have been recorded since, but every piece of evidence this decision read is unchanged." : "The record version this decision read is still the latest."))));
     }
     const reasons = (why && why.reasons) || plan.reasons || [];
-    if (reasons.length) nodes.push(h("h4", {}, "Reasons"), h("ul", { class: "reasons" }, reasons.map((r) => h("li", { title: r }, h("span", {}, human(r)), h("span", { class: "tag code" }, r)))));
+    if (reasons.length) nodes.push(h("h4", {}, "Reason codes"), h("ul", { class: "reasons" }, reasons.map((r) => h("li", { title: r }, h("div", {}, human(r), h("div", { class: "code" }, r))))));
     const facts = [];
     if (plan.item_id || plan.assess_item) facts.push(["Exercise", plan.item_id || plan.assess_item]);
     if (plan.hint_level != null) facts.push(["Hint level", String(plan.hint_level)]);
-    if (plan.misconception) facts.push(["Misconception", human(plan.misconception.split(".").pop()) + " (hypothesis checked, not assumed)"]);
+    if (plan.misconception) { const m = ((S.profile || {}).misconceptions || []).find((x) => x.id === plan.misconception); facts.push(["Misconception", (m ? m.name : human(plan.misconception.split(".").pop())) + " (a hypothesis to probe, not a label)"]); }
     if (plan.prerequisite) facts.push(["Prerequisite", plan.prerequisite]);
     if (plan.withhold_answer != null) facts.push(["Final answer", plan.withhold_answer ? "withheld from the reply" : "may be shown"]);
     if (plan.style || plan.depth) facts.push(["Applied preferences", [plan.style && "style " + plan.style, plan.depth && "depth " + plan.depth].filter(Boolean).join(", ")]);
     if (facts.length) nodes.push(h("dl", { class: "kv" }, facts.flatMap(([k, v]) => [h("dt", {}, k), h("dd", {}, v)])));
     const used = (why && why.evidence) || [];
-    if (used.length) nodes.push(h("h4", {}, "Evidence it read"), h("ul", { class: "list" }, used.map((e) => h("li", {}, h("span", {}, h("span", { class: "tag code" }, e.item || e.obs_id), " ", [e.assistance, e.outcome].filter(Boolean).join(" · ")), tag(e.status === "active" ? "still recorded" : e.status, e.status === "active" ? "ok" : "warn")))));
+    if (used.length) nodes.push(h("h4", {}, "Evidence it read"), h("ul", { class: "list" }, used.map((e) => h("li", {}, h("span", {}, h("span", { class: "tag code" }, e.item || e.obs_id), " ", [e.assistance, e.outcome].filter(Boolean).join(" · ")), tag({ active: "still recorded", deleted: "removed since", superseded: "corrected since" }[e.status] || e.status, e.status === "active" ? "ok" : "warn")))));
     const attempts = ex.attempts || [];
     if (attempts.length || (ex.preferences || []).length) {
       nodes.push(h("h4", {}, "Read from your message"));
@@ -346,7 +353,7 @@
     const pre = h("pre", { class: "json" }); pre.innerHTML = highlight(i);      // escaped in highlight() before colouring
     el.replaceChildren(h("div", { class: "section-head" }, h("h3", {}, "Engineering trace"), h("span", { class: "tag code" }, t.status || "")),
       h("p", { class: "muted-text" }, i.path || ""),
-      h("div", { class: "stats" }, stat(i.model_calls, "model calls"), stat(tok.prompt, "prompt tok"), stat(tok.completion, "output tok"), stat(i.latency_s != null ? i.latency_s + " s" : null, "latency")),
+      h("div", { class: "stats" }, stat(i.model_calls, "calls"), stat(tok.prompt, "tokens in"), stat(tok.completion, "tokens out"), stat(i.latency_s != null ? i.latency_s + " s" : null, "latency")),
       pre);
   }
 
