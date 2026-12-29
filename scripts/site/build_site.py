@@ -32,12 +32,115 @@ MERMAID = "https://cdn.jsdelivr.net/npm/mermaid@11.4.1/dist/mermaid.esm.min.mjs"
 WORDS_PER_MIN = 225
 
 ARTICLES = [
-    {"file": "A_WHEN_AGENT_CHECKPOINTS_GO_STALE.md", "slug": "when-agent-checkpoints-go-stale", "label": "Article A", "kind": "article"},
-    {"file": "B_THE_ECONOMICS_OF_PERSISTENT_AGENT_INTELLIGENCE.md", "slug": "economics-of-persistent-agent-intelligence", "label": "Article B", "kind": "article"},
-    {"file": "C_WHY_CORRECT_ANSWERS_DO_NOT_MAKE_GOOD_TUTORS.md", "slug": "why-correct-answers-do-not-make-good-tutors", "label": "Article C", "kind": "article"},
+    {"file": "A_WHEN_AGENT_CHECKPOINTS_GO_STALE.md", "slug": "when-agent-checkpoints-go-stale", "label": "Article A", "kind": "article",
+     "topic": "Durable agent execution", "metric": "56% \u2192 0%", "metric_label": "stale replies after a crash",
+     "teaser": "Resume a crashed agent turn from its checkpoint and still publish an answer that matches the user's latest data: "
+               "version what the plan read, re-check it in the publishing transaction, and replan on a mismatch.",
+     "colors": ("#4054e0", "#18206b"), "motif": "timeline"},
+    {"file": "B_THE_ECONOMICS_OF_PERSISTENT_AGENT_INTELLIGENCE.md", "slug": "economics-of-persistent-agent-intelligence", "label": "Article B", "kind": "article",
+     "topic": "Long-term agent memory", "metric": "75% \u2192 0%", "metric_label": "planted false facts stored",
+     "teaser": "When an explicit, typed record of a user pays off, what it costs against summaries, RAG and model-written profiles, "
+               "and why a validator between the model and storage is the part that makes memory safe.",
+     "colors": ("#0e8a7d", "#0b3d3a"), "motif": "records"},
+    {"file": "C_WHY_CORRECT_ANSWERS_DO_NOT_MAKE_GOOD_TUTORS.md", "slug": "why-correct-answers-do-not-make-good-tutors", "label": "Article C", "kind": "article",
+     "topic": "Controlling LLM behaviour", "metric": "61% \u2192 83%", "metric_label": "acceptable teaching replies",
+     "teaser": "Correct answers are only half of good help. Reading the user's request before the model is called, with a deterministic "
+               "controller and output checks, cut answers given away during help requests from 35% to 8%.",
+     "colors": ("#7b3fe4", "#2e1065"), "motif": "dialogue"},
     {"file": "ARTICLE_EVIDENCE_INDEX.md", "slug": "evidence-index", "label": "Evidence index", "kind": "index"},
 ]
 FIGURE_DIRS = [SRC / "figures", ROOT / "reports" / "EDUMAS3_M25" / "figures"]
+
+
+# ---- article covers (deterministic SVG, used on the site and in the README) ----
+COVER_W, COVER_H = 1200, 630
+COVER_FONT = "Inter, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif"
+
+
+def wrap(text: str, width: int) -> list[str]:
+    lines: list[str] = []
+    cur = ""
+    for word in text.split():
+        if cur and len(cur) + 1 + len(word) > width:
+            lines.append(cur)
+            cur = word
+        else:
+            cur = f"{cur} {word}".strip()
+    if cur:
+        lines.append(cur)
+    return lines
+
+
+def motif(kind: str) -> str:
+    """A quiet line drawing on the right of the cover; white at low opacity."""
+    w = 'stroke="#ffffff" fill="none" stroke-linecap="round" stroke-linejoin="round"'
+    if kind == "timeline":         # checkpoints, a crash, a version check, a published reply
+        return f"""<g transform="translate(770 150)" {w}>
+    <path d="M0 150 H360" stroke-opacity="0.35" stroke-width="4"/>
+    <circle cx="20" cy="150" r="16" fill="#ffffff" fill-opacity="0.85" stroke-width="0"/>
+    <circle cx="110" cy="150" r="16" fill="#ffffff" fill-opacity="0.85" stroke-width="0"/>
+    <path d="M186 134 l32 32 M218 134 l-32 32" stroke-opacity="0.9" stroke-width="6"/>
+    <path d="M110 120 C 150 40, 250 40, 290 120" stroke-opacity="0.55" stroke-width="4" stroke-dasharray="2 12"/>
+    <rect x="252" y="128" width="76" height="44" rx="12" fill="#ffffff" fill-opacity="0.18" stroke-opacity="0.85" stroke-width="3"/>
+    <path d="M270 150 l12 12 l24 -24" stroke-opacity="0.95" stroke-width="6"/>
+    <text x="20" y="215" fill="#ffffff" fill-opacity="0.6" stroke="none" font-family="{COVER_FONT}" font-size="20" text-anchor="middle">ckpt</text>
+    <text x="110" y="215" fill="#ffffff" fill-opacity="0.6" stroke="none" font-family="{COVER_FONT}" font-size="20" text-anchor="middle">ckpt</text>
+    <text x="202" y="215" fill="#ffffff" fill-opacity="0.6" stroke="none" font-family="{COVER_FONT}" font-size="20" text-anchor="middle">crash</text>
+    <text x="290" y="215" fill="#ffffff" fill-opacity="0.6" stroke="none" font-family="{COVER_FONT}" font-size="20" text-anchor="middle">publish</text>
+  </g>"""
+    if kind == "records":          # a typed record, one proposed write stopped by the validator
+        rows = ""
+        for i, (wd, op) in enumerate([(220, 0.85), (170, 0.85), (250, 0.85), (200, 0.35)]):
+            y = 30 + i * 58
+            dash = ' stroke-dasharray="10 10"' if op < 0.5 else ""
+            rows += (f'<rect x="0" y="{y}" width="300" height="42" rx="10" fill="#ffffff" fill-opacity="{0.16 if op > 0.5 else 0.04}" '
+                     f'stroke-opacity="{op}" stroke-width="3"{dash}/>'
+                     f'<rect x="16" y="{y + 15}" width="56" height="12" rx="6" fill="#ffffff" fill-opacity="{op}" stroke-width="0"/>'
+                     f'<rect x="86" y="{y + 15}" width="{wd - 100}" height="12" rx="6" fill="#ffffff" fill-opacity="{op * 0.55:.2f}" stroke-width="0"/>')
+        return f"""<g transform="translate(760 110)" {w}>
+    {rows}
+    <path d="M346 40 L392 58 V104 C392 140 370 160 346 170 C322 160 300 140 300 104 V58 Z" fill="#ffffff" fill-opacity="0.14" stroke-opacity="0.9" stroke-width="4" transform="translate(16 0)"/>
+    <path d="M344 104 l16 16 l30 -32" stroke-opacity="0.95" stroke-width="6"/>
+  </g>"""
+    # dialogue: a question, the chosen move, a hint ladder
+    return f"""<g transform="translate(770 120)" {w}>
+    <path d="M0 18 a18 18 0 0 1 18 -18 h214 a18 18 0 0 1 18 18 v56 a18 18 0 0 1 -18 18 h-170 l-36 28 v-28 h-8 a18 18 0 0 1 -18 -18 z" fill="#ffffff" fill-opacity="0.14" stroke-opacity="0.85" stroke-width="3"/>
+    <rect x="24" y="26" width="160" height="12" rx="6" fill="#ffffff" fill-opacity="0.8" stroke-width="0"/>
+    <rect x="24" y="52" width="110" height="12" rx="6" fill="#ffffff" fill-opacity="0.45" stroke-width="0"/>
+    <path d="M110 150 a18 18 0 0 1 18 -18 h214 a18 18 0 0 1 18 18 v56 a18 18 0 0 1 -18 18 h-8 v28 l-36 -28 h-170 a18 18 0 0 1 -18 -18 z" fill="#ffffff" fill-opacity="0.26" stroke-opacity="0.95" stroke-width="3"/>
+    <rect x="134" y="160" width="64" height="20" rx="10" fill="#ffffff" fill-opacity="0.9" stroke-width="0"/>
+    <rect x="134" y="192" width="190" height="12" rx="6" fill="#ffffff" fill-opacity="0.6" stroke-width="0"/>
+    <path d="M0 330 h70 v-30 h70 v-30 h70" stroke-opacity="0.55" stroke-width="4"/>
+    <circle cx="35" cy="318" r="6" fill="#ffffff" fill-opacity="0.85" stroke-width="0"/>
+    <circle cx="105" cy="288" r="6" fill="#ffffff" fill-opacity="0.6" stroke-width="0"/>
+    <circle cx="175" cy="258" r="6" fill="#ffffff" fill-opacity="0.35" stroke-width="0"/>
+  </g>"""
+
+
+def cover_svg(p: dict) -> str:
+    c1, c2 = p["colors"]
+    title = "".join(
+        f'<text x="72" y="{190 + i * 64}" font-size="54" font-weight="700" fill="#ffffff" letter-spacing="-1">{html.escape(t)}</text>'
+        for i, t in enumerate(wrap(p["title"], 21)))
+    eyebrow = html.escape(f'{p["label"]} \u00b7 {p["topic"]}'.upper())
+    gid = f'g{p["slug"][:6]}'
+    return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {COVER_W} {COVER_H}" width="{COVER_W}" height="{COVER_H}" role="img" aria-label="{html.escape(p["title"], quote=True)}: {html.escape(p["metric"] + " " + p["metric_label"], quote=True)}">
+  <defs>
+    <linearGradient id="{gid}" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="{c1}"/><stop offset="1" stop-color="{c2}"/></linearGradient>
+    <radialGradient id="{gid}h" cx="0.85" cy="0.1" r="0.7"><stop offset="0" stop-color="#ffffff" stop-opacity="0.22"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect width="{COVER_W}" height="{COVER_H}" rx="28" fill="url(#{gid})"/>
+  <rect width="{COVER_W}" height="{COVER_H}" rx="28" fill="url(#{gid}h)"/>
+  <g font-family="{COVER_FONT}">
+    <text x="72" y="104" font-size="24" font-weight="700" letter-spacing="3" fill="#ffffff" fill-opacity="0.75">{eyebrow}</text>
+    {title}
+    <text x="72" y="532" font-size="104" font-weight="800" fill="#ffffff" letter-spacing="-2">{html.escape(p["metric"])}</text>
+    <text x="76" y="578" font-size="30" fill="#ffffff" fill-opacity="0.82">{html.escape(p["metric_label"])}</text>
+    <text x="1128" y="578" font-size="22" font-weight="600" fill="#ffffff" fill-opacity="0.6" text-anchor="end">EduMAS \u00b7 engineering article</text>
+  </g>
+  {motif(p["motif"])}
+</svg>
+"""
 
 
 def split_front(md_text: str) -> tuple[str, str | None, str]:
@@ -145,7 +248,7 @@ HEAD = """<!DOCTYPE html>
 
 FOOT = """<footer class="site-footer">
   <div class="wrap">
-    <p>EduMAS v0.1.0 is a <strong>research preview</strong>: synthetic learners, coding-agent reviewers, one model, no human outcome. These are draft technical reports; standalone publication awaits further editorial review.</p>
+    <p>EduMAS v0.1.0 is a <strong>research preview</strong>. The measurements in these articles use synthetic learners, blind review by coding agents and one local model (Qwen3.8-27B); every major claim links to its evidence.</p>
     <p><a href="{repo}" rel="noopener">Repository</a> · <a href="{repo}/releases/tag/v0.1.0" rel="noopener">v0.1.0 release</a> · <a href="{repo}/blob/main/LICENSE" rel="noopener">Apache-2.0</a></p>
   </div>
 </footer>
@@ -201,19 +304,25 @@ def build() -> None:
         if nxt:
             pn += f'<a class="next" href="{nxt["slug"]}.html"><span>Next</span>{html.escape(nxt["title"])}</a>'
         desc = p["subtitle"] or p["title"]
-        meta = (f'<p class="meta"><span class="tag">{"Draft technical report" if p["kind"] == "article" else "Reference"}</span>'
+        meta = (f'<p class="meta"><span class="tag">{"Engineering article" if p["kind"] == "article" else "Reference"}</span>'
                 f'<span>Released with v0.1.0 · {RELEASE_DATE}</span><span>{p["minutes"]} min read</span></p>')
         sub = f'<p class="subtitle">{html.escape(p["subtitle"])}</p>' if p["subtitle"] else ""
-        label = f'<p class="eyebrow">{p["label"]}</p>'
+        label = f'<p class="eyebrow">{p["label"]}{" · " + p["topic"] if p.get("topic") else ""}</p>'
         src_link = f'<a href="{SRC_URL}/{p["file"]}" rel="noopener">Markdown source</a>'
+        key = ""
+        if p.get("metric"):
+            c1, c2 = p["colors"]
+            key = (f'<div class="keyresult" style="--k1:{c1};--k2:{c2}"><p class="k-eyebrow">Key result</p>'
+                   f'<p class="k-num">{html.escape(p["metric"])}</p><p class="k-label">{html.escape(p["metric_label"])}</p></div>')
         page = HEAD.format(title=html.escape(p["title"] + " · EduMAS"), desc=html.escape(desc, quote=True), og="article",
                            nav=nav_html(f'{p["slug"]}.html'), repo=REPO)
-        page += f"""<div class="layout">
+        page += f"""<div class="progress" aria-hidden="true"></div>
+<div class="layout">
   <aside class="toc" aria-label="On this page"><p>On this page</p>{toc_html(p["toc"])}</aside>
   <main id="main" class="article">
-    <header class="article-head">{label}<h1>{html.escape(p["title"])}</h1>{sub}{meta}<p class="links">{src_link} · <a href="index.html">All articles</a></p>
+    <header class="article-head">{label}<h1>{html.escape(p["title"])}</h1>{sub}{key}{meta}<p class="links">{src_link} · <a href="index.html">All articles</a></p>
     <details class="toc-m"><summary>On this page</summary>{toc_html(p["toc"])}</details></header>
-    <div class="prose">
+    <div class="prose{" has-claim" if p["kind"] == "article" else ""}">
 {p["content"]}
     </div>
     <nav class="pager" aria-label="Article navigation">{pn}</nav>
@@ -223,24 +332,37 @@ def build() -> None:
         page += FOOT.format(repo=REPO, extra=MERMAID_JS if p["mermaid"] else "")
         (SITE / f'{p["slug"]}.html').write_text(page, encoding="utf-8")
 
+    covers = SITE / "assets" / "covers"
+    covers.mkdir(parents=True, exist_ok=True)
     cards = ""
     for p in arts:
+        (covers / f'{p["slug"]}.svg').write_text(cover_svg(p), encoding="utf-8")
         cards += f"""    <article class="card">
-      <p class="eyebrow">{p["label"]}</p>
+      <a class="card-cover" href="{p["slug"]}.html" tabindex="-1" aria-hidden="true"><img src="assets/covers/{p["slug"]}.svg" alt="" width="1200" height="630"></a>
+      <div class="card-body">
+      <p class="eyebrow">{p["label"]} · {html.escape(p["topic"])}</p>
       <h2><a href="{p["slug"]}.html">{html.escape(p["title"])}</a></h2>
-      <p>{html.escape(p["subtitle"] or "")}</p>
-      <p class="meta"><span class="tag">Draft technical report</span><span>{p["minutes"]} min read</span></p>
+      <p class="card-metric"><strong>{html.escape(p["metric"])}</strong> {html.escape(p["metric_label"])}</p>
+      <p>{html.escape(p["teaser"])}</p>
+      <p class="meta"><span class="tag">Engineering article</span><span>{p["minutes"]} min read</span></p>
       <p class="links"><a class="btn" href="{p["slug"]}.html">Read the article</a> <a href="{SRC_URL}/{p["file"]}" rel="noopener">Markdown source</a></p>
+      </div>
     </article>
 """
     ev = next(p for p in pages if p["kind"] == "index")
-    index = HEAD.format(title="EduMAS engineering articles", desc="Three draft engineering articles from the EduMAS research preview: durable agent execution, the economics of persistent agent memory, and teaching quality.",
+    index = HEAD.format(title="EduMAS engineering articles", desc="Three engineering articles from EduMAS: durable agent execution, the economics of long-term agent memory, and controlling how an LLM helps.",
                         og="website", nav=nav_html("index.html"), repo=REPO)
     index += f"""<main id="main" class="home">
   <section class="hero">
-    <p class="eyebrow">EduMAS v0.1.0 · research preview</p>
-    <h1>Engineering articles</h1>
-    <p class="lead">Three draft technical reports from the EduMAS project, a tutor for introductory mechanics and calculus. Each reports its measurements, including the results that went against the authors, and states its limits. Everything is synthetic learners, a coding-agent reviewer and one local model; none of it shows that students learn more.</p>
+    <p class="eyebrow">EduMAS v0.1.0 · engineering articles</p>
+    <h1>Building LLM agents that remember their users and stay correct</h1>
+    <p class="lead">Three deep dives from EduMAS, a stateful LLM tutoring agent on FastAPI and PostgreSQL. Each takes a failure mode that every agent with user memory meets in production, measures it, and ships a fix: stale replies after a crash, the cost and safety of long-term memory, and control over how the model helps.</p>
+    <ul class="hero-stats" aria-label="Headline results">
+      <li><strong>56% → 0%</strong><span>stale replies after a crash</span></li>
+      <li><strong>75% → 0%</strong><span>planted false facts stored</span></li>
+      <li><strong>35% → 8%</strong><span>answers given away during help</span></li>
+    </ul>
+    <p class="hero-note">Measured with synthetic learners, blind review by coding agents and one local model (Qwen3.8-27B). Every claim links to its evidence.</p>
   </section>
   <section class="cards" aria-label="Articles">
 {cards}  </section>

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="When agent checkpoints go stale: 56% → 0% stale replies after a crash">
+  <defs>
+    <linearGradient id="gwhen-a" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4054e0"/><stop offset="1" stop-color="#18206b"/></linearGradient>
+    <radialGradient id="gwhen-ah" cx="0.85" cy="0.1" r="0.7"><stop offset="0" stop-color="#ffffff" stop-opacity="0.22"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect width="1200" height="630" rx="28" fill="url(#gwhen-a)"/>
+  <rect width="1200" height="630" rx="28" fill="url(#gwhen-ah)"/>
+  <g font-family="Inter, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif">
+    <text x="72" y="104" font-size="24" font-weight="700" letter-spacing="3" fill="#ffffff" fill-opacity="0.75">ARTICLE A · DURABLE AGENT EXECUTION</text>
+    <text x="72" y="190" font-size="54" font-weight="700" fill="#ffffff" letter-spacing="-1">When agent</text><text x="72" y="254" font-size="54" font-weight="700" fill="#ffffff" letter-spacing="-1">checkpoints go stale</text>
+    <text x="72" y="532" font-size="104" font-weight="800" fill="#ffffff" letter-spacing="-2">56% → 0%</text>
+    <text x="76" y="578" font-size="30" fill="#ffffff" fill-opacity="0.82">stale replies after a crash</text>
+    <text x="1128" y="578" font-size="22" font-weight="600" fill="#ffffff" fill-opacity="0.6" text-anchor="end">EduMAS · engineering article</text>
+  </g>
+  <g transform="translate(770 150)" stroke="#ffffff" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M0 150 H360" stroke-opacity="0.35" stroke-width="4"/>
+    <circle cx="20" cy="150" r="16" fill="#ffffff" fill-opacity="0.85" stroke-width="0"/>
+    <circle cx="110" cy="150" r="16" fill="#ffffff" fill-opacity="0.85" stroke-width="0"/>
+    <path d="M186 134 l32 32 M218 134 l-32 32" stroke-opacity="0.9" stroke-width="6"/>
+    <path d="M110 120 C 150 40, 250 40, 290 120" stroke-opacity="0.55" stroke-width="4" stroke-dasharray="2 12"/>
+    <rect x="252" y="128" width="76" height="44" rx="12" fill="#ffffff" fill-opacity="0.18" stroke-opacity="0.85" stroke-width="3"/>
+    <path d="M270 150 l12 12 l24 -24" stroke-opacity="0.95" stroke-width="6"/>
+    <text x="20" y="215" fill="#ffffff" fill-opacity="0.6" stroke="none" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="20" text-anchor="middle">ckpt</text>
+    <text x="110" y="215" fill="#ffffff" fill-opacity="0.6" stroke="none" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="20" text-anchor="middle">ckpt</text>
+    <text x="202" y="215" fill="#ffffff" fill-opacity="0.6" stroke="none" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="20" text-anchor="middle">crash</text>
+    <text x="290" y="215" fill="#ffffff" fill-opacity="0.6" stroke="none" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="20" text-anchor="middle">publish</text>
+  </g>
+</svg>
