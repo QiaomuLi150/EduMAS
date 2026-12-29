@@ -92,6 +92,9 @@ def tour(pg, api_port, shot, checks, notes=None, real=False):
     checks["five_replies"] = pg.locator(".msg.tutor").count() == 5
     soft("exercise_pinned", pg.is_visible("#exercise"))
     checks["record_shows_concept"] = pg.locator("#panel-record .concept").count() >= 1
+    if real:   # the record refreshes after the reply; give it a moment before reading it
+        try: pg.wait_for_function("() => document.querySelector('#panel-record').innerText.includes('all courses')", timeout=8000)
+        except Exception: pass
     soft("preference_recorded", "all courses" in pg.inner_text("#panel-record"))
     shot("01_conversation_and_record.png")
 
@@ -102,6 +105,7 @@ def tour(pg, api_port, shot, checks, notes=None, real=False):
             if pg.locator("#panel-decision li", has_text="still recorded").count(): pick = i; break
         else: pick = 1
     pg.locator(".msg.tutor .bubble").nth(pick).click(); pg.wait_for_selector("#panel-decision .action-title")
+    if real: pg.locator(".msg.tutor .bubble").nth(pick).evaluate("e => e.scrollIntoView({block: 'center'})"); pg.wait_for_timeout(300)   # a real model's reply is longer: keep the selected reply clear of the pinned exercise card
     dtext = pg.inner_text("#panel-decision"); notes["decision_shown_for_reply"] = pick + 1
     checks["decision_shown"] = bool(pg.inner_text("#panel-decision .action-title").strip())
     if real:
