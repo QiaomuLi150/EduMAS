@@ -20,5 +20,5 @@ jobs:
       - name: push screenshots
         if: always()
         run: |
-          cd /tmp/shots && git init -q -b out && git add -A && git -c user.name=ci -c user.email=ci@localhost commit -q -m "console screenshots ${GITHUB_SHA}"
+          cd /tmp/shots && git init -q -b out && git add -A && git -c user.name=ci -c user.email=ci@localhost commit -q --allow-empty -m "console screenshots ${GITHUB_SHA}"
           git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" out:refs/heads/tmp/console-shots-out
