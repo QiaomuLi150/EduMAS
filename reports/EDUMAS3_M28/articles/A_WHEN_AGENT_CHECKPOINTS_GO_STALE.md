@@ -86,7 +86,7 @@ Replay-based engines such as [Temporal](https://docs.temporal.io/workflows) reco
 | Checkpoint resume | 54/54 | 0 | **15/27** | 0.33 | 1.77 / 1.85 s |
 | Version-aware resume | 54/54 | 0 | 0/27 | 0.72 | 1.79 / 1.84 s |
 
-![Figure 1. Replies built from outdated learner data, by recovery policy: 27 SIGKILL crashes with a mid-turn correction on PostgreSQL. Only checkpoint resume without a version check (R2) publishes stale replies.](../../EDUMAS3_M25/figures/r_stale.svg)
+![Figure 1. Replies built from outdated learner data, by recovery policy, after a SIGKILL crash with a mid-turn correction on PostgreSQL. Only checkpoint resume without a version check (R2) publishes stale replies; the versioned resume (R3) removes them.](../../EDUMAS3_M25/figures/r_stale.svg)
 ![Figure 2. Extra model calls per recovery, by policy, on the same trials. The versioned resume (R3) keeps most of the checkpoint's savings without its stale replies.](../../EDUMAS3_M25/figures/r_calls.svg)
 
 (Naive retry recovers faster, plausibly because it does not wait for the 1-second lease to expire; we did not test that explanation separately.)
