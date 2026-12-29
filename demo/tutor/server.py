@@ -5,17 +5,27 @@ import argparse, hashlib, json, secrets, sys, time
 from pathlib import Path
 from fastapi import FastAPI, Header, HTTPException
 from fastapi.responses import HTMLResponse, JSONResponse
+from fastapi.staticfiles import StaticFiles
 sys.path.insert(0, str(Path(__file__).resolve().parents[2] / "src"))
 from edumas.auth import Principal
 
 app = FastAPI(title="EduMAS tutor demo (local, synthetic)")
 STATE: dict = {"svc": None, "users": {}}
 HERE = Path(__file__).resolve().parent
+app.mount("/static", StaticFiles(directory=HERE / "static"), name="static")      # the console's stylesheet and script (no build step, no CDN)
 # topics offered per course (first = default); concept ids from the curriculum
 TOPICS = {"phys101": ("phy.fbd", "phy.newton", "phy.kinematics", "phy.work_energy", "phy.momentum"),
           "calc101": ("calc.power_rule", "calc.limits", "calc.derivative_meaning", "calc.product_rule", "calc.chain_rule", "calc.integral")}
 DEFAULT_COURSE = "phys101"
 SEEDS = {"fresh": [], "struggling_fbd": [("P-F1", 0), ("P-F2", 60), ("P-K2", 5)], "misconception": [("P-N1", 15), ("P-N4", 16), ("P-K2", 5)]}
+
+
+def _text(body: dict, key: str, default: str | None = None) -> str | None:
+    """A string field of a request body. Anything else (a number, a list, an object) is a client error, not a server crash."""
+    v = body.get(key, default)
+    if v is None: return default
+    if not isinstance(v, str): raise HTTPException(422, f"{key} must be a string")
+    return v
 
 
 def service():
@@ -56,7 +66,7 @@ def user(token: str | None) -> dict:
 
 def _course(course: str | None) -> str:
     course = course or DEFAULT_COURSE
-    if course not in TOPICS: raise HTTPException(422, "unknown course")
+    if not isinstance(course, str) or course not in TOPICS: raise HTTPException(422, "unknown course")
     return course
 
 
@@ -98,13 +108,24 @@ def readyz():
     return JSONResponse(status_code=200 if ok else 503, content={"ready": ok, **checks})
 
 
+@app.get("/api/meta")
+def meta():
+    """What the console shows in its header: the model name, whether it is the scripted stand-in, the state backend and the source revision. No addresses, keys or errors."""
+    import os
+    try: cfg = service().cfg; model, backend = cfg.llm_model or None, cfg.backend
+    except Exception: model, backend = None, None
+    rev = os.environ.get("EDUMAS_SOURCE_REVISION", "")
+    return {"model": model, "stand_in": model == "stub", "backend": backend, "revision": rev[:7] if len(rev) >= 7 and rev != "unknown" else None,
+            "synthetic_learners_only": True, "arms": {"p1p": "full learner record (tested)", "p3": "selected evidence only (experimental)"}}
+
+
 @app.get("/", response_class=HTMLResponse)
 def index(): return (HERE / "index.html").read_text()
 
 
 @app.post("/api/session/new")
 def new_session(body: dict):
-    s = service(); seed = body.get("seed", "fresh")
+    s = service(); seed = _text(body, "seed", "fresh")
     if seed not in SEEDS: raise HTTPException(422, "unknown synthetic profile")
     learner = "demo_" + secrets.token_hex(4); pr = Principal("demo-" + secrets.token_hex(4), frozenset({learner})); sid = s.repo.create_session(); s.memory.bind_session(sid, learner, pr)
     cur, edu = s._ensure_edu(); t0 = time.time() - 3 * 86400
@@ -116,13 +137,15 @@ def new_session(body: dict):
 
 @app.post("/api/turn")
 async def turn(body: dict, x_demo_token: str | None = Header(None)):
-    u = user(x_demo_token); s = service(); arm = body.get("arm", "p1p")      # p1p is the configuration qualified by M26-P; p3 (utility-aware context selection) is experimental
+    u = user(x_demo_token); s = service(); arm = _text(body, "arm", "p1p")      # p1p is the configuration qualified by M26-P; p3 (utility-aware context selection) is experimental
     if arm not in ("p1p", "p3"): raise HTTPException(422, "arm must be p1p or p3")
-    course = _course(body.get("course")); topic = body.get("topic") or TOPICS[course][0]
+    course = _course(_text(body, "course")); topic = _text(body, "topic") or TOPICS[course][0]
+    exposure = body.get("exposure")
+    if exposure is not None and not isinstance(exposure, dict): raise HTTPException(422, "exposure must be an object")
     if topic not in TOPICS[course]: raise HTTPException(422, "unknown topic for this course")
     sid = _session(x_demo_token, u, course)
-    req = {"text": (body.get("message") or "")[:1200], "edu": {"concept": topic, "course": course}}      # without a learning objective the tutor can only ask which problem is meant
-    if body.get("exercise"): req["edu"].update(item_id=body["exercise"], exposure=body.get("exposure") or {"hints_used": 0, "solution_shown": False})
+    req = {"text": (_text(body, "message") or "")[:1200], "edu": {"concept": topic, "course": course}}      # without a learning objective the tutor can only ask which problem is meant
+    if _text(body, "exercise"): req["edu"].update(item_id=body["exercise"], exposure=exposure or {"hints_used": 0, "solution_shown": False})
     t0 = time.time()
     r = await s.turn(sid, req, principal=u["principal"], arm="A5", controls={"memory": "m3", "escalation": "selective_nr", "pedagogy": arm, "semantic_index": False})
     ev = {e["kind"]: e["data"] for e in s.repo.events(r.run_id)}; cur, _, prof = s._edu_for(course); pend = prof.pending(u["learner"], sid, u["principal"])
@@ -151,8 +174,8 @@ def explain(run_id: str, x_demo_token: str | None = Header(None)):
 
 @app.put("/api/preference")
 def preference(body: dict, x_demo_token: str | None = Header(None)):
-    u = user(x_demo_token); key = body.get("key", "")
-    if body.get("course"): key = f"{key}@{_course(body['course'])}"      # only for this course; without it the preference is global
+    u = user(x_demo_token); key = _text(body, "key", "")
+    if body.get("course"): key = f"{key}@{_course(_text(body, 'course'))}"      # only for this course; without it the preference is global
     r = service()._ensure_profile().correct_preference(u["learner"], key, body.get("value", ""), time.time(), u["principal"])
     if r.get("action") == "rejected": raise HTTPException(422, r.get("reason"))
     return r
@@ -167,7 +190,9 @@ def remove(obs_id: str, x_demo_token: str | None = Header(None)):
 
 @app.post("/api/correct/{obs_id}")
 def correct(obs_id: str, body: dict, x_demo_token: str | None = Header(None)):
-    u = user(x_demo_token); r = service()._ensure_profile().correct_attempt(u["learner"], obs_id, float(body["answer"]), time.time(), u["principal"])
+    u = user(x_demo_token); answer = body.get("answer")
+    if isinstance(answer, bool) or not isinstance(answer, (int, float)): raise HTTPException(422, "answer must be a number")
+    r = service()._ensure_profile().correct_attempt(u["learner"], obs_id, float(answer), time.time(), u["principal"])
     if r.get("action") == "rejected": raise HTTPException(422, r.get("reason"))
     return r
 

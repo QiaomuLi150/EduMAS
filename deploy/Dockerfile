@@ -6,6 +6,7 @@ COPY requirements/ requirements/
 RUN pip install --no-cache-dir -r requirements/runtime.lock
 COPY src/ src/
 COPY demo/ demo/
+COPY .streamlit/ .streamlit/
 COPY configs/ configs/
 COPY data/ data/
 COPY scripts/stub_llm_server.py scripts/

@@ -13,7 +13,20 @@ docker compose -f deploy/compose.yml up --build                                 
 # scripted stand-in, no model
 docker compose -f deploy/compose.yml --profile stub up --build
 ```
-Open `http://127.0.0.1:8501`. The sidebar offers three synthetic learners (**new learner**, **struggles with free-body diagrams**, **misconception**), the course (Calculus I, Classical mechanics) and the topic.
+Open the **tutor console** at `http://127.0.0.1:8765` (served by the API itself; no extra package), or the Streamlit version at `http://127.0.0.1:8501`. Both run the same workflows below.
+
+| Console area | What it shows |
+|---|---|
+| **Session** (left) | synthetic learner, learner context given to the model, session code to resume, course and topic |
+| **Conversation** (centre) | the pinned exercise with how the next answer will be recorded (independent or helped), the replies, and under each reply its teaching move, checks, model calls, tokens and latency |
+| **Learner record** (right) | each concept's state and confidence, every recorded answer with **Fix** and **Remove**, misconceptions, preferences with their scope, goals |
+| **Decision** | why the selected reply was chosen: the teaching move, reason codes, the evidence it read, what was parsed from the message, which specialist agents were called or skipped, and whether the record has changed since the decision |
+| **Checks** | the automatic checks on the reply and the textbook passages the tutor was given |
+| **Trace** | the structured decision trace as JSON (no hidden model reasoning) |
+
+The header shows whether the database and model server answer, which model is configured and the state backend; with the scripted stand-in a banner says that the wording is not model output.
+
+The sidebar offers three synthetic learners (**new learner**, **struggles with free-body diagrams**, **misconception**), the course (Calculus I, Classical mechanics) and the topic.
 
 ## Workflows
 Each row is what the real-browser qualification run did at the final default (`scripts/m28/browser_final.py`, evidence in `evidence/m28/fr/`); the messages below are the ones it sent. On the stand-in the replies differ; the records and controls behave the same.
@@ -45,6 +58,8 @@ From `evidence/m28/fr/browser/transcript.json` (not edited; the model's wording 
 Screenshots of the real application from that run: `evidence/m28/fr/browser/1_calculus_hint_and_assessment.png`, `2_preferences.png`, `3_mechanics_and_depth.png`. The mechanics screenshot shows the record `I-F1 - hinted - incorrect - answered 0`: the answer came after a hint, so it is correctly not "independent".
 
 ## Scripted checks of the same workflows (no model)
+`PYTHONPATH=src python scripts/ui/console_tour.py` drives the console in Chromium against a scripted stand-in (`scripts/ui/standin_tutor.py`; canned wording, real plans, records and checks) and saves the screenshots in `docs/assets/console/`; CI runs it in the `console` job.
+
 `python -m pytest -q tests/test_m28r_assistance_records.py tests/test_m28f_p9.py tests/test_m23_streamlit_app.py` exercises the progress record, the hint and direct-explanation routes and the Streamlit app with a scripted model.
 
 ## Limits
