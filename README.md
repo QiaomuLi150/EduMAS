@@ -29,9 +29,9 @@
 > 3. **Controllable LLM behaviour.** A deterministic policy layer decides *how* the model helps before it is called, with guardrails on its output. Answers given away **35% → 8%**, acceptable replies **61% → 83%**.
 
 <p align="center">
-<img src="evidence/m28/fr/browser/1_calculus_hint_and_assessment.png" width="32%" alt="Calculus hint and assessment"> <img src="evidence/m28/fr/browser/2_preferences.png" width="32%" alt="Preferences and course scope"> <img src="evidence/m28/fr/browser/3_mechanics_and_depth.png" width="32%" alt="Mechanics, depth and progress record">
+<img src="docs/assets/console/03_record_changed.png" width="100%" alt="EduMAS tutor console: conversation, pinned exercise, and the decision panel showing that evidence the decision read was later removed">
 <br>
-<sub>Progressive hints and an assessment &nbsp;·&nbsp; stated preferences and course scope &nbsp;·&nbsp; depth control and the learner's progress record. Real application and real model in a browser; workflows in <a href="docs/DEMO.md"><code>docs/DEMO.md</code></a>.</sub>
+<sub><b>The tutor console.</b> Each reply shows the teaching move chosen before the model was called; the decision panel shows its reason codes, the evidence it read and, here, that this evidence was removed from the learner record afterwards. Screenshot from <a href="scripts/ui/console_tour.py"><code>scripts/ui/console_tour.py</code></a> with the scripted stand-in: the wording is canned, the plans, records and checks are the real application's. More: <a href="docs/assets/console/01_conversation_and_record.png">learner record</a> &nbsp;·&nbsp; <a href="docs/assets/console/02_decision.png">decision</a> &nbsp;·&nbsp; <a href="docs/assets/console/04_trace.png">engineering trace</a> &nbsp;·&nbsp; <a href="docs/assets/console/05_dark.png">dark theme</a></sub>
 </p>
 
 ## Highlights
@@ -44,7 +44,7 @@
 | **Memory-poisoning defence** | planted false facts stored **75% → 0%** with a validator between the LLM and storage | adversarial controls (quotes, hypotheticals, prompt injection) |
 | **LLM behaviour control** | answers given away **35% → 8%** (−27 pts); acceptable teaching replies **61% → 83%** (+23 pts) | fresh contexts, blind A/B review |
 | **Multi-tenant isolation** | **0** cross-user or cross-course reads; **90 turns/s** peak data-path throughput | ~40k scripted turns |
-| **Engineering quality** | **2,200+ tests**; CI on SQLite and PostgreSQL, lint, container smoke test; one-command Docker demo; a 20-entry design-decision register | [GitHub Actions](https://github.com/QiaomuLi150/EduMAS/actions) |
+| **Engineering quality** | **2,200+ tests**; CI on SQLite and PostgreSQL, lint, container smoke test, a real-browser test of the console; one-command Docker demo; a 20-entry design-decision register | [GitHub Actions](https://github.com/QiaomuLi150/EduMAS/actions) |
 
 <sub>One model (`Qwen/Qwen3.8-27B-INT4`), synthetic learners and blind coding-agent review; each result belongs to the system revision that produced it, and the scripted-model rows measure the data path, not the model. Scope and caveats: [Limitations](#limitations). Claim-by-claim grading: <a href="reports/EDUMAS3_M28/CLAIM_EVIDENCE_MATRIX.md"><code>CLAIM_EVIDENCE_MATRIX.md</code></a>.</sub>
 
@@ -158,6 +158,12 @@ EDUMAS_LLM_BASE_URL=http://host.docker.internal:8006/v1 EDUMAS_LLM_MODEL=Qwen/Qw
 ```
 
 Open the **tutor console** at <http://127.0.0.1:8765> (loopback only): conversation, learner record with fix and remove, the decision behind each reply, output checks and the engineering trace. The Streamlit version of the same demo is at <http://127.0.0.1:8501>.
+
+<p align="center">
+<img src="evidence/m28/fr/browser/1_calculus_hint_and_assessment.png" width="32%" alt="Calculus hint and assessment"> <img src="evidence/m28/fr/browser/2_preferences.png" width="32%" alt="Preferences and course scope"> <img src="evidence/m28/fr/browser/3_mechanics_and_depth.png" width="32%" alt="Mechanics, depth and progress record">
+<br>
+<sub>The Streamlit version with the real model: progressive hints and an assessment &nbsp;·&nbsp; stated preferences and course scope &nbsp;·&nbsp; depth control and the learner's progress record. Real application and real model in a browser; workflows in <a href="docs/DEMO.md"><code>docs/DEMO.md</code></a>.</sub>
+</p>
 
 <details>
 <summary><b>Native start (without Docker)</b></summary>
